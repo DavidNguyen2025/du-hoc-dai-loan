@@ -808,13 +808,15 @@ def directory_page():
   <dl><dt>{t["area"]}</dt><dd>{cities or t["na"]}</dd><dt>Website</dt><dd>{site}</dd></dl>
   {f"<p>{esc(note)}</p>" if note else ""}
 </article>"""
-    cards = "".join(card(c, site_data.COMPANIES[i][2]) for i, c in enumerate(COMPANIES))
+    # Quy tắc: chỉ đăng đơn vị CÓ website (để người đọc tự kiểm chứng). Đơn vị chưa có link vẫn giữ trong dữ liệu, không hiển thị.
+    listed = [(c, site_data.COMPANIES[i][2]) for i, c in enumerate(COMPANIES) if site_data.COMPANIES[i][3].strip()]
+    cards = "".join(card(c, vi_cities) for c, vi_cities in listed)
     chips = (f'<button class="chip" type="button" data-filter="all" aria-pressed="true">{U["all"]}</button>'
              f'<button class="chip" type="button" data-filter="chuyen" aria-pressed="false">{t["c_spec"]}</button>'
              f'<button class="chip" type="button" data-filter="da-quoc-gia" aria-pressed="false">{t["c_multi"]}</button>'
              + "".join(f'<button class="chip" type="button" data-filter="{k}" aria-pressed="false">{n}</button>' for k, n in t["cities"]))
     out = head(p, path, t["title"].format(name=NAME), t["desc"], "taipei-101", [breadcrumbs_ld(crumbs)]) + header(p, "dir", path)
-    out += page_hero(p, crumbs, t["h1"], t["lead"].format(n=len(COMPANIES)), "taipei-101")
+    out += page_hero(p, crumbs, t["h1"], t["lead"].format(n=len(listed)), "taipei-101")
     checklist = "".join(f"<li>{x}</li>" for x in t["checks"])
     out += f"""
 <section class="section"><div class="container" data-filter-root>
@@ -823,7 +825,7 @@ def directory_page():
     <div class="chips" role="group" aria-label="{t["filter"]}">{chips}</div>
     <label class="search">{icon("search")}<span class="sr-only">{t["search_sr"]}</span><input type="search" placeholder="{t["search_ph"]}"></label>
   </div>
-  <p class="count">{t["count"].format(n=f'<strong data-count-out>{len(COMPANIES)}</strong>')}</p>
+  <p class="count">{t["count"].format(n=f'<strong data-count-out>{len(listed)}</strong>')}</p>
   <div class="dir-grid">{cards}</div>
   <p class="empty">{t["empty"]}</p>
 </div></section>

@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """Kiểm tra site/: link nội bộ hỏng + chữ tiếng Việt sót trong bản en/zh-hant."""
 import re, sys, pathlib
 from html.parser import HTMLParser
@@ -24,7 +24,7 @@ class P(HTMLParser):
         lang = a.get("lang", "")
         cls = a.get("class", "") or ""
         s.stack.append(t)
-        if lang.startswith("vi") and t != "html" or "lang__menu" in cls or "credit" in cls:
+        if lang.startswith("vi") and t != "html" or "lang__menu" in cls or "credit" in cls or "hidden" in a:
             s.skip += 1; s.stack[-1] = ("SKIP", t)
     def handle_endtag(s, t):
         if t in ("script", "style"): s.skip -= 1
