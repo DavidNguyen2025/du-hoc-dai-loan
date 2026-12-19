@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duhocdailoan.example/sitemap.xml

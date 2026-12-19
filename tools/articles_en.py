@@ -1,0 +1,661 @@
+# -*- coding: utf-8 -*-
+"""English articles. Same slugs, images and heading ids as site_data.ARTICLES (Vietnamese)."""
+
+ARTICLES = [
+{
+"slug": "chi-phi-du-hoc-dai-loan",
+"title": "Cost of studying in Taiwan 2027: a detailed breakdown",
+"seo_title": "Cost of Studying in Taiwan 2027 – Tuition, Dorms & Living Costs Explained",
+"description": "How much does a year of study in Taiwan cost? A detailed breakdown of tuition, dorms, food and insurance by program and city, plus a calculator to estimate your own costs.",
+"category": "Costs",
+"cat": "chi-phi",
+"date": "2026-11-28",
+"image": "taipei-city",
+"image_alt": "Panoramic view of Taipei with Taipei 101",
+"takeaways": [
+  "Total first-year costs usually range from about VND 180–300 million, depending on the program, university and city.",
+  "Undergraduate tuition for international students is commonly around NT$45,000–65,000 per semester.",
+  "Living in a university dorm saves a lot compared with renting privately, especially in Taipei.",
+  "Legal part-time work (up to 20 hours a week during term) can cover part of your living costs, but should not be your main source of funding.",
+],
+"body": """
+<p class="lead">Cost is the first question most parents ask when considering Taiwan. The good news: compared with the US, Australia or Japan, Taiwan's tuition and living costs are <strong>far more affordable</strong>, while the quality of education – especially in engineering, semiconductors and technology – is among the best in Asia.</p>
+
+<p>This article breaks down each yearly cost, with reference ranges and ways to save. All figures are in New Taiwan dollars (NT$); for a quick conversion use the reference rate <strong>NT$1 ≈ VND 800–830</strong> (check your bank's rate at the time of payment).</p>
+
+<h2 id="tong-quan">Overview: how much does a year in Taiwan cost?</h2>
+<table>
+<thead><tr><th>Expense</th><th>Thrifty</th><th>Typical</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Tuition (bachelor's)</td><td>NT$90,000</td><td>NT$110,000–130,000</td><td>2 semesters/year, varies by university &amp; field</td></tr>
+<tr><td>Housing</td><td>NT$20,000 (dorm)</td><td>NT$70,000–110,000 (private rental)</td><td>Taipei is the most expensive</td></tr>
+<tr><td>Food</td><td>NT$72,000</td><td>NT$96,000–110,000</td><td>NT$6,000–9,000/month</td></tr>
+<tr><td>Transport, phone</td><td>NT$20,000</td><td>NT$30,000</td><td>Use EasyCard and YouBike</td></tr>
+<tr><td>Insurance</td><td colspan="2">~NT$10,000/year</td><td>Private insurance for the first 6 months, then National Health Insurance (NHI)</td></tr>
+</tbody>
+</table>
+
+<p>In total, an undergraduate living in a dorm outside Taipei spends about <strong>NT$220,000–260,000 a year</strong> (≈ VND 180–215 million). Studying in Taipei and renting privately can push this to <strong>NT$300,000–360,000 a year</strong>.</p>
+
+[[calc]]
+
+<h2 id="hoc-phi">Tuition by program</h2>
+[[fig:ntu-library|The red-brick main library of National Taiwan University (NTU)|The main library of National Taiwan University (NTU) – a public university with reasonable tuition and top-tier quality in Asia.]]
+<h3>Mandarin program (language center)</h3>
+<p>University-affiliated Mandarin centers usually charge per 3-month term, commonly around <strong>NT$25,000–35,000 per term</strong>. A full year (4 terms) costs about NT$100,000–140,000. Some well-known centers in Taipei charge more than average.</p>
+<h3>Bachelor's degree</h3>
+<p>International students usually pay <strong>NT$45,000–65,000 per semester</strong>. Engineering, medicine and design generally cost more than the humanities and social sciences. Interestingly, the gap between public and private universities in Taiwan is <em>much smaller than in Vietnam</em>, and many private universities offer tuition scholarships to international students.</p>
+<h3>Master's and PhD</h3>
+<p>Tuition is similar to or slightly higher than undergraduate level, but this is the level with <strong>the most scholarships</strong>: government scholarships, university scholarships, and teaching or research assistant pay from your supervisor.</p>
+
+<h2 id="nha-o">Housing costs</h2>
+<p>A university dorm is the cheapest and safest option in your first year: about <strong>NT$8,000–20,000 per semester</strong> for a room shared by 2–4 people. Many universities give priority to first-year international students, so apply as soon as you receive your admission letter.</p>
+<p>Private rooms range from <strong>NT$5,000–12,000 per month</strong> (single room with private bathroom), excluding utilities. In central Taipei, NT$10,000–15,000 is common.</p>
+
+<h2 id="sinh-hoat">Food and daily life</h2>
+[[fig:night-market|Busy food stalls at Shilin Night Market, Taipei|Night markets such as Shilin (Taipei) are a food paradise at student prices – a filling meal often costs just NT$80–150.]]
+<p>Taiwan is famous for cheap eating out: campus canteens, lunch-box shops (便當), night markets and convenience stores are everywhere. A sensible student needs about <strong>NT$6,000–9,000 per month</strong> for food.</p>
+<ul>
+<li><strong>Transport:</strong> one EasyCard works on the MRT, buses and YouBike; about NT$1,000–1,500 per month.</li>
+<li><strong>Phone and internet:</strong> unlimited 4G/5G plans from about NT$400–600 per month.</li>
+<li><strong>Books and supplies:</strong> NT$3,000–6,000 per year.</li>
+</ul>
+
+<h2 id="bao-hiem">Insurance and mandatory fees</h2>
+<p>International students must buy private health insurance until they become eligible for <strong>National Health Insurance (NHI)</strong>. Once you have lived in Taiwan for the required period, NHI becomes mandatory, costing from a few hundred to under a thousand NT$ per month. There are also fees for the entry health check, the Alien Resident Certificate (ARC) and some minor administrative charges.</p>
+
+<h2 id="tiet-kiem">7 effective ways to save</h2>
+<ol>
+<li>Apply for <a href="hoc-bong-du-hoc-dai-loan.html">scholarships</a> when you apply for admission – many universities waive 25–100% of first-year tuition.</li>
+<li>Choose a university outside Taipei: living costs in Taichung, Tainan and Kaohsiung are 20–30% lower.</li>
+<li>Live in a dorm for at least your first year.</li>
+<li>Cook together with your roommates.</li>
+<li>Use your student card for discounts on trains, museums and cinemas.</li>
+<li>Buy second-hand items from Vietnamese student groups when seniors graduate.</li>
+<li>Work part-time legally once you have a work permit – see <a href="cuoc-song-du-hoc-sinh-dai-loan.html">student life in Taiwan</a> for details.</li>
+</ol>
+
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Note:</strong> These figures are reference ranges compiled from universities' published information and students' common experience. Exact amounts vary by university and year – always check the official admission notice of your chosen university.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("How much money do I need to study in Taiwan?", "Typically about VND 180–300 million for the first year, depending on the program, university and city. You also need to show proof of funds when applying for a visa, as required by the issuing office."),
+  ("What is undergraduate tuition in Taiwan for international students?", "Usually about NT$45,000–65,000 per semester, roughly VND 37–54 million."),
+],
+},
+{
+"slug": "cac-he-du-hoc-dai-loan",
+"title": "Ways to study in Taiwan: which program is right for you?",
+"seo_title": "Study Programs in Taiwan 2027: Mandarin, Bachelor's, Master's, Industry–Academia",
+"description": "A detailed comparison of study options in Taiwan: Mandarin programs, bachelor's, master's and PhD, and industry–academia programs. Requirements, duration, costs and who each suits.",
+"category": "Programs",
+"cat": "chuong-trinh",
+"date": "2026-11-25",
+"image": "ntu-fu-bell",
+"image_alt": "The Fu Bell and fountain on the National Taiwan University campus",
+"takeaways": [
+  "There are 4 main groups of programs: Mandarin, bachelor's, graduate and industry–academia (international special classes).",
+  "No Chinese yet? A common route is 6–12 months of language study, then a bachelor's degree.",
+  "Many master's and PhD programs are taught in English and offer full scholarships.",
+  "Industry–academia programs require careful checks of the contract, internship conditions and legality.",
+],
+"body": """
+<p class="lead">Taiwan has a dense higher-education system with more than 150 universities and colleges, and several entry routes for international students. Choosing the right program from the start saves time and money and reduces risk.</p>
+
+<h2 id="he-ngon-ngu">1. Mandarin program</h2>
+[[fig:nccu-library|Study space inside the National Chengchi University (NCCU) library|Most Mandarin centers belong to universities, so students can use the university library and facilities.]]
+<p>This is Traditional Chinese study at a university language center, lasting from <strong>3 months to 1–2 years</strong>. Classes are small, with 15 or more hours a week, plus culture classes and extracurricular activities.</p>
+<ul>
+<li><strong>Suits:</strong> students with no Chinese, those who want to try Taiwan before committing to a degree, and people who need TOCFL for work.</li>
+<li><strong>Requirements:</strong> high-school diploma or higher, proof of funds; no Chinese required.</li>
+<li><strong>Advantage:</strong> you can apply for the <a href="hoc-bong-du-hoc-dai-loan.html">Huayu Enrichment Scholarship (HES)</a> from Taiwan's Ministry of Education.</li>
+</ul>
+
+<h2 id="he-dai-hoc">2. Bachelor's degree</h2>
+<p>A 4-year program (longer for some fields such as medicine, dentistry and architecture). You can study in <strong>Chinese</strong> (most common, more majors, same tuition) or in English (fewer majors, more competitive).</p>
+<ul>
+<li><strong>Requirements:</strong> high-school diploma with good grades; TOCFL as required by each university (usually level 3 or higher for Chinese-taught programs) or IELTS/TOEFL for English-taught programs.</li>
+<li><strong>Intakes:</strong> September (main) and February (some universities).</li>
+<li><strong>1+4 track:</strong> many universities accept students without Chinese, provide a one-year preparatory language course, then admit them straight into year one.</li>
+</ul>
+
+<h2 id="he-sau-dai-hoc">3. Master's and PhD</h2>
+[[fig:graduation|Graduation ceremony at National Chengchi University, Taiwan|Graduation at National Chengchi University (NCCU). Graduate study is where Vietnamese students win the most scholarships.]]
+<p>A master's usually takes 2 years and a PhD 3–7 years. Many programs, especially in engineering, science and management, are <strong>taught entirely in English</strong>. Students working in labs may receive stipends from their professor's projects.</p>
+<ul>
+<li><strong>Requirements:</strong> a bachelor's degree (for a master's), a study plan, 2 recommendation letters and a language certificate.</li>
+<li><strong>Tip:</strong> contact professors whose research matches your interests in advance – this greatly improves your chances of admission and funding.</li>
+</ul>
+
+<h2 id="hop-tac-doanh-nghiep">4. Industry–academia programs (international special classes)</h2>
+<p>Often called “study and work” programs. These are special classes designed by universities together with companies under Taiwan Ministry of Education rules: students study theory at the university and do scheduled internships at partner companies, paid according to regulations.</p>
+<div class="callout callout--red"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Be careful:</strong> This is the program type with the most disputes. Before paying any fees, ask to see the university's program approval, the internship contract, wages, working hours and accommodation costs – and contact the university's international office yourself to verify. See also <a href="cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html">how to choose a trustworthy agency</a>.</p></div>
+
+<h2 id="so-sanh">Quick comparison</h2>
+<table>
+<thead><tr><th>Program</th><th>Length</th><th>Language requirement</th><th>Scholarships</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Mandarin</td><td>3 months – 2 years</td><td>None</td><td>HES, language-center awards</td><td>Beginners</td></tr>
+<tr><td>Bachelor's</td><td>4 years</td><td>TOCFL / IELTS</td><td>University, MOE</td><td>High-school graduates</td></tr>
+<tr><td>Master's – PhD</td><td>2–7 years</td><td>IELTS / TOCFL</td><td>Many, including full awards</td><td>Degree holders</td></tr>
+<tr><td>Industry–academia</td><td>4 years (often with a prep year)</td><td>Language study in year one</td><td>Limited</td><td>Low budget, hard-working students</td></tr>
+</tbody>
+</table>
+
+[[cta]]
+""",
+"faq": [
+  ("Can I study in Taiwan without knowing Chinese?", "Yes. You can take a Mandarin program, a 1+4 bachelor's track with a preparatory language year, or an English-taught program (common at master's level)."),
+  ("Are Taiwan's study-and-work programs safe?", "Legitimate industry–academia programs have written approval from the university and Taiwan's Ministry of Education. Verify directly with the university and read the contract carefully before paying anything."),
+],
+},
+{
+"slug": "hoc-bong-du-hoc-dai-loan",
+"title": "Scholarships to study in Taiwan: Taiwan Scholarship, HES and university awards",
+"seo_title": "Taiwan Scholarships 2027: Taiwan Scholarship, Huayu (HES) & University Awards",
+"description": "An overview of scholarships for Vietnamese students in Taiwan: the Ministry of Education's Taiwan Scholarship, the Huayu Enrichment Scholarship (HES) and university scholarships. Value, eligibility and deadlines.",
+"category": "Scholarships",
+"cat": "hoc-bong",
+"date": "2026-11-20",
+"image": "nthu-campus",
+"image_alt": "A tree-lined path on the National Tsing Hua University (NTHU) campus, Hsinchu",
+"takeaways": [
+  "The Taiwan Scholarship (Ministry of Education) covers tuition and a monthly stipend for bachelor's and graduate study.",
+  "The Huayu Enrichment Scholarship (HES) is for Mandarin study lasting from 2 months to 1 year.",
+  "University scholarships are the most common source, usually waiving 25–100% of tuition.",
+  "Government scholarship applications are usually submitted via the Taipei Economic and Cultural Office around February–March each year.",
+],
+"body": """
+<p class="lead">Taiwan is one of the most generous destinations in Asia for scholarships for Vietnamese students. With good preparation, you can cover most – or even all – of your study costs.</p>
+
+<h2 id="taiwan-scholarship">Taiwan Scholarship (Ministry of Education)</h2>
+[[fig:ntu-fu-bell|The Fu Bell and administration building at National Taiwan University|The National Taiwan University (NTU) campus – a popular choice among Taiwan Scholarship applicants.]]
+<p>This is the most prestigious scholarship, awarded by Taiwan's Ministry of Education (MOE) to international students pursuing a <strong>bachelor's, master's or PhD</strong> (often with an optional year of language study first).</p>
+<ul>
+<li><strong>Reference value:</strong> covers tuition and basic fees (up to a cap each semester) plus a monthly stipend – about <strong>NT$15,000/month</strong> for bachelor's students and <strong>NT$20,000/month</strong> for master's and PhD students.</li>
+<li><strong>General eligibility:</strong> strong academic record, not a Taiwanese national, never received this scholarship before, and meeting the university's admission requirements.</li>
+<li><strong>Where to apply:</strong> the Taipei Economic and Cultural Office in Hanoi or Ho Chi Minh City; you must also apply for admission to the university yourself.</li>
+</ul>
+
+<h2 id="hes">Huayu Enrichment Scholarship (HES)</h2>
+<p>For people who want to study Chinese at accredited Mandarin centers. The scholarship lasts from <strong>2 months (summer course) to 1 year</strong>, with a stipend of about <strong>NT$25,000/month</strong>; students pay the language-course tuition themselves.</p>
+<p>HES is an excellent springboard: you learn the language, explore universities and prepare your bachelor's or master's application while already in Taiwan.</p>
+
+<h2 id="hoc-bong-truong">University scholarships</h2>
+<p>Almost every university in Taiwan has its own scholarship fund for international students, commonly in these forms:</p>
+<ul>
+<li>Tuition waivers of 25%, 50% or 100% (usually reviewed each semester based on GPA).</li>
+<li>Monthly living allowances, especially for master's and PhD students.</li>
+<li>Free dorm accommodation in the first year.</li>
+<li>Scholarships for students with high TOCFL scores.</li>
+</ul>
+<p>Usually you just tick the “apply for scholarship” box in your admission application and add a motivation letter. See our list of <a href="top-truong-dai-hoc-dai-loan.html">top universities in Taiwan</a> to choose where to apply.</p>
+
+<h2 id="tro-giang">Research and teaching assistantships</h2>
+<p>At graduate level, students can work as research assistants (RA) on a professor's projects or as teaching assistants (TA). This income often covers most living costs.</p>
+
+<h2 id="lich-nop">Sample application timeline</h2>
+<table>
+<thead><tr><th>When</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>September – December (previous year)</td><td>Take TOCFL/IELTS, shortlist universities, contact professors, request recommendation letters</td></tr>
+<tr><td>January – March</td><td>Apply for admission; apply for the Taiwan Scholarship / HES</td></tr>
+<tr><td>April – June</td><td>Receive admission and scholarship results</td></tr>
+<tr><td>June – August</td><td>Apply for a visa and prepare for September enrollment</td></tr>
+</tbody>
+</table>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official source:</strong> Scholarship announcements are published by the Taipei Economic and Cultural Office in Vietnam on roc-taiwan.org. Values and conditions may change each year – always read the latest announcement.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("How much is the Taiwan Scholarship worth?", "It covers tuition (up to a cap) and a monthly stipend of about NT$15,000 for bachelor's students and NT$20,000 for master's and PhD students. Exact amounts follow each year's announcement."),
+  ("When do I apply for scholarships in Taiwan?", "Government scholarships usually accept applications around February–March each year via the Taipei Economic and Cultural Office; university scholarships are applied for together with your admission application."),
+],
+},
+{
+"slug": "ho-so-xin-visa-du-hoc-dai-loan",
+"title": "Taiwan student visa: complete document checklist and process",
+"seo_title": "Taiwan Student Visa 2027 – Document Checklist & Step-by-Step Process",
+"description": "A checklist for the Taiwan student visa: personal documents, degree legalization, proof of funds, health check and interview. The process step by step and tips to avoid rejection.",
+"category": "Visas & Documents",
+"cat": "visa",
+"date": "2026-11-18",
+"image": "airport",
+"image_alt": "Departure hall of Terminal 2 at Taoyuan International Airport, Taiwan",
+"takeaways": [
+  "Taiwan student visas are issued by the Taipei Economic and Cultural Office in Hanoi and Ho Chi Minh City.",
+  "Diplomas and transcripts usually need to be certified or consular-legalized as required.",
+  "Proof of funds and the health certificate on the official form are the two most commonly incomplete parts.",
+  "Start preparing at least 2–3 months before your enrollment date.",
+],
+"body": """
+<p class="lead">Once you receive your admission letter, the next step is the visa. The process is not complicated, but documents must be accurate and on the correct forms. A small mistake can get your application returned and make you miss your intake.</p>
+
+<h2 id="co-quan">Where do I apply?</h2>
+<p>Vietnam and Taiwan do not have formal diplomatic relations, so visas are issued by the <strong>Taipei Economic and Cultural Office</strong> (TECO):</p>
+<ul>
+<li><strong>In Hanoi:</strong> handles applications from northern provinces according to its jurisdiction.</li>
+<li><strong>In Ho Chi Minh City:</strong> handles applications from southern provinces according to its jurisdiction.</li>
+</ul>
+<p>Check the jurisdiction, appointment system and latest document list on the official website roc-taiwan.org before applying.</p>
+
+<h2 id="checklist">Basic document checklist</h2>
+[[fig:taipei-mrt|A Danshui line MRT train at a platform in Taipei|The modern MRT is one of the first things students get to know when they arrive in Taipei.]]
+<ol>
+<li><strong>Visa application form</strong> completed online, printed and signed.</li>
+<li><strong>Passport</strong> valid for at least 6 months, with a copy.</li>
+<li><strong>Photos</strong> 4x6 cm, white background, taken within 6 months.</li>
+<li><strong>Admission letter</strong> from the university.</li>
+<li><strong>Diploma and transcripts</strong> certified and legalized as required.</li>
+<li><strong>Proof of funds</strong>: savings book, bank balance certificate or scholarship documents.</li>
+<li><strong>Health certificate</strong> on the official form, from a designated hospital.</li>
+<li><strong>Language certificate</strong> (TOCFL, IELTS…) if the program requires it.</li>
+<li>In some cases: criminal record certificate, civil-status documents, study plan.</li>
+</ol>
+
+<h2 id="quy-trinh">5-step process</h2>
+<ol>
+<li><strong>Prepare and legalize documents</strong> (2–4 weeks).</li>
+<li><strong>Health check</strong> at a designated facility (results in about 1 week).</li>
+<li><strong>Fill in the online form</strong> and book an appointment.</li>
+<li><strong>Submit and interview</strong> (if requested) – you may be asked about your study plan, finances and language ability.</li>
+<li><strong>Receive the result</strong> and prepare to fly. After arriving in Taiwan, apply for your residence card (ARC) as instructed by your university.</li>
+</ol>
+
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Avoid rejection:</strong> don't give false information, don't use “short-term borrowed” savings without an explanation, and practise answering interview questions naturally about why you chose your university and major. Never use “document forgery” services – the consequences can include an entry ban.</p></div>
+
+<h2 id="sau-khi-den">What to do after arriving in Taiwan</h2>
+<ul>
+<li>Enroll, get your student card and move into the dorm.</li>
+<li>Apply for your residence card (ARC) within the required period.</li>
+<li>Buy insurance, then join National Health Insurance once eligible.</li>
+<li>Open a bank or post-office account and get a SIM card.</li>
+</ul>
+
+[[cta]]
+""",
+"faq": [
+  ("How long does a Taiwan student visa take?", "Processing usually takes from a few working days to a few weeks, depending on the visa type and peak season. Apply early, ideally 1–2 months before enrollment."),
+  ("Is there an interview for a Taiwan student visa?", "It depends. The issuing office may ask for an interview to check your study plan, language ability and finances."),
+],
+},
+{
+"slug": "cach-chon-cong-ty-tu-van-du-hoc-dai-loan",
+"title": "How to choose a trustworthy Taiwan study-abroad agency: 9 things to check",
+"seo_title": "How to Choose a Trustworthy Taiwan Study-Abroad Agency – 9 Checks",
+"description": "How to check the license, contract, service fees and promises of a Taiwan study-abroad agency. Warning signs of scams and questions to ask before signing.",
+"category": "Tips",
+"cat": "kinh-nghiem",
+"date": "2026-11-30",
+"image": "taipei-101",
+"image_alt": "Taipei 101 lit up by New Year's Eve fireworks",
+"takeaways": [
+  "Study-abroad agencies in Vietnam must hold a registration certificate issued by the provincial Department of Education and Training.",
+  "Verify partnerships yourself by emailing the university's international office.",
+  "The contract must clearly state fees, payment milestones and refund terms.",
+  "Be wary of promises like “100% visa guaranteed” or “high-paying jobs”, or requests for cash payments without receipts.",
+],
+"body": """
+<p class="lead">There are hundreds of Taiwan study-abroad agencies in Vietnam, from large companies with offices in many provinces to small centers with a few staff. Most are honest, but many families have lost money by choosing the wrong one. Here are 9 things to check before signing a contract.</p>
+
+<h2 id="giay-phep">1. Study-abroad consulting license</h2>
+<p>Under current regulations, organizations providing study-abroad consulting services must hold a <strong>certificate of registration for study-abroad consulting services</strong> issued by the provincial Department of Education and Training. Ask to see the original or look it up on the website of the Department where the company is registered.</p>
+
+<h2 id="doi-tac">2. Relationship with Taiwanese universities</h2>
+<p>Many agencies call themselves “exclusive admission representatives”. The simplest way to verify: <strong>email the university's Office of International Affairs directly</strong> and ask whether they work with that agency.</p>
+
+<h2 id="hop-dong">3. A transparent contract</h2>
+[[fig:nthu-campus|The green campus of National Tsing Hua University, Hsinchu|Take time to research the university directly – rather than relying only on an agency's brochure.]]
+<p>A good contract clearly states:</p>
+<ul>
+<li>The services included: university selection, documents, visa, airport pickup, dorm…</li>
+<li>Total fees, payment milestones, which amounts go to the university and which are service fees.</li>
+<li>Refund terms if the visa is refused, the university rejects you, or the student withdraws.</li>
+<li>Each party's responsibilities and how disputes are resolved.</li>
+</ul>
+
+<h2 id="phi">4. Reasonable service fees</h2>
+<p>Ask at least 3 agencies to compare. Fees that are too low may come with hidden costs; fees that are too high (several thousand USD for a simple application) are a sign to think twice. <strong>Tuition should be paid directly into the university's account</strong> against an invoice issued by the university.</p>
+
+<h2 id="cam-ket">5. Beware of promises that sound too good</h2>
+<div class="callout callout--red"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Warning signs:</strong> “100% visa guaranteed”, “guaranteed jobs paying VND 30–40 million a month”, “get into a top university without any language”, “pay in cash, no invoice”, “we'll keep the student's passport”.</p></div>
+
+<h2 id="kinh-nghiem">6. Track record and real cases</h2>
+<p>Ask how many students they have sent to each university, and ask to speak with former students (not just look at photos on their fan page).</p>
+
+<h2 id="tu-van-vien">7. Quality of advisers</h2>
+<p>A good adviser asks about your goals, abilities and finances before suggesting universities – instead of pushing a single “package”.</p>
+
+<h2 id="ho-tro">8. Support after arrival</h2>
+<p>Airport pickup, help with the residence card, handling problems… Ask clearly who the contact person in Taiwan is and how to reach them.</p>
+
+<h2 id="danh-gia">9. Independent reviews</h2>
+<p>Read reviews on several channels (Vietnamese student groups in Taiwan, forums), not just PR articles. You can start with our <a href="../cong-ty-tu-van.html">directory of Taiwan study-abroad agencies</a>, then check each one against the 9 criteria above.</p>
+
+[[cta]]
+""",
+"faq": [
+  ("How can I check whether a study-abroad agency is licensed?", "Ask to see the study-abroad consulting registration certificate issued by the Department of Education and Training, and cross-check it on the website of the Department in the province where the company is registered."),
+  ("Should I pay tuition through the agency?", "Pay tuition directly into the university's account against an invoice issued by the university; only pay the agency its service fee under a contract with an invoice."),
+],
+},
+{
+"slug": "top-truong-dai-hoc-dai-loan",
+"title": "Top universities in Taiwan chosen by Vietnamese students",
+"seo_title": "Best Universities in Taiwan for Vietnamese Students 2027",
+"description": "An introduction to Taiwan's leading universities: NTU, NTHU, NCKU, NYCU, NTUST, NCCU and strong private universities. Academic strengths, location, tuition and tips for choosing.",
+"category": "Universities",
+"cat": "truong",
+"date": "2026-11-22",
+"image": "ncku-campus",
+"image_alt": "Lawn and old trees on the National Cheng Kung University campus, Tainan",
+"takeaways": [
+  "Top public universities: NTU, NTHU, NYCU, NCKU – very strong in engineering, semiconductors and medicine.",
+  "Universities of science and technology (NTUST, NKUST…) are strong in hands-on learning and industry links.",
+  "Private universities such as Feng Chia, Tunghai, Chung Yuan and Yuan Ze offer attractive scholarships for international students.",
+  "Choose by field and budget, not just by ranking.",
+],
+"body": """
+<p class="lead">Many universities in Taiwan regularly appear in Asian and world university rankings. Below are the names Vietnamese students ask about most, grouped so you can compare them easily.</p>
+
+<h2 id="cong-lap-hang-dau">Top public universities</h2>
+[[fig:ntu-library|Main library of National Taiwan University|National Taiwan University (NTU) – Taiwan's oldest and most prestigious university.]]
+<h3>National Taiwan University – NTU (Taipei)</h3>
+<p>Taiwan's number one university, strong across the board from engineering, medicine and agriculture to economics and law. Its large campus is known for its famous palm-lined avenue. Admission is highly competitive.</p>
+<h3>National Tsing Hua University – NTHU (Hsinchu)</h3>
+<p>Next to Hsinchu Science Park – Taiwan's “Silicon Valley”. Strengths: materials science, electrical engineering, physics and nuclear engineering.</p>
+<h3>National Yang Ming Chiao Tung University – NYCU (Hsinchu &amp; Taipei)</h3>
+<p>Formed by merging two universities strong in IT and telecommunications and in biomedicine. Very popular with students in semiconductors and IT.</p>
+<h3>National Cheng Kung University – NCKU (Tainan)</h3>
+[[fig:ncku-campus|NCKU campus with a large old tree|The NCKU campus in Tainan – a historic city with lower living costs than Taipei.]]
+<p>Strong in engineering, architecture and medicine, with close ties to southern industrial parks. Living costs in Tainan are significantly lower than in Taipei.</p>
+
+<h2 id="khoa-hoc-cong-nghe">Universities of science and technology</h2>
+<ul>
+<li><strong>NTUST – National Taiwan University of Science and Technology</strong> (Taipei): many English-taught programs, strong in engineering and management.</li>
+<li><strong>NKUST – National Kaohsiung University of Science and Technology</strong>: large, hands-on, maritime studies and mechanical engineering.</li>
+<li><strong>NTUT – National Taipei University of Technology</strong>: strong in applied engineering and design.</li>
+</ul>
+
+<h2 id="xa-hoi-su-pham">Social sciences, languages and education</h2>
+<ul>
+<li><strong>NCCU – National Chengchi University</strong> (Taipei): business, communication, diplomacy.</li>
+<li><strong>NTNU – National Taiwan Normal University</strong> (Taipei): famous for its long-established Mandarin Training Center (MTC).</li>
+</ul>
+
+<h2 id="tu-thuc">Notable private universities</h2>
+[[fig:taichung|Taichung cityscape looking north-east|Taichung – home to strong private universities such as Feng Chia and Tunghai, with a pleasant climate and reasonable costs.]]
+<ul>
+<li><strong>Feng Chia (Taichung)</strong>: engineering and business, next to the busy Fengjia Night Market.</li>
+<li><strong>Tunghai (Taichung)</strong>: a beautiful campus and many international programs.</li>
+<li><strong>Chung Yuan (Taoyuan)</strong> and <strong>Yuan Ze (Taoyuan)</strong>: engineering and management, close to the airport.</li>
+<li><strong>Fu Jen</strong> and <strong>Tamkang</strong> in New Taipei: comprehensive, with many international students.</li>
+<li><strong>Kaohsiung Medical University</strong> and <strong>China Medical University</strong>: strong in medicine and pharmacy.</li>
+</ul>
+
+<h2 id="cach-chon">Tips for choosing a university</h2>
+<ol>
+<li>Decide on your field first, then filter universities that are strong in it.</li>
+<li>Compare the language of instruction (Chinese/English) with your current level.</li>
+<li>Balance tuition, scholarships and the cost of living in each city.</li>
+<li>Look at internship and job prospects for graduates in your field.</li>
+</ol>
+<p>You can filter quickly by city and type on our <a href="../truong-dai-hoc.html">list of universities in Taiwan</a>.</p>
+
+[[cta]]
+""",
+"faq": [
+  ("What is the best university in Taiwan?", "National Taiwan University (NTU) is generally considered the top university; NTHU, NYCU and NCKU are also among the strongest, especially in engineering and technology."),
+  ("Should I choose a public or private university in Taiwan?", "Tuition for international students differs little between public and private universities. Public universities are more competitive, while many private ones offer attractive scholarships. Choose by field, ability and budget."),
+],
+},
+{
+"slug": "cuoc-song-du-hoc-sinh-dai-loan",
+"title": "Student life in Taiwan: part-time work, housing and exploring",
+"seo_title": "Student Life in Taiwan: Part-Time Work, Housing, Culture & Travel",
+"description": "The real experience of Vietnamese students in Taiwan: the 20-hour weekly work rule, hourly wages, housing, food, culture and places worth exploring.",
+"category": "Student life",
+"cat": "cuoc-song",
+"date": "2026-12-01",
+"image": "lantern",
+"image_alt": "Hundreds of sky lanterns rising at the Pingxi Sky Lantern Festival",
+"takeaways": [
+  "International students with a work permit may work up to 20 hours a week during term, with no limit during winter and summer breaks.",
+  "Taiwan's minimum hourly wage in 2026 is NT$196.",
+  "The Vietnamese community in Taiwan is large, so familiar food and support are easy to find.",
+  "Public transport is convenient and safety is good – ideal for students.",
+],
+"body": """
+<p class="lead">Students often describe Taiwan as “easy to live in”: safe, friendly, with convenient transport, tasty and cheap food, and a climate close to Vietnam's. This article helps you picture a student's day and what you need to know.</p>
+
+<h2 id="lam-them">Part-time work: the rules</h2>
+<ul>
+<li>International students need a <strong>work permit</strong> before taking a part-time job; the university and labor authorities will explain the procedure.</li>
+<li>During term: up to <strong>20 hours a week</strong>. Winter and summer breaks: no hour limit.</li>
+<li>Minimum hourly wage in 2026: <strong>NT$196</strong>. Common jobs: restaurant staff, convenience stores, Vietnamese/English tutoring, lab assistant.</li>
+<li>Mandarin-program students have separate conditions on how long they must study before applying to work – check the latest rules.</li>
+</ul>
+<div class="callout callout--red"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p>Working without a permit or over the limit can lead to fines, permit revocation and even visa problems. Don't let work hurt your grades – many scholarships are cut when GPA drops.</p></div>
+
+<h2 id="am-thuc">Food and night markets</h2>
+[[fig:night-market|A street of food stalls at Shilin Night Market|Shilin Night Market – a familiar evening spot for Taipei students.]]
+<p>A strong eating-out culture saves students time. You'll quickly get used to lunch boxes, beef noodles, bubble tea and 24/7 convenience stores. Every big city has Vietnamese restaurants and Vietnamese grocery shops.</p>
+
+<h2 id="di-lai">Getting around</h2>
+<p>Taipei and Kaohsiung have modern MRT systems; cities are linked by high-speed rail (HSR) and conventional trains (TRA). YouBike public bicycles cover many cities – the students' favorite way to get around.</p>
+
+<h2 id="kham-pha">Exploring Taiwan at weekends</h2>
+<div class="mosaic">
+[[mosaic:jiufen|Jiufen old village on a hillside overlooking the sea|Jiufen]]
+[[mosaic:sun-moon-lake|Cable car and pier at Sun Moon Lake|Sun Moon Lake]]
+[[mosaic:alishan|Vintage steam locomotive of the Alishan Forest Railway|Alishan]]
+[[mosaic:kaohsiung|Love River glittering with lights at night in Kaohsiung|Love River, Kaohsiung]]
+[[mosaic:lantern|Sky lanterns rising at the Pingxi festival|Pingxi Sky Lantern Festival]]
+[[mosaic:night-market|Shilin Night Market buzzing at night|Shilin Night Market]]
+[[mosaic:taipei-101|New Year's Eve fireworks on Taipei 101|New Year at Taipei 101]]
+</div>
+<p>Holidays are a great time to explore: Jiufen's old streets, releasing sky lanterns in Pingxi, watching the sunrise at Alishan, cycling around Sun Moon Lake or strolling along Kaohsiung's Love River. Students get discounts at many attractions.</p>
+
+<h2 id="hoa-nhap">Fitting in and staying safe</h2>
+<ul>
+<li>Join clubs and the Vietnamese student association at your university.</li>
+<li>Save emergency numbers: police 110, ambulance/fire 119.</li>
+<li>Learn about earthquakes, typhoons and how to stay safe – universities cover this during orientation week.</li>
+<li>Stay in touch with family and look after your mental health.</li>
+</ul>
+
+[[cta]]
+""",
+"faq": [
+  ("How many hours can international students work in Taiwan?", "With a work permit, students may work up to 20 hours a week during term and without an hour limit during winter and summer breaks."),
+  ("How much does part-time work pay in Taiwan?", "The minimum hourly wage in 2026 is NT$196. Actual pay depends on the job and location."),
+],
+},
+{
+"slug": "tieng-trung-tocfl-du-hoc-dai-loan",
+"title": "What is TOCFL? A Chinese study plan for studying in Taiwan",
+"seo_title": "What Is TOCFL? Levels, Fees, Test Centers & a Chinese Study Plan for Taiwan",
+"description": "The TOCFL Chinese proficiency test explained: levels, requirements for each type of program, where to take it in Vietnam and a plan for learning Traditional Chinese from zero.",
+"category": "Chinese",
+"cat": "tieng-trung",
+"date": "2026-11-15",
+"image": "jiufen",
+"image_alt": "Jiufen old village on a misty hillside",
+"takeaways": [
+  "TOCFL is Taiwan's official Chinese proficiency test, with bands A (beginner), B (intermediate) and C (advanced).",
+  "Chinese-taught bachelor's programs usually require TOCFL level 3 (B1) or higher.",
+  "Taiwan uses Traditional characters and Zhuyin (Bopomofo), though Pinyin is widely accepted.",
+  "Going from zero to B1 usually takes about 9–15 months of serious study.",
+],
+"body": """
+<p class="lead">Chinese is the key to more choices of majors, scholarships and jobs in Taiwan. Understanding TOCFL helps you plan your language study effectively while still in Vietnam.</p>
+
+<h2 id="tocfl-la-gi">What is TOCFL?</h2>
+<p><strong>TOCFL (Test of Chinese as a Foreign Language)</strong> is the Chinese proficiency test run by Taiwan's Steering Committee for the Test of Proficiency–Huayu (SC-TOP). The certificate is used for admission, scholarships and some jobs.</p>
+
+<h2 id="cap-do">TOCFL levels</h2>
+<table>
+<thead><tr><th>Band</th><th>Level</th><th>CEFR equivalent</th><th>Commonly used for</th></tr></thead>
+<tbody>
+<tr><td>Band A</td><td>Level 1 – Level 2</td><td>A1 – A2</td><td>Mandarin programs, basic communication</td></tr>
+<tr><td>Band B</td><td>Level 3 – Level 4</td><td>B1 – B2</td><td>Chinese-taught bachelor's and master's programs</td></tr>
+<tr><td>Band C</td><td>Level 5 – Level 6</td><td>C1 – C2</td><td>Language majors, translation and interpreting, specialist jobs</td></tr>
+</tbody>
+</table>
+
+<h2 id="thi-o-dau">Where to take TOCFL in Vietnam</h2>
+[[fig:taipei-city|Taipei from above with Taipei 101|Good Chinese gives you confidence from your very first days in Taipei.]]
+<p>TOCFL is held regularly in Hanoi, Ho Chi Minh City and some other cities through partners such as the Taiwan Education Centers (TEC) at major universities. Test dates, fees and formats (paper/computer) are published on the SC-TOP website and by test centers.</p>
+
+<h2 id="lo-trinh">A study plan from zero</h2>
+<ol>
+<li><strong>Months 1–3:</strong> pronunciation, Zhuyin or Pinyin, your first 500 words, basic Traditional characters.</li>
+<li><strong>Months 4–6:</strong> beginner grammar and everyday conversation – target TOCFL level 2 (A2).</li>
+<li><strong>Months 7–12:</strong> reading, listening to short news, writing paragraphs – target TOCFL level 3 (B1).</li>
+<li><strong>After 12 months:</strong> practice tests and subject vocabulary – target level 4 if you're applying to top universities.</li>
+</ol>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Tip:</strong> Vietnamese speakers have a big advantage thanks to Sino-Vietnamese vocabulary – many Chinese words sound similar. Use this to learn vocabulary faster.</p></div>
+
+<h2 id="hoc-tai-dai-loan">Study the language in Taiwan</h2>
+<p>If you can, 6–12 months at a Mandarin center in Taiwan is the fastest way to improve. You can apply for the <a href="hoc-bong-du-hoc-dai-loan.html">Huayu Enrichment Scholarship (HES)</a> and see costs in our article on the <a href="chi-phi-du-hoc-dai-loan.html">cost of studying in Taiwan</a>.</p>
+
+[[cta]]
+""",
+"faq": [
+  ("What TOCFL level do I need to study in Taiwan?", "Chinese-taught bachelor's and master's programs usually require TOCFL level 3 (B1) or higher; some majors and top universities require level 4. English-taught programs don't require TOCFL."),
+  ("How long does it take to reach TOCFL B1?", "Starting from zero and studying seriously, it usually takes about 9–15 months."),
+],
+},
+# Article 9 – full list of universities & research institutes (Dec 2026). Tables come from tools/institutions.py.
+{
+"slug": "danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan",
+"title": "The complete list of Taiwan's 144 universities and its research institutes",
+"seo_title": "All 144 Universities & Research Institutes in Taiwan (2026 List)",
+"description": "All 144 universities and colleges operating in Taiwan (54 public, 90 private) plus 35 major research institutes such as Academia Sinica, ITRI and NIAR – with a searchable table by region, type and official website.",
+"category": "Universities",
+"cat": "truong",
+"date": "2026-12-19",
+"image": "nycu-aerial",
+"image_alt": "Aerial view of the National Yang Ming Chiao Tung University and National Tsing Hua University campuses, Hsinchu",
+"takeaways": [
+  "In the 2026–27 academic year Taiwan has 144 degree-granting institutions in operation: 54 public and 90 private (not counting 14 junior colleges).",
+  "There are two parallel tracks: general universities (research and academics) and universities of science and technology (hands-on, industry-linked).",
+  "More than half of all institutions are in the north (Taipei, New Taipei, Taoyuan, Hsinchu); central and southern Taiwan are cheaper to live in.",
+  "Academia Sinica, NIAR, ITRI and NHRI are the major research institutes; international students can do a PhD through TIGP or research with their supervisor.",
+  "More than 15 institutions have closed since 2014 – always check a school against the official list before applying.",
+],
+"body": """
+<p class="lead">“How many universities does Taiwan have, where are they, and which ones are still admitting students?” is the question we hear most often. This guide covers <strong>all 144 institutions</strong> operating in the 2026–27 academic year and <strong>35 leading research institutes and centres</strong>, with a filterable table linking to each official website.</p>
+
+<h2 id="tong-quan">An overview of Taiwan's higher-education system</h2>
+<p>Based on the Ministry of Education's school directory, plus the military and police academies, open universities and religious colleges (which are administered separately), there are currently <strong>144 degree-granting institutions</strong>. This excludes the 14 junior colleges (專科學校), which mainly train nurses and health workers.</p>
+<table>
+<thead><tr><th>Type</th><th>Number</th><th>Profile</th></tr></thead>
+<tbody>
+<tr><td>University (大學)</td><td>64</td><td>Multidisciplinary and research-oriented, offering bachelor's, master's and PhD degrees</td></tr>
+<tr><td>University of Science &amp; Technology (科技大學)</td><td>57</td><td>Technological-vocational track: practice-based, industry internships, many cooperation programs</td></tr>
+<tr><td>College / Institute of Technology (學院)</td><td>6</td><td>Small institutions focused on a few fields</td></tr>
+<tr><td>Military / Police</td><td>7</td><td>Train officers and police – generally not open to international students</td></tr>
+<tr><td>Open university</td><td>2</td><td>Distance learning, mainly for working adults in Taiwan</td></tr>
+<tr><td>Religious college</td><td>8</td><td>Theology, Buddhist studies and other faiths</td></tr>
+</tbody>
+</table>
+<p>Keep in mind: <strong>54 public institutions</strong> (national or city-run) and <strong>90 private ones</strong>. For international students, tuition differs little between the two; the real differences are competitiveness, strong fields and scholarships.</p>
+
+<h2 id="nhom-truong">Groups of institutions and notable names</h2>
+<h3>Leading research universities</h3>
+<p>The most frequently mentioned group includes <strong>National Taiwan University (NTU)</strong>, <strong>National Tsing Hua (NTHU)</strong>, <strong>National Yang Ming Chiao Tung (NYCU)</strong>, <strong>National Cheng Kung (NCKU)</strong>, as well as <strong>National Central (NCU)</strong>, <strong>National Chung Hsing (NCHU)</strong>, <strong>National Sun Yat-sen (NSYSU)</strong>, <strong>National Chengchi (NCCU)</strong> and <strong>National Chung Cheng (CCU)</strong>. They have the most laboratories, research scholarships and English-taught programs. See our detailed guide to the <a href="top-truong-dai-hoc-dai-loan.html">top universities in Taiwan</a>.</p>
+[[fig:ntnu-campus|Historic buildings on the main campus of National Taiwan Normal University|National Taiwan Normal University (NTNU) in Taipei – home of the well-known Mandarin Training Center (MTC).]]
+<h3>Universities of science and technology</h3>
+<p>Taiwan runs a separate, practice-oriented university track: <strong>National Taiwan University of Science and Technology (Taiwan Tech)</strong>, <strong>National Taipei University of Technology (Taipei Tech)</strong>, <strong>National Kaohsiung University of Science and Technology (NKUST)</strong>, <strong>YunTech</strong> and <strong>NPUST</strong>, plus private schools such as <strong>Chaoyang</strong>, <strong>Southern Taiwan University of Science and Technology</strong> and <strong>Ming Chi</strong>. Their strengths are company internships, international specialised classes and industry–academia cooperation programs. Note that this track also includes schools without “科技” in their name, such as the National Taipei University of Nursing and Health Sciences, National Taipei University of Business and Wenzao Ursuline University of Languages.</p>
+<h3>Education, medicine, arts and sport</h3>
+<ul>
+<li><strong>Education:</strong> NTNU, National Kaohsiung Normal University, National Changhua University of Education, National Taipei University of Education, National Taichung University of Education, University of Taipei.</li>
+<li><strong>Medicine and pharmacy:</strong> Taipei Medical University (TMU), Kaohsiung Medical University (KMU), China Medical University (CMU, in Taichung), Chung Shan Medical University, Chang Gung University, MacKay Medical University, Tzu Chi University, plus the medical schools of NYCU and NCKU. Places in medicine for international students are very limited and highly competitive.</li>
+<li><strong>Arts:</strong> Taipei National University of the Arts (TNUA), National Taiwan University of Arts, Tainan National University of the Arts, National Taiwan College of Performing Arts.</li>
+<li><strong>Sport:</strong> National Taiwan Sport University (Taoyuan) and National Taiwan University of Sport (Taichung).</li>
+</ul>
+<h3>Private universities popular with international students</h3>
+<p><strong>Tunghai</strong>, <strong>Fu Jen</strong>, <strong>Feng Chia</strong>, <strong>Chung Yuan</strong>, <strong>Yuan Ze</strong>, <strong>Tamkang</strong>, <strong>Soochow</strong>, <strong>Ming Chuan</strong>, <strong>Asia University</strong>, <strong>I-Shou</strong> and others. Many offer 25–100% tuition waivers and priority dormitory places for international students.</p>
+[[fig:tunghai-chapel|The curved-roof Luce Chapel on the lawn of Tunghai University|Luce Chapel – the architectural icon of Tunghai University in Taichung.]]
+<h3>Open, military/police and religious institutions</h3>
+<p>These three groups are listed so the directory is complete, but they are usually <strong>not an option for international degree students</strong>: military and police academies train Taiwan's own forces, open universities serve working adults studying remotely, and religious colleges specialise in theology and Buddhist studies.</p>
+
+<h2 id="theo-vung">By region – choosing where to live</h2>
+<ul>
+<li><strong>North (73 institutions):</strong> Taipei, New Taipei, Keelung, Taoyuan, Hsinchu, Yilan. Many top universities and jobs, but the highest costs. Hsinchu is home to the science park and the semiconductor industry.</li>
+<li><strong>Central (29):</strong> centred on Taichung, plus Miaoli, Changhua, Nantou and Yunlin. Moderate costs and a pleasant climate.</li>
+<li><strong>South (37):</strong> Tainan, Kaohsiung, Chiayi, Pingtung. Noticeably cheaper than Taipei, with large industrial zones.</li>
+<li><strong>East and outlying islands (5):</strong> National Dong Hwa University and Tzu Chi University (Hualien), National Taitung University, National Quemoy University (Kinmen), National Penghu University of Science and Technology. Beautiful scenery, quiet, and few Vietnamese students.</li>
+</ul>
+[[fig:fju-campus|Aerial view of the area around Fu Jen Catholic University in Xinzhuang, New Taipei|The area around Fu Jen Catholic University (Xinzhuang, New Taipei) – many large universities sit on the edge of Taipei, where rent is cheaper than downtown.]]
+<p>To see what living in each city costs, try our <a href="../tinh-chi-phi.html">cost calculator</a> and read <a href="cuoc-song-du-hoc-sinh-dai-loan.html">student life in Taiwan</a>.</p>
+
+<h2 id="danh-sach-day-du">The full list of 144 institutions</h2>
+<p>Use the buttons to filter by public/private or by region; the search box accepts English names, Chinese names and city names. Official names are kept unchanged so you can search for them accurately.</p>
+[[unilist]]
+<p>Want more detail on the best-known universities? See our <a href="../truong-dai-hoc.html">universities page</a> with strong fields and photos.</p>
+
+<h2 id="truong-dong-cua">Closed and merged institutions – stay alert</h2>
+<p>Because of falling student numbers, more than 15 universities and colleges in Taiwan have closed since 2014, for example Nan Jeon (2019), Chung Chou and Taiwan Shoufu (2023), Mingdao, TransWorld and Tung Fang Design (2024) and Dahan Institute of Technology (2025). Others have merged:</p>
+<ul>
+<li>2014: National Pingtung University of Education + National Pingtung Institute of Commerce → <strong>National Pingtung University</strong>.</li>
+<li>2016: National Hsinchu University of Education merged into <strong>National Tsing Hua University</strong>.</li>
+<li>2018: three Kaohsiung universities of science and technology → <strong>NKUST</strong>.</li>
+<li>2021: National Yang-Ming University + National Chiao Tung University → <strong>NYCU</strong>.</li>
+<li>2024: Tzu Chi University of Science and Technology merged into <strong>Tzu Chi University</strong>.</li>
+</ul>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Note:</strong> if someone recommends a school that “accepts everyone, needs no language skills and is very cheap”, look it up in the table above and on the Ministry of Education's website. Institutions that have stopped admitting students are marked ⚠ in the table. See also <a href="cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html">how to choose a study-in-Taiwan agency</a>.</p></div>
+
+<h2 id="vien-nghien-cuu">Taiwan's major research institutes</h2>
+<p>Beyond its universities, Taiwan has a strong network of research institutes. They do not award degrees themselves (except through joint programs), but graduate students can do thesis research, internships or research-assistant work there.</p>
+<h3>Academia Sinica</h3>
+[[fig:academia-sinica|Overview of the Academia Sinica campus in Nangang, Taipei|The Academia Sinica campus in Nangang, Taipei – Taiwan's highest academic research institution.]]
+<p>Founded in 1928 and headquartered in Nangang District, Taipei, Academia Sinica reports to the Presidential Office. It has three divisions – <strong>Mathematics &amp; Physical Sciences</strong> (11 institutes/centres), <strong>Life Sciences</strong> (8) and <strong>Humanities &amp; Social Sciences</strong> (12) – plus several cross-divisional centres, about 35 units in total.</p>
+<p><strong>The Taiwan International Graduate Program (TIGP)</strong> is the main gateway for international students: a PhD program launched in 2002, now with 14 programs (13 taught entirely in English). Students work in Academia Sinica laboratories while the PhD degree is awarded by a partner university (such as NTU, NTHU, NYCU, NCKU, NCU, NCHU, NTNU, NCCU or Tunghai). In 2023 the program had 577 students from 48 countries. TIGP's scholarship page currently states <strong>NT$40,000 per month</strong> in the first year (older documents give other amounts) – confirm with the TIGP office when you apply.</p>
+<h3>NIAR – National Institutes of Applied Research</h3>
+<p>Formerly known in English as NARLabs, it was renamed <strong>National Institutes of Applied Research (NIAR)</strong> in March 2025. NIAR has 8 centres, most notably the <strong>Taiwan Semiconductor Research Institute (TSRI)</strong> and the <strong>National Center for High-performance Computing (NCHC)</strong> in Hsinchu, plus a new AI robotics centre opened in Tainan in 2026.</p>
+<h3>National Synchrotron Radiation Research Center (NSRRC)</h3>
+[[fig:synchrotron|Aerial view of the ring-shaped Taiwan Photon Source synchrotron building|The Taiwan Photon Source (TPS) at NSRRC in Hsinchu – large-scale research infrastructure used across many disciplines.]]
+<p>Located in Hsinchu, it operates two synchrotron light sources: TLS (since 1993) and TPS (since late 2014). Materials science, chemistry and structural-biology groups at many universities use its facilities.</p>
+<h3>National Health Research Institutes (NHRI)</h3>
+<p>Based in Zhunan (Miaoli), NHRI works on biomedicine and public health and runs joint graduate programs with NTHU, NCU, China Medical University and National United University.</p>
+<h3>ITRI and industrial research institutes</h3>
+<p>The <strong>Industrial Technology Research Institute (ITRI)</strong>, founded in 1973 in Hsinchu, is where TSMC and UMC began. Together with III (information technology), MIRDC (metals), ARTC (automotive), DCB (biopharma) and FIRDI (food), these institutes work closely with industry and often take interns.</p>
+<h3>Other institutes</h3>
+<p>The Taiwan Space Agency (TASA), the National Science and Technology Center for Disaster Reduction (NCDR), the National Atomic Research Institute (NARI, renamed in 2023), the agricultural, forestry and fisheries institutes of the Ministry of Agriculture, and the economic think tanks CIER and TIER. The National Chung-Shan Institute of Science and Technology (NCSIST) is a defence institute that usually recruits only Taiwanese citizens.</p>
+[[institutes]]
+
+<h2 id="co-hoi">What can Vietnamese students do at research institutes?</h2>
+<ol>
+<li><strong>Do a PhD through TIGP</strong> – applications open around November for entry the following year.</li>
+<li><strong>Write a master's or PhD thesis at an institute</strong> when your university supervisor collaborates with it – very common at NHRI, NSRRC and TSRI.</li>
+<li><strong>Work as a research assistant</strong> after graduating – a paid position that builds experience before further study or a job.</li>
+<li><strong>Intern at an industrial institute</strong> such as ITRI or III – ideal for engineering and IT students who want to work in Taiwan.</li>
+</ol>
+
+<h2 id="cach-chon">How to use this list to choose a university</h2>
+<ol>
+<li>Decide on your field and degree level, then filter by a region that fits your budget.</li>
+<li>Open the university's official website (last column of the table) and find <em>International Admission</em> or 境外生招生.</li>
+<li>Check whether the program is taught in Chinese or English and its TOCFL/IELTS requirements – see <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">TOCFL for studying in Taiwan</a>.</li>
+<li>Compare scholarships – see <a href="hoc-bong-du-hoc-dai-loan.html">scholarships to study in Taiwan</a>.</li>
+<li>Skip any institution marked ⚠ or missing from the official list.</li>
+</ol>
+
+[[cta]]
+
+<p class="source-note"><small>Data sources: Taiwan Ministry of Education school directory (data.gov.tw, 2026–27 academic year) and the official websites of Academia Sinica, TIGP, NIAR and the institutes listed. Figures have been edited for clarity; please check the latest admission information on each institution's website.</small></p>
+""",
+"faq": [
+  ("How many universities are there in Taiwan?", "In the 2026–27 academic year there are 144 degree-granting institutions in operation (54 public, 90 private), including universities, universities of science and technology, colleges, military and police academies, open universities and religious colleges. There are also 14 junior colleges."),
+  ("What is the best university in Taiwan?", "National Taiwan University (NTU) usually ranks first, followed by NTHU, NYCU and NCKU. Still, choose by field – many other universities are very strong in particular areas."),
+  ("Are Taiwanese degrees recognised in Vietnam?", "Degrees from institutions licensed by Taiwan's Ministry of Education can go through the degree-recognition procedure of Vietnam's Ministry of Education and Training. So choose an institution on the official list that is operating normally."),
+  ("Can international students do a PhD at Academia Sinica?", "Yes, through the TIGP program. Students work in Academia Sinica laboratories and receive their PhD from a partner university."),
+  ("How can I tell whether a university is still admitting students?", "Look it up in the Ministry of Education's list or the table in this article (institutions that have stopped admissions are marked ⚠), and read the admission announcements on the institution's official website."),
+],
+},
+]

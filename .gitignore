@@ -1,0 +1,20 @@
+# Ảnh gốc tải từ Wikimedia (tạo lại bằng tools/fetch_images.py)
+_downloads/
+
+# Ảnh chụp màn hình kiểm thử
+tools/shots/
+tools/contact.png
+
+# Python
+__pycache__/
+*.pyc
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# File thử tạm
+site/_t*.html
+.claude/settings.local.json
