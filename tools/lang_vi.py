@@ -247,4 +247,17 @@ UI = {
   "h_inst": "Viện / trung tâm", "h_field": "Lĩnh vực", "h_parent": "Trực thuộc",
   "public": "Công lập", "private": "Tư thục",
  },
+ "uni": {
+  "title": "{name}: giới thiệu, địa chỉ, website | {site}",
+  "lead": "{kind} {control} tại {city}. Giới thiệu ngắn, địa chỉ, website và thông tin liên hệ.",
+  "h_info": "Thông tin nhanh", "h_intro": "Giới thiệu", "h_related": "Trường khác tại {city}",
+  "f_zh": "Tên tiếng Trung", "f_en": "Tên tiếng Anh", "f_founded": "Năm thành lập", "f_kind": "Loại hình",
+  "f_control": "Công / tư", "f_city": "Địa phương", "f_addr": "Địa chỉ", "f_phone": "Điện thoại", "f_web": "Website",
+  "map": "Xem trên Google Maps", "visit": "Truy cập website trường",
+  "photo_generic": "Ảnh minh họa, không phải ảnh của trường",
+  "photo_own":"Ảnh khuôn viên {name}", "photo_city": "Ảnh minh họa {city}, không phải ảnh của trường",
+  "check": "Thông tin tổng hợp từ website của trường và danh bạ Bộ Giáo dục Đài Loan. Học phí, chương trình và điều kiện tuyển sinh thay đổi theo từng năm, hãy kiểm tra lại trên website chính thức trước khi nộp hồ sơ.",
+  "all": "Xem danh sách tất cả các trường", "intro_link": "Giới thiệu",
+  "h_all": "Tất cả trường đại học tại Đài Loan", "p_all": "Nhấn vào tên trường để đọc bài giới thiệu, địa chỉ và website.",
+ },
 }

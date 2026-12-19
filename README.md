@@ -27,6 +27,11 @@ tools/
   check_site.py           Kiểm tra link hỏng + chữ tiếng Việt sót trong bản en/zh
   institutions.py         Dữ liệu dùng chung 3 ngôn ngữ: tên địa phương, loại hình trường, 35 viện nghiên cứu, ghi chú trường ngừng tuyển sinh
   data/universities.tsv   144 trường đại học đang hoạt động (nguồn: Bộ Giáo dục Đài Loan, năm học 2026–27) – sửa file này khi có trường đóng cửa/đổi tên
+  data/raw/moe_u1_new.json  Danh bạ trường của Bộ Giáo dục (https://stats.moe.gov.tw/files/opendata/u1_new.json)
+  make_uni_base.py        Ghép universities.tsv + danh bạ Bộ GD → data/uni_base.json (slug, địa chỉ, mã bưu chính, điện thoại)
+  data/uni_profiles/      Bài giới thiệu ~200 từ cho từng trường, 3 ngôn ngữ (intro_vi / intro_en / intro_zh, address_en, founded…)
+                          → build.py tạo trang truong/<slug>.html (và en/, zh-hant/). Trường "uncertain" ghi điểm chưa kiểm chứng.
+  check_profiles.py       Kiểm tra bài giới thiệu: đủ 144 trường, đủ 3 ngôn ngữ, độ dài, địa chỉ, website
   fetch_images.py         Tải ảnh từ Wikimedia Commons → WebP + credits.json
 ```
 

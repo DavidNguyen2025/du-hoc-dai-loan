@@ -9,6 +9,7 @@ Kết quả nằm trong thư mục site/:
 Nội dung từng ngôn ngữ: tools/site_data.py + tools/lang_vi.py, tools/lang_en.py, tools/lang_zh.py
 """
 import html, json, re, pathlib, datetime
+from urllib.parse import quote
 from PIL import Image
 import site_data, lang_vi, lang_en, lang_zh, institutions
 
@@ -375,19 +376,163 @@ def home_crumb():
 # ---------------------------------------------------------------------------
 LI = {"vi": 0, "en": 1, "zh": 2}
 
-def _inst_name(zh, en):
+def _inst_name(zh, en, href=None):
     """Tên chính thức: bản zh ưu tiên tên Trung, bản vi/en ưu tiên tên Anh; luôn kèm tên còn lại."""
+    a = (lambda s: f'<a href="{href}">{s}</a>') if href else (lambda s: s)
     if not en:
-        return f'<strong lang="zh-Hant">{esc(zh)}</strong>'
+        return f'<strong lang="zh-Hant">{a(esc(zh))}</strong>'
     if LANG == "zh":
-        return f'<strong>{esc(zh)}</strong><br><small lang="en">{esc(en)}</small>'
-    return f'<strong lang="en">{esc(en)}</strong><br><small lang="zh-Hant">{esc(zh)}</small>'
+        return f'<strong>{a(esc(zh))}</strong><br><small lang="en">{esc(en)}</small>'
+    return f'<strong lang="en">{a(esc(en))}</strong><br><small lang="zh-Hant">{esc(zh)}</small>'
+
+# ---------------------------------------------------------------------------
+# Trang giới thiệu từng trường: truong/<slug>.html
+#   dữ liệu: tools/data/uni_base.json (danh bạ Bộ GD: địa chỉ, điện thoại)
+#          + tools/data/uni_profiles/batch_*.json (bài giới thiệu ~200 từ, 3 ngôn ngữ)
+# ---------------------------------------------------------------------------
+DATA = ROOT / "tools" / "data"
+
+def load_uni_pages():
+    base = {u["slug"]: u for u in json.loads((DATA / "uni_base.json").read_text(encoding="utf-8"))}
+    out = {}
+    for f in sorted((DATA / "uni_profiles").glob("batch_*.json")):
+        for pr in json.loads(f.read_text(encoding="utf-8")):
+            b = base.get(pr.get("slug"))
+            if not b:
+                print("WARN: slug lạ trong", f.name, pr.get("slug")); continue
+            m = dict(b)
+            for k, v in pr.items():
+                if v in ("", None, []):
+                    continue
+                if k in ("address_zh", "phone", "website", "zh", "en") and b.get(k):
+                    continue  # ưu tiên dữ liệu danh bạ Bộ Giáo dục / danh sách đã kiểm tra
+                m[k] = v
+            if all(m.get(k) for k in ("intro_vi", "intro_en", "intro_zh")):
+                out[m["slug"]] = m
+    order = list(base)
+    return dict(sorted(out.items(), key=lambda kv: order.index(kv[0])))
+
+UNI_PAGES = load_uni_pages()
+UNI_SLUG = {u["zh"]: s for s, u in UNI_PAGES.items()}
+# Ảnh riêng của trường (đã có trong credits.json); trường khác dùng ảnh thành phố theo vùng
+UNI_OWN_IMG = {"國立臺灣大學": "ntu-library", "國立清華大學": "nthu-campus", "國立成功大學": "ncku-campus", "國立政治大學": "nccu-library",
+               "國立陽明交通大學": "nycu-aerial", "國立臺灣師範大學": "ntnu-campus", "東海大學": "tunghai-chapel", "輔仁大學": "fju-campus"}
+REGION_IMG = {"north": ("taipei-city", "Taipei"), "central": ("taichung", "Taichung"), "south": ("kaohsiung", "Kaohsiung"), "east": ("graduation", None)}
+
+def uni_href(p, zh):
+    s = UNI_SLUG.get(zh)
+    return f"{p}truong/{s}.html" if s else None
+
+def _uni_name(u):
+    return {"vi": u.get("name_vi") or u["en"], "en": u["en"], "zh": u["zh"]}[LANG]
+
+def _clip(s, n):
+    s = re.sub(r"\s+", " ", s).strip()
+    if len(s) <= n:
+        return s
+    cut = s[:n]
+    if LANG != "zh" and " " in cut:
+        cut = cut[:cut.rfind(" ")]
+    return cut.rstrip(",.;:，。、；") + "…"
+
+def _tel(phone):
+    main = re.split(r"[#轉,]|ext", phone)[0]
+    d = re.sub(r"\D", "", main)
+    return "+886" + d[1:] if d.startswith("0") else ("+" + d if d else "")
+
+def school_page(u):
+    p = "../"
+    path = f"truong/{u['slug']}.html"
+    t, li = U["uni"], LI[LANG]
+    name = _uni_name(u)
+    c = institutions.CITY[u["city"]]
+    city, region = c[li], c[3]
+    kind = institutions.KIND[u["kind"]][li]
+    control = U["inst"][u["control"]]
+    intro = u["intro_" + LANG].strip()
+    paras = [x.strip() for x in re.split(r"\n\s*\n", intro) if x.strip()]
+    desc = _clip(paras[0], 80 if LANG == "zh" else 155)
+    if u["zh"] in UNI_OWN_IMG:
+        image = UNI_OWN_IMG[u["zh"]]; photo = t["photo_own"].format(name=name)
+    else:
+        image, icity = REGION_IMG[region]
+        photo = t["photo_city"].format(city=institutions.CITY[icity][li]) if icity else t["photo_generic"]
+    crumbs = [home_crumb(), (U["nav"]["schools"], "truong-dai-hoc.html"), (name, path)]
+    lead = t["lead"].format(kind=kind.lower() if LANG == "en" else kind, control=control.lower() if LANG == "vi" else control, city=city)
+    alt_names = [(u["zh"], "zh-Hant"), (u["en"], "en")]
+    alt_names = [(n, lg) for n, lg in alt_names if n and n != name]
+    extra = '<p class="uni-alt">' + " · ".join(f'<span lang="{lg}">{esc(n)}</span>' for n, lg in alt_names) + "</p>" if alt_names else ""
+
+    # Địa chỉ: bản zh dùng địa chỉ tiếng Trung; bản vi/en hiện địa chỉ tiếng Anh + tiếng Trung gốc
+    addr_zh = (u.get("postcode", "") + u.get("address_zh", "")).strip()
+    addr_en = u.get("address_en", "").strip()
+    if LANG == "zh":
+        addr = esc(addr_zh) if addr_zh else esc(addr_en)
+    else:
+        addr = (esc(addr_en) + (f'<br><small lang="zh-Hant">{esc(addr_zh)}</small>' if addr_zh else "")) if addr_en else (f'<span lang="zh-Hant">{esc(addr_zh)}</span>' if addr_zh else "")
+    maps_q = u.get("address_zh") or u["zh"]
+    rows = [(t["f_zh"], f'<span lang="zh-Hant">{esc(u["zh"])}</span>'), (t["f_en"], f'<span lang="en">{esc(u["en"])}</span>' if u["en"] else "")]
+    if u.get("founded"): rows.append((t["f_founded"], esc(str(u["founded"]))))
+    rows += [(t["f_kind"], kind), (t["f_control"], control), (t["f_city"], city)]
+    if addr:
+        rows.append((t["f_addr"], addr + f'<br><a href="https://www.google.com/maps/search/?api=1&amp;query={quote(maps_q)}" rel="noopener nofollow" target="_blank">{icon("map")} {t["map"]}</a>'))
+    if u.get("phone"):
+        tel = _tel(u["phone"])
+        rows.append((t["f_phone"], f'<a href="tel:{tel}">{esc(u["phone"])}</a>' if tel else esc(u["phone"])))
+    if u.get("website"):
+        rows.append((t["f_web"], _web(u["website"])))
+    facts = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows if v)
+    note = institutions.NOTES.get(u["zh"])
+    note_html = f'<div class="callout callout--warn">{icon("alert")}<p>{note[li]}</p></div>' if note else ""
+    body = "".join(f"<p>{esc(x)}</p>" for x in paras)
+
+    same = [v for s, v in UNI_PAGES.items() if s != u["slug"] and v["city"] == u["city"]]
+    rel_title, show_city = t["h_related"].format(city=city), False
+    if not same:
+        same = [v for s, v in UNI_PAGES.items() if s != u["slug"] and institutions.CITY[v["city"]][3] == region]
+        rel_title, show_city = t["h_related"].format(city=dict(U["inst"]["regions"])[region]), True
+    related = "".join(f'<li><a href="{v["slug"]}.html">{esc(_uni_name(v))}</a>'
+                      + (f' <small>{institutions.CITY[v["city"]][li]}</small>' if show_city else "") + "</li>" for v in same[:8])
+    related_html = f'<h2>{rel_title}</h2><ul class="uni-related">{related}</ul>' if related else ""
+
+    addr_ld = {"@type": "PostalAddress", "addressCountry": "TW", "addressRegion": c[2]}
+    if u.get("address_zh"): addr_ld["streetAddress"] = u["address_zh"]
+    if u.get("postcode"): addr_ld["postalCode"] = u["postcode"]
+    uni_ld = {"@context": "https://schema.org", "@type": "CollegeOrUniversity", "name": name,
+              "alternateName": [n for n, _ in alt_names], "description": desc, "address": addr_ld, "mainEntityOfPage": abs_url(path)}
+    if u.get("website"): uni_ld["url"] = "https://" + u["website"]
+    if u.get("phone") and _tel(u["phone"]): uni_ld["telephone"] = _tel(u["phone"])
+    if re.fullmatch(r"\d{4}", str(u.get("founded", ""))): uni_ld["foundingDate"] = str(u["founded"])
+
+    out = head(p, path, t["title"].format(name=name, site=NAME), desc, image, [uni_ld, breadcrumbs_ld(crumbs)]) + header(p, "schools", path)
+    out += page_hero(p, crumbs, esc(name), lead, image, extra=extra)
+    visit = f'<p><a class="btn btn--sm btn--block" href="https://{esc(u["website"])}" rel="noopener nofollow" target="_blank">{icon("globe")} {t["visit"]}</a></p>' if u.get("website") else ""
+    out += f"""
+<div class="container article-layout">
+  <article class="prose">
+    <h2>{t["h_intro"]}</h2>
+    {note_html}
+    {body}
+    <div class="callout">{icon("info")}<p>{t["check"]}</p></div>
+    {related_html}
+    <p><a href="../truong-dai-hoc.html#tat-ca-truong">{t["all"]} {icon("arrow")}</a></p>
+  </article>
+  <aside class="article-aside uni-aside" aria-label="{t["h_info"]}">
+    <div class="sticky">
+      <div class="uni-facts"><h2>{t["h_info"]}</h2><dl>{facts}</dl>{visit}</div>
+      <p class="uni-photo">{photo}. {credit(image)}</p>
+    </div>
+  </aside>
+</div>
+{cta_band(p, "school")}
+""" + footer(p)
+    write(path, out)
 
 def _web(web):
     return (f'<a href="https://{esc(web)}" rel="noopener nofollow" target="_blank">{esc(web.removeprefix("www."))}</a>'
             if web else "–")
 
-def uni_table():
+def uni_table(p):
     """Bảng toàn bộ trường đại học (lọc công/tư + vùng, tìm kiếm) – dữ liệu tools/institutions.py."""
     t, li = U["inst"], LI[LANG]
     rows = []
@@ -396,7 +541,7 @@ def uni_table():
         note = institutions.NOTES.get(zh)
         note = f'<br><small class="inst-note">⚠ {note[li]}</small>' if note else ""
         alias = f'<span hidden>{" ".join(c[i] for i in range(3) if i != li)}</span>'  # để tìm được bằng tên địa phương ở cả 3 ngôn ngữ
-        rows.append(f'<tr data-item data-cat="{control} {c[3]} {kind}"><td>{_inst_name(zh, en)}{note}</td><td>{c[li]}{alias}</td>'
+        rows.append(f'<tr data-item data-cat="{control} {c[3]} {kind}"><td>{_inst_name(zh, en, uni_href(p, zh))}{note}</td><td>{c[li]}{alias}</td>'
                     f'<td>{institutions.KIND[kind][li]}</td><td>{t[control]}</td><td>{_web(web)}</td></tr>')
     chips = (f'<button class="chip" type="button" data-filter="all" aria-pressed="true">{U["all"]}</button>'
              f'<button class="chip" type="button" data-filter="public" aria-pressed="false">{t["c_public"]}</button>'
@@ -439,7 +584,7 @@ def render_body(p, body):
             return f'<figure>{img(p, slug, alt, sizes="(max-width: 800px) 50vw, 400px")}<figcaption>{cap}</figcaption></figure>'
         return m.group(0)
     body = re.sub(r"\[\[(fig|mosaic):([^\]]+)\]\]", repl, body)
-    if "[[unilist]]" in body: body = body.replace("[[unilist]]", uni_table())
+    if "[[unilist]]" in body: body = body.replace("[[unilist]]", uni_table(p))
     if "[[institutes]]" in body: body = body.replace("[[institutes]]", institute_table())
     a = U["art"]
     body = body.replace("[[cta]]", f"""<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><p><strong>{a["cta_t"]}</strong> <a href="{p}lien-he.html">{a["cta_link"]}</a>{a["cta_rest"]}</p></div>""")
@@ -530,7 +675,7 @@ def home():
 
     arts = sorted(ARTICLES, key=lambda a: a["date"], reverse=True)
     posts_html = post_card(p, arts[0], featured=True) + "".join(post_card(p, a) for a in arts[1:5])
-    school_html = "".join(school_card(p, s) for s in SCHOOLS if s[8])
+    school_html = "".join(school_card(p, s, lang_vi.SCHOOLS[i][2]) for i, s in enumerate(SCHOOLS) if s[8])
 
     fd = h["finder"]
     def step(n, name, opts, hidden):
@@ -655,8 +800,10 @@ def home():
 """ + footer(p)
     write("index.html", out)
 
-def school_card(p, s):
+def school_card(p, s, zh=None):
     name, short, sub, sub_lang, city, cslug, typ, strength, im = s
+    href = uni_href(p, zh) if zh else None
+    more = f'<p><a href="{href}">{U["uni"]["intro_link"]} {icon("arrow")}</a></p>' if href else ""
     if im in ("ntu-library", "nthu-campus", "ncku-campus", "nccu-library"):
         alt = U["sch"]["alt_campus"].format(name=name, short=short)
     else:
@@ -666,7 +813,7 @@ def school_card(p, s):
     return f"""<article class="card school reveal" data-item data-cat="{cslug} {typ}">
   <div class="school__media">{media}</div>
   <div class="card__body"><div class="school__tags"><span class="tag">{city}</span><span class="tag">{tlabel}</span></div>
-  <h3>{name} ({short})</h3><p class="zh" lang="{sub_lang}">{sub}</p><p><strong>{U["sch"]["strength"]}</strong> {strength}</p></div>
+  <h3>{name} ({short})</h3><p class="zh" lang="{sub_lang}">{sub}</p><p><strong>{U["sch"]["strength"]}</strong> {strength}</p>{more}</div>
 </article>"""
 
 # ---------------------------------------------------------------------------
@@ -683,7 +830,12 @@ def schools_page():
     chips = f'<button class="chip" type="button" data-filter="all" aria-pressed="true">{U["all"]}</button>'
     chips += f'<button class="chip" type="button" data-filter="cong-lap" aria-pressed="false">{t["public"]}</button><button class="chip" type="button" data-filter="tu-thuc" aria-pressed="false">{t["private"]}</button>'
     chips += "".join(f'<button class="chip" type="button" data-filter="{c}" aria-pressed="false">{n}</button>' for c, n in cities.items())
-    cards = "".join(school_card(p, s) for s in SCHOOLS)
+    cards = "".join(school_card(p, s, lang_vi.SCHOOLS[i][2]) for i, s in enumerate(SCHOOLS))
+    ut = U["uni"]
+    all_html = f"""<section class="section section--soft" id="tat-ca-truong"><div class="container">
+  <div class="section-head section-head--left"><h2>{ut["h_all"]}</h2><p>{ut["p_all"]}</p></div>
+  {uni_table(p)}
+</div></section>""" if UNI_PAGES else ""
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": t["h1"], "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "item": {"@type": "CollegeOrUniversity", "name": f"{s[0]} ({s[1]})", "alternateName": s[2], "address": {"@type": "PostalAddress", "addressLocality": s[4], "addressCountry": "TW"}}}
         for i, s in enumerate(SCHOOLS)]}
@@ -700,6 +852,7 @@ def schools_page():
   <p class="empty">{t["empty"]}</p>
   <div class="callout mt-lg"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p>{t["note"]} <a href="cam-nang/top-truong-dai-hoc-dai-loan.html">{t["note_link"]}</a>.</p></div>
 </div></section>
+{all_html}
 {cta_band(p, "schools")}
 """ + footer(p)
     write(path, out)
@@ -928,7 +1081,7 @@ PAGES = ["index.html", "truong-dai-hoc.html", "tinh-chi-phi.html", "cong-ty-tu-v
          "chinh-sach-bao-mat.html", "ban-quyen-hinh-anh.html"]
 
 def seo_files():
-    pages = PAGES + [f"cam-nang/{a['slug']}.html" for a in site_data.ARTICLES]
+    pages = PAGES + [f"cam-nang/{a['slug']}.html" for a in site_data.ARTICLES] + [f"truong/{s}.html" for s in UNI_PAGES]
     prio = {"index.html": "1.0", "cam-nang/index.html": "0.8", "tinh-chi-phi.html": "0.8", "truong-dai-hoc.html": "0.8"}
     art_img = {f"cam-nang/{a['slug']}.html": a["image"] for a in site_data.ARTICLES}
     urls = ""
@@ -973,4 +1126,5 @@ if __name__ == "__main__":
         set_lang(code)
         home(); schools_page(); calc_page(); blog_index(); directory_page(); contact_page(); credits_page(); privacy_page(); not_found()
         for a in ARTICLES: article_page(a)
+        for u in UNI_PAGES.values(): school_page(u)
     seo_files()

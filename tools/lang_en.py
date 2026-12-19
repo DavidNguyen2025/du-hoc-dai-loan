@@ -298,4 +298,17 @@ UI = {
   "h_inst": "Institute / centre", "h_field": "Field", "h_parent": "Affiliation",
   "public": "Public", "private": "Private",
  },
+ "uni": {
+  "title": "{name}: overview, address & website | {site}",
+  "lead": "{control} {kind} in {city}. Short overview, address, website and contact details.",
+  "h_info": "Quick facts", "h_intro": "Overview", "h_related": "Other schools in {city}",
+  "f_zh": "Chinese name", "f_en": "English name", "f_founded": "Founded", "f_kind": "Type",
+  "f_control": "Public / private", "f_city": "Location", "f_addr": "Address", "f_phone": "Phone", "f_web": "Website",
+  "map": "View on Google Maps", "visit": "Visit the official website",
+  "photo_generic": "Illustrative photo, not of the school",
+  "photo_own":"Campus of {name}", "photo_city": "Illustrative photo of {city}, not of the school",
+  "check": "Compiled from the school's website and the Taiwan Ministry of Education directory. Tuition, programmes and admission requirements change every year, so please check the official website before applying.",
+  "all": "See the full list of schools", "intro_link": "Overview",
+  "h_all": "All universities in Taiwan", "p_all": "Click a school name to read its overview, address and website.",
+ },
 }

@@ -298,4 +298,17 @@ UI = {
   "h_inst": "研究機構", "h_field": "領域", "h_parent": "隸屬",
   "public": "公立", "private": "私立",
  },
+ "uni": {
+  "title": "{name}：學校簡介、地址與網站 | {site}",
+  "lead": "位於{city}的{control}{kind}。學校簡介、地址、網站與聯絡資訊。",
+  "h_info": "基本資料", "h_intro": "學校簡介", "h_related": "{city}的其他學校",
+  "f_zh": "中文校名", "f_en": "英文校名", "f_founded": "創校年份", "f_kind": "類型",
+  "f_control": "公／私立", "f_city": "所在地", "f_addr": "地址", "f_phone": "電話", "f_web": "網站",
+  "map": "在 Google 地圖查看", "visit": "前往學校官方網站",
+  "photo_generic": "示意照片，非該校照片",
+  "photo_own":"{name}校園", "photo_city": "{city}示意照片，非該校照片",
+  "check": "資料整理自學校官網與教育部大專校院名錄。學費、學程與招生條件每年可能調整，申請前請以學校官方網站公告為準。",
+  "all": "查看全部學校名單", "intro_link": "簡介",
+  "h_all": "臺灣所有大學校院", "p_all": "點選校名即可閱讀學校簡介、地址與網站。",
+ },
 }
