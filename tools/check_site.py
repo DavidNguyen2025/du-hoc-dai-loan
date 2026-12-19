@@ -5,6 +5,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlparse, unquote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "site"
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_data
+BASE = urlparse(site_data.SITE["url"]).path.rstrip("/")  # vd. "/du-hoc-dai-loan" trên GitHub Pages
 VI = re.compile(r"[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", re.I)
 
 class P(HTMLParser):
@@ -39,8 +42,10 @@ for f in ROOT.rglob("*.html"):
     for l in p.links:
         u = urlparse(l)
         if u.scheme or l.startswith(("#", "mailto:", "tel:", "data:", "//")): continue
-        if u.path.startswith("/"):  # đường dẫn tính từ gốc tên miền (trang 404)
-            tgt = (ROOT / unquote(u.path).lstrip("/")).resolve()
+        if u.path.startswith("/"):  # đường dẫn tính từ gốc tên miền (trang 404), bỏ tiền tố như /du-hoc-dai-loan/
+            path = unquote(u.path)
+            if BASE and path.startswith(BASE): path = path[len(BASE):]
+            tgt = (ROOT / path.lstrip("/")).resolve()
         else:
             tgt = (f.parent / unquote(u.path)).resolve() if u.path else f
         if u.path.endswith("/"): tgt = tgt / "index.html"

@@ -912,7 +912,8 @@ def privacy_page():
 
 def not_found():
     # 404 dùng đường dẫn tuyệt đối từ gốc tên miền vì có thể được phục vụ ở bất kỳ URL nào
-    p = "/" + L["dir"]
+    from urllib.parse import urlparse  # đường dẫn gốc lấy từ SITE["url"] (vd. "/du-hoc-dai-loan/" trên GitHub Pages)
+    p = urlparse(SITE["url"]).path.rstrip("/") + "/" + L["dir"]
     t = U["404"]
     out = head(p, "404.html", f'{t["title"]} | {NAME}', t["text"], "jiufen", [], alternates=False).replace(
         '<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">') + header(p, "", "404.html")

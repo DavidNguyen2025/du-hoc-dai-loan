@@ -11,7 +11,8 @@ SITE = {
     "name": "Du Học Formosa",
     "tagline": "Cổng thông tin du học Đài Loan",
     # ĐỔI thành tên miền thật trước khi đưa lên mạng (dùng cho canonical, sitemap, Open Graph)
-    "url": "https://duhocdailoan.example",
+    # Hiện đang chạy trên GitHub Pages. Khi có tên miền riêng, đổi thành ví dụ "https://globyte.vn" rồi build lại.
+    "url": "https://davidnguyen2025.github.io/du-hoc-dai-loan",
     "phone": "0900 000 000",          # ĐỔI: hotline thật
     "phone_raw": "+84900000000",
     "email": "tuvan@duhocdailoan.example",  # ĐỔI: email thật
