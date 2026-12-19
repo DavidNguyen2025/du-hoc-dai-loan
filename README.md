@@ -65,3 +65,9 @@ Thêm một dict vào `ARTICLES` trong `site_data.py` (tiếng Việt), **và b�
 
 ## Bản quyền ảnh
 Toàn bộ ảnh lấy từ Wikimedia Commons theo giấy phép CC BY / CC BY-SA / CC0. Tên tác giả và giấy phép được ghi dưới từng ảnh trong bài viết và trên trang `ban-quyen-hinh-anh.html`. Phải giữ phần ghi công này khi dùng ảnh.
+
+## Website trực tuyến (GitHub Pages)
+- Địa chỉ: https://davidnguyen2025.github.io/du-hoc-dai-loan/
+- Cập nhật website: sửa nội dung → `python tools/build.py` → `python tools/check_site.py` → `git add -A` → `git commit -m "..."` → `git push`.
+  Workflow `.github/workflows/pages.yml` tự đưa thư mục `site/` lên sau khoảng 1 phút.
+- Khi có tên miền riêng: đổi `SITE["url"]` trong `tools/site_data.py`, build lại, rồi khai báo tên miền trong GitHub → Settings → Pages → Custom domain.
