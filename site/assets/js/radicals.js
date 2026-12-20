@@ -45,17 +45,20 @@
     morph.button.textContent = 'Xem hình biến thành bộ';
     morph.button.setAttribute('aria-pressed', 'false');
     morph.status.textContent = '';
+    morph.status.removeAttribute('aria-live');
     morph = null;
   }
-  async function startMorph(button) {
+  // auto = started because the picture scrolled into view; its step messages are not read aloud.
+  async function startMorph(button, auto = false) {
     if (morph && morph.button === button && morph.running) { stopMorph(); return; }
     stopMorph();
     const figure = button.closest('figure'), image = figure.querySelector('img');
     const canvas = document.createElement('canvas');
     canvas.width = 480; canvas.height = 300;
     canvas.setAttribute('aria-hidden', 'true');
-    const state = {button, image, canvas, status: figure.querySelector('.rad-morph-status'), frame: 0, running: true};
+    const state = {button, image, canvas, figure, auto, status: figure.querySelector('.rad-morph-status'), frame: 0, running: true};
     morph = state;
+    if (auto) state.status.setAttribute('aria-live', 'off');
     button.textContent = 'Dừng hoạt ảnh';
     button.setAttribute('aria-pressed', 'true');
     state.status.textContent = 'Đang chuẩn bị hình…';
@@ -151,6 +154,7 @@
           button.textContent='Xem lại biến hình';
           button.setAttribute('aria-pressed','false');
           state.status.textContent='Đã biến thành bộ ' + char + '. Bấm “Xem lại biến hình” để xem lại 4 bước.';
+          scheduleAutoMorph();
         }
       }
       state.frame=requestAnimationFrame(draw);
@@ -165,8 +169,37 @@
     const button=event.target.closest('[data-morph]');
     if (button) startMorph(button);
   });
+  // Play each library picture once when it is mostly on screen, so the change is seen without looking for the button.
+  // Only one animation runs; a manual one is never interrupted. Reduced-motion users keep the still picture.
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const autoPlayed = new WeakSet(), onScreen = new Set(), autoDelayMs = 500;
+  let autoTimer = 0;
+  function scheduleAutoMorph() {
+    clearTimeout(autoTimer);
+    // Wait briefly so fast scrolling does not start animations for pictures merely passing by.
+    autoTimer = setTimeout(() => {
+      if (reducedMotion.matches || document.hidden || (morph && morph.running)) return;
+      const next = [...onScreen].filter(figure => !autoPlayed.has(figure))
+        .sort((a, b) => a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)[0];
+      if (!next) return;
+      autoPlayed.add(next);
+      startMorph(next.querySelector('[data-morph]'), true);
+    }, autoDelayMs);
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const figure = entry.target;
+        if (entry.intersectionRatio >= .6) onScreen.add(figure); else onScreen.delete(figure);
+        // An automatic animation scrolled away stops, so the next picture on screen can play.
+        if (entry.intersectionRatio < .2 && morph && morph.auto && morph.figure === figure) stopMorph();
+      }
+      scheduleAutoMorph();
+    }, {threshold: [0, .2, .6]});
+    document.querySelectorAll('.rad-grid .rad-illustration').forEach(figure => observer.observe(figure));
+  }
   window.addEventListener('pagehide',stopMorph);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden) stopMorph();});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden) stopMorph(); else scheduleAutoMorph();});
 
   const storageKey = 'formosa.radicals.known.v1';
   const validIds = new Set(cards.map(card => Number(card.dataset.id)));
@@ -352,6 +385,8 @@
     $('rad-reveal').setAttribute('aria-expanded','true');
     $('rad-reveal').hidden = true;
     $('rad-answer').querySelector('[data-known]').focus();
+    // Revealing the answer plays the picture-to-radical change once, unless reduced motion is requested.
+    if (!reducedMotion.matches) startMorph($('rad-answer').querySelector('[data-morph]'), true);
   });
   $('rad-prev').addEventListener('click', () => { if (position > 0) { position--; renderFlash(); $('rad-reveal').focus(); } });
   $('rad-next').addEventListener('click', () => { if (position < filtered.length - 1) { position++; renderFlash(); $('rad-reveal').focus(); } });

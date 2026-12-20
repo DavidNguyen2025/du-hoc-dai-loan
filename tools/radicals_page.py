@@ -1,4 +1,5 @@
 """Trang học bộ thủ tiếng Việt, tái sử dụng khung giao diện website."""
+import hashlib
 import html
 from radicals import get_radicals, GROUPS
 from radicals_media import build_illustrations
@@ -35,7 +36,7 @@ def render(build):
     title = 'Học 214 bộ thủ phồn thể bằng liên tưởng'
     # Đây là học liệu Việt ngữ, không khai báo bản dịch chưa tồn tại.
     out = build.head('', path, title, 'Học 214 bộ Khang Hy với hình minh họa, tiếng đọc Hoa ngữ Đài Loan, Pinyin, nghĩa Việt và mẹo nhớ theo không gian, thời gian, đời sống.', 'nthu-campus', [], alternates=False,
-                     extra='<link rel="stylesheet" href="assets/css/radicals.css">')
+                     extra=f'<link rel="stylesheet" href="{versioned(build, "assets/css/radicals.css")}">')
     out += build.header('', '', 'index.html').replace('<body>', '<body class="radicals-page">', 1)
     out += f'''<section class="rad-hero"><div class="container">
       <nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / Tiếng Trung phồn thể</nav>
@@ -62,7 +63,7 @@ def render(build):
         <ol><li><strong>Chọn nơi chốn:</strong> bàn học, cửa nhà, sân trường hoặc bến xe.</li><li><strong>Chọn thời điểm:</strong> sáng, trưa, chiều hoặc tối.</li><li><strong>Đặt hình vào cảnh:</strong> 山 là ba đỉnh núi; 日 là nắng trưa ngoài cửa; 月 là trăng khi đêm xuống.</li><li><strong>Che nghĩa và tự nhớ:</strong> nói tên, nghĩa và kể lại cảnh trước khi xem đáp án.</li></ol>
         <p>Mỗi lần có thể học 5–10 bộ rồi ôn lại vào hôm sau. Đây là gợi ý nhịp học, không phải cam kết ghi nhớ.</p>
         <details><summary>Hướng dẫn sử dụng</summary><p>Tìm bằng chữ, Pinyin có/không dấu, tên Hán Việt, nghĩa Việt, dạng biến thể hoặc số thứ tự 1–214. Kết hợp bộ lọc chủ đề, số nét và trạng thái; “Xóa bộ lọc” đưa về toàn bộ danh sách.</p><p>“Tự kiểm tra” dùng các bộ đang lọc. Chọn “Hiện nghĩa & mẹo nhớ” để xem đáp án và hình minh họa, “Trước/Sau” để chuyển bộ. Có thể nghe âm ngay khi đang che nghĩa. Đánh dấu đã nhớ là tự đánh giá, không phải điểm kiểm tra.</p><p>Tiến độ được lưu riêng trong trình duyệt, không đồng bộ tài khoản. Có thể bỏ dấu từng bộ hoặc dùng “Xóa tiến độ” và xác nhận. Nếu trình duyệt chặn lưu trữ, tiến độ chỉ còn trong phiên đang mở. Không có kết quả thì xóa bộ lọc.</p><p>Số nét là số nét của dạng bộ gốc Khang Hy, chưa có hoạt họa thứ tự viết nét. Nút ngôn ngữ trên đầu trang dẫn tới trang chủ tương ứng; học liệu này viết cho người Việt.</p></details>
-        <details><summary>Cách xem hình và nghe tiếng đọc</summary><p>Mỗi bộ có hình liên tưởng với vật chính ở giữa, vật phụ và mốc ngày/đêm. Đọc câu chuyện ngay dưới hình để nối vật thật với hình bộ thủ. Hình là ký hiệu hỗ trợ nhớ, không phải minh chứng về nguồn gốc chữ.</p><p>Bấm “Xem hình biến thành bộ” để xem hoạt ảnh khoảng 6 giây gồm 4 bước: hình vật thật → giản lược thành mảng mực → từng phần của hình dịch dần thành nét → thành bộ kèm Pinyin; bấm lại để dừng, hoặc “Xem lại biến hình” để phát lại. Đây là hiệu ứng liên tưởng, không phải thứ tự viết nét hay nguồn gốc chữ. Thiết bị bật giảm chuyển động sẽ hiện ngay kết quả; bộ hiếm có thể hiển thị khác tùy phông chữ của máy.</p><p>Bấm “Nghe âm” để nghe Pinyin bằng giọng tổng hợp Hoa ngữ Đài Loan. “Nghe chậm” phát ở tốc độ 75%, giữ cao độ khi trình duyệt hỗ trợ. “Dừng đọc” tắt âm hiện tại. Âm cũng dừng khi chuyển thẻ, đổi bộ lọc hoặc rời trang; chỉ một âm được phát mỗi lúc, không tự phát.</p><p>Âm thanh tải khi bấm nên cần mạng nếu chưa được trình duyệt lưu. Nếu báo lỗi hoặc quá 15 giây, kiểm tra mạng và thử lại; kiểm tra âm lượng/chế độ im lặng trên thiết bị nếu không nghe thấy. Không cần microphone hay cài giọng đọc. Khi tắt JavaScript, dùng thanh phát âm thanh bên dưới mỗi hình.</p><p>Âm là giọng tổng hợp tham khảo, chưa được giáo viên kiểm duyệt toàn bộ; Pinyin thể hiện âm đang luyện. Các bộ đa âm còn có cách đọc khác tùy ngữ cảnh.</p></details>
+        <details><summary>Cách xem hình và nghe tiếng đọc</summary><p>Mỗi bộ có hình liên tưởng với vật chính ở giữa, vật phụ và mốc ngày/đêm. Đọc câu chuyện ngay dưới hình để nối vật thật với hình bộ thủ. Hình là ký hiệu hỗ trợ nhớ, không phải minh chứng về nguồn gốc chữ.</p><p>Mỗi hình tự chạy hoạt ảnh một lần khi cuộn tới (và khi hiện đáp án tự kiểm tra), khoảng 6 giây gồm 4 bước: hình vật thật → giản lược thành mảng mực → từng phần của hình dịch dần thành nét → thành bộ kèm Pinyin. Mỗi lúc chỉ một hình chạy. Bấm “Dừng hoạt ảnh” để dừng, “Xem lại biến hình” hoặc “Xem hình biến thành bộ” để phát lại. Đây là hiệu ứng liên tưởng, không phải thứ tự viết nét hay nguồn gốc chữ. Thiết bị bật giảm chuyển động sẽ hiện ngay kết quả; bộ hiếm có thể hiển thị khác tùy phông chữ của máy.</p><p>Bấm “Nghe âm” để nghe Pinyin bằng giọng tổng hợp Hoa ngữ Đài Loan. “Nghe chậm” phát ở tốc độ 75%, giữ cao độ khi trình duyệt hỗ trợ. “Dừng đọc” tắt âm hiện tại. Âm cũng dừng khi chuyển thẻ, đổi bộ lọc hoặc rời trang; chỉ một âm được phát mỗi lúc, không tự phát.</p><p>Âm thanh tải khi bấm nên cần mạng nếu chưa được trình duyệt lưu. Nếu báo lỗi hoặc quá 15 giây, kiểm tra mạng và thử lại; kiểm tra âm lượng/chế độ im lặng trên thiết bị nếu không nghe thấy. Không cần microphone hay cài giọng đọc. Khi tắt JavaScript, dùng thanh phát âm thanh bên dưới mỗi hình.</p><p>Âm là giọng tổng hợp tham khảo, chưa được giáo viên kiểm duyệt toàn bộ; Pinyin thể hiện âm đang luyện. Các bộ đa âm còn có cách đọc khác tùy ngữ cảnh.</p></details>
         <details><summary>Hiểu đúng bộ thủ và mẹo nhớ</summary><p>Đây là bộ 214 bộ Khang Hy dùng để học và tra cứu; từ điển hiện đại có thể tổ chức khác. Chủ đề được nhóm để dễ học, không phải phân loại ngôn ngữ học. Không cần thuộc hết 214 bộ trước khi học từ.</p><p>Mẹo nhớ là liên tưởng tự biên soạn, không phải từ nguyên. Bộ thủ hỗ trợ nhận diện; không bảo đảm suy ra nghĩa hoặc phát âm của mọi chữ. Pinyin ở đây là âm tham khảo của bộ, không phải âm của mọi chữ chứa bộ đó.</p></details>
         <details><summary>Nguồn đối chiếu</summary><p>Thứ tự và dạng bộ đối chiếu <a href="https://www.unicode.org/charts/PDF/U2F00.pdf" target="_blank" rel="noopener">Unicode Kangxi Radicals</a>. Có thể tra thêm âm và nghĩa tại <a href="https://xiaoma.info/bushou.php?ext=1" target="_blank" rel="noopener">Xiaoma Cidian</a> và <a href="https://dict.revised.moe.edu.tw/" target="_blank" rel="noopener">Từ điển Bộ Giáo dục Đài Loan</a>. Nghĩa Việt được biên soạn ngắn theo ngữ cảnh bộ; các bộ đa âm có chú thích khi cần.</p></details>
       </aside>
@@ -87,8 +88,13 @@ def render(build):
         <div class="rad-grid">{''.join(cards)}</div>
       </div>
     </div></section>'''
-    out += '<script src="assets/js/radicals.js" defer></script>' + build.footer('')
+    out += f'<script src="{versioned(build, "assets/js/radicals.js")}" defer></script>' + build.footer('')
     build.write(path, out)
+
+def versioned(build, rel):
+    """Thêm ?v=<mã nội dung> để trình duyệt tải bản mới ngay sau mỗi lần cập nhật CSS/JS."""
+    digest = hashlib.sha256((build.OUT / rel).read_bytes()).hexdigest()[:10]
+    return f'{rel}?v={digest}'
 
 def audio_buttons(row):
     speaker = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q5 4 0 8M18 4q9 8 0 16"/></svg>'

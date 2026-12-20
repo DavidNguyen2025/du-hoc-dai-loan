@@ -192,7 +192,8 @@ class BrowserTests(unittest.TestCase):
         p.locator('#rad-flash-audio [data-rate="1"]').click()
         p.wait_for_function("document.querySelector('#rad-audio-host audio')?.readyState >= 2")
         p.locator('#rad-reveal').click()
-        self.assertTrue(p.locator('#rad-answer .rad-illustration img').is_visible())
+        # Ảnh có thể đang được thay bằng hoạt ảnh tự chạy; khung hình phải hiện.
+        self.assertTrue(p.locator('#rad-answer .rad-illustration').is_visible())
         self.assertIn('074.svg', p.locator('#rad-answer .rad-illustration img').get_attribute('src'))
         p.locator('#rad-close').click()
         self.assertEqual(p.locator('#rad-audio-host audio').count(),0)
@@ -253,23 +254,29 @@ class BrowserTests(unittest.TestCase):
         card = p.locator('.rad-card[data-id="46"]')
         button = card.locator('[data-morph]')
         self.assertEqual(button.get_attribute('data-morph'), '山')
-        button.click()
+        # Hình hiện trên màn hình thì tự chạy, không đọc từng bước cho trình đọc màn hình.
+        card.locator('figure').scroll_into_view_if_needed()
+        p.wait_for_selector('.rad-card[data-id="46"] canvas', timeout=3000)
         self.assertEqual(button.get_attribute('aria-pressed'), 'true')
-        p.wait_for_selector('.rad-card[data-id="46"] canvas')
+        self.assertEqual(card.locator('.rad-morph-status').get_attribute('aria-live'), 'off')
         self.assertEqual(card.locator('img').evaluate('(i)=>i.style.visibility'), 'hidden')
         # Bấm lại khi đang chạy thì dừng và trả về hình gốc.
         button.click()
         self.assertEqual(card.locator('canvas').count(), 0)
         self.assertEqual(button.inner_text(), 'Xem hình biến thành bộ')
-        # Đi qua đủ 4 bước (khoảng 6 giây) rồi có nút xem lại.
+        # Đã tự chạy một lần thì không tự chạy lại sau khi dừng.
+        p.wait_for_timeout(900)
+        self.assertEqual(card.locator('canvas').count(), 0)
+        # Bấm tay: đi qua đủ 4 bước (khoảng 6 giây) rồi có nút xem lại; trạng thái được đọc.
         button.click()
+        self.assertIsNone(card.locator('.rad-morph-status').get_attribute('aria-live'))
         p.wait_for_function("document.querySelector('.rad-card[data-id=\"46\"] .rad-morph-status').textContent.startsWith('Bước 3/4')", timeout=8000)
         p.wait_for_function("document.querySelector('.rad-card[data-id=\"46\"] [data-morph]').textContent === 'Xem lại biến hình'", timeout=8000)
         self.assertIn('Đã biến thành bộ 山', card.locator('.rad-morph-status').inner_text())
         card.screenshot(path=str(ROOT/'_downloads/radicals-morph-end.png'), animations='disabled')
         # Đổi bộ lọc thì hủy hoạt ảnh.
         p.locator('#rad-search').fill('4')
-        self.assertEqual(p.locator('canvas').count(), 0)
+        self.assertEqual(card.locator('canvas').count(), 0)
         # Giảm chuyển động: hiện kết quả ngay; lỗi hình: báo lỗi, không còn canvas.
         p.emulate_media(reduced_motion='reduce')
         p.locator('#rad-search').fill('85')
@@ -287,10 +294,29 @@ class BrowserTests(unittest.TestCase):
         p.locator('#rad-search').fill('74')
         p.locator('#rad-study').click()
         p.locator('#rad-reveal').click()
-        p.locator('#rad-answer [data-morph]').click()
-        p.wait_for_selector('#rad-answer canvas')
+        # Hiện đáp án thì hình tự biến đổi.
+        p.wait_for_selector('#rad-answer canvas', timeout=3000)
         p.locator('#rad-close').click()
-        self.assertEqual(p.locator('canvas').count(), 0)
+        self.assertEqual(p.locator('#rad-answer canvas').count(), 0)
+
+    def test_morph_autoplay_on_scroll(self):
+        p = self.page
+        p.locator('.rad-card[data-id="10"] figure').scroll_into_view_if_needed()
+        p.wait_for_function("document.querySelectorAll('.rad-grid canvas').length === 1", timeout=3000)
+        first = p.locator('.rad-grid canvas').evaluate("(c) => Number(c.closest('.rad-card').dataset.id)")
+        self.assertLess(first, 30)
+        # Cuộn đi xa: hình cũ dừng, hình đang hiện mới tự chạy; mỗi lúc chỉ một canvas.
+        p.locator('.rad-card[data-id="200"] figure').scroll_into_view_if_needed()
+        p.wait_for_function("(() => { const c = document.querySelector('.rad-grid canvas'); return c && Number(c.closest('.rad-card').dataset.id) > 180; })()", timeout=3000)
+        self.assertEqual(p.locator('canvas').count(), 1)
+        # Người dùng bật giảm chuyển động: không tự chạy.
+        with self.browser.new_context(reduced_motion='reduce', viewport={'width': 1440, 'height': 1000}) as context:
+            q = context.new_page()
+            q.goto(self.url)
+            q.wait_for_selector('#rad-tools:not([hidden])')
+            q.locator('.rad-card[data-id="10"] figure').scroll_into_view_if_needed()
+            q.wait_for_timeout(1500)
+            self.assertEqual(q.locator('canvas').count(), 0)
 
     def test_media_screenshots(self):
         p = self.page
