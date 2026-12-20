@@ -105,8 +105,8 @@ Luồng: bấm phát → tải hình và chờ font → lấy mẫu vật chính
 
 ### Video giới thiệu bộ thủ
 
-- Kịch bản: `tools/radicals_video_script.py` (lời mở đầu, nguồn gốc chữ cổ, 3 chữ ví dụ có pinyin/Hán Việt, lưu ý dễ nhầm, lời kết). Mẹo nhớ, tên, nghĩa, Pinyin lấy từ `tools/radicals.py` để khớp website.
-- Dựng: `python -X utf8 tools/make_radicals_video.py` → `_downloads/video/bo-thu-tap-1.mp4` (1920×1080, 30 khung/giây, phụ đề in sẵn, nhạc nền tự soạn), kèm `thumbnail.jpg`. Phụ đề `.srt` để tải lên YouTube nằm riêng ở `_downloads/video/youtube/` và đặt tên khác video (để trình phát không tự nạp, chồng hai lớp chữ). Xem nhanh vài khung: thêm `--preview 5,40,62`.
+- Kịch bản: `tools/radicals_video_script.py` (lời mở đầu, `WHY` vì sao học bộ thủ trước, `METHOD` cách nhớ lâu 4 bước, nguồn gốc chữ cổ, 3 chữ ví dụ có pinyin/Hán Việt, lưu ý dễ nhầm, lời kết). Mẹo nhớ, tên, nghĩa, Pinyin lấy từ `tools/radicals.py` để khớp website.
+- Dựng: `python -X utf8 tools/make_radicals_video.py` → `_downloads/video/bo-thu-tap-1.mp4` (1920×1080, 30 khung/giây, phụ đề in sẵn không nền, tối đa 2 dòng, câu dài tự tách đoạn; nhạc nền tự soạn), kèm `thumbnail.jpg`. Phụ đề `.srt` để tải lên YouTube nằm riêng ở `_downloads/video/youtube/` và đặt tên khác video (để trình phát không tự nạp, chồng hai lớp chữ). Xem nhanh vài khung: thêm `--preview 5,40,62`.
 - Nhạc nền: hàm `music_loop()` tự soạn một vòng ngũ cung ~50 giây bằng numpy (không dùng nhạc có bản quyền), tự nhỏ đi khi có lời đọc. Cuối lần dựng, chương trình in độ lớn giọng so với nhạc (lần dựng 20/12/2026: giọng −19,9 dB, nhạc khi có lời −35,5 dB, lúc nghỉ −32,3 dB).
 - Cần `edge-tts`, `playwright` (Chromium), `numpy` và `imageio-ffmpeg` (`python -m pip install imageio-ffmpeg numpy`). Giọng Việt `vi-VN-HoaiMyNeural`, giọng Hoa `zh-TW-HsiaoChenNeural`; âm bộ thủ dùng lại MP3 của website. Giọng đọc lưu cache ở `_downloads/video-cache/`; nếu dịch vụ báo lỗi tạm thời, chương trình tự thử lại, chạy lại sẽ tiếp tục từ cache.
 - Khung hình vẽ bằng `tools/radicals_video/player.html` + `player.js` (cùng hiệu ứng biến hình với website). Video không đưa vào git vì dung lượng lớn.
