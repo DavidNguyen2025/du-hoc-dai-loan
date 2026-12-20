@@ -520,7 +520,11 @@ def make_episode(no, preview=None):
     (OUT / 'youtube').mkdir(exist_ok=True)
     write_srt(timeline['captions'], OUT / 'youtube' / f'phu-de-tap-{no}-chi-dung-cho-youtube.srt')
     video = OUT / f'{name}.mp4'
-    render(timeline, None, video, audio)
+    # Dựng ra file tạm rồi mới đổi tên: nếu bị dừng giữa chừng, không để lại file MP4 dở dang
+    # mà --skip-existing lại tưởng là tập đã xong.
+    partial = OUT / f'{name}.dang-dung.mp4'
+    render(timeline, None, partial, audio)
+    partial.replace(video)
     audio.unlink(missing_ok=True)
     report_levels(tl, total)
     print('Hoàn tất:', video.relative_to(ROOT), f'({video.stat().st_size / 1e6:.1f} MB)')
