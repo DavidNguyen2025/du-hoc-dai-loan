@@ -1,4 +1,4 @@
-"""Tạo video giới thiệu bộ thủ (MP4 1920×1080, phụ đề tiếng Việt in sẵn + file .srt).
+"""Tạo video giới thiệu bộ thủ (MP4 1920×1080, phụ đề tiếng Việt in sẵn, nhạc nền tự soạn; file .srt riêng cho YouTube).
 
 python -X utf8 tools/make_radicals_video.py            # dựng toàn bộ
 python -X utf8 tools/make_radicals_video.py --preview 30,95   # chỉ xuất vài khung PNG để xem nhanh
@@ -224,14 +224,115 @@ def ting():
     return np.repeat(wave_[:, None], 2, axis=1).astype(np.float32)
 
 
+def midi_hz(note):
+    return 440.0 * 2 ** ((note - 69) / 12)
+
+
+def music_loop(seed=7):
+    """Soạn một vòng nhạc nền gốc (~50 giây, lặp liền mạch), không dùng nhạc có bản quyền.
+
+    Ngũ cung Rê (D E F# A B), 76 nhịp/phút, vòng hợp âm D–Bm–G–A mỗi hợp âm 2 ô nhịp.
+    Tiếng gảy kiểu đàn tranh bằng tổng các họa âm tắt dần; nền hợp âm êm; bass nhẹ.
+    Hồi âm tính bằng tích chập vòng nên đuôi hồi âm nối vào đầu vòng, lặp không bị khựng.
+    """
+    rng = np.random.default_rng(seed)
+    beat = 60 / 76
+    bars, per_chord = 16, 2
+    n = int(bars * 4 * beat * RATE_HZ)
+    buf = np.zeros((n, 2), dtype=np.float64)
+
+    def add(start_s, mono, pan=0.0):
+        idx = (int(start_s * RATE_HZ) + np.arange(len(mono))) % n   # vòng: đuôi nốt quấn về đầu
+        buf[idx, 0] += mono * (1 - pan) * .5 * 2 ** .5
+        buf[idx, 1] += mono * (1 + pan) * .5 * 2 ** .5
+
+    def pluck(freq, dur=2.4, amp=1.0):
+        t = np.arange(int(dur * RATE_HZ)) / RATE_HZ
+        tone = sum((1 / k ** 1.3) * np.sin(2 * np.pi * freq * k * (1 + .0004 * k) * t) * np.exp(-(1.8 + 1.4 * k) * t)
+                   for k in range(1, 9))
+        return amp * tone * np.minimum(1, t / .004)
+
+    def pad(freqs, dur):
+        t = np.arange(int(dur * RATE_HZ)) / RATE_HZ
+        env = np.minimum(1, t / 1.2) * np.minimum(1, (dur - t) / 1.2)
+        return env * sum(np.sin(2 * np.pi * f * t) + .6 * np.sin(2 * np.pi * f * 1.003 * t) for f in freqs) / len(freqs)
+
+    chords = [  # (gốc bass, âm hợp âm cho nền, nốt ngũ cung hợp cho giai điệu)
+        (38, [62, 66, 69], [74, 76, 78, 81, 69, 66]),   # D
+        (35, [59, 62, 66], [71, 74, 78, 83, 66, 69]),   # Bm
+        (31, [59, 62, 67], [71, 74, 76, 79, 83, 67]),   # G
+        (33, [61, 64, 69], [69, 76, 81, 73, 71, 64]),   # A
+    ]
+    rhythm = [1, 0, .6, 0, .8, .5, 0, .6]   # xác suất gảy từng nốt móc đơn trong ô nhịp
+    prev = 74
+    for bar in range(bars):
+        root, tones, melody = chords[(bar // per_chord) % len(chords)]
+        bar_t = bar * 4 * beat
+        if bar % per_chord == 0:
+            add(bar_t, .22 * pad([midi_hz(x) for x in tones], per_chord * 4 * beat + 1.0))
+        for b in (0, 2):
+            t = np.arange(int(1.6 * RATE_HZ)) / RATE_HZ
+            add(bar_t + b * beat, .30 * np.sin(2 * np.pi * midi_hz(root + 12) * t) * np.exp(-2.2 * t) * np.minimum(1, t / .01))
+        for step, p in enumerate(rhythm):
+            if rng.random() >= p:
+                continue
+            # Đi giai điệu gần nốt trước cho mượt.
+            choices = sorted(melody, key=lambda m: abs(m - prev) + rng.random() * 4)[:3]
+            note = choices[int(rng.integers(len(choices)))]
+            prev = note
+            add(bar_t + step * beat / 2 + rng.normal(0, .006), pluck(midi_hz(note), amp=.55 + .25 * rng.random()),
+                pan=float(rng.uniform(-.35, .35)))
+    # Hồi âm: đáp ứng xung nhiễu tắt dần ~1,8 giây, tích chập vòng bằng FFT.
+    ir_len = int(1.8 * RATE_HZ)
+    t = np.arange(ir_len) / RATE_HZ
+    wet = np.empty_like(buf)
+    for ch in range(2):
+        ir = np.zeros(n)
+        noise = rng.normal(0, 1, ir_len) * np.exp(-3.8 * t)
+        ir[:ir_len] = np.convolve(noise, np.ones(24) / 24, mode='same')   # làm mềm tiếng vang
+        ir /= np.sqrt(np.sum(ir ** 2))
+        wet[:, ch] = np.fft.irfft(np.fft.rfft(buf[:, ch]) * np.fft.rfft(ir), n)
+    loop = buf + .35 * wet
+    return (loop / np.max(np.abs(loop))).astype(np.float32)
+
+
+def music_bed(speech, total):
+    """Nhạc nền dài bằng video; tự nhỏ đi khi có giọng đọc (ducking), mở/kết mờ dần."""
+    loop = music_loop()
+    reps = int(np.ceil(len(speech) / len(loop)))
+    music = np.tile(loop, (reps, 1))[:len(speech)]
+    # Độ lớn giọng đọc theo khung 20 ms → hệ số nhạc: 0.35 khi có lời, 1 khi nghỉ.
+    hop = int(.02 * RATE_HZ)
+    frames = len(speech) // hop + 1
+    padded = np.zeros(frames * hop)
+    mono = np.abs(speech).mean(axis=1)
+    padded[:len(mono)] = mono
+    level = padded.reshape(frames, hop).mean(axis=1)
+    target = np.where(level > .004, .35, 1.0)
+    gain = np.empty(frames)
+    g = 1.0
+    for i, tg in enumerate(target):      # xuống nhanh (~0,1 s), lên chậm (~0,8 s)
+        g += (tg - g) * (.2 if tg < g else .025)
+        gain[i] = g
+    gain = np.interp(np.arange(len(speech)) / hop, np.arange(frames), gain)
+    t = np.arange(len(speech)) / RATE_HZ
+    fades = np.minimum(1, t / 2.5) * np.clip((total + 1 - t) / 4, 0, 1)
+    return music * (.32 * gain * fades)[:, None]
+
+
 def mix_audio(tl, total, path):
-    """Đặt từng đoạn đọc và tiếng ting đúng thời điểm rồi cộng lại thành một file WAV."""
+    """Đặt từng đoạn đọc và tiếng ting đúng thời điểm, thêm nhạc nền, rồi ghi một file WAV."""
     out = np.zeros((int(total * RATE_HZ) + RATE_HZ, 2), dtype=np.float32)
-    items = [(s, read_wav(p), 1.0) for s, p in tl.clips] + [(s, ting(), .7) for s in tl.sfx]
-    for start, samples, vol in items:
+    for start, p in tl.clips:
+        samples = read_wav(p)
         i = int(start * RATE_HZ)
         n = min(len(samples), len(out) - i)
-        out[i:i + n] += samples[:n] * vol
+        out[i:i + n] += samples[:n]
+    out += music_bed(out, total)
+    for start in tl.sfx:
+        samples, i = ting() * .7, int(start * RATE_HZ)
+        n = min(len(samples), len(out) - i)
+        out[i:i + n] += samples[:n]
     peak = float(np.max(np.abs(out))) or 1.0
     if peak > .98:  # tránh rè khi hai âm chồng nhau
         out *= .98 / peak
@@ -239,6 +340,23 @@ def mix_audio(tl, total, path):
     with wave.open(str(path), 'wb') as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(RATE_HZ)
         w.writeframes(pcm.tobytes())
+
+
+def report_levels(tl, total):
+    """In độ lớn giọng so với nhạc (dB) lúc có lời và lúc nghỉ, để kiểm tra nhạc không lấn giọng."""
+    speech = np.zeros((int(total * RATE_HZ) + RATE_HZ, 2), dtype=np.float32)
+    for start, p in tl.clips:
+        s, i = read_wav(p), int(start * RATE_HZ)
+        n = min(len(s), len(speech) - i)
+        speech[i:i + n] += s[:n]
+    music = music_bed(speech, total)
+    hop = int(.05 * RATE_HZ)
+    sp = np.sqrt((speech[:len(speech) // hop * hop, 0].reshape(-1, hop) ** 2).mean(axis=1))
+    mu = np.sqrt((music[:len(music) // hop * hop, 0].reshape(-1, hop) ** 2).mean(axis=1))
+    talking = sp > .02
+    db = lambda x: 20 * np.log10(max(float(x), 1e-9))
+    print(f'Giọng khi đọc: {db(sp[talking].mean()):.1f} dB · nhạc khi có lời: {db(mu[talking].mean()):.1f} dB'
+          f' · nhạc lúc nghỉ: {db(mu[~talking].mean()):.1f} dB')
 
 
 class Quiet(SimpleHTTPRequestHandler):
@@ -313,10 +431,16 @@ def main():
     name = 'bo-thu-tap-1'
     audio = OUT / f'{name}.wav'
     mix_audio(tl, total, audio)
-    write_srt(timeline['captions'], OUT / f'{name}.srt')
+    # Phụ đề đã in sẵn trên hình. File .srt chỉ để tải lên YouTube nếu cần, nên để ở thư mục riêng và
+    # đặt tên khác tên video: trình phát (Windows Media Player, VLC…) tự nạp .srt cùng tên, chồng thêm
+    # một lớp chữ lên phụ đề in sẵn, nhìn như chữ có bóng.
+    (OUT / f'{name}.srt').unlink(missing_ok=True)
+    (OUT / 'youtube').mkdir(exist_ok=True)
+    write_srt(timeline['captions'], OUT / 'youtube' / 'phu-de-tap-1-chi-dung-cho-youtube.srt')
     video = OUT / f'{name}.mp4'
     render(timeline, None, video, audio)
     audio.unlink(missing_ok=True)
+    report_levels(tl, total)
     print('Hoàn tất:', video.relative_to(ROOT), f'({video.stat().st_size / 1e6:.1f} MB)')
 
 
