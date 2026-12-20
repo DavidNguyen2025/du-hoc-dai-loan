@@ -3,6 +3,108 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const cards = Array.from(document.querySelectorAll('.rad-card'));
+  // One animation at a time; no timers or canvases for the other 213 cards.
+  const morphDurationMs = 4000, morphParticleLimit = 1400;
+  let morph = null;
+  function stopMorph() {
+    if (!morph) return;
+    cancelAnimationFrame(morph.frame);
+    morph.canvas.remove();
+    morph.image.style.visibility = '';
+    morph.button.textContent = 'Xem hình biến thành bộ';
+    morph.button.setAttribute('aria-pressed', 'false');
+    morph.status.textContent = '';
+    morph = null;
+  }
+  async function startMorph(button) {
+    if (morph && morph.button === button && morph.running) { stopMorph(); return; }
+    stopMorph();
+    const figure = button.closest('figure'), image = figure.querySelector('img');
+    const canvas = document.createElement('canvas');
+    canvas.width = 480; canvas.height = 300;
+    canvas.setAttribute('aria-hidden', 'true');
+    const state = {button, image, canvas, status: figure.querySelector('.rad-morph-status'), frame: 0, running: true};
+    morph = state;
+    button.textContent = 'Dừng hoạt ảnh';
+    button.setAttribute('aria-pressed', 'true');
+    state.status.textContent = 'Đang chuẩn bị hình…';
+    try {
+      await image.decode();
+      await document.fonts.ready;
+      if (morph !== state) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) throw new Error('Canvas unavailable');
+      const sample = document.createElement('canvas');
+      sample.width = 480; sample.height = 300;
+      const sc = sample.getContext('2d', {willReadFrequently: true});
+      // Sample only the main object, excluding the contextual symbols and caption.
+      sc.drawImage(image, 130, 40, 218, 218, 131, 40, 218, 218);
+      const pixels = sc.getImageData(0, 0, 480, 300).data;
+      const source = [];
+      const backgrounds = [[248,241,229],[227,231,237],[221,231,218],[197,205,214]];
+      for (let y = 40; y < 258; y += 3) for (let x = 131; x < 349; x += 3) {
+        const k = (y * 480 + x) * 4;
+        if (pixels[k+3] < 128 || backgrounds.some(c => c.every((v,i) => Math.abs(v-pixels[k+i]) < 12))) continue;
+        source.push({x,y,color: [pixels[k],pixels[k+1],pixels[k+2]]});
+      }
+      sc.clearRect(0,0,480,300);
+      sc.fillStyle = '#294f5a';
+      sc.font = '220px "Microsoft JhengHei", "Noto Serif TC", "PMingLiU", serif';
+      sc.textAlign = 'center'; sc.textBaseline = 'middle';
+      sc.fillText(button.dataset.morph,240,155);
+      const targetPixels = sc.getImageData(0,0,480,300).data, target = [];
+      for (let y=20;y<280;y+=3) for (let x=90;x<390;x+=3) {
+        if (targetPixels[(y*480+x)*4+3]>128) target.push({x,y});
+      }
+      if (!source.length || !target.length) throw new Error('Empty shape');
+      const count = Math.min(morphParticleLimit, Math.max(source.length,target.length));
+      const particles = Array.from({length:count},(_,i)=>({
+        from: source[Math.floor(i*source.length/count)], to: target[Math.floor(i*target.length/count)]
+      }));
+      figure.insertBefore(canvas,image);
+      image.style.visibility = 'hidden';
+      state.status.textContent = 'Hình đang biến dần thành bộ ' + button.dataset.morph;
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const started = performance.now();
+      function draw(now) {
+        if (morph !== state) return;
+        const progress = reduced ? 1 : Math.min(1,(now-started)/morphDurationMs);
+        const t = Math.max(0,Math.min(1,(progress-.15)/.75));
+        const eased = t*t*(3-2*t);
+        ctx.fillStyle = '#f8f1e5'; ctx.fillRect(0,0,480,300);
+        ctx.globalAlpha = 1-eased;
+        ctx.drawImage(image,0,0,480,300);
+        ctx.globalAlpha = 1;
+        for (const {from,to} of particles) {
+          const rgb = from.color.map((v,i)=>Math.round(v+( [41,79,90][i]-v)*eased));
+          ctx.fillStyle = `rgb(${rgb.join(',')})`;
+          ctx.fillRect(from.x+(to.x-from.x)*eased,from.y+(to.y-from.y)*eased,3.2,3.2);
+        }
+        if (progress < 1) state.frame = requestAnimationFrame(draw);
+        else {
+          ctx.fillStyle='#f8f1e5'; ctx.fillRect(0,0,480,300);
+          ctx.drawImage(sample,0,0);
+          state.running=false;
+          button.textContent='Xem lại biến hình';
+          button.setAttribute('aria-pressed','false');
+          state.status.textContent='Đã biến thành bộ ' + button.dataset.morph;
+        }
+      }
+      state.frame=requestAnimationFrame(draw);
+    } catch {
+      if (morph !== state) return;
+      stopMorph();
+      state.status.textContent='Không tạo được hoạt ảnh. Kiểm tra hình và thử lại.';
+    }
+  }
+  document.querySelectorAll('[data-morph]').forEach(button => { button.hidden=false; });
+  document.addEventListener('click', event => {
+    const button=event.target.closest('[data-morph]');
+    if (button) startMorph(button);
+  });
+  window.addEventListener('pagehide',stopMorph);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden) stopMorph();});
+
   const storageKey = 'formosa.radicals.known.v1';
   const validIds = new Set(cards.map(card => Number(card.dataset.id)));
   let known = new Set(), filtered = cards.slice(), position = 0;
@@ -104,6 +206,7 @@
     });
   }
   function renderFlash() {
+    stopMorph();
     if ($('rad-flash').hidden) return;
     if (activeAudio) stopAudio('Đã dừng đọc khi chuyển thẻ.');
     const card = filtered[position];
@@ -126,11 +229,13 @@
     syncAudioControls();
   }
   function closeFlash() {
+    stopMorph();
     if (activeAudio) stopAudio('Đã dừng đọc.');
     $('rad-flash').hidden = true;
     $('rad-study').setAttribute('aria-expanded', 'false');
   }
   function filterCards() {
+    stopMorph();
     if (activeAudio) stopAudio('Đã dừng đọc khi đổi bộ lọc.');
     const query = normalize($('rad-search').value);
     const group = $('rad-group').value, strokes = $('rad-strokes').value, state = $('rad-state').value;

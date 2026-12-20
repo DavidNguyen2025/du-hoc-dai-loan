@@ -171,6 +171,7 @@ class BrowserTests(unittest.TestCase):
             self.assertTrue(p.locator('#rad-tools').is_hidden())
             self.assertEqual(p.locator('.rad-illustration img').count(),214)
             self.assertEqual(p.locator('audio[controls]').count(),214)
+            self.assertEqual(p.locator('[data-morph]:visible').count(),0)
 
     def test_audio_playback_and_flash(self):
         p = self.page
@@ -245,6 +246,50 @@ class BrowserTests(unittest.TestCase):
             return errors;
         }''')
         self.assertEqual(result,[])
+
+    def test_morph_animation(self):
+        p = self.page
+        p.locator('#rad-search').fill('46')
+        card = p.locator('.rad-card[data-id="46"]')
+        button = card.locator('[data-morph]')
+        self.assertEqual(button.get_attribute('data-morph'), '山')
+        button.click()
+        self.assertEqual(button.get_attribute('aria-pressed'), 'true')
+        p.wait_for_selector('.rad-card[data-id="46"] canvas')
+        self.assertEqual(card.locator('img').evaluate('(i)=>i.style.visibility'), 'hidden')
+        # Bấm lại khi đang chạy thì dừng và trả về hình gốc.
+        button.click()
+        self.assertEqual(card.locator('canvas').count(), 0)
+        self.assertEqual(button.inner_text(), 'Xem hình biến thành bộ')
+        # Chạy hết 4 giây rồi có nút xem lại.
+        button.click()
+        p.wait_for_function("document.querySelector('.rad-card[data-id=\"46\"] [data-morph]').textContent === 'Xem lại biến hình'", timeout=8000)
+        self.assertIn('Đã biến thành bộ 山', card.locator('.rad-morph-status').inner_text())
+        card.screenshot(path=str(ROOT/'_downloads/radicals-morph-end.png'), animations='disabled')
+        # Đổi bộ lọc thì hủy hoạt ảnh.
+        p.locator('#rad-search').fill('4')
+        self.assertEqual(p.locator('canvas').count(), 0)
+        # Giảm chuyển động: hiện kết quả ngay; lỗi hình: báo lỗi, không còn canvas.
+        p.emulate_media(reduced_motion='reduce')
+        p.locator('#rad-search').fill('85')
+        p.locator('.rad-card[data-id="85"] [data-morph]').click()
+        p.wait_for_function("document.querySelector('.rad-card[data-id=\"85\"] [data-morph]').textContent === 'Xem lại biến hình'", timeout=3000)
+        p.evaluate("() => { HTMLImageElement.prototype.decode = () => Promise.reject(new Error('x')); }")
+        p.locator('#rad-search').fill('74')
+        p.locator('.rad-card[data-id="74"] [data-morph]').click()
+        p.wait_for_function("document.querySelector('.rad-card[data-id=\"74\"] .rad-morph-status').textContent.includes('Không tạo được')")
+        self.assertEqual(p.locator('canvas').count(), 0)
+        self.assertEqual(p.locator('.rad-card[data-id="74"] img').evaluate('(i)=>i.style.visibility'), '')
+
+    def test_morph_in_flash_answer(self):
+        p = self.page
+        p.locator('#rad-search').fill('74')
+        p.locator('#rad-study').click()
+        p.locator('#rad-reveal').click()
+        p.locator('#rad-answer [data-morph]').click()
+        p.wait_for_selector('#rad-answer canvas')
+        p.locator('#rad-close').click()
+        self.assertEqual(p.locator('canvas').count(), 0)
 
     def test_media_screenshots(self):
         p = self.page

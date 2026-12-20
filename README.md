@@ -92,3 +92,13 @@ Toàn bộ ảnh lấy từ Wikimedia Commons theo giấy phép CC BY / CC BY-SA
 - Cập nhật website: sửa nội dung → `python tools/build.py` → `python tools/check_site.py` → `git add -A` → `git commit -m "..."` → `git push`.
   Workflow `.github/workflows/pages.yml` tự đưa thư mục `site/` lên sau khoảng 1 phút.
 - Khi có tên miền riêng: đổi `SITE["url"]` trong `tools/site_data.py`, build lại, rồi khai báo tên miền trong GitHub → Settings → Pages → Custom domain.
+
+
+### Hoạt ảnh hình minh họa → bộ thủ
+
+| Control/feature | Location/module | User action or trigger | Input/default/validation | Processing rule | Output/state/feedback | Error/disabled conditions |
+|---|---|---|---|---|---|---|
+| Xem hình biến thành bộ / Xem lại biến hình | Mỗi hình trong thư viện và đáp án tự kiểm tra | Bấm để phát hoặc phát lại | Hình SVG và chữ bộ hiện tại; 4 giây | Lấy mẫu vật chính thành tối đa 1.400 điểm màu, nội suy vị trí/màu sang hình chữ | Hình biến dần thành bộ; thông báo kết thúc | Cần JavaScript, Canvas, hình tải thành công và font có chữ; lỗi có thể thử lại |
+| Dừng hoạt ảnh | Nút phát khi đang chạy | Bấm để dừng | Không cần nhập | Hủy animation frame và bỏ canvas | Trở về hình ban đầu | Chỉ hiện khi đang phát/chuẩn bị |
+
+Luồng: bấm phát → tải hình và chờ font → lấy mẫu vật chính và chữ → chuyển động bằng requestAnimationFrame → giữ chữ kết quả → bấm xem lại. Chỉ một hoạt ảnh tồn tại mỗi lúc; đổi bộ lọc, chuyển/đóng thẻ, ẩn hoặc rời trang sẽ hủy và trả về hình. Thiết bị bật `prefers-reduced-motion` hiển thị kết quả ngay. Không tự phát, không thêm thư viện hay gọi dịch vụ mạng mới. Không JavaScript vẫn xem hình tĩnh. Đây là hiệu ứng liên tưởng bằng các điểm ảnh, không phải diễn tiến từ nguyên hay hướng dẫn thứ tự nét; dạng chữ hiếm phụ thuộc font máy.

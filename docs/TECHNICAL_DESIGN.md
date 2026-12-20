@@ -84,3 +84,15 @@ Test browser cần `python -m pip install playwright` và `python -m playwright 
 Kết quả kiểm tra ngày 20/12/2026: build thành công; 5 test unittest/Chromium đạt (gồm nhiều tình huống tìm/lọc, thẻ, tiến độ, storage lỗi, không JavaScript và responsive 320/390/1440px); JavaScript syntax và `git diff --check` đạt. Kiểm tra 487 trang: 0 link hỏng; 2 cảnh báo tên công ty tiếng Việt có sẵn trong danh bạ EN/ZH. Đã xem ảnh desktop/mobile và thẻ bộ hiếm trên dark mode. Chưa có thẩm định của giáo viên hoặc kiểm thử trên điện thoại vật lý.
 
 Bản bổ sung hình/âm thanh: 11 test đạt. Chromium đã decode đủ 214 SVG và 214 MP3, kiểm tra checksum manifest, phát ở tốc độ 1/0.75, dừng khi đổi bộ, nghe trong thẻ che nghĩa, lỗi 404/thử lại, timeout 15 giây, NotAllowedError, và audio controls khi tắt JS. Đã xem ảnh thẻ Sơn có hình/âm trên desktop/mobile. Tạo lại MP3 từ cache hoàn tất thành công; chưa nghe/thẩm định ngôn ngữ học toàn bộ âm bằng người có chuyên môn.
+
+
+### Hoạt ảnh hình minh họa → bộ thủ
+
+| Control/feature | Location/module | User action or trigger | Input/default/validation | Processing rule | Output/state/feedback | Error/disabled conditions |
+|---|---|---|---|---|---|---|
+| Xem hình biến thành bộ / Xem lại biến hình | Mỗi hình trong thư viện và đáp án tự kiểm tra | Bấm để phát hoặc phát lại | Hình SVG và chữ bộ hiện tại; 4 giây | Lấy mẫu vật chính thành tối đa 1.400 điểm màu, nội suy vị trí/màu sang hình chữ | Hình biến dần thành bộ; thông báo kết thúc | Cần JavaScript, Canvas, hình tải thành công và font có chữ; lỗi có thể thử lại |
+| Dừng hoạt ảnh | Nút phát khi đang chạy | Bấm để dừng | Không cần nhập | Hủy animation frame và bỏ canvas | Trở về hình ban đầu | Chỉ hiện khi đang phát/chuẩn bị |
+
+Luồng: bấm phát → tải hình và chờ font → lấy mẫu vật chính và chữ → chuyển động bằng requestAnimationFrame → giữ chữ kết quả → bấm xem lại. Chỉ một hoạt ảnh tồn tại mỗi lúc; đổi bộ lọc, chuyển/đóng thẻ, ẩn hoặc rời trang sẽ hủy và trả về hình. Thiết bị bật `prefers-reduced-motion` hiển thị kết quả ngay. Không tự phát, không thêm thư viện hay gọi dịch vụ mạng mới. Không JavaScript vẫn xem hình tĩnh. Đây là hiệu ứng liên tưởng bằng các điểm ảnh, không phải diễn tiến từ nguyên hay hướng dẫn thứ tự nét; dạng chữ hiếm phụ thuộc font máy.
+
+Kết quả kiểm tra hoạt ảnh ngày 20/12/2026: build thành công; 13 test đạt (thêm phát/dừng/xem lại, hủy khi đổi bộ lọc và khi đóng thẻ tự kiểm tra, `prefers-reduced-motion`, lỗi tải hình, nút ẩn khi tắt JS). `check_site.py`: 0 link hỏng. Đã xem ảnh kết quả bộ Sơn trên desktop. Chưa kiểm tra trên điện thoại vật lý.

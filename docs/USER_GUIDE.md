@@ -61,3 +61,13 @@ Thứ tự và dạng cơ sở đối chiếu [Unicode Kangxi Radicals](https://
 Đã kiểm tra kỹ thuật không đồng nghĩa với được giáo viên thẩm định. Trước khi dùng làm giáo trình chính thức nên nhờ giáo viên Hoa ngữ Đài Loan duyệt âm đa đọc, nghĩa cổ, cách gọi Hán Việt và toàn bộ mẹo nhớ.
 
 Hình SVG do dự án tự vẽ, biểu diễn đồ vật và khung cảnh bằng ký hiệu đơn giản. Audio dùng giọng tổng hợp `zh-TW-HsiaoChenNeural`; các bộ hiếm có thể được tạo bằng chữ đồng âm theo Pinyin để tránh máy đọc bỏ qua dạng cổ. Đọc Pinyin trên thẻ để biết âm đang luyện, không dùng một âm duy nhất để suy ra mọi cách đọc trong từ ghép. Chưa có giáo viên kiểm duyệt toàn bộ âm.
+
+
+### Hoạt ảnh hình minh họa → bộ thủ
+
+| Control/feature | Location/module | User action or trigger | Input/default/validation | Processing rule | Output/state/feedback | Error/disabled conditions |
+|---|---|---|---|---|---|---|
+| Xem hình biến thành bộ / Xem lại biến hình | Mỗi hình trong thư viện và đáp án tự kiểm tra | Bấm để phát hoặc phát lại | Hình SVG và chữ bộ hiện tại; 4 giây | Lấy mẫu vật chính thành tối đa 1.400 điểm màu, nội suy vị trí/màu sang hình chữ | Hình biến dần thành bộ; thông báo kết thúc | Cần JavaScript, Canvas, hình tải thành công và font có chữ; lỗi có thể thử lại |
+| Dừng hoạt ảnh | Nút phát khi đang chạy | Bấm để dừng | Không cần nhập | Hủy animation frame và bỏ canvas | Trở về hình ban đầu | Chỉ hiện khi đang phát/chuẩn bị |
+
+Luồng: bấm phát → tải hình và chờ font → lấy mẫu vật chính và chữ → chuyển động bằng requestAnimationFrame → giữ chữ kết quả → bấm xem lại. Chỉ một hoạt ảnh tồn tại mỗi lúc; đổi bộ lọc, chuyển/đóng thẻ, ẩn hoặc rời trang sẽ hủy và trả về hình. Thiết bị bật `prefers-reduced-motion` hiển thị kết quả ngay. Không tự phát, không thêm thư viện hay gọi dịch vụ mạng mới. Không JavaScript vẫn xem hình tĩnh. Đây là hiệu ứng liên tưởng bằng các điểm ảnh, không phải diễn tiến từ nguyên hay hướng dẫn thứ tự nét; dạng chữ hiếm phụ thuộc font máy.

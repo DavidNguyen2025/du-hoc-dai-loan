@@ -45,3 +45,5 @@
 @media(max-width:580px){.rad-tools{grid-template-columns:1fr}.rad-grid{grid-template-columns:1fr}.rad-guide ol{display:block}.rad-stats{gap:20px}.rad-hero{padding-top:24px}.rad-card{padding:18px}.rad-heading{gap:16px}.rad-tools .rad-actions button{flex:1 1 auto}}
 @media(max-width:360px){.radicals-page .site-header .brand>span{display:none}}
 @media(max-width:580px){.rad-audio-bar{flex-wrap:wrap}.rad-audio-bar p{flex-basis:75%}.rad-audio-bar button{width:100%}}
+
+.rad-illustration{position:relative}.rad-illustration canvas{position:absolute;top:0;left:0;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;pointer-events:none}.rad-morph-play{width:100%;margin-top:8px}.rad-morph-status{display:block;font-size:.78rem;color:var(--ink-2);margin-top:5px;min-height:1.5em}
