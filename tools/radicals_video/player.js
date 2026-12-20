@@ -147,19 +147,17 @@ function header(t, index) {
   ctx.restore();
 }
 
-function caption(t) {
-  const c = TL.captions.find(c => t >= c.start && t < c.end + .25);
+// Phụ đề không có nền: chữ trắng trên cảnh nền tối, chữ xanh đậm trên cảnh nền sáng.
+function caption(t, dark) {
+  const c = TL.captions.filter(c => t >= c.start && t < c.end + .25).pop();   // đoạn sau thay ngay đoạn trước
   if (!c) return;
   const a = Math.min(fade(t, c.start, .2), 1 - smooth((t - c.end) / .25));
   ctx.save();
   ctx.font = `600 40px ${VI}`;
   const lines = wrap(c.text, 1500).slice(0, 2);
-  const h = 40 + lines.length * 54, y = 1040 - h;
-  const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 80;
-  ctx.globalAlpha = a * .9; ctx.fillStyle = C.navy;
-  roundRect((W - w) / 2, y, w, h, 20); ctx.fill();
   ctx.restore();
-  lines.forEach((l, i) => text(l, W / 2, y + 62 + i * 54, {size: 40, weight: 600, color: '#fff', align: 'center', alpha: a}));
+  const y = 1040 - 40 - lines.length * 54;
+  lines.forEach((l, i) => text(l, W / 2, y + 62 + i * 54, {size: 40, weight: 600, color: dark ? '#fff' : C.ink, align: 'center', alpha: a}));
 }
 
 function stagePills(p, x, y) {
@@ -269,7 +267,7 @@ function drawRadical(scene, t) {
 
 function drawIntro(scene, t) {
   const cues = scene.cues;
-  const [c0, c1, c2, c3] = cues;
+  const [c0, c1, c2] = cues;
   background(true);
   // 0: mở đầu
   if (t < c1.start) {
@@ -289,7 +287,7 @@ function drawIntro(scene, t) {
       ctx.restore();
     });
     text('Người xưa viết bằng cách vẽ', W / 2, 220, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .6)});
-  } else if (t < c3.start) {
+  } else {
     // 2: mười bộ thủ hiện dần
     text('Hình vẽ → bộ thủ → chữ Hán', W / 2, 200, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c2.start, .6)});
     TL.radicals.forEach((r, i) => {
@@ -303,13 +301,50 @@ function drawIntro(scene, t) {
       text(r.name, 0, 112, {size: 38, weight: 600, color: C.gold, align: 'center'});
       ctx.restore();
     });
-  } else {
-    // 3: tên tập
-    const a = fade(t, c3.start, .6);
-    text('TẬP 1', W / 2, 360, {size: 44, weight: 800, color: C.red, align: 'center', alpha: a});
-    text(TL.title, W / 2, 500, {size: 104, weight: 800, color: '#fff', align: 'center', alpha: a});
-    text('Thiên nhiên  →  Con người', W / 2, 610, {size: 52, weight: 600, color: C.gold, align: 'center', alpha: fade(t, c3.start + .6, .6)});
   }
+  const out = smooth((t - (scene.end - .35)) / .35);
+  if (out > 0) { ctx.fillStyle = `rgba(11,31,58,${out})`; ctx.fillRect(0, 0, W, H); }
+}
+
+const HAS_CJK = /[⺀-鿿豈-﫿]/;
+
+// Cảnh nhiều ý (vì sao học bộ thủ trước / cách nhớ lâu): tiêu đề, rồi từng thẻ hiện ra theo lời đọc.
+function drawPoints(scene, t) {
+  background(true);
+  const [lead, ...cues] = scene.cues, n = scene.points.length;
+  text(scene.heading, W / 2, 210, {size: 76, weight: 800, color: C.gold, align: 'center', alpha: fade(t, lead.start - .2, .6)});
+  const gap = 40, w = Math.min(520, (1700 - gap * (n - 1)) / n), x0 = (W - (n * w + gap * (n - 1))) / 2, y = 320, h = 470;
+  scene.points.forEach((p, i) => {
+    const c = cues[i], st = c.start - .15;
+    const a = clamp((t - st) / .35), pop = backOut((t - st) / .5);
+    if (a <= 0) return;
+    const active = t >= c.start && (i === n - 1 || t < cues[i + 1].start);
+    const x = x0 + i * (w + gap), mid = x + w / 2;
+    ctx.save();
+    ctx.translate(mid, y + h / 2); ctx.scale(.85 + .15 * pop, .85 + .15 * pop); ctx.translate(-mid, -(y + h / 2));
+    ctx.globalAlpha = a * (active ? 1 : .75);
+    ctx.fillStyle = active ? 'rgba(255,255,255,.14)' : 'rgba(255,255,255,.07)';
+    roundRect(x, y, w, h, 28); ctx.fill();
+    if (active) { ctx.lineWidth = 4; ctx.strokeStyle = C.gold; roundRect(x, y, w, h, 28); ctx.stroke(); }
+    ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(mid, y + 70, 36, 0, Math.PI * 2); ctx.fill();
+    text(String(i + 1), mid, y + 86, {size: 44, weight: 800, color: '#fff', align: 'center'});
+    paragraph(p.title, mid, y + 172, w - 60, 52, {size: 44, weight: 800, color: '#fff', align: 'center'});
+    const glyphSize = n > 3 ? 66 : 80;
+    text(p.glyph, mid, y + 318, {size: glyphSize, weight: 600, color: C.gold, align: 'center', font: HAS_CJK.test(p.glyph) ? ZH : VI});
+    paragraph(p.note, mid, y + 400, w - 60, 40, {size: 32, weight: 400, color: '#dfe6f2', align: 'center'});
+    ctx.restore();
+  });
+  const out = smooth((t - (scene.end - .35)) / .35);
+  if (out > 0) { ctx.fillStyle = `rgba(11,31,58,${out})`; ctx.fillRect(0, 0, W, H); }
+}
+
+// Màn hình tên tập.
+function drawTitle(scene, t) {
+  background(true);
+  const c = scene.cues[0], a = fade(t, c.start - .2, .6);
+  text('TẬP 1', W / 2, 360, {size: 44, weight: 800, color: C.red, align: 'center', alpha: a});
+  text(TL.title, W / 2, 500, {size: 104, weight: 800, color: '#fff', align: 'center', alpha: a});
+  text('Thiên nhiên  →  Con người', W / 2, 610, {size: 52, weight: 600, color: C.gold, align: 'center', alpha: fade(t, c.start + .4, .6)});
   const out = smooth((t - (scene.end - .35)) / .35);
   if (out > 0) { ctx.fillStyle = `rgba(11,31,58,${out})`; ctx.fillRect(0, 0, W, H); }
 }
@@ -349,7 +384,7 @@ window.init = async (timeline) => {
   await document.fonts.load(`800 40px "Be Vietnam Pro"`);
   await document.fonts.load(`600 40px "Be Vietnam Pro"`);
   await document.fonts.load(`400 40px "Be Vietnam Pro"`);
-  const allChars = TL.radicals.map(r => r.char + (r.variants || '') + r.examples.map(e => e.char + e.word).join('') + (r.caution || '')).join('');
+  const allChars = TL.radicals.map(r => r.char + (r.variants || '') + r.examples.map(e => e.char + e.word).join('') + (r.caution || '')).join('') + (TL.extraChars || '');
   await document.fonts.load(`600 40px "Noto Serif TC"`, allChars);
   await document.fonts.ready;
   for (const r of TL.radicals) {
@@ -380,10 +415,12 @@ window.renderFrame = (t) => {
   const scene = TL.scenes.find(s => t >= s.start && t < s.end) || TL.scenes[TL.scenes.length - 1];
   ctx.save();
   if (scene.type === 'intro') drawIntro(scene, t);
+  else if (scene.type === 'points') drawPoints(scene, t);
+  else if (scene.type === 'title') drawTitle(scene, t);
   else if (scene.type === 'chapter') drawChapter(scene, t);
   else if (scene.type === 'radical') drawRadical(scene, t);
   else drawOutro(scene, t);
   ctx.restore();
-  caption(t);
+  caption(t, scene.type !== 'radical');
   return canvas.toDataURL('image/jpeg', .9);
 };

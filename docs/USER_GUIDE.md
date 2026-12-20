@@ -4,7 +4,7 @@ Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung t�
 
 ## Lần đầu sử dụng
 
-Đọc mục **Vì sao nên làm quen với bộ thủ trước?** ngay trước thư viện: bốn lý do kèm ví dụ 水/氵, 河, 海, 語, 銀. Bắt đầu từ vài bộ thông dụng, kết hợp Pinyin, thanh điệu và từ vựng; không cần thuộc hết 214 bộ. Bộ thủ chỉ gợi ý, không bảo đảm suy ra nghĩa hay âm đọc.
+Đọc mục **Vì sao nên làm quen với bộ thủ trước?** ngay trước thư viện: mở đầu bằng so sánh “học thuộc từng chữ riêng lẻ” (dễ lẫn, dễ quên, không bền) với “học qua bộ thủ và ngữ cảnh” (có điểm nhớ, biết chữ ghép từ bộ nào; ví dụ 媽 = 女 + 馬, 休 = 亻 + 木), rồi bốn lý do kèm ví dụ 水/氵, 河, 海, 語, 銀. Bắt đầu từ vài bộ thông dụng, kết hợp Pinyin, thanh điệu và từ vựng; không cần thuộc hết 214 bộ. Bộ thủ chỉ gợi ý, không bảo đảm suy ra nghĩa hay âm đọc.
 
 | Control/feature | Location/module | User action or trigger | Input/default/validation | Processing rule | Output/state/feedback | Error/disabled conditions |
 | --- | --- | --- | --- | --- | --- | --- |

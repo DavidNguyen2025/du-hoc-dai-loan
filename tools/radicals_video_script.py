@@ -13,8 +13,41 @@ INTRO = [
     'Hơn ba nghìn năm trước, người Trung Hoa khắc chữ lên mai rùa và xương thú.',
     'Họ viết bằng cách vẽ: núi là ba đỉnh nhọn, nước là dòng chảy, mặt trời là một vòng tròn.',
     'Những hình vẽ ấy trở thành bộ thủ, viên gạch xây nên chữ Hán.',
-    'Hôm nay, mười bộ thủ đầu tiên nên học. Đi từ thiên nhiên, đến con người.',
 ]
+
+# Hai cảnh sau phần mở đầu: lý do học bộ thủ trước, rồi phương pháp nhớ lâu.
+# Mỗi ý: say = lời đọc (không chứa chữ Hán, vì giọng Việt bỏ chữ Hán), title/glyph/note = chữ trên thẻ.
+WHY = dict(
+    heading='Vì sao học bộ thủ trước?',
+    lead='Vì sao người mới học tiếng Trung nên học bộ thủ trước khi học chữ?',
+    points=[
+        dict(title='Bộ thủ gợi nghĩa', glyph='氵 + 可 → 河', note='nước + phần gợi âm → sông',
+             say='Thứ nhất, phần lớn chữ Hán là chữ hình thanh: một phần gợi nghĩa, một phần gợi âm. '
+                 'Phần gợi nghĩa thường chính là bộ thủ. Thấy ba chấm thủy, bạn đoán ngay chữ ấy liên quan đến nước.'),
+        dict(title='Học ít, hiểu nhiều', glyph='河 海 洗 湖', note='cùng bộ Thủy, đều về nước',
+             say='Thứ hai, chỉ có hai trăm mười bốn bộ thủ, nhưng chúng lặp lại trong hàng nghìn chữ. '
+                 'Học một bộ, bạn nhận ra cả chục chữ.'),
+        dict(title='Tra được từ điển', glyph='部首', note='từ điển xếp chữ theo bộ thủ',
+             say='Thứ ba, từ điển chữ Hán xếp chữ theo bộ thủ. '
+                 'Biết bộ thủ, bạn tra được cả những chữ chưa biết cách đọc.'),
+    ])
+
+METHOD = dict(
+    heading='Cách nhớ lâu: 4 bước',
+    lead='Để nhớ lâu, mỗi bộ thủ trong video này đi qua bốn bước.',
+    points=[
+        dict(title='Nhìn hình', glyph='⛰ → 山', note='mỗi bộ là một hình vẽ',
+             say='Một: nhìn hình. Nhớ hình vẽ gốc thì chữ tự hiện ra trong đầu.'),
+        dict(title='Nghe, đọc to', glyph='shān', note='nghe 2 lần, đọc theo',
+             say='Hai: nghe và đọc to theo. Mắt nhìn, tai nghe, miệng đọc, nhớ chắc hơn chỉ nhìn.'),
+        dict(title='Gắn vào từ', glyph='河 → 河流', note='chữ thật, từ hay dùng',
+             say='Ba: gắn bộ thủ vào chữ và từ hay dùng hằng ngày, để bộ thủ có chỗ bám trong trí nhớ.'),
+        dict(title='Ôn giãn cách', glyph='1 · 3 · 7', note='ôn sau 1, 3, 7 ngày',
+             say='Bốn: ôn lại sau một ngày, ba ngày, rồi một tuần. Mỗi lần ôn đúng lúc sắp quên, trí nhớ giữ được lâu hơn.'),
+    ])
+
+# Câu giới thiệu tập, đọc trên màn hình tên tập.
+INTRO_TITLE = 'Hôm nay, mười bộ thủ đầu tiên nên học. Đi từ thiên nhiên, đến con người.'
 
 # Chương nhỏ để người xem biết đang ở đâu.
 CHAPTERS = {72: 'Thiên nhiên', 9: 'Con người'}

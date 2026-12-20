@@ -99,9 +99,27 @@ class Timeline:
         start, length = self.t, duration(path)
         self.clips.append((start, path))
         if caption is not False:
-            self.captions.append(dict(start=start, end=start + length, text=caption or text))
+            self.add_caption(start, start + length, caption or text)
         self.t = start + max(length, min_len) + gap
         return start, start + max(length, min_len)
+
+    def add_caption(self, start, end, text, limit=100):
+        """Phụ đề tối đa 2 dòng: câu dài được tách theo dấu câu, chia thời gian theo số chữ."""
+        parts = [p for p in re.split(r'(?<=[.:!?])\s+', text) if p]
+        chunks = []
+        for p in parts:
+            if chunks and len(chunks[-1]) + 1 + len(p) <= limit:
+                chunks[-1] += ' ' + p
+            elif len(p) > limit and ', ' in p:   # một câu quá dài: tách tiếp ở dấu phẩy gần giữa
+                cut = p.rfind(', ', 0, len(p) // 2 + 20) + 1 or p.find(', ') + 1
+                chunks += [p[:cut].strip(), p[cut:].strip()]
+            else:
+                chunks.append(p)
+        total, t = sum(len(c) for c in chunks), start
+        for c in chunks:
+            nxt = t + (end - start) * len(c) / total
+            self.captions.append(dict(start=t, end=nxt - (.05 if c is not chunks[-1] else 0), text=c))
+            t = nxt
 
     def clip(self, path, caption=None, gap=GAP):
         path = trimmed(path)
@@ -134,6 +152,22 @@ async def build_timeline():
         a, b = await tl.say(line, min_len=4.5 if i == 1 else 0)
         cues.append(dict(kind=f'intro{i}', start=a, end=b))
     tl.scenes.append(dict(type='intro', start=0, end=tl.t + SCENE_GAP - GAP, cues=cues))
+    tl.t += SCENE_GAP
+    # Vì sao học bộ thủ trước, rồi cách nhớ lâu: mỗi ý một thẻ, hiện dần theo lời đọc.
+    for block in (S.WHY, S.METHOD):
+        p0, cues = tl.t, []
+        a, b = await tl.say(block['lead'], gap=.5)
+        cues.append(dict(kind='lead', start=a, end=b))
+        for pt in block['points']:
+            a, b = await tl.say(pt['say'], gap=.5)
+            cues.append(dict(kind='point', start=a, end=b))
+        tl.t += .4
+        tl.scenes.append(dict(type='points', start=p0 - .3, end=tl.t, heading=block['heading'], cues=cues,
+                              points=[dict(title=p['title'], glyph=p['glyph'], note=p['note']) for p in block['points']]))
+        tl.t += SCENE_GAP
+    t0 = tl.t
+    a, b = await tl.say(S.INTRO_TITLE, min_len=3.5)
+    tl.scenes.append(dict(type='title', start=t0 - .3, end=tl.t + .3, cues=[dict(kind='title', start=a, end=b)]))
     tl.t += SCENE_GAP
 
     chapter_no = 0
@@ -192,7 +226,8 @@ async def build_timeline():
     for prev, nxt in zip(tl.scenes, tl.scenes[1:]):
         prev['end'] = nxt['start']
     return dict(title=S.TITLE, url=SITE_URL, fps=FPS, duration=tl.t, radicals=radicals,
-                introMorph=[46, 85, 72], scenes=tl.scenes, captions=tl.captions), tl
+                introMorph=[46, 85, 72], scenes=tl.scenes, captions=tl.captions,
+                extraChars=''.join(p['glyph'] for blk in (S.WHY, S.METHOD) for p in blk['points'])), tl
 
 
 def write_srt(captions, path):
