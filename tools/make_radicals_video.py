@@ -497,7 +497,22 @@ def main():
         if args.skip_existing and not args.preview and (OUT / f'bo-thu-tap-{no}.mp4').exists():
             print(f'Tập {no}: đã có video, bỏ qua.')
             continue
-        make_episode(no, args.preview)
+        if args.preview:
+            make_episode(no, args.preview)
+            continue
+        # Khóa theo tập để có thể chạy nhiều tiến trình dựng song song (ví dụ một tiến trình đi xuôi,
+        # một đi ngược) mà không dựng trùng. Khóa cũ do tiến trình bị dừng để lại: xóa tay
+        # (canh-dung-video.ps1 tự xóa khi không còn tiến trình dựng nào).
+        lock = OUT / f'bo-thu-tap-{no}.lock'
+        try:
+            lock.open('x').close()
+        except FileExistsError:
+            print(f'Tập {no}: tiến trình khác đang dựng, bỏ qua.')
+            continue
+        try:
+            make_episode(no)
+        finally:
+            lock.unlink(missing_ok=True)
 
 
 def make_episode(no, preview=None):
