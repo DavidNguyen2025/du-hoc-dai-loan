@@ -2,6 +2,17 @@
 
 Website tĩnh (HTML/CSS/JS thuần, không framework), tạo bằng `tools/build.py`.
 
+## Học tiếng Trung phồn thể: 214 bộ thủ
+
+Mở **Học 214 bộ thủ bằng liên tưởng** từ trang chủ, hoặc `site/hoc-bo-thu.html`. Học liệu dành cho học sinh Việt Nam chuẩn bị du học Đài Loan: đủ 214 bộ Khang Hy, Pinyin, tên Hán Việt, nghĩa Việt, dạng thường gặp, chú thích dễ nhầm và mẹo nhớ qua không gian/thời gian/đời sống. Có tìm kiếm bỏ dấu, lọc chủ đề/số nét/trạng thái, thẻ tự kiểm tra và tiến độ lưu trên trình duyệt. Đây là liên tưởng hỗ trợ học, không phải từ nguyên hoặc chứng nhận TOCFL.
+
+- Dữ liệu: `tools/radicals.py`; sinh trang: `tools/radicals_page.py`, gọi từ build chung. CSS/JS: `site/assets/css/radicals.css`, `site/assets/js/radicals.js`.
+- Chạy: `python tools/build.py`, sau đó `python -m http.server 8765 -d site`; mở `http://localhost:8765/hoc-bo-thu.html`.
+- Không cần backend, tài khoản, cấu hình hoặc dependency runtime mới. JavaScript cần cho lọc/tự kiểm tra/lưu tiến độ; tắt JavaScript vẫn đọc đủ học liệu. Chưa có audio, viết nét, import/export hoặc đồng bộ; font bộ hiếm phụ thuộc máy.
+- Tài liệu: [Hướng dẫn và danh mục điều khiển](docs/USER_GUIDE.md), [Thiết kế và kiểm tra](docs/TECHNICAL_DESIGN.md).
+- Kiểm tra: `python tools/check_site.py`, `node --check site/assets/js/radicals.js`, `python -X utf8 -m unittest discover -s tests -p test_radicals.py -v`. Test UI cần Playwright/Chromium; xem thiết kế để cài khi thiếu.
+- Học liệu dùng tiếng Việt; liên kết trên trang chủ EN/ZH có nhãn chỉ rõ. Cần giáo viên Hoa ngữ duyệt nội dung trước khi dùng làm giáo trình chính thức.
+
 ## Cấu trúc
 ```
 site/                     ← thư mục để upload lên hosting

@@ -1,0 +1,36 @@
+.rad-hero{padding:40px 0 52px;background:var(--bg-warm);border-bottom:1px solid var(--line)}
+.rad-hero nav{font-size:.85rem;margin-bottom:30px;color:var(--ink-2)}
+.rad-eyebrow{color:var(--red-600);font-weight:700;letter-spacing:.1em;font-size:.75rem}
+.rad-hero h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.2;letter-spacing:-.04em;margin:14px 0 22px}
+.rad-hero h1 span{color:var(--jade-500)}
+.rad-lead{max-width:700px;color:var(--ink-2);font-size:1.1rem}
+.rad-hero-links,.rad-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.rad-stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:36px;font-size:.85rem;color:var(--ink-2)}
+.rad-stats strong{display:block;font-size:1.5rem;color:var(--ink)}
+.rad-layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px;align-items:start}
+.rad-guide{padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);font-size:.88rem}
+.rad-guide h2{font-size:1.25rem}.rad-guide ol{padding-left:20px}.rad-guide li{margin:12px 0}
+.rad-guide details{border-top:1px solid var(--line);padding:14px 0}.rad-guide summary{cursor:pointer;font-weight:600}
+.rad-tools{padding:20px;background:var(--bg-soft);border-radius:var(--radius);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rad-tools label{font-size:.85rem;font-weight:600;display:grid;gap:6px}.rad-search,.rad-tools .rad-actions{grid-column:1/-1}
+.rad-tools input,.rad-tools select{width:100%;min-width:0;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+.rad-tools .rad-actions{margin:0}.rad-layout button{font:inherit;font-size:.85rem;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 14px;border-radius:8px;min-height:44px}
+.rad-layout button:hover{border-color:var(--jade-500)}.rad-layout button:disabled{opacity:.5;cursor:default}.rad-layout :focus-visible{outline:3px solid var(--jade-500);outline-offset:3px}
+#rad-study{background:var(--navy-800);color:white;border-color:var(--navy-800)}
+#rad-count,#rad-storage{font-size:.88rem;color:var(--ink-2)}#rad-storage:empty{display:none}
+.rad-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rad-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--card);min-width:0;display:flex;flex-direction:column;scroll-margin-top:100px}
+.rad-card-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.72rem;color:var(--ink-2)}
+.rad-tag{color:var(--jade-500);font-weight:600}.rad-heading{display:flex;align-items:center;gap:18px;margin:14px 0}
+.rad-char{font-family:"Noto Serif TC","Microsoft JhengHei","PMingLiU",serif;font-size:4.2rem;line-height:1.5;color:var(--ink);flex-shrink:0}
+.rad-heading h2{font-size:1.15rem;margin:0}.rad-heading p{margin:2px 0!important;color:var(--ink-2)}
+.rad-card p{font-size:.88rem;margin:8px 0;overflow-wrap:anywhere}.rad-mnemonic{background:var(--bg-warm);padding:14px;border-radius:8px}
+.rad-note{border-left:3px solid var(--gold-500);padding-left:12px;color:var(--ink-2)}
+.rad-known{margin-top:auto;align-self:stretch}.rad-known[aria-pressed=true]{background:var(--jade-100);color:var(--ink);border-color:var(--jade-500)}
+.rad-flash{padding:28px;margin:20px 0;border:2px solid var(--jade-500);border-radius:var(--radius);text-align:center;background:var(--bg-soft)}
+.rad-flash .rad-char{font-size:6rem}.rad-flash .rad-actions{justify-content:center}.rad-flash #rad-answer{margin:20px auto;max-width:550px}.rad-flash .rad-heading{justify-content:center}.rad-flash .rad-card-top{justify-content:center}
+.rad-empty{padding:24px;background:var(--gold-100);border-radius:var(--radius)}
+[hidden]{display:none!important}
+@media(max-width:1000px){.rad-layout{grid-template-columns:1fr}.rad-guide{max-width:none}.rad-guide ol{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.rad-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.rad-tools{grid-template-columns:1fr}.rad-grid{grid-template-columns:1fr}.rad-guide ol{display:block}.rad-stats{gap:20px}.rad-hero{padding-top:24px}.rad-card{padding:18px}.rad-heading{gap:16px}.rad-tools .rad-actions button{flex:1 1 auto}}
+@media(max-width:360px){.radicals-page .site-header .brand>span{display:none}}

@@ -12,6 +12,7 @@ import html, json, re, pathlib, datetime
 from urllib.parse import quote
 from PIL import Image
 import site_data, lang_vi, lang_en, lang_zh, institutions
+import radicals_page
 
 SITE = site_data.SITE
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -796,6 +797,7 @@ def home():
     {faq_html(HOME_FAQ)}
   </div>
 </section>
+{radicals_page.entry(LANG, root(p))}
 {cta_band(p, "home")}
 """ + footer(p)
     write("index.html", out)
@@ -1092,6 +1094,7 @@ def seo_files():
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{abs_url(pg, "vi")}"/>'
             urls += (f'<url><loc>{abs_url(pg, code)}</loc><lastmod>{BUILD_DATE}</lastmod>'
                      f'<priority>{prio.get(pg, "0.6" if "cam-nang/" not in pg else "0.7")}</priority>{alts}{imgtag}</url>\n')
+    urls += f'<url><loc>{abs_url("hoc-bo-thu.html", "vi")}</loc><lastmod>{BUILD_DATE}</lastmod></url>\n'
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
@@ -1127,4 +1130,6 @@ if __name__ == "__main__":
         home(); schools_page(); calc_page(); blog_index(); directory_page(); contact_page(); credits_page(); privacy_page(); not_found()
         for a in ARTICLES: article_page(a)
         for u in UNI_PAGES.values(): school_page(u)
+    set_lang("vi")
+    radicals_page.render(__import__(__name__))
     seo_files()

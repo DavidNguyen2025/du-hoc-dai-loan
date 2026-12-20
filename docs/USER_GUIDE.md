@@ -1,0 +1,49 @@
+# Học 214 bộ thủ phồn thể
+
+Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung tại Đài Loan. Mở **Học 214 bộ thủ bằng liên tưởng** trên trang chủ hoặc `hoc-bo-thu.html`. Không cần đăng nhập. Nội dung tiếng Việt, chữ phồn thể và Pinyin; chưa có audio hay hoạt họa viết nét.
+
+## Lần đầu sử dụng
+
+1. Chạy `python -m http.server 8765 -d site`, mở `http://localhost:8765/hoc-bo-thu.html`.
+2. Đọc hướng dẫn, chọn một nơi quen thuộc và một thời điểm trong ngày.
+3. Tìm `山`: quan sát ba đỉnh núi, đọc Sơn / shān / núi; tưởng tượng nhìn núi từ sân trường buổi sáng.
+4. Xóa bộ lọc, chọn một nhóm. Bấm **Tự kiểm tra**, tự đoán nghĩa rồi bấm **Hiện nghĩa & mẹo nhớ**.
+5. Đánh dấu bộ đã nhớ; ngày hôm sau chọn trạng thái **Đã nhớ** để ôn. Có thể bỏ dấu nếu chưa nhớ chắc.
+
+## Danh mục tính năng và điều khiển
+
+| Control/feature | Location/module | User action or trigger | Input/default/validation | Processing rule | Output/state/feedback | Error/disabled conditions |
+|---|---|---|---|---|---|---|
+| Bắt đầu học | Đầu trang | Bấm liên kết | Không cần nhập | Đi đến thư viện | Hiện khu vực học | Luôn dùng được |
+| Hướng dẫn sử dụng; các mục mở rộng | Đầu trang/cột hướng dẫn | Bấm hoặc Enter/Space | Không cần nhập | Cuộn đến hướng dẫn; mở/đóng chi tiết | Cách học, giới hạn, nguồn | Không cần JavaScript |
+| Tìm bộ thủ | Thanh công cụ | Nhập chữ, âm, tên, nghĩa, biến thể hoặc số | Tối đa 100 ký tự; mặc định trống | Bỏ dấu/không phân biệt hoa thường; số nguyên tìm đúng ID 1–214 | Cập nhật danh sách và số lượng ngay | Không khớp: hiện trạng thái trống; có thể xóa tìm kiếm |
+| Chủ đề | Thanh công cụ | Chọn 1 trong 6 nhóm | Mặc định tất cả | Kết hợp AND với tìm kiếm, số nét và trạng thái | Chỉ hiện nhóm đã chọn | Nhóm là công cụ sư phạm, không phải phân loại từ nguyên |
+| Số nét | Thanh công cụ | Chọn 1–17 nét | Mặc định tất cả | Dùng số nét dạng bộ gốc theo Khang Hy | Lọc danh sách | Không dùng số nét của biến thể |
+| Trạng thái | Thanh công cụ | Chọn tất cả/chưa nhớ/đã nhớ | Mặc định tất cả | Đối chiếu dấu tự đánh giá | Lọc danh sách; cập nhật sau đánh dấu | Đã nhớ có thể trống lúc đầu |
+| Xóa bộ lọc | Thanh công cụ | Bấm | Không xóa tiến độ | Đưa 4 điều kiện về mặc định | Hiện 214 bộ, focus ô tìm kiếm | Luôn có khi JavaScript chạy |
+| Tự kiểm tra | Thanh công cụ | Bấm | Dùng kết quả đang lọc | Mở thẻ đầu tiên; ẩn đáp án | Chữ lớn, vị trí thẻ và số bộ | Vô hiệu khi không có kết quả |
+| Hiện nghĩa & mẹo nhớ | Thẻ tự kiểm tra | Bấm sau khi tự đoán | Không nhập/chấm điểm | Hiện nghĩa, Pinyin, biến thể, lưu ý, cảnh nhớ | Focus nút đánh dấu | Ẩn sau khi hiện; thẻ mới lại che đáp án |
+| Trước / Sau | Thẻ tự kiểm tra | Bấm | Không cuộn vòng | Chuyển 1 bộ trong danh sách đang lọc | Che lại đáp án, cập nhật vị trí | Trước vô hiệu ở thẻ đầu, Sau ở thẻ cuối |
+| Đóng tự kiểm tra | Thẻ tự kiểm tra | Bấm | Không cần nhập | Đóng thẻ, giữ bộ lọc | Focus nút Tự kiểm tra | Không xóa dấu đã nhớ |
+| Đánh dấu đã nhớ / Bỏ đánh dấu | Mỗi bộ và đáp án thẻ | Bấm để đảo trạng thái | Một ID hợp lệ | Cập nhật Set và localStorage | Nút đổi nhãn/trạng thái, tổng đã nhớ cập nhật | Khi lọc trạng thái, bộ có thể rời danh sách; thẻ quay về đầu |
+| Xóa tiến độ | Thanh công cụ | Bấm, xác nhận hộp thoại | Phải có ít nhất 1 dấu | Xóa dấu của học liệu này sau xác nhận | Tổng về 0; danh sách cập nhật | Hủy giữ nguyên; không có dấu thì vô hiệu |
+| Đổi giao diện | Đầu trang chung | Bấm nút sáng/tối | Theo thiết lập website | Đổi theme chung | Màu giao diện đổi | Không ảnh hưởng tiến độ |
+| Ngôn ngữ | Đầu trang chung | Chọn VI/EN/中文 | Không có bản dịch học liệu | Đi tới trang chủ ngôn ngữ tương ứng | Trang chủ được chọn | Nội dung học liệu này dùng tiếng Việt |
+| Nguồn đối chiếu | Cột hướng dẫn | Mở liên kết | Cần mạng để đọc nguồn ngoài | Mở nguồn trong tab mới | Tài liệu tham khảo | Website nguồn có thể không truy cập được |
+
+## Dữ liệu, lưu trữ và xử lý sự cố
+
+- Đầu vào: bộ lọc và dấu nhớ; đầu ra: nội dung trên màn hình. Chưa có nhập/xuất CSV/PDF, đăng nhập hoặc đồng bộ.
+- LocalStorage chỉ chứa danh sách ID bộ đã nhớ, khóa `formosa.radicals.known.v1`. Không thu âm hay gửi dữ liệu học lên máy chủ. Dấu nhớ có thể mất khi xóa dữ liệu website, dùng máy khác hoặc chế độ riêng tư.
+- Trình duyệt chặn lưu trữ: hiện thông báo, vẫn học và đánh dấu trong phiên. Dữ liệu lưu sai cấu trúc được bỏ qua. Không tự coi là đã lưu thành công.
+- Tắt JavaScript: vẫn đọc đủ 214 bộ và hướng dẫn; bộ lọc, tự kiểm tra, tiến độ không hoạt động và được ẩn.
+- Không thấy bộ nào: chọn Xóa bộ lọc. Lưu ý số tìm kiếm là ID, không phải số nét.
+- Chữ hiện ô vuông: kiểm tra font hỗ trợ chữ Hán phồn thể như Microsoft JhengHei/PMingLiU hoặc Noto Serif TC. Bộ hiếm có thể phụ thuộc font trên máy; không có ảnh thay thế.
+- Có thể dùng bàn phím Tab, Enter, Space. Giao diện tự xếp một cột trên điện thoại.
+- Bộ thủ và liên tưởng không thay thế từ điển hoặc chứng chỉ TOCFL. Mẹo là câu chuyện sư phạm tự biên soạn, không khẳng định nguồn gốc lịch sử.
+
+## Nguồn và kiểm duyệt
+
+Thứ tự và dạng cơ sở đối chiếu [Unicode Kangxi Radicals](https://www.unicode.org/charts/PDF/U2F00.pdf); tham khảo âm/nghĩa tại [Xiaoma Cidian](https://xiaoma.info/bushou.php?ext=1); các âm và ngữ cảnh có thể tra tiếp tại [Từ điển Bộ Giáo dục Đài Loan](https://dict.revised.moe.edu.tw/). Dùng dạng 青 hiện hành thay cho 靑 của ánh xạ Unicode. Giữ nguyên các bộ cổ như 无, 隶 và giải thích để tránh nhầm với cách viết từ thông dụng phồn thể.
+
+Đã kiểm tra kỹ thuật không đồng nghĩa với được giáo viên thẩm định. Trước khi dùng làm giáo trình chính thức nên nhờ giáo viên Hoa ngữ Đài Loan duyệt âm đa đọc, nghĩa cổ, cách gọi Hán Việt và toàn bộ mẹo nhớ.
