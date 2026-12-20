@@ -1,6 +1,7 @@
 """Tạo trước giọng đọc (cache) cho các tập video bộ thủ, gửi nhiều câu song song.
 
 python -X utf8 tools/prefetch_radicals_tts.py --episode 6-21 --workers 8
+python -X utf8 tools/prefetch_radicals_tts.py --lang en --episode all
 
 Máy chủ giọng tiếng Việt của edge-tts hay ngắt kết nối (ConnectionClosedBeforeAudio), mỗi câu phải
 thử nhiều lần. Gọi tuần tự như make_radicals_video.py thì chỉ được khoảng 1 câu/phút; gửi song song
@@ -61,7 +62,9 @@ async def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--episode', default='6-21')
     parser.add_argument('--workers', type=int, default=8)
+    parser.add_argument('--lang', default='vi', choices=['vi', 'en'])
     args = parser.parse_args()
+    M.set_lang(args.lang)
     real_tts = M.tts
     todo, seen = [], set()
     for no in M.parse_episodes(args.episode):

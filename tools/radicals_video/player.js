@@ -134,8 +134,9 @@ function background(dark = false) {
 function header(t, index) {
   ctx.save();
   ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(104, 66, 14, 0, Math.PI * 2); ctx.fill();
-  text('Du Học Khai Trí', 132, 78, {size: 32, weight: 800, color: C.navy});
-  text('·  ' + (TL.episode > 1 ? `Tập ${TL.episode}: ${TL.title}` : TL.title), 412, 78, {size: 30, weight: 400, color: C.ink3});
+  text(U().brand, 132, 78, {size: 32, weight: 800, color: C.navy});
+  ctx.save(); ctx.font = `800 32px ${VI}`; const bw = ctx.measureText(U().brand).width; ctx.restore();
+  text('·  ' + (TL.episode > 1 ? `${U().episode} ${TL.episode}: ${TL.title}` : TL.title), 132 + bw + 24, 78, {size: 30, weight: 400, color: C.ink3});
   if (index != null) {
     const n = TL.radicals.length;
     text(`${index + 1} / ${n}`, 1826, 78, {size: 32, weight: 800, color: C.navy, align: 'right'});
@@ -161,7 +162,7 @@ function caption(t, dark) {
 }
 
 function stagePills(p, x, y) {
-  const names = ['1 Hình vật', '2 Giản lược', '3 Biến thành nét', '4 Thành bộ'];
+  const names = U().stages;
   const stage = p < .15 ? 0 : p < .33 ? 1 : p < .83 ? 2 : 3;
   ctx.save(); ctx.font = `600 26px ${VI}`;
   const widths = names.map(n => ctx.measureText(n).width + 40);
@@ -186,6 +187,13 @@ function card(x, y, w, h, {alpha = 1, border = null, fill = C.card} = {}) {
 }
 
 const cueOf = (scene, kind) => scene.cues.find(c => c.kind === kind);
+// Chữ giao diện theo ngôn ngữ (Python gửi trong timeline.ui).
+const U = () => TL.ui;
+// Cỡ chữ lớn nhất ≤ size để chuỗi vừa maxW (tên tiếng Anh thường dài hơn tên Hán Việt).
+function fitSize(str, size, weight, maxW, font = VI) {
+  ctx.save(); ctx.font = `${weight} ${size}px ${font}`; const w = ctx.measureText(str).width; ctx.restore();
+  return w <= maxW ? size : Math.max(12, Math.floor(size * maxW / w));
+}
 
 function drawRadical(scene, t) {
   const d = R[scene.index], info = TL.radicals[scene.index];
@@ -201,9 +209,10 @@ function drawRadical(scene, t) {
   ctx.restore();
   // Cột phải: chữ, tên, âm, nghĩa
   const x = 1140, a1 = fade(t, scene.start + .2, .6);
-  text(`#${String(info.id).padStart(3, '0')} · ${info.strokes} nét`, x, 200, {size: 30, weight: 600, color: C.ink3, alpha: a1});
+  text(`#${String(info.id).padStart(3, '0')} · ${info.strokes} ${U().strokes}`, x, 200, {size: 30, weight: 600, color: C.ink3, alpha: a1});
   text(info.char, x - 6, 400, {size: 200, weight: 600, font: ZH, color: C.ink, alpha: a1});
-  text('Bộ ' + info.name, x + 240, 290, {size: 72, weight: 800, color: C.navy, alpha: a1});
+  const nameLabel = U().radical_prefix + info.name;
+  text(nameLabel, x + 240, 290, {size: fitSize(nameLabel, 72, 800, 540), weight: 800, color: C.navy, alpha: a1});
   const say = cueOf(scene, 'say');
   const pinPulse = t >= say.start && t < say.end ? 1 + .08 * Math.sin((t - say.start) * 9) : 1;
   ctx.save(); ctx.translate(x + 240, 360); ctx.scale(pinPulse, pinPulse);
@@ -212,8 +221,8 @@ function drawRadical(scene, t) {
   paragraph(info.meaning, x + 240, 420, 460, 46, {size: 38, weight: 400, color: C.ink2, alpha: a1});
   if (info.variants) {
     // Nhãn tiếng Việt và chữ Hán dùng phông riêng, để dạng như 灬 氵 hiển thị rõ.
-    text('Dạng khác:', x, 486, {size: 34, weight: 600, color: C.red, alpha: a1});
-    ctx.save(); ctx.font = `600 34px ${VI}`; const lw = ctx.measureText('Dạng khác: ').width; ctx.restore();
+    text(U().variants, x, 486, {size: 34, weight: 600, color: C.red, alpha: a1});
+    ctx.save(); ctx.font = `600 34px ${VI}`; const lw = ctx.measureText(U().variants + ' ').width; ctx.restore();
     text(info.variants, x + lw, 490, {size: 48, weight: 600, font: ZH, color: C.red, alpha: a1});
   }
   // Ô nội dung đổi theo lời dẫn: mẹo nhớ → ví dụ → lưu ý
@@ -224,7 +233,7 @@ function drawRadical(scene, t) {
   if (aMn > 0) {
     ctx.save(); ctx.translate(0, (1 - fade(t, mn.start - .1, .5)) * 30);
     card(x, slotY, 700, 300, {alpha: aMn, fill: '#fff8ea'});
-    text('💡 Mẹo nhớ', x + 36, slotY + 64, {size: 34, weight: 800, color: '#b86e00', alpha: aMn});
+    text(U().mnemonic, x + 36, slotY + 64, {size: 34, weight: 800, color: '#b86e00', alpha: aMn});
     paragraph(info.mnemonic, x + 36, slotY + 124, 630, 52, {size: 38, weight: 600, color: C.ink, alpha: aMn});
     ctx.restore();
   }
@@ -241,14 +250,15 @@ function drawRadical(scene, t) {
       card(cx, y0, w, 370, {alpha: a, border: active ? C.jade : null});
       text(e.char, mid, y0 + 118, {size: 100, weight: 600, font: ZH, align: 'center', alpha: a});
       text(e.pinyin, mid, y0 + 164, {size: 32, weight: 600, color: C.jade, align: 'center', alpha: a});
-      text('HV: ' + e.hv, mid, y0 + 200, {size: 25, weight: 600, color: C.ink3, align: 'center', alpha: a});
-      text(e.meaning, mid, y0 + 232, {size: 25, weight: 400, color: C.ink2, align: 'center', alpha: a});
+      // Bản tiếng Việt có dòng âm Hán Việt; bản tiếng Anh không có, nên nghĩa đưa lên chỗ đó.
+      if (U().hv) text(U().hv + e.hv, mid, y0 + 200, {size: 25, weight: 600, color: C.ink3, align: 'center', alpha: a});
+      text(e.meaning, mid, U().hv ? y0 + 232 : y0 + 214, {size: fitSize(e.meaning, 25, 400, w - 16), weight: 400, color: C.ink2, align: 'center', alpha: a});
       // Từ thông dụng chứa chữ này
       ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = C.line; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.moveTo(cx + 24, y0 + 254); ctx.lineTo(cx + w - 24, y0 + 254); ctx.stroke(); ctx.restore();
       text(e.word, mid, y0 + 300, {size: 40, weight: 600, font: ZH, color: C.navy, align: 'center', alpha: a});
       text(e.word_pinyin, mid, y0 + 330, {size: 22, weight: 600, color: C.jade, align: 'center', alpha: a});
-      text(e.word_meaning, mid, y0 + 357, {size: 23, weight: 400, color: C.ink2, align: 'center', alpha: a});
+      text(e.word_meaning, mid, y0 + 357, {size: fitSize(e.word_meaning, 23, 400, w - 16), weight: 400, color: C.ink2, align: 'center', alpha: a});
       ctx.restore();
     });
   }
@@ -256,7 +266,7 @@ function drawRadical(scene, t) {
     const a = fade(t, ca.start - .1, .5);
     ctx.save(); ctx.translate(0, (1 - a) * 30);
     card(x, slotY, 700, 300, {alpha: a, fill: '#fde8ea'});
-    text('⚠ Lưu ý dễ nhầm', x + 36, slotY + 64, {size: 34, weight: 800, color: C.red, alpha: a});
+    text(U().caution, x + 36, slotY + 64, {size: 34, weight: 800, color: C.red, alpha: a});
     paragraph(info.caution, x + 36, slotY + 124, 630, 50, {size: 36, weight: 600, color: C.ink, alpha: a});
     ctx.restore();
   }
@@ -272,8 +282,8 @@ function drawIntro(scene, t) {
   // 0: mở đầu
   if (t < c1.start) {
     const a = fade(t, c0.start, .8);
-    text('Hơn 3.000 năm trước', W / 2, 470, {size: 120, weight: 800, color: C.gold, align: 'center', alpha: a});
-    text('chữ được khắc lên mai rùa và xương thú', W / 2, 570, {size: 48, weight: 400, color: '#dfe6f2', align: 'center', alpha: fade(t, c0.start + .8, .8)});
+    text(U().intro0a, W / 2, 470, {size: 120, weight: 800, color: C.gold, align: 'center', alpha: a});
+    text(U().intro0b, W / 2, 570, {size: 48, weight: 400, color: '#dfe6f2', align: 'center', alpha: fade(t, c0.start + .8, .8)});
   } else if (t < c2.start) {
     // 1: ba hình vẽ biến thành chữ
     const picks = TL.introMorph.map(id => TL.radicals.findIndex(r => r.id === id));
@@ -286,10 +296,10 @@ function drawIntro(scene, t) {
       text(TL.radicals[ri].meaning.split(';')[0], x + 240, 720, {size: 48, weight: 800, color: '#fff', align: 'center'});
       ctx.restore();
     });
-    text('Người xưa viết bằng cách vẽ', W / 2, 220, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .6)});
+    text(U().intro1, W / 2, 220, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .6)});
   } else {
     // 2: mười bộ thủ hiện dần
-    text('Hình vẽ → bộ thủ → chữ Hán', W / 2, 200, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c2.start, .6)});
+    text(U().intro2, W / 2, 200, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c2.start, .6)});
     radicalGrid(t, c2.start, c2.end, 420);
   }
   const out = smooth((t - (scene.end - .35)) / .35);
@@ -314,7 +324,7 @@ function radicalGrid(t, start, end, top) {
     ctx.save(); ctx.translate(cx, cy); ctx.scale(pop, pop);
     ctx.globalAlpha = a; ctx.fillStyle = 'rgba(255,255,255,.08)'; roundRect(-130, -150, 260, 290, 28); ctx.fill();
     text(r.char, 0, 40, {size: 150, weight: 600, font: ZH, color: '#fff', align: 'center'});
-    text(r.name, 0, 112, {size: r.name.length > 7 ? 32 : 38, weight: 600, color: C.gold, align: 'center'});
+    text(r.name, 0, 112, {size: fitSize(r.name, r.name.length > 7 ? 32 : 38, 600, 250), weight: 600, color: C.gold, align: 'center'});
     ctx.restore();
   });
 }
@@ -366,8 +376,8 @@ function drawPoints(scene, t) {
 function drawTitle(scene, t) {
   background(true);
   const c = scene.cues[0], a = fade(t, c.start - .2, .6);
-  text('TẬP ' + TL.episode, W / 2, 360, {size: 44, weight: 800, color: C.red, align: 'center', alpha: a});
-  text(TL.title, W / 2, 500, {size: 104, weight: 800, color: '#fff', align: 'center', alpha: a});
+  text(U().episode.toUpperCase() + ' ' + TL.episode, W / 2, 360, {size: 44, weight: 800, color: C.red, align: 'center', alpha: a});
+  text(TL.title, W / 2, 500, {size: fitSize(TL.title, 104, 800, 1780), weight: 800, color: '#fff', align: 'center', alpha: a});
   text(TL.subtitle, W / 2, 610, {size: 52, weight: 600, color: C.gold, align: 'center', alpha: fade(t, c.start + .4, .6),
     font: TL.episode > 1 ? ZH : VI});
   const out = smooth((t - (scene.end - .35)) / .35);
@@ -378,7 +388,7 @@ function drawChapter(scene, t) {
   background(true);
   const a = fade(t, scene.start, .5) * (1 - smooth((t - (scene.end - .4)) / .4));
   text(scene.label, W / 2, 440, {size: 46, weight: 800, color: C.red, align: 'center', alpha: a});
-  text(scene.title, W / 2, 590, {size: 150, weight: 800, color: '#fff', align: 'center', alpha: a});
+  text(scene.title, W / 2, 590, {size: fitSize(scene.title, 150, 800, 1780), weight: 800, color: '#fff', align: 'center', alpha: a});
   const chars = scene.chars;
   chars.forEach((ch, i) => text(ch, W / 2 + (i - (chars.length - 1) / 2) * 170, 800,
     {size: 110, weight: 600, font: ZH, color: C.gold, align: 'center', alpha: a * fade(t, scene.start + .3 + i * .15, .4)}));
@@ -394,14 +404,14 @@ function drawOutro(scene, t) {
       const {cx, cy} = gridPos(i, n, 360, 300);
       text(r.char, cx, cy, {size: 140, weight: 600, font: ZH, color: '#fff', align: 'center', alpha: a});
       const label = `${r.name} · ${r.meaning.split(';')[0]}`;
-      text(label, cx, cy + 70, {size: label.length > 18 || n > 10 ? 26 : 32, weight: 600, color: C.gold, align: 'center', alpha: a});
+      text(label, cx, cy + 70, {size: fitSize(label, label.length > 18 || n > 10 ? 26 : 32, 600, 1700 / Math.ceil(n / 2) - 12), weight: 600, color: C.gold, align: 'center', alpha: a});
     });
-    if (t >= c1.start) text(TL.tagline, W / 2, 180, {size: 50, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .5)});
+    if (t >= c1.start) text(TL.tagline, W / 2, 180, {size: fitSize(TL.tagline, 50, 800, 1780), weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .5)});
   } else {
     const a = fade(t, c2.start, .6);
     ctx.fillStyle = C.red; ctx.globalAlpha = a; ctx.beginPath(); ctx.arc(W / 2, 330, 40, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1;
-    text('Du Học Khai Trí', W / 2, 500, {size: 110, weight: 800, color: '#fff', align: 'center', alpha: a});
-    text('Học đủ 214 bộ thủ · hình minh họa · phát âm Hoa ngữ Đài Loan', W / 2, 590, {size: 44, weight: 600, color: C.gold, align: 'center', alpha: a});
+    text(U().brand, W / 2, 500, {size: fitSize(U().brand, 110, 800, 1780), weight: 800, color: '#fff', align: 'center', alpha: a});
+    text(U().end_line, W / 2, 590, {size: 44, weight: 600, color: C.gold, align: 'center', alpha: a});
     text(TL.url, W / 2, 680, {size: 38, weight: 400, color: '#dfe6f2', align: 'center', alpha: fade(t, c2.start + .5, .6)});
   }
 }
@@ -430,12 +440,12 @@ window.renderThumbnail = () => {
   drawMorph(R[ri], .62, 90, 270, 1.75, .25);
   text('→', 1010, 560, {size: 110, weight: 800, color: C.gold, align: 'center'});
   text(TL.radicals[ri].char, 1110, 640, {size: 300, weight: 600, font: ZH, color: '#fff'});
-  text(`TẬP ${TL.episode} · BỘ THỦ TIẾNG TRUNG`, 1110, 300, {size: 40, weight: 800, color: C.red});
-  text('Từ hình vẽ', 1110, 760, {size: 64, weight: 800, color: '#fff'});
-  text('thành chữ Hán', 1110, 840, {size: 64, weight: 800, color: C.gold});
+  text(U().thumb_kicker.replace('{no}', TL.episode), 1110, 300, {size: 40, weight: 800, color: C.red});
+  text(U().thumb_line1, 1110, 760, {size: 64, weight: 800, color: '#fff'});
+  text(U().thumb_line2, 1110, 840, {size: 64, weight: 800, color: C.gold});
   ctx.save(); ctx.font = `800 84px ${VI}`; const tw = ctx.measureText(TL.thumbTitle).width; ctx.restore();
   text(TL.thumbTitle, W / 2, 160, {size: Math.min(84, Math.floor(84 * 1780 / tw)), weight: 800, color: '#fff', align: 'center'});
-  text('Du Học Khai Trí', 90, 1010, {size: 36, weight: 800, color: '#dfe6f2'});
+  text(U().brand, 90, 1010, {size: 36, weight: 800, color: '#dfe6f2'});
   return canvas.toDataURL('image/jpeg', .92);
 };
 

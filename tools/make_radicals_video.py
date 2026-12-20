@@ -2,6 +2,7 @@
 
 python -X utf8 tools/make_radicals_video.py            # dựng toàn bộ
 python -X utf8 tools/make_radicals_video.py --preview 30,95   # chỉ xuất vài khung PNG để xem nhanh
+python -X utf8 tools/make_radicals_video.py --lang en --episode all   # bản tiếng Anh → _downloads/video/en/
 
 Cần: edge-tts, playwright (Chromium), imageio-ffmpeg. Giọng đọc tạo qua dịch vụ edge-tts
 (chỉ gửi lời dẫn học liệu công khai), lưu cache ở _downloads/video-cache để chạy lại không tạo lại.
@@ -34,7 +35,75 @@ CACHE = ROOT / '_downloads' / 'video-cache'
 OUT = ROOT / '_downloads' / 'video'
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 VOICE_VI, RATE_VI = 'vi-VN-HoaiMyNeural', '+0%'
+VOICE_EN, RATE_EN = 'en-US-AvaNeural', '-5%'
 VOICE_ZH, RATE_ZH = 'zh-TW-HsiaoChenNeural', '-15%'
+
+
+class _VietnamesePack:
+    """Lời đọc và chữ trên hình của bản tiếng Việt (bản tiếng Anh: radicals_video_script_en.py)."""
+    UI = dict(
+        brand='Du Học Khai Trí',
+        episode='Tập', strokes='nét', radical_prefix='Bộ ', radical_suffix='', variants='Dạng khác:',
+        mnemonic='💡 Mẹo nhớ', caution='⚠ Lưu ý dễ nhầm', hv='HV: ',
+        stages=['1 Hình vật', '2 Giản lược', '3 Biến thành nét', '4 Thành bộ'],
+        intro0a='Hơn 3.000 năm trước', intro0b='chữ được khắc lên mai rùa và xương thú',
+        intro1='Người xưa viết bằng cách vẽ', intro2='Hình vẽ → bộ thủ → chữ Hán',
+        thumb_kicker='TẬP {no} · BỘ THỦ TIẾNG TRUNG', thumb_line1='Từ hình vẽ', thumb_line2='thành chữ Hán',
+        end_line='Học đủ 214 bộ thủ · hình minh họa · phát âm Hoa ngữ Đài Loan',
+    )
+    GRID_NOTE = 'Nhìn hình  ·  Nghe, đọc to  ·  Gắn vào từ  ·  Ôn giãn cách'
+
+    @staticmethod
+    def say_name(r):
+        return f'Bộ {r["name"]}. Nghĩa là {r["meaning"].replace(";", ",")}. Đọc là:'
+
+    @staticmethod
+    def say_tip(r):
+        return 'Mẹo nhớ: ' + r['mnemonic']
+
+    @staticmethod
+    def say_found_in(r):
+        return f'Bộ {r["name"]} có trong:'
+
+    @staticmethod
+    def say_example(e):
+        return f"{e['hv']}, {e['meaning']}.", f"{e['char']} {e['pinyin']} · Hán Việt: {e['hv']} · {e['meaning']}"
+
+    @staticmethod
+    def say_word(e):
+        return f"Từ: {e['word_meaning']}."
+
+    @staticmethod
+    def say_caution(text):
+        return 'Lưu ý: ' + text
+
+    @staticmethod
+    def say_chapter(no, title):
+        return f'Phần {"một" if no == 1 else "hai"}. {title}.', f'PHẦN {no}'
+
+    @staticmethod
+    def grid_heading(n):
+        return f'Hôm nay: {n} bộ thủ'
+
+
+# Ngôn ngữ đang dựng; đổi bằng set_lang() (tham số --lang).
+LANG, L, VOICE_MAIN, RATE_MAIN, OUT_LANG = 'vi', _VietnamesePack, VOICE_VI, RATE_VI, OUT
+
+
+def set_lang(lang):
+    """vi: bản gốc, ghi vào _downloads/video/. en: bản tiếng Anh, ghi vào _downloads/video/en/."""
+    global LANG, L, S, VOICE_MAIN, RATE_MAIN, OUT_LANG, get_radicals
+    LANG = lang
+    if lang == 'en':
+        import radicals_video_script_en as SE
+        from radicals_en import get_radicals_en
+        L, S, VOICE_MAIN, RATE_MAIN, OUT_LANG, get_radicals = SE, SE, VOICE_EN, RATE_EN, OUT / 'en', get_radicals_en
+    elif lang != 'vi':
+        raise SystemExit(f'Ngôn ngữ không hỗ trợ: {lang}')
+
+
+def video_name(no):
+    return f'chinese-radicals-ep-{no:02}' if LANG == 'en' else f'bo-thu-tap-{no}'
 FPS = 30
 GAP, SCENE_GAP, MIN_MORPH = .35, .6, 6.5
 SITE_URL = 'davidnguyen2025.github.io/du-hoc-dai-loan/hoc-bo-thu.html'
@@ -91,10 +160,11 @@ class Timeline:
         self.t = .6
         self.clips, self.captions, self.scenes, self.sfx = [], [], [], []
 
-    async def say(self, text, caption=None, voice=VOICE_VI, rate=RATE_VI, gap=GAP, min_len=0.0):
-        """Thêm một câu đọc; trả về (bắt đầu, kết thúc). Phụ đề giữ chữ Hán, giọng Việt bỏ chữ Hán."""
+    async def say(self, text, caption=None, voice=None, rate=None, gap=GAP, min_len=0.0):
+        """Thêm một câu đọc; trả về (bắt đầu, kết thúc). Phụ đề giữ chữ Hán, giọng Việt/Anh bỏ chữ Hán."""
+        voice, rate = voice or VOICE_MAIN, rate or RATE_MAIN
         spoken = text
-        if voice == VOICE_VI:
+        if voice != VOICE_ZH:
             spoken = re.sub(r'[⺀-鿿豈-﫿]+', '', text)
             spoken = re.sub(r'\s+([,.:;])', r'\1', re.sub(r'\s{2,}', ' ', spoken)).replace(',,', ',').strip()
         path = trimmed(await tts(spoken, voice, rate))
@@ -159,11 +229,12 @@ async def build_timeline(ep):
         g0 = tl.t
         a, b = await tl.say(ep['intro'][2], min_len=3 + .35 * len(radicals))
         tl.scenes.append(dict(type='grid', start=g0 - .3, end=tl.t + .3, cues=[dict(kind='grid', start=a, end=b)],
-                              heading=f"Hôm nay: {len(radicals)} bộ thủ",
-                              note='Nhìn hình  ·  Nghe, đọc to  ·  Gắn vào từ  ·  Ôn giãn cách'))
+                              heading=L.grid_heading(len(radicals)), note=L.GRID_NOTE))
         tl.t += SCENE_GAP
     await body(tl, ep, radicals)
-    return dict(episode=ep['no'], title=ep['title'], subtitle=subtitle, url=SITE_URL, fps=FPS, duration=tl.t,
+    # Website học bộ thủ hiện chỉ có tiếng Việt, nên bản tiếng Anh không ghi đường dẫn.
+    return dict(episode=ep['no'], title=ep['title'], subtitle=subtitle, url=SITE_URL if LANG == 'vi' else '',
+                lang=LANG, ui=L.UI, fps=FPS, duration=tl.t,
                 radicals=radicals, introMorph=ep['intro_morph'], tagline=ep['tagline'], thumbTitle=ep['thumb_title'],
                 thumbId=ep['thumb_id'], scenes=tl.scenes, captions=tl.captions,
                 extraChars=''.join(p['glyph'] for blk in (S.WHY, S.METHOD) for p in blk['points'])), tl
@@ -206,12 +277,13 @@ async def body(tl, ep, radicals):
             nxt = next((j for j in range(index + 1, len(radicals)) if radicals[j]['id'] in chapters), len(radicals))
             members = [x['char'] for x in radicals[index:nxt]]
             c0 = tl.t
-            await tl.say(f'Phần {"một" if chapter_no == 1 else "hai"}. {title}.', min_len=1.6)
-            tl.scenes.append(dict(type='chapter', start=c0 - .3, end=tl.t + .2, label=f'PHẦN {chapter_no}', title=title, chars=members))
+            spoken, label = L.say_chapter(chapter_no, title)
+            await tl.say(spoken, min_len=1.6)
+            tl.scenes.append(dict(type='chapter', start=c0 - .3, end=tl.t + .2, label=label, title=title, chars=members))
             tl.t += .4
         s0 = tl.t
         cues = []
-        a, b = await tl.say(f'Bộ {r["name"]}. Nghĩa là {r["meaning"].replace(";", ",")}. Đọc là:', gap=.25)
+        a, b = await tl.say(L.say_name(r), gap=.25)
         cues.append(dict(kind='name', start=a, end=b))
         audio = ROOT / 'site' / 'assets' / 'audio' / 'radicals' / f"{r['id']:03}.mp3"
         # Phát âm tiếng Hoa Đài Loan hai lần để người học kịp nghe và nhẩm theo.
@@ -222,21 +294,22 @@ async def body(tl, ep, radicals):
         a, b = await tl.say(r['history'], min_len=MIN_MORPH)
         cues.append(dict(kind='history', start=a, end=b))
         tl.sfx.append(a + .83 * (b - a))   # tiếng "ting" khi chữ hiện rõ
-        a, b = await tl.say('Mẹo nhớ: ' + r['mnemonic'])
+        a, b = await tl.say(L.say_tip(r))
         cues.append(dict(kind='mnemonic', start=a, end=b))
-        ea, _ = await tl.say(f'Bộ {r["name"]} có trong:', gap=.2)
+        ea, _ = await tl.say(L.say_found_in(r), gap=.2)
         marks = []
         for e in r['examples']:
             # Chữ → nghĩa → từ thông dụng chứa chữ đó.
             m0, _ = tl.clip(await tts(e['char'] + '。', VOICE_ZH, RATE_ZH), gap=.1)
             marks.append(m0)
-            await tl.say(f"{e['hv']}, {e['meaning']}.", caption=f"{e['char']} {e['pinyin']} · Hán Việt: {e['hv']} · {e['meaning']}", gap=.25)
+            spoken, cap = L.say_example(e)
+            await tl.say(spoken, caption=cap, gap=.25)
             w0, w1 = tl.clip(await tts(e['word'] + '。', VOICE_ZH, RATE_ZH), gap=.1)
-            await tl.say(f"Từ: {e['word_meaning']}.", caption=False, gap=.35)
+            await tl.say(L.say_word(e), caption=False, gap=.35)
             tl.captions.append(dict(start=w0, end=tl.t - .35, text=f"{e['word']} {e['word_pinyin']} · {e['word_meaning']}"))
         cues.append(dict(kind='examples', start=ea, end=tl.t - .3, marks=marks))
         if r['caution']:
-            a, b = await tl.say('Lưu ý: ' + r['caution'], min_len=3)
+            a, b = await tl.say(L.say_caution(r['caution']), min_len=3)
             cues.append(dict(kind='caution', start=a, end=b))
         tl.t += .5
         tl.scenes.append(dict(type='radical', index=index, start=s0 - .2, end=tl.t + .1, cues=cues))
@@ -440,7 +513,7 @@ def render(timeline, preview, out_video, audio_path):
             if preview:
                 for sec in preview:
                     data = page.evaluate('t => renderFrame(t)', sec)
-                    target = OUT / f"preview-tap-{timeline['episode']}-{sec:06.1f}.jpg"
+                    target = OUT_LANG / f"preview-tap-{timeline['episode']}-{sec:06.1f}.jpg"
                     target.write_bytes(base64.b64decode(data.split(',', 1)[1]))
                     print('Đã ghi', target.relative_to(ROOT))
             else:
@@ -467,7 +540,7 @@ def render(timeline, preview, out_video, audio_path):
                     if enc.wait() != 0:
                         raise RuntimeError('ffmpeg báo lỗi khi mã hóa video')
             data = page.evaluate('() => renderThumbnail()')
-            (OUT / f"thumbnail-tap-{timeline['episode']}.jpg").write_bytes(base64.b64decode(data.split(',', 1)[1]))
+            (OUT_LANG / (f"thumbnail-ep-{timeline['episode']:02}.jpg" if LANG == 'en' else f"thumbnail-tap-{timeline['episode']}.jpg")).write_bytes(base64.b64decode(data.split(',', 1)[1]))
             if errors:
                 raise RuntimeError('Lỗi trong trang dựng hình: ' + '; '.join(errors))
             browser.close()
@@ -491,10 +564,12 @@ def main():
     parser.add_argument('--episode', default='1', help='Số tập: 1, 2-5, 2,4 hoặc all (mặc định 1)')
     parser.add_argument('--preview', help='Danh sách giây cần xuất ảnh xem thử, ví dụ 5,40,62')
     parser.add_argument('--skip-existing', action='store_true', help='Bỏ qua tập đã có file MP4')
+    parser.add_argument('--lang', default='vi', choices=['vi', 'en'], help='vi (mặc định) hoặc en: bản tiếng Anh, ghi vào _downloads/video/en/')
     args = parser.parse_args()
-    OUT.mkdir(parents=True, exist_ok=True)
+    set_lang(args.lang)
+    OUT_LANG.mkdir(parents=True, exist_ok=True)
     for no in parse_episodes(args.episode):
-        if args.skip_existing and not args.preview and (OUT / f'bo-thu-tap-{no}.mp4').exists():
+        if args.skip_existing and not args.preview and (OUT_LANG / f'{video_name(no)}.mp4').exists():
             print(f'Tập {no}: đã có video, bỏ qua.')
             continue
         if args.preview:
@@ -503,7 +578,7 @@ def main():
         # Khóa theo tập để có thể chạy nhiều tiến trình dựng song song (ví dụ một tiến trình đi xuôi,
         # một đi ngược) mà không dựng trùng. Khóa cũ do tiến trình bị dừng để lại: xóa tay
         # (canh-dung-video.ps1 tự xóa khi không còn tiến trình dựng nào).
-        lock = OUT / f'bo-thu-tap-{no}.lock'
+        lock = OUT_LANG / f'{video_name(no)}.lock'
         try:
             lock.open('x').close()
         except FileExistsError:
@@ -521,23 +596,23 @@ def make_episode(no, preview=None):
     timeline, tl = asyncio.run(build_timeline(ep))
     total = timeline['duration']
     print(f'Thời lượng: {int(total // 60)} phút {total % 60:.0f} giây · {len(tl.clips)} đoạn âm thanh')
-    (OUT / f'timeline-tap-{no}.json').write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding='utf-8')
+    (OUT_LANG / f'timeline-tap-{no}.json').write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding='utf-8')
     if preview:
         render(timeline, [float(x) for x in preview.split(',')], None, None)
         return
-    name = f'bo-thu-tap-{no}'
-    audio = OUT / f'{name}.wav'
+    name = video_name(no)
+    audio = OUT_LANG / f'{name}.wav'
     mix_audio(tl, total, audio)
     # Phụ đề đã in sẵn trên hình. File .srt chỉ để tải lên YouTube nếu cần, nên để ở thư mục riêng và
     # đặt tên khác tên video: trình phát (Windows Media Player, VLC…) tự nạp .srt cùng tên, chồng thêm
     # một lớp chữ lên phụ đề in sẵn, nhìn như chữ có bóng.
-    (OUT / f'{name}.srt').unlink(missing_ok=True)
-    (OUT / 'youtube').mkdir(exist_ok=True)
-    write_srt(timeline['captions'], OUT / 'youtube' / f'phu-de-tap-{no}-chi-dung-cho-youtube.srt')
-    video = OUT / f'{name}.mp4'
+    (OUT_LANG / f'{name}.srt').unlink(missing_ok=True)
+    (OUT_LANG / 'youtube').mkdir(exist_ok=True)
+    write_srt(timeline['captions'], OUT_LANG / 'youtube' / (f'subtitles-ep-{no:02}-youtube-only.srt' if LANG == 'en' else f'phu-de-tap-{no}-chi-dung-cho-youtube.srt'))
+    video = OUT_LANG / f'{name}.mp4'
     # Dựng ra file tạm rồi mới đổi tên: nếu bị dừng giữa chừng, không để lại file MP4 dở dang
     # mà --skip-existing lại tưởng là tập đã xong.
-    partial = OUT / f'{name}.dang-dung.mp4'
+    partial = OUT_LANG / f'{name}.dang-dung.mp4'
     render(timeline, None, partial, audio)
     partial.replace(video)
     audio.unlink(missing_ok=True)

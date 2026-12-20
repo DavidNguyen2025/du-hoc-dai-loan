@@ -111,4 +111,12 @@ Luồng: bấm phát → tải hình và chờ font → lấy mẫu vật chính
 - Nhạc nền: hàm `music_loop()` tự soạn một vòng ngũ cung ~50 giây bằng numpy (không dùng nhạc có bản quyền), tự nhỏ đi khi có lời đọc. Cuối lần dựng, chương trình in độ lớn giọng so với nhạc (lần dựng 20/12/2026: giọng −19,9 dB, nhạc khi có lời −35,5 dB, lúc nghỉ −32,3 dB).
 - Cần `edge-tts`, `playwright` (Chromium), `numpy` và `imageio-ffmpeg` (`python -m pip install imageio-ffmpeg numpy`). Giọng Việt `vi-VN-HoaiMyNeural`, giọng Hoa `zh-TW-HsiaoChenNeural`; âm bộ thủ dùng lại MP3 của website. Giọng đọc lưu cache ở `_downloads/video-cache/`; nếu dịch vụ báo lỗi tạm thời, chương trình tự thử lại, chạy lại sẽ tiếp tục từ cache.
 - Khung hình vẽ bằng `tools/radicals_video/player.html` + `player.js` (cùng hiệu ứng biến hình với website). Video không đưa vào git vì dung lượng lớn.
+- Giọng tiếng Việt hay bị máy chủ ngắt kết nối; tạo trước giọng đọc song song cho nhanh: `python -X utf8 tools/prefetch_radicals_tts.py --episode 6-21` (cùng cache, bản dựng tự dùng lại). Dựng nhiều tập cùng lúc được (mỗi tập có file khóa `.lock`), ví dụ một tiến trình `--episode all`, một tiến trình đi ngược `--episode 21,20,…`; máy 32 GB RAM chạy 2 tiến trình là vừa.
 - Trước khi đăng: nhờ giáo viên Hoa ngữ duyệt phần nguồn gốc chữ và Hán Việt; giọng đọc là giọng tổng hợp.
+
+#### Bản tiếng Anh
+
+- Dựng: thêm `--lang en`, ví dụ `python -X utf8 tools/make_radicals_video.py --lang en --episode all --skip-existing` → `_downloads/video/en/chinese-radicals-ep-NN.mp4`, `thumbnail-ep-NN.jpg`, phụ đề YouTube ở `_downloads/video/en/youtube/`. Giọng `en-US-AvaNeural`; chữ Hán vẫn đọc bằng giọng Đài Loan.
+- Nội dung chỉ chứa phần dịch: tên/nghĩa/mẹo nhớ 214 bộ ở `tools/radicals_en.py`; tập 1 và phần khung chung ở `tools/radicals_video_script_en.py`; tập 2–21 ở `tools/radicals_video_episodes_en/epNN.py` (theo id bộ: `history`, `caution`, `examples=[(nghĩa chữ, nghĩa từ)]` đúng thứ tự bản Việt). Chữ Hán, pinyin, chữ ví dụ và từ lấy từ bản tiếng Việt, nên sửa ví dụ ở bản Việt thì phải sửa nghĩa tiếng Anh tương ứng (công cụ dựng báo lỗi nếu số ví dụ hoặc phần lưu ý lệch nhau).
+- Bản tiếng Anh bỏ âm Hán Việt; tên bộ theo tên tiếng Anh thông dụng (Water, Heart…). Thương hiệu "Khai Tri Study Abroad". Chưa có trang học bộ thủ tiếng Anh trên website nên video tiếng Anh không ghi đường dẫn.
+- Trước khi đăng: nhờ người bản ngữ tiếng Anh đọc lại lời dẫn, và giáo viên Hoa ngữ duyệt nghĩa.
