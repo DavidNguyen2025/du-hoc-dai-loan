@@ -134,7 +134,7 @@ function background(dark = false) {
 function header(t, index) {
   ctx.save();
   ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(104, 66, 14, 0, Math.PI * 2); ctx.fill();
-  text('Du Học Formosa', 132, 78, {size: 32, weight: 800, color: C.navy});
+  text('Du Học Khai Trí', 132, 78, {size: 32, weight: 800, color: C.navy});
   text('·  ' + (TL.episode > 1 ? `Tập ${TL.episode}: ${TL.title}` : TL.title), 412, 78, {size: 30, weight: 400, color: C.ink3});
   if (index != null) {
     const n = TL.radicals.length;
@@ -400,7 +400,7 @@ function drawOutro(scene, t) {
   } else {
     const a = fade(t, c2.start, .6);
     ctx.fillStyle = C.red; ctx.globalAlpha = a; ctx.beginPath(); ctx.arc(W / 2, 330, 40, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1;
-    text('Du Học Formosa', W / 2, 500, {size: 110, weight: 800, color: '#fff', align: 'center', alpha: a});
+    text('Du Học Khai Trí', W / 2, 500, {size: 110, weight: 800, color: '#fff', align: 'center', alpha: a});
     text('Học đủ 214 bộ thủ · hình minh họa · phát âm Hoa ngữ Đài Loan', W / 2, 590, {size: 44, weight: 600, color: C.gold, align: 'center', alpha: a});
     text(TL.url, W / 2, 680, {size: 38, weight: 400, color: '#dfe6f2', align: 'center', alpha: fade(t, c2.start + .5, .6)});
   }
@@ -435,7 +435,7 @@ window.renderThumbnail = () => {
   text('thành chữ Hán', 1110, 840, {size: 64, weight: 800, color: C.gold});
   ctx.save(); ctx.font = `800 84px ${VI}`; const tw = ctx.measureText(TL.thumbTitle).width; ctx.restore();
   text(TL.thumbTitle, W / 2, 160, {size: Math.min(84, Math.floor(84 * 1780 / tw)), weight: 800, color: '#fff', align: 'center'});
-  text('Du Học Formosa', 90, 1010, {size: 36, weight: 800, color: '#dfe6f2'});
+  text('Du Học Khai Trí', 90, 1010, {size: 36, weight: 800, color: '#dfe6f2'});
   return canvas.toDataURL('image/jpeg', .92);
 };
 

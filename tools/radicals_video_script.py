@@ -110,7 +110,7 @@ WORDS = {
 OUTRO = [
     'Mười bộ thủ, mười hình vẽ từ ba nghìn năm trước.',
     'Lần sau gặp một chữ lạ, hãy tìm xem bên trong có núi, có nước, có người hay có trái tim.',
-    'Học đủ 214 bộ thủ, có hình minh họa và phát âm, tại Du Học Formosa.',
+    'Học đủ 214 bộ thủ, có hình minh họa và phát âm, tại Du Học Khai Trí.',
 ]
 
 # ---------------------------------------------------------------------------
