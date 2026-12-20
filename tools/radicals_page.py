@@ -1,18 +1,20 @@
 """Trang học bộ thủ tiếng Việt, tái sử dụng khung giao diện website."""
 import html
 from radicals import get_radicals, GROUPS
+from radicals_media import build_illustrations
 
 def entry(lang, prefix):
     texts = {
-        'vi': ('Tiếng Trung phồn thể', 'Học 214 bộ thủ bằng liên tưởng', 'Nghĩa Việt, Pinyin và cảnh ghi nhớ theo không gian, thời gian, đời sống.', 'Khám phá bộ thủ'),
-        'en': ('Traditional Chinese', 'Learn 214 radicals through visual associations', 'Vietnamese learning resource with Pinyin, meanings and memory scenes.', 'Open Vietnamese resource'),
-        'zh': ('繁體中文', '透過情境聯想學習 214 部首', '越南語教材：拼音、越南語釋義，以及空間、時間和生活情境記憶法。', '開啟越南語教材'),
+        'vi': ('Tiếng Trung phồn thể', 'Học 214 bộ thủ bằng liên tưởng', 'Hình minh họa, tiếng đọc, nghĩa Việt và cảnh ghi nhớ theo không gian, thời gian, đời sống.', 'Khám phá bộ thủ'),
+        'en': ('Traditional Chinese', 'Learn 214 radicals through visual associations', 'Vietnamese resource with illustrations, Mandarin audio, meanings and memory scenes.', 'Open Vietnamese resource'),
+        'zh': ('繁體中文', '透過情境聯想學習 214 部首', '越南語教材：情境插圖、華語發音、越南語釋義，以及空間、時間和生活情境記憶法。', '開啟越南語教材'),
     }
     kicker, title, desc, action = texts[lang]
     return f'<section class="section section--soft"><div class="container"><span class="kicker">{kicker}</span><h2>{title}</h2><p>{desc}</p><a class="btn" href="{prefix}hoc-bo-thu.html" hreflang="vi">{action}</a></div></section>'
 
 def render(build):
     rows = get_radicals()
+    build_illustrations(build.OUT)
     esc = html.escape
     cards = []
     for r in rows:
@@ -21,6 +23,9 @@ def render(build):
         cards.append(f'''<article class="rad-card" data-id="{r['id']}" data-group="{r['group']}" data-strokes="{r['strokes']}">
           <div class="rad-card-top"><span>#{r['id']:03} · {r['strokes']} nét</span><span class="rad-tag">{GROUPS[r['group']]}</span></div>
           <div class="rad-heading"><span class="rad-char" lang="zh-Hant">{r['char']}</span><div><h2>{esc(r['name'])}</h2><p><span lang="zh-Latn">{r['pinyin']}</span> · {esc(r['meaning'])}</p></div></div>
+          <figure class="rad-illustration"><img src="assets/img/radicals/{r['id']:03}.svg" alt="Liên tưởng bộ {esc(r['name'])}: {esc(r['mnemonic'])}" width="480" height="300" loading="lazy" decoding="async"><figcaption>Hình gợi nhớ · {esc(r['meaning'])}</figcaption></figure>
+          {audio_buttons(r)}
+          <noscript><audio controls preload="none" aria-label="Nghe âm {r['pinyin']}"><source src="assets/audio/radicals/{r['id']:03}.mp3" type="audio/mpeg"></audio></noscript>
           {variants}<p class="rad-mnemonic"><strong>Cảnh ghi nhớ</strong><br>{esc(r['mnemonic'])}</p>{note}
           <button type="button" class="rad-known" data-known="{r['id']}" aria-pressed="false" hidden>Đánh dấu đã nhớ · {r['char']}</button>
         </article>''')
@@ -29,27 +34,40 @@ def render(build):
     path = 'hoc-bo-thu.html'
     title = 'Học 214 bộ thủ phồn thể bằng liên tưởng'
     # Đây là học liệu Việt ngữ, không khai báo bản dịch chưa tồn tại.
-    out = build.head('', path, title, 'Tra cứu 214 bộ Khang Hy: Pinyin, nghĩa Việt, dạng thường gặp và mẹo nhớ theo không gian, thời gian, đời sống.', 'nthu-campus', [], alternates=False,
+    out = build.head('', path, title, 'Học 214 bộ Khang Hy với hình minh họa, tiếng đọc Hoa ngữ Đài Loan, Pinyin, nghĩa Việt và mẹo nhớ theo không gian, thời gian, đời sống.', 'nthu-campus', [], alternates=False,
                      extra='<link rel="stylesheet" href="assets/css/radicals.css">')
     out += build.header('', '', 'index.html').replace('<body>', '<body class="radicals-page">', 1)
     out += f'''<section class="rad-hero"><div class="container">
       <nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / Tiếng Trung phồn thể</nav>
       <p class="rad-eyebrow">BƯỚC ĐẦU TIÊN · TIẾNG TRUNG DU HỌC ĐÀI LOAN</p>
       <h1>214 bộ thủ.<br><span>Nhớ bằng một khung cảnh.</span></h1>
-      <p class="rad-lead">Đưa từng bộ vào căn phòng, con đường hay một thời điểm trong ngày. Nhìn hình, hiểu nghĩa và tự kể lại để nhớ lâu hơn.</p>
+      <p class="rad-lead">Đưa từng bộ vào căn phòng, con đường hay một thời điểm trong ngày. Xem hình minh họa, nghe tiếng đọc và tự kể lại để nhớ lâu hơn.</p>
       <div class="rad-hero-links"><a class="btn" href="#rad-library">Bắt đầu học</a><a class="btn btn--outline" href="#rad-help">Hướng dẫn sử dụng</a></div>
       <div class="rad-stats"><span><strong>214</strong> bộ Khang Hy</span><span><strong>6</strong> nhóm liên tưởng</span><span><strong id="rad-progress">0 / 214</strong> bộ tự đánh dấu đã nhớ</span></div>
+    </div></section>
+    <section class="section" aria-labelledby="rad-why-title"><div class="container">
+      <p class="rad-eyebrow">HIỂU NỀN TẢNG TRƯỚC KHI GHI NHỚ</p>
+      <h2 id="rad-why-title">Vì sao nên làm quen với bộ thủ trước?</h2>
+      <p>Bộ thủ là thành phần dùng để phân loại và tra cứu chữ Hán. Làm quen với những bộ thường gặp từ đầu giúp bạn có điểm tựa khi học chữ, thay vì chỉ cố nhớ từng nét riêng lẻ.</p>
+      <div class="rad-reasons">
+        <article><h3>Nhìn chữ có cấu trúc</h3><p>Nhận ra thành phần quen thuộc giúp bạn chia chữ thành những phần dễ quan sát. Chẳng hạn, <span lang="zh-Hant">氵</span> là dạng thường gặp của bộ Thủy <span lang="zh-Hant">水</span>, xuất hiện trong <span lang="zh-Hant">河</span> (sông) và <span lang="zh-Hant">海</span> (biển).</p></article>
+        <article><h3>Có gợi ý để nhớ nghĩa</h3><p>Trong nhiều chữ, bộ thủ gợi một nhóm nghĩa: <span lang="zh-Hant">氵</span> thường liên quan đến nước, <span lang="zh-Hant">木</span> đến cây hoặc gỗ. Đây là điểm tựa liên tưởng; vẫn cần tra nghĩa của từng chữ trong từ cụ thể.</p></article>
+        <article><h3>Tra chữ chưa biết cách đọc</h3><p>Khi chưa biết Pinyin, bạn có thể tra theo bộ thủ rồi số nét còn lại trong từ điển có hỗ trợ. Ví dụ, với <span lang="zh-Hant">河</span>, tìm ở bộ <span lang="zh-Hant">水</span> (dạng <span lang="zh-Hant">氵</span>), phần còn lại <span lang="zh-Hant">可</span> có 5 nét.</p></article>
+        <article><h3>Có điểm tựa khi học chữ phồn thể</h3><p>Chữ phồn thể được dùng tại Đài Loan. Quen các thành phần như <span lang="zh-Hant">言</span> trong <span lang="zh-Hant">語</span> (ngôn ngữ), <span lang="zh-Hant">金</span> trong <span lang="zh-Hant">銀</span> (bạc) giúp bạn quan sát và ôn lại chữ theo nhóm.</p></article>
+      </div>
+      <p class="rad-learning-note"><strong>Học trước để có nền, rồi học song song.</strong> Không cần thuộc hết 214 bộ mới bắt đầu tiếng Trung. Hãy làm quen vài bộ thông dụng như <span lang="zh-Hant">人、口、手、心、水、木</span>, đồng thời học Pinyin, thanh điệu, từ vựng và câu giao tiếp. Bộ thủ không cho biết chắc nghĩa hay cách đọc của mọi chữ và không thay thế luyện nghe, nói, đọc, viết.</p>
     </div></section>
     <section class="section"><div class="container rad-layout">
       <aside class="rad-guide" id="rad-help"><p class="rad-eyebrow">PHƯƠNG PHÁP HỌC</p><h2>Tạo một hành trình trong trí nhớ</h2>
         <ol><li><strong>Chọn nơi chốn:</strong> bàn học, cửa nhà, sân trường hoặc bến xe.</li><li><strong>Chọn thời điểm:</strong> sáng, trưa, chiều hoặc tối.</li><li><strong>Đặt hình vào cảnh:</strong> 山 là ba đỉnh núi; 日 là nắng trưa ngoài cửa; 月 là trăng khi đêm xuống.</li><li><strong>Che nghĩa và tự nhớ:</strong> nói tên, nghĩa và kể lại cảnh trước khi xem đáp án.</li></ol>
         <p>Mỗi lần có thể học 5–10 bộ rồi ôn lại vào hôm sau. Đây là gợi ý nhịp học, không phải cam kết ghi nhớ.</p>
-        <details><summary>Hướng dẫn sử dụng</summary><p>Tìm bằng chữ, Pinyin có/không dấu, tên Hán Việt, nghĩa Việt, dạng biến thể hoặc số thứ tự 1–214. Kết hợp bộ lọc chủ đề, số nét và trạng thái; “Xóa bộ lọc” đưa về toàn bộ danh sách.</p><p>“Tự kiểm tra” dùng các bộ đang lọc. Chọn “Hiện nghĩa & mẹo nhớ” để xem đáp án, “Trước/Sau” để chuyển bộ. Đánh dấu đã nhớ là tự đánh giá, không phải điểm kiểm tra.</p><p>Tiến độ được lưu riêng trong trình duyệt, không đồng bộ tài khoản. Có thể bỏ dấu từng bộ hoặc dùng “Xóa tiến độ” và xác nhận. Nếu trình duyệt chặn lưu trữ, tiến độ chỉ còn trong phiên đang mở. Không có kết quả thì xóa bộ lọc.</p><p>Trang không có audio hoặc hướng dẫn thứ tự viết nét; số nét là số nét của dạng bộ gốc trong danh mục Khang Hy. Nút ngôn ngữ trên đầu trang dẫn tới trang chủ tương ứng; học liệu này viết cho người Việt.</p></details>
+        <details><summary>Hướng dẫn sử dụng</summary><p>Tìm bằng chữ, Pinyin có/không dấu, tên Hán Việt, nghĩa Việt, dạng biến thể hoặc số thứ tự 1–214. Kết hợp bộ lọc chủ đề, số nét và trạng thái; “Xóa bộ lọc” đưa về toàn bộ danh sách.</p><p>“Tự kiểm tra” dùng các bộ đang lọc. Chọn “Hiện nghĩa & mẹo nhớ” để xem đáp án và hình minh họa, “Trước/Sau” để chuyển bộ. Có thể nghe âm ngay khi đang che nghĩa. Đánh dấu đã nhớ là tự đánh giá, không phải điểm kiểm tra.</p><p>Tiến độ được lưu riêng trong trình duyệt, không đồng bộ tài khoản. Có thể bỏ dấu từng bộ hoặc dùng “Xóa tiến độ” và xác nhận. Nếu trình duyệt chặn lưu trữ, tiến độ chỉ còn trong phiên đang mở. Không có kết quả thì xóa bộ lọc.</p><p>Số nét là số nét của dạng bộ gốc Khang Hy, chưa có hoạt họa thứ tự viết nét. Nút ngôn ngữ trên đầu trang dẫn tới trang chủ tương ứng; học liệu này viết cho người Việt.</p></details>
+        <details><summary>Cách xem hình và nghe tiếng đọc</summary><p>Mỗi bộ có hình liên tưởng với vật chính ở giữa, vật phụ và mốc ngày/đêm. Đọc câu chuyện ngay dưới hình để nối vật thật với hình bộ thủ. Hình là ký hiệu hỗ trợ nhớ, không phải minh chứng về nguồn gốc chữ.</p><p>Bấm “Nghe âm” để nghe Pinyin bằng giọng tổng hợp Hoa ngữ Đài Loan. “Nghe chậm” phát ở tốc độ 75%, giữ cao độ khi trình duyệt hỗ trợ. “Dừng đọc” tắt âm hiện tại. Âm cũng dừng khi chuyển thẻ, đổi bộ lọc hoặc rời trang; chỉ một âm được phát mỗi lúc, không tự phát.</p><p>Âm thanh tải khi bấm nên cần mạng nếu chưa được trình duyệt lưu. Nếu báo lỗi hoặc quá 15 giây, kiểm tra mạng và thử lại; kiểm tra âm lượng/chế độ im lặng trên thiết bị nếu không nghe thấy. Không cần microphone hay cài giọng đọc. Khi tắt JavaScript, dùng thanh phát âm thanh bên dưới mỗi hình.</p><p>Âm là giọng tổng hợp tham khảo, chưa được giáo viên kiểm duyệt toàn bộ; Pinyin thể hiện âm đang luyện. Các bộ đa âm còn có cách đọc khác tùy ngữ cảnh.</p></details>
         <details><summary>Hiểu đúng bộ thủ và mẹo nhớ</summary><p>Đây là bộ 214 bộ Khang Hy dùng để học và tra cứu; từ điển hiện đại có thể tổ chức khác. Chủ đề được nhóm để dễ học, không phải phân loại ngôn ngữ học. Không cần thuộc hết 214 bộ trước khi học từ.</p><p>Mẹo nhớ là liên tưởng tự biên soạn, không phải từ nguyên. Bộ thủ hỗ trợ nhận diện; không bảo đảm suy ra nghĩa hoặc phát âm của mọi chữ. Pinyin ở đây là âm tham khảo của bộ, không phải âm của mọi chữ chứa bộ đó.</p></details>
         <details><summary>Nguồn đối chiếu</summary><p>Thứ tự và dạng bộ đối chiếu <a href="https://www.unicode.org/charts/PDF/U2F00.pdf" target="_blank" rel="noopener">Unicode Kangxi Radicals</a>. Có thể tra thêm âm và nghĩa tại <a href="https://xiaoma.info/bushou.php?ext=1" target="_blank" rel="noopener">Xiaoma Cidian</a> và <a href="https://dict.revised.moe.edu.tw/" target="_blank" rel="noopener">Từ điển Bộ Giáo dục Đài Loan</a>. Nghĩa Việt được biên soạn ngắn theo ngữ cảnh bộ; các bộ đa âm có chú thích khi cần.</p></details>
       </aside>
       <div id="rad-library"><h2>Thư viện bộ thủ</h2><p>Học theo chủ đề hoặc tra theo thứ tự Khang Hy.</p>
-        <noscript><p>JavaScript đang tắt. Bạn vẫn đọc được toàn bộ 214 bộ bên dưới; bật JavaScript để tìm kiếm, lọc và lưu tiến độ.</p></noscript>
+        <noscript><p>JavaScript đang tắt. Bạn vẫn đọc được toàn bộ 214 bộ, xem hình và nghe bằng thanh âm thanh; bật JavaScript để tìm kiếm, lọc, nghe chậm và lưu tiến độ.</p></noscript>
         <div class="rad-tools" id="rad-tools" hidden>
           <label class="rad-search">Tìm bộ thủ<input id="rad-search" type="search" maxlength="100" placeholder="Ví dụ: 水, thuy, shui, nước, 85…"></label>
           <label>Chủ đề<select id="rad-group"><option value="">Tất cả chủ đề</option>{groups}</select></label>
@@ -57,9 +75,11 @@ def render(build):
           <label>Trạng thái<select id="rad-state"><option value="">Tất cả</option><option value="new">Chưa nhớ</option><option value="known">Đã nhớ</option></select></label>
           <div class="rad-actions"><button type="button" id="rad-clear">Xóa bộ lọc</button><button type="button" id="rad-study" aria-expanded="false" aria-controls="rad-flash">Tự kiểm tra</button><button type="button" id="rad-reset">Xóa tiến độ</button></div>
         </div>
+        <div class="rad-audio-bar" id="rad-audio-bar" hidden><span class="rad-audio-icon" aria-hidden="true">♪</span><p id="rad-audio-status" role="status">Chọn “Nghe âm” trên một bộ để nghe phát âm tiếng Hoa Đài Loan.</p><button type="button" id="rad-audio-stop" disabled>Dừng đọc</button></div><div id="rad-audio-host" hidden></div>
         <p id="rad-storage" role="status"></p><p id="rad-count" role="status">Hiển thị 214 / 214 bộ</p>
         <section class="rad-flash" id="rad-flash" aria-label="Thẻ tự kiểm tra" hidden>
           <p id="rad-flash-position" aria-live="polite"></p><div id="rad-flash-char" class="rad-char" lang="zh-Hant"></div>
+          <div class="rad-audio-actions" id="rad-flash-audio"></div>
           <button type="button" id="rad-reveal" aria-expanded="false" aria-controls="rad-answer">Hiện nghĩa & mẹo nhớ</button><div id="rad-answer" hidden></div>
           <div class="rad-actions"><button type="button" id="rad-prev">← Trước</button><button type="button" id="rad-next">Sau →</button><button type="button" id="rad-close">Đóng tự kiểm tra</button></div>
         </section>
@@ -69,3 +89,10 @@ def render(build):
     </div></section>'''
     out += '<script src="assets/js/radicals.js" defer></script>' + build.footer('')
     build.write(path, out)
+
+def audio_buttons(row):
+    speaker = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q5 4 0 8M18 4q9 8 0 16"/></svg>'
+    return f'''<div class="rad-audio-actions">
+      <button type="button" data-audio="{row['id']}" data-rate="1" aria-label="Nghe âm bộ {row['name']}, {row['pinyin']}" aria-pressed="false" hidden>{speaker}<span>Nghe âm</span></button>
+      <button type="button" data-audio="{row['id']}" data-rate="0.75" aria-label="Nghe chậm bộ {row['name']}, {row['pinyin']}" aria-pressed="false" hidden>{speaker}<span>Nghe chậm</span></button>
+    </div>'''

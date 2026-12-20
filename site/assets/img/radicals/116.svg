@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+<title id="title">Huyệt: hang; lỗ</title>
+<desc id="desc">Minh họa liên tưởng: Dưới mái đất là lối hang tách ra hai phía tối.</desc>
+<rect width="480" height="300" rx="20" fill="#e3e7ed"/>
+<path d="M0 231Q120 209 240 232T480 222V300H0Z" fill="#c5cdd6"/>
+<g fill="none" stroke="#426166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(397 16) scale(0.45)"><path d="M65 10A40 40 0 1 0 86 72A34 34 0 0 1 65 10Z" fill="#f2ca69" stroke="#af8744"/></g>
+<path d="M26 253H454" stroke="#a9bcb0" stroke-width="2"/>
+<ellipse cx="215" cy="249" rx="96" ry="9" fill="#7d9e91" fill-opacity=".12" stroke="none"/>
+<g transform="translate(34 154) scale(0.88)"><path d="M4 88L28 33L44 61L63 12L96 88Z" fill="#8cb6ad"/><path d="M50 41L63 12L76 40L64 34Z" fill="#fff9ed"/></g>
+<g transform="translate(130 40) scale(2.18)"><path d="M5 88Q10 5 50 12Q95 2 97 88Z" fill="#b8c1b2"/><path d="M28 88Q29 40 53 40Q76 40 79 88Z" fill="#526b68"/></g>
+<path d="M343 163Q376 147 398 175M386 158L398 175L378 177" stroke="#c18a52" stroke-width="3" stroke-dasharray="4 6"/>
+<rect x="379" y="188" width="72" height="67" rx="14" fill="#fff9ed" stroke="#e1c496"/>
+</g><text x="415" y="235" text-anchor="middle" font-family="Microsoft JhengHei, Noto Serif TC, serif" font-size="42" fill="#b95045">穴</text></svg>

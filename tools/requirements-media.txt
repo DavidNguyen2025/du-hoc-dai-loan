@@ -1,0 +1,2 @@
+# Chỉ dùng để tạo lại audio; website và build thông thường không cần package này.
+edge-tts==7.4.2

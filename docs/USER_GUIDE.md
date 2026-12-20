@@ -1,12 +1,18 @@
 # Học 214 bộ thủ phồn thể
 
-Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung tại Đài Loan. Mở **Học 214 bộ thủ bằng liên tưởng** trên trang chủ hoặc `hoc-bo-thu.html`. Không cần đăng nhập. Nội dung tiếng Việt, chữ phồn thể và Pinyin; chưa có audio hay hoạt họa viết nét.
+Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung tại Đài Loan. Mở **Học 214 bộ thủ bằng liên tưởng** trên trang chủ hoặc `hoc-bo-thu.html`. Không cần đăng nhập. Nội dung tiếng Việt, chữ phồn thể và Pinyin, kèm 214 hình minh họa vector và 214 MP3 giọng tổng hợp Hoa ngữ Đài Loan; chưa có hoạt họa viết nét.
 
 ## Lần đầu sử dụng
 
+Đọc mục **Vì sao nên làm quen với bộ thủ trước?** ngay trước thư viện: bốn lý do kèm ví dụ 水/氵, 河, 海, 語, 銀. Bắt đầu từ vài bộ thông dụng, kết hợp Pinyin, thanh điệu và từ vựng; không cần thuộc hết 214 bộ. Bộ thủ chỉ gợi ý, không bảo đảm suy ra nghĩa hay âm đọc.
+
+| Control/feature | Location/module | User action or trigger | Input/default/validation | Processing rule | Output/state/feedback | Error/disabled conditions |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lý do học bộ thủ sớm | Trước thư viện, `hoc-bo-thu.html` | Đọc khi mở trang | Không cần nhập | Hiển thị bốn lý do, ví dụ và gợi ý học song song | Hai cột trên desktop, một cột trên mobile | Đọc được khi tắt JavaScript; không cần tài khoản |
+
 1. Chạy `python -m http.server 8765 -d site`, mở `http://localhost:8765/hoc-bo-thu.html`.
 2. Đọc hướng dẫn, chọn một nơi quen thuộc và một thời điểm trong ngày.
-3. Tìm `山`: quan sát ba đỉnh núi, đọc Sơn / shān / núi; tưởng tượng nhìn núi từ sân trường buổi sáng.
+3. Tìm `山`: xem hình ba đỉnh núi, đọc Sơn / shān / núi; bấm **Nghe âm** hoặc **Nghe chậm**, nhắc lại và tưởng tượng nhìn núi từ sân trường buổi sáng.
 4. Xóa bộ lọc, chọn một nhóm. Bấm **Tự kiểm tra**, tự đoán nghĩa rồi bấm **Hiện nghĩa & mẹo nhớ**.
 5. Đánh dấu bộ đã nhớ; ngày hôm sau chọn trạng thái **Đã nhớ** để ôn. Có thể bỏ dấu nếu chưa nhớ chắc.
 
@@ -22,7 +28,12 @@ Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung t�
 | Trạng thái | Thanh công cụ | Chọn tất cả/chưa nhớ/đã nhớ | Mặc định tất cả | Đối chiếu dấu tự đánh giá | Lọc danh sách; cập nhật sau đánh dấu | Đã nhớ có thể trống lúc đầu |
 | Xóa bộ lọc | Thanh công cụ | Bấm | Không xóa tiến độ | Đưa 4 điều kiện về mặc định | Hiện 214 bộ, focus ô tìm kiếm | Luôn có khi JavaScript chạy |
 | Tự kiểm tra | Thanh công cụ | Bấm | Dùng kết quả đang lọc | Mở thẻ đầu tiên; ẩn đáp án | Chữ lớn, vị trí thẻ và số bộ | Vô hiệu khi không có kết quả |
-| Hiện nghĩa & mẹo nhớ | Thẻ tự kiểm tra | Bấm sau khi tự đoán | Không nhập/chấm điểm | Hiện nghĩa, Pinyin, biến thể, lưu ý, cảnh nhớ | Focus nút đánh dấu | Ẩn sau khi hiện; thẻ mới lại che đáp án |
+| Hiện nghĩa & mẹo nhớ | Thẻ tự kiểm tra | Bấm sau khi tự đoán | Không nhập/chấm điểm | Hiện nghĩa, Pinyin, hình, biến thể, lưu ý, cảnh nhớ | Focus nút đánh dấu | Ẩn sau khi hiện; thẻ mới lại che đáp án |
+| Hình minh họa | Mỗi bộ/đáp án thẻ | Quan sát hình rồi đọc câu chuyện | Không cần nhập; hình tải khi gần vùng xem | Vật chính, vật phụ, dấu ngày/đêm và chữ bộ ở góc | Hình co theo màn hình, có mô tả alt | Là biểu tượng liên tưởng, không phải hình chữ cổ; mất mạng khi chưa tải thì còn alt và câu chuyện |
+| Nghe âm | Mỗi bộ, thẻ khi đang che nghĩa và đáp án | Bấm | ID 1–214; tốc độ 100% của MP3 | Tải MP3 trên website, dừng âm cũ, phát âm mới | Đang tải/đang đọc/đã đọc; bấm lại nút để dừng | Lỗi mạng/định dạng/chặn phát hoặc quá 15 giây có thông báo; có thể bấm lại |
+| Nghe chậm | Cùng vị trí Nghe âm | Bấm | Tốc độ 75%, giữ cao độ khi trình duyệt hỗ trợ | Phát cùng MP3 với playbackRate 0.75 | Nút và thông báo thể hiện trạng thái | Cần khả năng phát MP3; không cần giọng TTS trên thiết bị |
+| Dừng đọc | Thanh trạng thái audio | Bấm | Không cần nhập | Dừng phát, hủy tải hiện tại và timer | Âm dừng, các nút nghe trở về trạng thái ban đầu | Vô hiệu khi không có âm đang tải/phát; chuyển thẻ/lọc/rời trang cũng dừng |
+| Thanh audio khi tắt JavaScript | Bên dưới mỗi hình | Play/pause, âm lượng/thanh tua tùy trình duyệt | Không tự phát, preload none | Dùng controls audio chuẩn của trình duyệt | Trạng thái do trình duyệt hiển thị | Không có nút nghe chậm riêng; chỉ tải file khi thao tác |
 | Trước / Sau | Thẻ tự kiểm tra | Bấm | Không cuộn vòng | Chuyển 1 bộ trong danh sách đang lọc | Che lại đáp án, cập nhật vị trí | Trước vô hiệu ở thẻ đầu, Sau ở thẻ cuối |
 | Đóng tự kiểm tra | Thẻ tự kiểm tra | Bấm | Không cần nhập | Đóng thẻ, giữ bộ lọc | Focus nút Tự kiểm tra | Không xóa dấu đã nhớ |
 | Đánh dấu đã nhớ / Bỏ đánh dấu | Mỗi bộ và đáp án thẻ | Bấm để đảo trạng thái | Một ID hợp lệ | Cập nhật Set và localStorage | Nút đổi nhãn/trạng thái, tổng đã nhớ cập nhật | Khi lọc trạng thái, bộ có thể rời danh sách; thẻ quay về đầu |
@@ -36,7 +47,8 @@ Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung t�
 - Đầu vào: bộ lọc và dấu nhớ; đầu ra: nội dung trên màn hình. Chưa có nhập/xuất CSV/PDF, đăng nhập hoặc đồng bộ.
 - LocalStorage chỉ chứa danh sách ID bộ đã nhớ, khóa `formosa.radicals.known.v1`. Không thu âm hay gửi dữ liệu học lên máy chủ. Dấu nhớ có thể mất khi xóa dữ liệu website, dùng máy khác hoặc chế độ riêng tư.
 - Trình duyệt chặn lưu trữ: hiện thông báo, vẫn học và đánh dấu trong phiên. Dữ liệu lưu sai cấu trúc được bỏ qua. Không tự coi là đã lưu thành công.
-- Tắt JavaScript: vẫn đọc đủ 214 bộ và hướng dẫn; bộ lọc, tự kiểm tra, tiến độ không hoạt động và được ẩn.
+- Tắt JavaScript: vẫn đọc đủ 214 bộ, hình, hướng dẫn và nghe qua thanh audio chuẩn; bộ lọc, tự kiểm tra, tiến độ không hoạt động và được ẩn.
+- Không nghe thấy: kiểm tra âm lượng, chế độ im lặng, loa/tai nghe và mạng. Âm chỉ phát sau khi bấm; chỉ một âm phát mỗi lúc khi có JavaScript. Nếu báo quá 15 giây hoặc không tải được, bấm nghe để thử lại. Không cần cấp quyền microphone, không cần cài giọng đọc; chưa có đảm bảo offline khi chưa tải file.
 - Không thấy bộ nào: chọn Xóa bộ lọc. Lưu ý số tìm kiếm là ID, không phải số nét.
 - Chữ hiện ô vuông: kiểm tra font hỗ trợ chữ Hán phồn thể như Microsoft JhengHei/PMingLiU hoặc Noto Serif TC. Bộ hiếm có thể phụ thuộc font trên máy; không có ảnh thay thế.
 - Có thể dùng bàn phím Tab, Enter, Space. Giao diện tự xếp một cột trên điện thoại.
@@ -47,3 +59,5 @@ Học liệu dành cho học sinh Việt Nam chuẩn bị học tiếng Trung t�
 Thứ tự và dạng cơ sở đối chiếu [Unicode Kangxi Radicals](https://www.unicode.org/charts/PDF/U2F00.pdf); tham khảo âm/nghĩa tại [Xiaoma Cidian](https://xiaoma.info/bushou.php?ext=1); các âm và ngữ cảnh có thể tra tiếp tại [Từ điển Bộ Giáo dục Đài Loan](https://dict.revised.moe.edu.tw/). Dùng dạng 青 hiện hành thay cho 靑 của ánh xạ Unicode. Giữ nguyên các bộ cổ như 无, 隶 và giải thích để tránh nhầm với cách viết từ thông dụng phồn thể.
 
 Đã kiểm tra kỹ thuật không đồng nghĩa với được giáo viên thẩm định. Trước khi dùng làm giáo trình chính thức nên nhờ giáo viên Hoa ngữ Đài Loan duyệt âm đa đọc, nghĩa cổ, cách gọi Hán Việt và toàn bộ mẹo nhớ.
+
+Hình SVG do dự án tự vẽ, biểu diễn đồ vật và khung cảnh bằng ký hiệu đơn giản. Audio dùng giọng tổng hợp `zh-TW-HsiaoChenNeural`; các bộ hiếm có thể được tạo bằng chữ đồng âm theo Pinyin để tránh máy đọc bỏ qua dạng cổ. Đọc Pinyin trên thẻ để biết âm đang luyện, không dùng một âm duy nhất để suy ra mọi cách đọc trong từ ghép. Chưa có giáo viên kiểm duyệt toàn bộ âm.

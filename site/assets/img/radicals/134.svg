@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+<title id="title">Cữu: cối giã</title>
+<desc id="desc">Minh họa liên tưởng: Nhìn từ trên xuống cối mở miệng, hai bên có vết khía.</desc>
+<rect width="480" height="300" rx="20" fill="#f8f1e5"/>
+<path d="M0 231Q120 209 240 232T480 222V300H0Z" fill="#dde7da"/>
+<g fill="none" stroke="#426166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(397 16) scale(0.45)"><circle cx="50" cy="50" r="23" fill="#f2ca69" stroke="#b68b43"/><path d="M50 7V17M50 83V93M7 50H17M83 50H93M18 18L25 25M75 75L82 82M18 82L25 75M75 25L82 18" stroke="#b68b43"/></g>
+<path d="M26 253H454" stroke="#a9bcb0" stroke-width="2"/>
+<ellipse cx="215" cy="249" rx="96" ry="9" fill="#7d9e91" fill-opacity=".12" stroke="none"/>
+<g transform="translate(34 154) scale(0.88)"><ellipse cx="35" cy="33" rx="8" ry="16" transform="rotate(-30 35 33)" fill="#f4e3b1"/><ellipse cx="66" cy="27" rx="8" ry="16" transform="rotate(25 66 27)" fill="#f4e3b1"/><ellipse cx="26" cy="69" rx="8" ry="16" transform="rotate(35 26 69)" fill="#f4e3b1"/><ellipse cx="61" cy="67" rx="8" ry="16" transform="rotate(-25 61 67)" fill="#f4e3b1"/></g>
+<g transform="translate(130 40) scale(2.18)"><path d="M14 42H86Q85 86 50 88Q15 86 14 42Z" fill="#b8bfb4"/><path d="M20 42L80 42M49 42L69 9L80 14L60 44"/></g>
+<path d="M343 163Q376 147 398 175M386 158L398 175L378 177" stroke="#c18a52" stroke-width="3" stroke-dasharray="4 6"/>
+<rect x="379" y="188" width="72" height="67" rx="14" fill="#fff9ed" stroke="#e1c496"/>
+</g><text x="415" y="235" text-anchor="middle" font-family="Microsoft JhengHei, Noto Serif TC, serif" font-size="42" fill="#b95045">臼</text></svg>

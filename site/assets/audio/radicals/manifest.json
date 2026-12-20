@@ -1,0 +1,1719 @@
+{
+  "voice": "zh-TW-HsiaoChenNeural",
+  "rate": "-15%",
+  "engine": "edge-tts 7.4.2",
+  "items": [
+    {
+      "id": 1,
+      "char": "一",
+      "pinyin": "yī",
+      "synthesis_text": "衣。",
+      "file": "001.mp3",
+      "sha256": "7c69c638ad089ab4ad41c3e97fa1401d780639a81a3581cf322c9b21ea57c33f"
+    },
+    {
+      "id": 2,
+      "char": "丨",
+      "pinyin": "gǔn",
+      "synthesis_text": "滾。",
+      "file": "002.mp3",
+      "sha256": "a334c3f58be506353deb09d5c1df84e2e1b4d5aca8670f70b205c4384aea38c5"
+    },
+    {
+      "id": 3,
+      "char": "丶",
+      "pinyin": "zhǔ",
+      "synthesis_text": "主。",
+      "file": "003.mp3",
+      "sha256": "48ba3474d40f32913c9d176baa66939fa268871514ae768ae0d7c3e32a472d09"
+    },
+    {
+      "id": 4,
+      "char": "丿",
+      "pinyin": "piě",
+      "synthesis_text": "撇。",
+      "file": "004.mp3",
+      "sha256": "9d1645898404040447b672e98a661ceab2ff4e208f9ba8022d78fa75a0796e1d"
+    },
+    {
+      "id": 5,
+      "char": "乙",
+      "pinyin": "yǐ",
+      "synthesis_text": "乙。",
+      "file": "005.mp3",
+      "sha256": "be0bfe3078198f611f283227c4010bb4cec5972969ea1eaddf191cf9382d141f"
+    },
+    {
+      "id": 6,
+      "char": "亅",
+      "pinyin": "jué",
+      "synthesis_text": "決。",
+      "file": "006.mp3",
+      "sha256": "2472d46e7db4514688e86301a89b82026f88277f61c92c079c6f1ebac5dc541c"
+    },
+    {
+      "id": 7,
+      "char": "二",
+      "pinyin": "èr",
+      "synthesis_text": "二。",
+      "file": "007.mp3",
+      "sha256": "a41a800a8f5bc477a1bfac691e9db5bc2dfd6442994a15a8acd43497f3517e4c"
+    },
+    {
+      "id": 8,
+      "char": "亠",
+      "pinyin": "tóu",
+      "synthesis_text": "頭。",
+      "file": "008.mp3",
+      "sha256": "454a09cb22deb911794b7753aa3972d6d39d89e3ae0ace1a7a114e5ae21df46b"
+    },
+    {
+      "id": 9,
+      "char": "人",
+      "pinyin": "rén",
+      "synthesis_text": "人。",
+      "file": "009.mp3",
+      "sha256": "7d49fb1bd6b445cd2d36e08cf7846adbfc7ae38a853d491b73cc2dde9e7cf814"
+    },
+    {
+      "id": 10,
+      "char": "儿",
+      "pinyin": "ér",
+      "synthesis_text": "而。",
+      "file": "010.mp3",
+      "sha256": "f64f14fec43690b0d2446aed767fc9114134bb2c0cf2869d728707896a4cfca5"
+    },
+    {
+      "id": 11,
+      "char": "入",
+      "pinyin": "rù",
+      "synthesis_text": "入。",
+      "file": "011.mp3",
+      "sha256": "45c4a5ba2886aa0c13f3d35b949a875e2b86e3f1fcd695d9632fec5a8d4216ee"
+    },
+    {
+      "id": 12,
+      "char": "八",
+      "pinyin": "bā",
+      "synthesis_text": "八。",
+      "file": "012.mp3",
+      "sha256": "e1cd7c41ee07a8a443c961bfc8015ddf40a82b20b717353ecd832cf382370952"
+    },
+    {
+      "id": 13,
+      "char": "冂",
+      "pinyin": "jiōng",
+      "synthesis_text": "扃。",
+      "file": "013.mp3",
+      "sha256": "c9dc170e4ae5352beca5cbb02484696d53ea3cc41d4e96b25246814411eb8596"
+    },
+    {
+      "id": 14,
+      "char": "冖",
+      "pinyin": "mì",
+      "synthesis_text": "密。",
+      "file": "014.mp3",
+      "sha256": "ced3c1a736a3fe37049489c917b2abd73749407e515f924217676dd7d084380d"
+    },
+    {
+      "id": 15,
+      "char": "冫",
+      "pinyin": "bīng",
+      "synthesis_text": "冰。",
+      "file": "015.mp3",
+      "sha256": "ed5ad708dc3babecbbf20f6725fbaf53916a40cbb483921232a7769f6f801dc6"
+    },
+    {
+      "id": 16,
+      "char": "几",
+      "pinyin": "jī",
+      "synthesis_text": "雞。",
+      "file": "016.mp3",
+      "sha256": "c7e3719373ecb15d26407743bdf0cedfd613b35951dca19cf6fa3aa0e9ed81fb"
+    },
+    {
+      "id": 17,
+      "char": "凵",
+      "pinyin": "kǎn",
+      "synthesis_text": "砍。",
+      "file": "017.mp3",
+      "sha256": "6f83157512a3356480704d81f384761c955b223c74a1a5603f6c773c2968f219"
+    },
+    {
+      "id": 18,
+      "char": "刀",
+      "pinyin": "dāo",
+      "synthesis_text": "刀。",
+      "file": "018.mp3",
+      "sha256": "6dd13b9af08ba63e83cdb7015cbd7b2dc03cf578f6550bd0bedaa62bf645f77e"
+    },
+    {
+      "id": 19,
+      "char": "力",
+      "pinyin": "lì",
+      "synthesis_text": "力。",
+      "file": "019.mp3",
+      "sha256": "0cb0c9c3e2f706abb8af014e955e4068d10e10006d1ba746e715ebb8783c1539"
+    },
+    {
+      "id": 20,
+      "char": "勹",
+      "pinyin": "bāo",
+      "synthesis_text": "包。",
+      "file": "020.mp3",
+      "sha256": "55e2358317f292f6159eb4e5054a383f5180fd6d7b98b31b5277a98dfe3dfeca"
+    },
+    {
+      "id": 21,
+      "char": "匕",
+      "pinyin": "bǐ",
+      "synthesis_text": "比。",
+      "file": "021.mp3",
+      "sha256": "57b4d2925a6a435d331c378d34ace4b52267a3be55ac7f05bd69609c1b284e3f"
+    },
+    {
+      "id": 22,
+      "char": "匚",
+      "pinyin": "fāng",
+      "synthesis_text": "方。",
+      "file": "022.mp3",
+      "sha256": "467b612fca1d5d56a9f258dd29a8529c9945c8cbd29ce9ea174848e5e604cd6e"
+    },
+    {
+      "id": 23,
+      "char": "匸",
+      "pinyin": "xǐ",
+      "synthesis_text": "喜。",
+      "file": "023.mp3",
+      "sha256": "f556600dc6573a994ca24b311496785d38cccdcfb919009404e707c69d274ee8"
+    },
+    {
+      "id": 24,
+      "char": "十",
+      "pinyin": "shí",
+      "synthesis_text": "食。",
+      "file": "024.mp3",
+      "sha256": "917672dac8ebe24b264bb005479f44b840022ee59777f7a719829569817adb1b"
+    },
+    {
+      "id": 25,
+      "char": "卜",
+      "pinyin": "bǔ",
+      "synthesis_text": "補。",
+      "file": "025.mp3",
+      "sha256": "c7cc00c3f110d87daa7f3bf62a711962afd21b835389641593389a90cfd00d23"
+    },
+    {
+      "id": 26,
+      "char": "卩",
+      "pinyin": "jié",
+      "synthesis_text": "節。",
+      "file": "026.mp3",
+      "sha256": "ba4933573976c76bca43de00e66c6a39879a02d4193ee6fdca7a547a18d82494"
+    },
+    {
+      "id": 27,
+      "char": "厂",
+      "pinyin": "hǎn",
+      "synthesis_text": "喊。",
+      "file": "027.mp3",
+      "sha256": "992af1bfe880f04faf7f270dcae57875fcfe199bb84f99ad242360470446c130"
+    },
+    {
+      "id": 28,
+      "char": "厶",
+      "pinyin": "sī",
+      "synthesis_text": "絲。",
+      "file": "028.mp3",
+      "sha256": "8ef2f88e3c65879c52e47eaf49169bc86866187a2e9601c1a4eb28c0e4295d0f"
+    },
+    {
+      "id": 29,
+      "char": "又",
+      "pinyin": "yòu",
+      "synthesis_text": "又。",
+      "file": "029.mp3",
+      "sha256": "4970841b7378db1ce057393d259ca0696d55c72cf472e8cda20ccaaffd8080ca"
+    },
+    {
+      "id": 30,
+      "char": "口",
+      "pinyin": "kǒu",
+      "synthesis_text": "口。",
+      "file": "030.mp3",
+      "sha256": "c7592f2e56f9945d6713036cbd1b6127fef3a76c055544215be2d2e952ea8b47"
+    },
+    {
+      "id": 31,
+      "char": "囗",
+      "pinyin": "wéi",
+      "synthesis_text": "圍。",
+      "file": "031.mp3",
+      "sha256": "363fa033c72e24b498fbfb5b2a2d230e06804f40060915fa12080076cc5dcd32"
+    },
+    {
+      "id": 32,
+      "char": "土",
+      "pinyin": "tǔ",
+      "synthesis_text": "土。",
+      "file": "032.mp3",
+      "sha256": "7db18c45eca1dda15d3492110bd65fb8fa0efb465ac5051ac27e954492da07c2"
+    },
+    {
+      "id": 33,
+      "char": "士",
+      "pinyin": "shì",
+      "synthesis_text": "示。",
+      "file": "033.mp3",
+      "sha256": "e0ea2531f4bdc84e4125442c543a04323c89fb9915def38405952c2c9b73a809"
+    },
+    {
+      "id": 34,
+      "char": "夂",
+      "pinyin": "zhǐ",
+      "synthesis_text": "紙。",
+      "file": "034.mp3",
+      "sha256": "1de00ec26e73a3b6faff620025e126a0f94acd172e5f2a9e1103dc5ff6d56b83"
+    },
+    {
+      "id": 35,
+      "char": "夊",
+      "pinyin": "suī",
+      "synthesis_text": "雖。",
+      "file": "035.mp3",
+      "sha256": "567d579ae8180028550f01a8b4f1a7e23a915cc289b100dd3b625f082840c7b2"
+    },
+    {
+      "id": 36,
+      "char": "夕",
+      "pinyin": "xī",
+      "synthesis_text": "夕。",
+      "file": "036.mp3",
+      "sha256": "98ed239c14e3390abe511b86a21d4e3958753e22a737edf5aecacaabe1111c1a"
+    },
+    {
+      "id": 37,
+      "char": "大",
+      "pinyin": "dà",
+      "synthesis_text": "大。",
+      "file": "037.mp3",
+      "sha256": "c1990a6f1469884e01bac500a632ba26aae38bdbb37db73230c62f27d5870765"
+    },
+    {
+      "id": 38,
+      "char": "女",
+      "pinyin": "nǚ",
+      "synthesis_text": "女。",
+      "file": "038.mp3",
+      "sha256": "be56426bd897ed97e6e89da3b45b6e56468f29a0902082bf43289b0c0505730a"
+    },
+    {
+      "id": 39,
+      "char": "子",
+      "pinyin": "zǐ",
+      "synthesis_text": "子。",
+      "file": "039.mp3",
+      "sha256": "a2cc6bca1ab6282096524727378d96df839d04410c39df3557c01a9f7883283b"
+    },
+    {
+      "id": 40,
+      "char": "宀",
+      "pinyin": "mián",
+      "synthesis_text": "棉。",
+      "file": "040.mp3",
+      "sha256": "efc6179f1852e4d65d7b41092d6d439646ac1cfb0a751224b65c2a3e03099595"
+    },
+    {
+      "id": 41,
+      "char": "寸",
+      "pinyin": "cùn",
+      "synthesis_text": "寸。",
+      "file": "041.mp3",
+      "sha256": "af2f3455a26244064868370e92c499c5a334d5834d347d2efe9e39da04c74ace"
+    },
+    {
+      "id": 42,
+      "char": "小",
+      "pinyin": "xiǎo",
+      "synthesis_text": "小。",
+      "file": "042.mp3",
+      "sha256": "302bc33619b955d59b3ddd94f4a23507d6236037dd85f8b9bb56202b3aa89ae1"
+    },
+    {
+      "id": 43,
+      "char": "尢",
+      "pinyin": "wāng",
+      "synthesis_text": "汪。",
+      "file": "043.mp3",
+      "sha256": "d76c44dcef31ef16b613706750b4840ff7ff209aa8b9b40db4a5aef2207dc96e"
+    },
+    {
+      "id": 44,
+      "char": "尸",
+      "pinyin": "shī",
+      "synthesis_text": "詩。",
+      "file": "044.mp3",
+      "sha256": "774f722a16525ba25d6466eb811050c225832ba67cf146dcf014de3b02411d0b"
+    },
+    {
+      "id": 45,
+      "char": "屮",
+      "pinyin": "chè",
+      "synthesis_text": "徹。",
+      "file": "045.mp3",
+      "sha256": "fe06d94f397d982c4efa3f6f9be449ded21d57c31e8132ca0979eb6b29129c08"
+    },
+    {
+      "id": 46,
+      "char": "山",
+      "pinyin": "shān",
+      "synthesis_text": "彡。",
+      "file": "046.mp3",
+      "sha256": "2672a0100684cb4293522ae148e78cc8b22f79384bf56f58734ddaaaba26d180"
+    },
+    {
+      "id": 47,
+      "char": "巛",
+      "pinyin": "chuān",
+      "synthesis_text": "穿。",
+      "file": "047.mp3",
+      "sha256": "67bba6d9ef206eb0a91235c17b9f3098fbec553681e06a866b660de1da3c0f5e"
+    },
+    {
+      "id": 48,
+      "char": "工",
+      "pinyin": "gōng",
+      "synthesis_text": "弓。",
+      "file": "048.mp3",
+      "sha256": "9e8f7cda9e9f537b522759d02fb5509f1c24cd5ab3127ec24caa93ef9df02d29"
+    },
+    {
+      "id": 49,
+      "char": "己",
+      "pinyin": "jǐ",
+      "synthesis_text": "己。",
+      "file": "049.mp3",
+      "sha256": "cb68f0144508f5021e349a093c8e1fe4701a525513bcbc09f16ad9c0b2d9ddee"
+    },
+    {
+      "id": 50,
+      "char": "巾",
+      "pinyin": "jīn",
+      "synthesis_text": "金。",
+      "file": "050.mp3",
+      "sha256": "6ead4ea96e5104d410baa938ea67c1768b2ecf581fcfb6cb615d573d565e0d8e"
+    },
+    {
+      "id": 51,
+      "char": "干",
+      "pinyin": "gān",
+      "synthesis_text": "甘。",
+      "file": "051.mp3",
+      "sha256": "aace9615ba5a8689e1dcf8f511374ff2db7e8e644d55c40c28daa420dfc90fc3"
+    },
+    {
+      "id": 52,
+      "char": "幺",
+      "pinyin": "yāo",
+      "synthesis_text": "腰。",
+      "file": "052.mp3",
+      "sha256": "297963cf1722696f900d1d9cc28e9e3509a432c28e8b333c78fc2e690f700818"
+    },
+    {
+      "id": 53,
+      "char": "广",
+      "pinyin": "yǎn",
+      "synthesis_text": "眼。",
+      "file": "053.mp3",
+      "sha256": "26c541184ebf84fae7e835b96742fc1220e56c3a894ebc5bd64d717b0cef061e"
+    },
+    {
+      "id": 54,
+      "char": "廴",
+      "pinyin": "yǐn",
+      "synthesis_text": "引。",
+      "file": "054.mp3",
+      "sha256": "c67e8983b68da8ec57f20734df50d597d24ac2db5fef1fa72613b3b0904c526e"
+    },
+    {
+      "id": 55,
+      "char": "廾",
+      "pinyin": "gǒng",
+      "synthesis_text": "拱。",
+      "file": "055.mp3",
+      "sha256": "932c738fb984f20162086aa790a9e996f6de7c3797fdf39ff1fb7460c7041663"
+    },
+    {
+      "id": 56,
+      "char": "弋",
+      "pinyin": "yì",
+      "synthesis_text": "意。",
+      "file": "056.mp3",
+      "sha256": "bfa17aa85f8268b050a7aad9ecbaea0b8a68fb0ed5e5137c733d14c0d9171392"
+    },
+    {
+      "id": 57,
+      "char": "弓",
+      "pinyin": "gōng",
+      "synthesis_text": "弓。",
+      "file": "057.mp3",
+      "sha256": "9e8f7cda9e9f537b522759d02fb5509f1c24cd5ab3127ec24caa93ef9df02d29"
+    },
+    {
+      "id": 58,
+      "char": "彐",
+      "pinyin": "jì",
+      "synthesis_text": "記。",
+      "file": "058.mp3",
+      "sha256": "3c76dcb110e3dd2ec0d5722844d613e86abd0c49b7cfd997adf523eaa2735466"
+    },
+    {
+      "id": 59,
+      "char": "彡",
+      "pinyin": "shān",
+      "synthesis_text": "彡。",
+      "file": "059.mp3",
+      "sha256": "2672a0100684cb4293522ae148e78cc8b22f79384bf56f58734ddaaaba26d180"
+    },
+    {
+      "id": 60,
+      "char": "彳",
+      "pinyin": "chì",
+      "synthesis_text": "翅。",
+      "file": "060.mp3",
+      "sha256": "3f411491944f2d18428e955cb103f0de3dadc03a97516f24a95d4bae093ea9be"
+    },
+    {
+      "id": 61,
+      "char": "心",
+      "pinyin": "xīn",
+      "synthesis_text": "辛。",
+      "file": "061.mp3",
+      "sha256": "62318a2a0677a18d342fe3667b8436ae8f76e18367a40f19394719eb93fa82c2"
+    },
+    {
+      "id": 62,
+      "char": "戈",
+      "pinyin": "gē",
+      "synthesis_text": "戈。",
+      "file": "062.mp3",
+      "sha256": "2de0c14c583183c5f3f2e188bfddf609e53e43dc67f921f87334bb592aec12a6"
+    },
+    {
+      "id": 63,
+      "char": "戶",
+      "pinyin": "hù",
+      "synthesis_text": "戶。",
+      "file": "063.mp3",
+      "sha256": "326818e5c34dd086afa1aac16537ec41db8b53699bf9db2641326b960d93fa6d"
+    },
+    {
+      "id": 64,
+      "char": "手",
+      "pinyin": "shǒu",
+      "synthesis_text": "首。",
+      "file": "064.mp3",
+      "sha256": "60404db7d3718e85368dc7bfbd00982cf6e821ae322a585cdefc9251890a29e7"
+    },
+    {
+      "id": 65,
+      "char": "支",
+      "pinyin": "zhī",
+      "synthesis_text": "支。",
+      "file": "065.mp3",
+      "sha256": "790d6dc9dcf9ceaff3d3fe85eedca08aebd966731bc0e2a3ead6fa5afaf261f7"
+    },
+    {
+      "id": 66,
+      "char": "攴",
+      "pinyin": "pū",
+      "synthesis_text": "撲。",
+      "file": "066.mp3",
+      "sha256": "186e3ca081c3084533533438cfc070169a24e59beb6fab0eb700727cac4fe666"
+    },
+    {
+      "id": 67,
+      "char": "文",
+      "pinyin": "wén",
+      "synthesis_text": "文。",
+      "file": "067.mp3",
+      "sha256": "8fb4e125a58110cd034ed8fea6d56f6b47c2840bc8b0f7d39dacca39caf5d040"
+    },
+    {
+      "id": 68,
+      "char": "斗",
+      "pinyin": "dǒu",
+      "synthesis_text": "斗。",
+      "file": "068.mp3",
+      "sha256": "9d2e737ce93c9e6e03923ba0a54895e0d6f5710f5fca496124a39a1fea52664d"
+    },
+    {
+      "id": 69,
+      "char": "斤",
+      "pinyin": "jīn",
+      "synthesis_text": "金。",
+      "file": "069.mp3",
+      "sha256": "6ead4ea96e5104d410baa938ea67c1768b2ecf581fcfb6cb615d573d565e0d8e"
+    },
+    {
+      "id": 70,
+      "char": "方",
+      "pinyin": "fāng",
+      "synthesis_text": "方。",
+      "file": "070.mp3",
+      "sha256": "467b612fca1d5d56a9f258dd29a8529c9945c8cbd29ce9ea174848e5e604cd6e"
+    },
+    {
+      "id": 71,
+      "char": "无",
+      "pinyin": "wú",
+      "synthesis_text": "吳。",
+      "file": "071.mp3",
+      "sha256": "a1fadcfa8c819870a177facc5e9fe46a1e7350f435a1d6a0604aedc7a0fc1969"
+    },
+    {
+      "id": 72,
+      "char": "日",
+      "pinyin": "rì",
+      "synthesis_text": "日。",
+      "file": "072.mp3",
+      "sha256": "d91b013015d8d9ed9f66cfea91613dbabb09f8249eb6bcafeb67b403c02609ab"
+    },
+    {
+      "id": 73,
+      "char": "曰",
+      "pinyin": "yuē",
+      "synthesis_text": "約。",
+      "file": "073.mp3",
+      "sha256": "e1a1661e2ac6dd8d88eb09b91972204822f6d417d5ec490fca547efb2739c9d0"
+    },
+    {
+      "id": 74,
+      "char": "月",
+      "pinyin": "yuè",
+      "synthesis_text": "月。",
+      "file": "074.mp3",
+      "sha256": "acbd9bf3eb077cef04026b3edb5b39a8a0cff134fd7d9ce63b1a7139efa7f79d"
+    },
+    {
+      "id": 75,
+      "char": "木",
+      "pinyin": "mù",
+      "synthesis_text": "目。",
+      "file": "075.mp3",
+      "sha256": "49d7d881c098afafdd5c59d9deb38c0ce124ba7e5d7e2033c22345107517a17e"
+    },
+    {
+      "id": 76,
+      "char": "欠",
+      "pinyin": "qiàn",
+      "synthesis_text": "欠。",
+      "file": "076.mp3",
+      "sha256": "cd9acd07104a9f69913ac0b3de7279bd798cc0a570c3c2a04b18c15b2ea074ae"
+    },
+    {
+      "id": 77,
+      "char": "止",
+      "pinyin": "zhǐ",
+      "synthesis_text": "紙。",
+      "file": "077.mp3",
+      "sha256": "1de00ec26e73a3b6faff620025e126a0f94acd172e5f2a9e1103dc5ff6d56b83"
+    },
+    {
+      "id": 78,
+      "char": "歹",
+      "pinyin": "dǎi",
+      "synthesis_text": "歹。",
+      "file": "078.mp3",
+      "sha256": "e4b18c8779cf437baf575c9146176871ac6f0c9d9a42cc5d7b89efe0d210559f"
+    },
+    {
+      "id": 79,
+      "char": "殳",
+      "pinyin": "shū",
+      "synthesis_text": "書。",
+      "file": "079.mp3",
+      "sha256": "9896ac6a8e56730eb120ae2e1af32ca4c94915291164624643ca1b7c62ffe8ab"
+    },
+    {
+      "id": 80,
+      "char": "毋",
+      "pinyin": "wú",
+      "synthesis_text": "吳。",
+      "file": "080.mp3",
+      "sha256": "a1fadcfa8c819870a177facc5e9fe46a1e7350f435a1d6a0604aedc7a0fc1969"
+    },
+    {
+      "id": 81,
+      "char": "比",
+      "pinyin": "bǐ",
+      "synthesis_text": "比。",
+      "file": "081.mp3",
+      "sha256": "57b4d2925a6a435d331c378d34ace4b52267a3be55ac7f05bd69609c1b284e3f"
+    },
+    {
+      "id": 82,
+      "char": "毛",
+      "pinyin": "máo",
+      "synthesis_text": "矛。",
+      "file": "082.mp3",
+      "sha256": "398e94448b44640f859f7e19c380dd265bc68859ae811bffa86ca1e0da6958d0"
+    },
+    {
+      "id": 83,
+      "char": "氏",
+      "pinyin": "shì",
+      "synthesis_text": "示。",
+      "file": "083.mp3",
+      "sha256": "e0ea2531f4bdc84e4125442c543a04323c89fb9915def38405952c2c9b73a809"
+    },
+    {
+      "id": 84,
+      "char": "气",
+      "pinyin": "qì",
+      "synthesis_text": "氣。",
+      "file": "084.mp3",
+      "sha256": "a51897c0118830563d32837b77704acf7ab3b1d1d8ce96d503f76cd33bb79bcd"
+    },
+    {
+      "id": 85,
+      "char": "水",
+      "pinyin": "shuǐ",
+      "synthesis_text": "水。",
+      "file": "085.mp3",
+      "sha256": "5a36876107823bc9c1a6bb51e0be301145fedd5bea65f32686a13ee0457b8b28"
+    },
+    {
+      "id": 86,
+      "char": "火",
+      "pinyin": "huǒ",
+      "synthesis_text": "火。",
+      "file": "086.mp3",
+      "sha256": "c9cf2446eca07ad8ded809ca8fff9019a5b064d442e321df32f981665555aecb"
+    },
+    {
+      "id": 87,
+      "char": "爪",
+      "pinyin": "zhǎo",
+      "synthesis_text": "找。",
+      "file": "087.mp3",
+      "sha256": "84b3ec602a232ffe40bd5b300f9dd8593d92c221e9f3cc51a95b40c62197799b"
+    },
+    {
+      "id": 88,
+      "char": "父",
+      "pinyin": "fù",
+      "synthesis_text": "阜。",
+      "file": "088.mp3",
+      "sha256": "880390056b7dbe3d5d2fec61f2a93249b023604f29d28ab52fe3002da1c5e305"
+    },
+    {
+      "id": 89,
+      "char": "爻",
+      "pinyin": "yáo",
+      "synthesis_text": "搖。",
+      "file": "089.mp3",
+      "sha256": "d7f23dfa16d12a2b0a0c9643adb5b2dc6bc8bad56309648d885ba5b1ff75c6fa"
+    },
+    {
+      "id": 90,
+      "char": "爿",
+      "pinyin": "qiáng",
+      "synthesis_text": "牆。",
+      "file": "090.mp3",
+      "sha256": "068aa91a04c33a383099fb6fb9fa3550daac51ae207aebe2a86ebe1e8d722a74"
+    },
+    {
+      "id": 91,
+      "char": "片",
+      "pinyin": "piàn",
+      "synthesis_text": "片。",
+      "file": "091.mp3",
+      "sha256": "6785a44022f1b1d4f413e9328441a60ab5a3c483b8cf74a5bfa328d959e08d65"
+    },
+    {
+      "id": 92,
+      "char": "牙",
+      "pinyin": "yá",
+      "synthesis_text": "牙。",
+      "file": "092.mp3",
+      "sha256": "412276260291863e0ad4ace33a149a2d1b97b70fa12da9666dbce683fcd9bcfd"
+    },
+    {
+      "id": 93,
+      "char": "牛",
+      "pinyin": "niú",
+      "synthesis_text": "牛。",
+      "file": "093.mp3",
+      "sha256": "32e6b74b4147cadd42090c8aaa2cb043460bde6695e39bf6c071032138a0f462"
+    },
+    {
+      "id": 94,
+      "char": "犬",
+      "pinyin": "quǎn",
+      "synthesis_text": "犬。",
+      "file": "094.mp3",
+      "sha256": "aef9e65706b27866e999370182818926369e83cb46b4aa6d0146bb3b62389c11"
+    },
+    {
+      "id": 95,
+      "char": "玄",
+      "pinyin": "xuán",
+      "synthesis_text": "玄。",
+      "file": "095.mp3",
+      "sha256": "ddcd7e5b3f6872afdef2f095fca5b07c1e43e7f449408c58ff51007fb4705df6"
+    },
+    {
+      "id": 96,
+      "char": "玉",
+      "pinyin": "yù",
+      "synthesis_text": "玉。",
+      "file": "096.mp3",
+      "sha256": "7ffac5c5e2bdefebe68317eb4fbde12089c150e3a8296fbe81cd92164dc44281"
+    },
+    {
+      "id": 97,
+      "char": "瓜",
+      "pinyin": "guā",
+      "synthesis_text": "瓜。",
+      "file": "097.mp3",
+      "sha256": "9464a1a38496acb6027c92126206b57acf4fb5248742c0ce322e1a7986bed9de"
+    },
+    {
+      "id": 98,
+      "char": "瓦",
+      "pinyin": "wǎ",
+      "synthesis_text": "瓦。",
+      "file": "098.mp3",
+      "sha256": "e1b3422a3060fa84f31ef404d3388ce8f5a67a928de828918baeeeeff322dbad"
+    },
+    {
+      "id": 99,
+      "char": "甘",
+      "pinyin": "gān",
+      "synthesis_text": "甘。",
+      "file": "099.mp3",
+      "sha256": "aace9615ba5a8689e1dcf8f511374ff2db7e8e644d55c40c28daa420dfc90fc3"
+    },
+    {
+      "id": 100,
+      "char": "生",
+      "pinyin": "shēng",
+      "synthesis_text": "生。",
+      "file": "100.mp3",
+      "sha256": "18a272b4fdf3952c00932fe0862a752ff5f679074c71f019e8a00fea074785da"
+    },
+    {
+      "id": 101,
+      "char": "用",
+      "pinyin": "yòng",
+      "synthesis_text": "用。",
+      "file": "101.mp3",
+      "sha256": "236b0cd6cc9af295b77d0cc33ca43e7bf48b337a390a7f44a4bd43d47f0e7023"
+    },
+    {
+      "id": 102,
+      "char": "田",
+      "pinyin": "tián",
+      "synthesis_text": "田。",
+      "file": "102.mp3",
+      "sha256": "49d6d9be5e1c3e2cc775ce38202000a9f85e031f4a4f37c4d7097cd96d3cfe1c"
+    },
+    {
+      "id": 103,
+      "char": "疋",
+      "pinyin": "pǐ",
+      "synthesis_text": "匹。",
+      "file": "103.mp3",
+      "sha256": "b9942a5df9c2a696a16cfdca8f86ca2cf828d4af5d6ce87623240c4dff5f3e4f"
+    },
+    {
+      "id": 104,
+      "char": "疒",
+      "pinyin": "nè",
+      "synthesis_text": "訥。",
+      "file": "104.mp3",
+      "sha256": "7c95b55fae06b8a62fc8ad27b5650c4f51222da1d4a7a04c8f9e1a2f005180fc"
+    },
+    {
+      "id": 105,
+      "char": "癶",
+      "pinyin": "bō",
+      "synthesis_text": "波。",
+      "file": "105.mp3",
+      "sha256": "343e50c8400b4c551e5f9e9bfd39609734c2790c5daeb4bfb026a832a2037735"
+    },
+    {
+      "id": 106,
+      "char": "白",
+      "pinyin": "bái",
+      "synthesis_text": "白。",
+      "file": "106.mp3",
+      "sha256": "523457ace021b6db6b3a682541e852ee8ebb919dd51c3b080af9041e1139ef23"
+    },
+    {
+      "id": 107,
+      "char": "皮",
+      "pinyin": "pí",
+      "synthesis_text": "皮。",
+      "file": "107.mp3",
+      "sha256": "c4527eed284a228f0e6a4083d010a1dec022204797ec496cfb119e9e84d4eb48"
+    },
+    {
+      "id": 108,
+      "char": "皿",
+      "pinyin": "mǐn",
+      "synthesis_text": "敏。",
+      "file": "108.mp3",
+      "sha256": "2938cfc2a15abe4e20e96619a11f8e1dcd81a1fcdb88d35e5c20bf1017d65145"
+    },
+    {
+      "id": 109,
+      "char": "目",
+      "pinyin": "mù",
+      "synthesis_text": "目。",
+      "file": "109.mp3",
+      "sha256": "49d7d881c098afafdd5c59d9deb38c0ce124ba7e5d7e2033c22345107517a17e"
+    },
+    {
+      "id": 110,
+      "char": "矛",
+      "pinyin": "máo",
+      "synthesis_text": "矛。",
+      "file": "110.mp3",
+      "sha256": "398e94448b44640f859f7e19c380dd265bc68859ae811bffa86ca1e0da6958d0"
+    },
+    {
+      "id": 111,
+      "char": "矢",
+      "pinyin": "shǐ",
+      "synthesis_text": "豕。",
+      "file": "111.mp3",
+      "sha256": "4f145f9286df236463beb477c71321806518621c12d0102e90986ab3effddf37"
+    },
+    {
+      "id": 112,
+      "char": "石",
+      "pinyin": "shí",
+      "synthesis_text": "食。",
+      "file": "112.mp3",
+      "sha256": "917672dac8ebe24b264bb005479f44b840022ee59777f7a719829569817adb1b"
+    },
+    {
+      "id": 113,
+      "char": "示",
+      "pinyin": "shì",
+      "synthesis_text": "示。",
+      "file": "113.mp3",
+      "sha256": "e0ea2531f4bdc84e4125442c543a04323c89fb9915def38405952c2c9b73a809"
+    },
+    {
+      "id": 114,
+      "char": "禸",
+      "pinyin": "róu",
+      "synthesis_text": "柔。",
+      "file": "114.mp3",
+      "sha256": "a8ce22434c95865ef14006be55246f8ec6715ee2e61d86bad4d8f19a4fad34e9"
+    },
+    {
+      "id": 115,
+      "char": "禾",
+      "pinyin": "hé",
+      "synthesis_text": "禾。",
+      "file": "115.mp3",
+      "sha256": "7b79550aadeb9affab1e80046530f8a3fd31357bdf2be5eb435ccc1dad6c46ba"
+    },
+    {
+      "id": 116,
+      "char": "穴",
+      "pinyin": "xué",
+      "synthesis_text": "穴。",
+      "file": "116.mp3",
+      "sha256": "ca03f6fee16605cd86e436f841cab1a97648757b1947f24e58a9fb0e429ad321"
+    },
+    {
+      "id": 117,
+      "char": "立",
+      "pinyin": "lì",
+      "synthesis_text": "力。",
+      "file": "117.mp3",
+      "sha256": "0cb0c9c3e2f706abb8af014e955e4068d10e10006d1ba746e715ebb8783c1539"
+    },
+    {
+      "id": 118,
+      "char": "竹",
+      "pinyin": "zhú",
+      "synthesis_text": "竹。",
+      "file": "118.mp3",
+      "sha256": "ed794f1b477c2666a9d82dff32ec73fe487faf8b847f67342e0874c867a77349"
+    },
+    {
+      "id": 119,
+      "char": "米",
+      "pinyin": "mǐ",
+      "synthesis_text": "米。",
+      "file": "119.mp3",
+      "sha256": "92cc2eef7206f194ff5ace6b151968c4e1dcc1c62094828aad7a8b3ac8c67808"
+    },
+    {
+      "id": 120,
+      "char": "糸",
+      "pinyin": "mì",
+      "synthesis_text": "密。",
+      "file": "120.mp3",
+      "sha256": "ced3c1a736a3fe37049489c917b2abd73749407e515f924217676dd7d084380d"
+    },
+    {
+      "id": 121,
+      "char": "缶",
+      "pinyin": "fǒu",
+      "synthesis_text": "否。",
+      "file": "121.mp3",
+      "sha256": "3754c786d25b3048cb7d57e450bdc6b8e91713c9b9ab69830865f1506cd98e27"
+    },
+    {
+      "id": 122,
+      "char": "网",
+      "pinyin": "wǎng",
+      "synthesis_text": "往。",
+      "file": "122.mp3",
+      "sha256": "50299be1b16ea1af43300833c0f77378e6fedc255762dd7e4fdc7d7b4c7f1c1c"
+    },
+    {
+      "id": 123,
+      "char": "羊",
+      "pinyin": "yáng",
+      "synthesis_text": "羊。",
+      "file": "123.mp3",
+      "sha256": "99ce6178d2edba736933e856e20753f95dcfcfb6da43ff52fa701c068c1e6743"
+    },
+    {
+      "id": 124,
+      "char": "羽",
+      "pinyin": "yǔ",
+      "synthesis_text": "雨。",
+      "file": "124.mp3",
+      "sha256": "4a9acfd386612411e931b4fca08e9e7e342934b8eb0ab09c463bd0d58131f93b"
+    },
+    {
+      "id": 125,
+      "char": "老",
+      "pinyin": "lǎo",
+      "synthesis_text": "老。",
+      "file": "125.mp3",
+      "sha256": "d8e74a439a67324a5c653547e3bf5c31b5369cbf1f30a3e6184314642c5b6db9"
+    },
+    {
+      "id": 126,
+      "char": "而",
+      "pinyin": "ér",
+      "synthesis_text": "而。",
+      "file": "126.mp3",
+      "sha256": "f64f14fec43690b0d2446aed767fc9114134bb2c0cf2869d728707896a4cfca5"
+    },
+    {
+      "id": 127,
+      "char": "耒",
+      "pinyin": "lěi",
+      "synthesis_text": "壘。",
+      "file": "127.mp3",
+      "sha256": "658e4187e2a20b8c3bb1d9f65e98afcb75ec30f3f1d8de5b45dec15c20cbc611"
+    },
+    {
+      "id": 128,
+      "char": "耳",
+      "pinyin": "ěr",
+      "synthesis_text": "耳。",
+      "file": "128.mp3",
+      "sha256": "b085377242491991b753aae1d7a4b8eb4940dd7ef2589263a6a8851a2b55ec35"
+    },
+    {
+      "id": 129,
+      "char": "聿",
+      "pinyin": "yù",
+      "synthesis_text": "玉。",
+      "file": "129.mp3",
+      "sha256": "7ffac5c5e2bdefebe68317eb4fbde12089c150e3a8296fbe81cd92164dc44281"
+    },
+    {
+      "id": 130,
+      "char": "肉",
+      "pinyin": "ròu",
+      "synthesis_text": "肉。",
+      "file": "130.mp3",
+      "sha256": "f52b31cde9366f110907ed2789200d8429dc4da7d0e7688be1b54de4013abdd3"
+    },
+    {
+      "id": 131,
+      "char": "臣",
+      "pinyin": "chén",
+      "synthesis_text": "辰。",
+      "file": "131.mp3",
+      "sha256": "6cba4b20b537df396ca0f62e07ff9282e3175b5c2ff7db0425f50dddd8cb07b7"
+    },
+    {
+      "id": 132,
+      "char": "自",
+      "pinyin": "zì",
+      "synthesis_text": "自。",
+      "file": "132.mp3",
+      "sha256": "3cbeaf7216e539f6dba10db977e306783d137767133f6d8eb7b7ceb6ea34b14e"
+    },
+    {
+      "id": 133,
+      "char": "至",
+      "pinyin": "zhì",
+      "synthesis_text": "志。",
+      "file": "133.mp3",
+      "sha256": "33acff0703deab52e4cf8c411c4e0ae6e7d229c5e0096ef5f4883870132d1794"
+    },
+    {
+      "id": 134,
+      "char": "臼",
+      "pinyin": "jiù",
+      "synthesis_text": "臼。",
+      "file": "134.mp3",
+      "sha256": "cbfec95c3c0f14afc94dd56f35c673815fae2d89a26a6dc621fab43cd82b7df3"
+    },
+    {
+      "id": 135,
+      "char": "舌",
+      "pinyin": "shé",
+      "synthesis_text": "舌。",
+      "file": "135.mp3",
+      "sha256": "ce16a2b319f3b3f8b75c8b58ee61b8bfd03077fed876b9abccc1e4b239205f17"
+    },
+    {
+      "id": 136,
+      "char": "舛",
+      "pinyin": "chuǎn",
+      "synthesis_text": "喘。",
+      "file": "136.mp3",
+      "sha256": "a3e53159aa1d229ea650bc45492f83da081c19877037d263ab1f04ca76973ced"
+    },
+    {
+      "id": 137,
+      "char": "舟",
+      "pinyin": "zhōu",
+      "synthesis_text": "舟。",
+      "file": "137.mp3",
+      "sha256": "25f91452063ba479bd69b72c4b77fb887fe7104dfad19825228447d849aede7a"
+    },
+    {
+      "id": 138,
+      "char": "艮",
+      "pinyin": "gèn",
+      "synthesis_text": "亙。",
+      "file": "138.mp3",
+      "sha256": "4f94b90ec7fac03825f94f2c8a3f7b4f86fe8a8e0d45cd242feb862e4fc517ef"
+    },
+    {
+      "id": 139,
+      "char": "色",
+      "pinyin": "sè",
+      "synthesis_text": "色。",
+      "file": "139.mp3",
+      "sha256": "07a4d44cf75d9c871793f746cf0e91c1802ab3c15461286afe8608e3f22891b3"
+    },
+    {
+      "id": 140,
+      "char": "艸",
+      "pinyin": "cǎo",
+      "synthesis_text": "草。",
+      "file": "140.mp3",
+      "sha256": "2c984ca7f77176917c51e11a9871ab875212078ff101121377a6ed5e89a299ca"
+    },
+    {
+      "id": 141,
+      "char": "虍",
+      "pinyin": "hū",
+      "synthesis_text": "呼。",
+      "file": "141.mp3",
+      "sha256": "0cebb0f28dd3e127dde8ec3777c1434cfe24c5f4bb1d840ed3d1bc61f5691ffb"
+    },
+    {
+      "id": 142,
+      "char": "虫",
+      "pinyin": "chóng",
+      "synthesis_text": "虫。",
+      "file": "142.mp3",
+      "sha256": "b65ed860ddfd68a4666fba0dbc974ed452aa263f5cab450d20247a88d1305ff3"
+    },
+    {
+      "id": 143,
+      "char": "血",
+      "pinyin": "xuè",
+      "synthesis_text": "血。",
+      "file": "143.mp3",
+      "sha256": "260a496397a20e62c034ac564c996d6dd7b9d896482230c798cfce7d69dd1781"
+    },
+    {
+      "id": 144,
+      "char": "行",
+      "pinyin": "xíng",
+      "synthesis_text": "行。",
+      "file": "144.mp3",
+      "sha256": "ad586091126b66a51040993a0d7f3bad71c43832b702ef69e598ef8e8ee9a33d"
+    },
+    {
+      "id": 145,
+      "char": "衣",
+      "pinyin": "yī",
+      "synthesis_text": "衣。",
+      "file": "145.mp3",
+      "sha256": "7c69c638ad089ab4ad41c3e97fa1401d780639a81a3581cf322c9b21ea57c33f"
+    },
+    {
+      "id": 146,
+      "char": "襾",
+      "pinyin": "yà",
+      "synthesis_text": "亞。",
+      "file": "146.mp3",
+      "sha256": "4c782eaed0b718ebd61324856af26ecde15d3011660322b5448c2b20260e640b"
+    },
+    {
+      "id": 147,
+      "char": "見",
+      "pinyin": "jiàn",
+      "synthesis_text": "見。",
+      "file": "147.mp3",
+      "sha256": "ea3146d475985b8d7dd2f06f19abbbf758b216f42e8e2a0168202e97f35e29e4"
+    },
+    {
+      "id": 148,
+      "char": "角",
+      "pinyin": "jiǎo",
+      "synthesis_text": "角。",
+      "file": "148.mp3",
+      "sha256": "3f56cec9cadaf4c6a4d26e67d5e355ea5e37808fc9b15962189922a004394411"
+    },
+    {
+      "id": 149,
+      "char": "言",
+      "pinyin": "yán",
+      "synthesis_text": "言。",
+      "file": "149.mp3",
+      "sha256": "c5f44ee3b59c766d1ec450edac2e3dee838251935717d2a0d82af1d3868c59d9"
+    },
+    {
+      "id": 150,
+      "char": "谷",
+      "pinyin": "gǔ",
+      "synthesis_text": "鼓。",
+      "file": "150.mp3",
+      "sha256": "86c94d6179c11921914e5387252b43b1d83a28f8b987b718444b0367306dd964"
+    },
+    {
+      "id": 151,
+      "char": "豆",
+      "pinyin": "dòu",
+      "synthesis_text": "豆。",
+      "file": "151.mp3",
+      "sha256": "1840876cce296ca7d0fb0881feab7a5adabb65a9239871ce5a5671962ed30b4a"
+    },
+    {
+      "id": 152,
+      "char": "豕",
+      "pinyin": "shǐ",
+      "synthesis_text": "豕。",
+      "file": "152.mp3",
+      "sha256": "4f145f9286df236463beb477c71321806518621c12d0102e90986ab3effddf37"
+    },
+    {
+      "id": 153,
+      "char": "豸",
+      "pinyin": "zhì",
+      "synthesis_text": "志。",
+      "file": "153.mp3",
+      "sha256": "33acff0703deab52e4cf8c411c4e0ae6e7d229c5e0096ef5f4883870132d1794"
+    },
+    {
+      "id": 154,
+      "char": "貝",
+      "pinyin": "bèi",
+      "synthesis_text": "貝。",
+      "file": "154.mp3",
+      "sha256": "4cd308b14be75c2eeba5c7001616363c1c882c53ca64bc6e8cb2fe6ae4dca3b8"
+    },
+    {
+      "id": 155,
+      "char": "赤",
+      "pinyin": "chì",
+      "synthesis_text": "翅。",
+      "file": "155.mp3",
+      "sha256": "3f411491944f2d18428e955cb103f0de3dadc03a97516f24a95d4bae093ea9be"
+    },
+    {
+      "id": 156,
+      "char": "走",
+      "pinyin": "zǒu",
+      "synthesis_text": "走。",
+      "file": "156.mp3",
+      "sha256": "4f49a80f96a8d7dda895e4d451967390ad08581f0d2989dd2fd6e490d0f1e517"
+    },
+    {
+      "id": 157,
+      "char": "足",
+      "pinyin": "zú",
+      "synthesis_text": "足。",
+      "file": "157.mp3",
+      "sha256": "aa2a630e9e80551548e76b84d5d223e9ddea49054b9050f66fabde5d7a1907a3"
+    },
+    {
+      "id": 158,
+      "char": "身",
+      "pinyin": "shēn",
+      "synthesis_text": "身。",
+      "file": "158.mp3",
+      "sha256": "5458f65e94dafeb5e67c5d683a924ff47d10b6727b58f6a5516e7e184425a58f"
+    },
+    {
+      "id": 159,
+      "char": "車",
+      "pinyin": "chē",
+      "synthesis_text": "車。",
+      "file": "159.mp3",
+      "sha256": "485c2eff85fea86dbf18607dadc8acee73369193a7b7f9744d1fb2f661545399"
+    },
+    {
+      "id": 160,
+      "char": "辛",
+      "pinyin": "xīn",
+      "synthesis_text": "辛。",
+      "file": "160.mp3",
+      "sha256": "62318a2a0677a18d342fe3667b8436ae8f76e18367a40f19394719eb93fa82c2"
+    },
+    {
+      "id": 161,
+      "char": "辰",
+      "pinyin": "chén",
+      "synthesis_text": "辰。",
+      "file": "161.mp3",
+      "sha256": "6cba4b20b537df396ca0f62e07ff9282e3175b5c2ff7db0425f50dddd8cb07b7"
+    },
+    {
+      "id": 162,
+      "char": "辵",
+      "pinyin": "chuò",
+      "synthesis_text": "綽。",
+      "file": "162.mp3",
+      "sha256": "66457a72c3aaec897bedde5983328e5e3ed65cf79f8e7d9231e3787711b50dc3"
+    },
+    {
+      "id": 163,
+      "char": "邑",
+      "pinyin": "yì",
+      "synthesis_text": "意。",
+      "file": "163.mp3",
+      "sha256": "bfa17aa85f8268b050a7aad9ecbaea0b8a68fb0ed5e5137c733d14c0d9171392"
+    },
+    {
+      "id": 164,
+      "char": "酉",
+      "pinyin": "yǒu",
+      "synthesis_text": "有。",
+      "file": "164.mp3",
+      "sha256": "b39a107b6f66a18743edd6783c3f6dd5ca6348ec88086d342e98d8a896975879"
+    },
+    {
+      "id": 165,
+      "char": "釆",
+      "pinyin": "biàn",
+      "synthesis_text": "變。",
+      "file": "165.mp3",
+      "sha256": "67f468099ab7c630fd92feba3978ae6a5b4d4e45b8d71e39bee58fb1a07ac057"
+    },
+    {
+      "id": 166,
+      "char": "里",
+      "pinyin": "lǐ",
+      "synthesis_text": "里。",
+      "file": "166.mp3",
+      "sha256": "a743e9cffa061febce42c00c97e0eedc34c859b5f4ecc884fcf219b95ef26d01"
+    },
+    {
+      "id": 167,
+      "char": "金",
+      "pinyin": "jīn",
+      "synthesis_text": "金。",
+      "file": "167.mp3",
+      "sha256": "6ead4ea96e5104d410baa938ea67c1768b2ecf581fcfb6cb615d573d565e0d8e"
+    },
+    {
+      "id": 168,
+      "char": "長",
+      "pinyin": "cháng",
+      "synthesis_text": "長。",
+      "file": "168.mp3",
+      "sha256": "82a91c872150e20f0beb6f0bdb9ddf499ba1a562e46c81211e895a1f1f4dea8a"
+    },
+    {
+      "id": 169,
+      "char": "門",
+      "pinyin": "mén",
+      "synthesis_text": "門。",
+      "file": "169.mp3",
+      "sha256": "29d1624f8236a18ea0aee493e00b571816860421d88fb3f08de62f8d03ad9e2d"
+    },
+    {
+      "id": 170,
+      "char": "阜",
+      "pinyin": "fù",
+      "synthesis_text": "阜。",
+      "file": "170.mp3",
+      "sha256": "880390056b7dbe3d5d2fec61f2a93249b023604f29d28ab52fe3002da1c5e305"
+    },
+    {
+      "id": 171,
+      "char": "隶",
+      "pinyin": "lì",
+      "synthesis_text": "力。",
+      "file": "171.mp3",
+      "sha256": "0cb0c9c3e2f706abb8af014e955e4068d10e10006d1ba746e715ebb8783c1539"
+    },
+    {
+      "id": 172,
+      "char": "隹",
+      "pinyin": "zhuī",
+      "synthesis_text": "追。",
+      "file": "172.mp3",
+      "sha256": "03b4f5e75d9232e2625456f4426e156f26e271b710e39f127a1f1b1b27bd38f5"
+    },
+    {
+      "id": 173,
+      "char": "雨",
+      "pinyin": "yǔ",
+      "synthesis_text": "雨。",
+      "file": "173.mp3",
+      "sha256": "4a9acfd386612411e931b4fca08e9e7e342934b8eb0ab09c463bd0d58131f93b"
+    },
+    {
+      "id": 174,
+      "char": "青",
+      "pinyin": "qīng",
+      "synthesis_text": "青。",
+      "file": "174.mp3",
+      "sha256": "9c20a2335a9f2cf109ecec263cbd965d1fdf47068ef7aea1915abfd27e5c60bd"
+    },
+    {
+      "id": 175,
+      "char": "非",
+      "pinyin": "fēi",
+      "synthesis_text": "飛。",
+      "file": "175.mp3",
+      "sha256": "315c8b365a5e17f26fc7d66b7722d8be870279ea23b03899bd68151945c2a1c3"
+    },
+    {
+      "id": 176,
+      "char": "面",
+      "pinyin": "miàn",
+      "synthesis_text": "面。",
+      "file": "176.mp3",
+      "sha256": "bf05f9844018604fd31cbb34f3adfa5955e09305fc642439c20743e5f6a89b18"
+    },
+    {
+      "id": 177,
+      "char": "革",
+      "pinyin": "gé",
+      "synthesis_text": "革。",
+      "file": "177.mp3",
+      "sha256": "30aeda5268acfddec8433259f3b8fbf4710fbc81783f26c7eeb00263897fa310"
+    },
+    {
+      "id": 178,
+      "char": "韋",
+      "pinyin": "wéi",
+      "synthesis_text": "圍。",
+      "file": "178.mp3",
+      "sha256": "363fa033c72e24b498fbfb5b2a2d230e06804f40060915fa12080076cc5dcd32"
+    },
+    {
+      "id": 179,
+      "char": "韭",
+      "pinyin": "jiǔ",
+      "synthesis_text": "韭。",
+      "file": "179.mp3",
+      "sha256": "779939286e2410bedd4a2cc5a69b240feb90c020d5b1c2a1f797f1a766d651f8"
+    },
+    {
+      "id": 180,
+      "char": "音",
+      "pinyin": "yīn",
+      "synthesis_text": "音。",
+      "file": "180.mp3",
+      "sha256": "3f331fd93c8e1ef048954c478aa290d2c63deacac522ed49a3e01b22ab1594bc"
+    },
+    {
+      "id": 181,
+      "char": "頁",
+      "pinyin": "yè",
+      "synthesis_text": "頁。",
+      "file": "181.mp3",
+      "sha256": "d31bf8155d3cf2a9320d04e0a56de4b5c5cf04f7c26a26bcc220582be81c482b"
+    },
+    {
+      "id": 182,
+      "char": "風",
+      "pinyin": "fēng",
+      "synthesis_text": "風。",
+      "file": "182.mp3",
+      "sha256": "f514a6e76d35627ed3d59af0077546d5eaaec640795d038ca47eac9a4c5943a5"
+    },
+    {
+      "id": 183,
+      "char": "飛",
+      "pinyin": "fēi",
+      "synthesis_text": "飛。",
+      "file": "183.mp3",
+      "sha256": "315c8b365a5e17f26fc7d66b7722d8be870279ea23b03899bd68151945c2a1c3"
+    },
+    {
+      "id": 184,
+      "char": "食",
+      "pinyin": "shí",
+      "synthesis_text": "食。",
+      "file": "184.mp3",
+      "sha256": "917672dac8ebe24b264bb005479f44b840022ee59777f7a719829569817adb1b"
+    },
+    {
+      "id": 185,
+      "char": "首",
+      "pinyin": "shǒu",
+      "synthesis_text": "首。",
+      "file": "185.mp3",
+      "sha256": "60404db7d3718e85368dc7bfbd00982cf6e821ae322a585cdefc9251890a29e7"
+    },
+    {
+      "id": 186,
+      "char": "香",
+      "pinyin": "xiāng",
+      "synthesis_text": "香。",
+      "file": "186.mp3",
+      "sha256": "9c2cd6334129f72d2957b102ffcd860aee198ddb46feaa1ef306a75f79913fc4"
+    },
+    {
+      "id": 187,
+      "char": "馬",
+      "pinyin": "mǎ",
+      "synthesis_text": "馬。",
+      "file": "187.mp3",
+      "sha256": "8fafd349ca19c6a3ee562f7e8da29a9079a54097a41e8d1ee27b8fececffd21d"
+    },
+    {
+      "id": 188,
+      "char": "骨",
+      "pinyin": "gǔ",
+      "synthesis_text": "鼓。",
+      "file": "188.mp3",
+      "sha256": "86c94d6179c11921914e5387252b43b1d83a28f8b987b718444b0367306dd964"
+    },
+    {
+      "id": 189,
+      "char": "高",
+      "pinyin": "gāo",
+      "synthesis_text": "高。",
+      "file": "189.mp3",
+      "sha256": "942351f1739949ee0fb90cc4ae0ddd42938e0e20ab78cf1289fd245f7da34bd0"
+    },
+    {
+      "id": 190,
+      "char": "髟",
+      "pinyin": "biāo",
+      "synthesis_text": "標。",
+      "file": "190.mp3",
+      "sha256": "f3e12f1fe7184222cd44d16ce036e89a75e655175e38da85c8f2d74e41fb39a1"
+    },
+    {
+      "id": 191,
+      "char": "鬥",
+      "pinyin": "dòu",
+      "synthesis_text": "豆。",
+      "file": "191.mp3",
+      "sha256": "1840876cce296ca7d0fb0881feab7a5adabb65a9239871ce5a5671962ed30b4a"
+    },
+    {
+      "id": 192,
+      "char": "鬯",
+      "pinyin": "chàng",
+      "synthesis_text": "唱。",
+      "file": "192.mp3",
+      "sha256": "7b7c89da20a3ce34ba5f1557d5f13bb1fa3d17ebed285fbfd45ba7488022fa71"
+    },
+    {
+      "id": 193,
+      "char": "鬲",
+      "pinyin": "lì",
+      "synthesis_text": "力。",
+      "file": "193.mp3",
+      "sha256": "0cb0c9c3e2f706abb8af014e955e4068d10e10006d1ba746e715ebb8783c1539"
+    },
+    {
+      "id": 194,
+      "char": "鬼",
+      "pinyin": "guǐ",
+      "synthesis_text": "鬼。",
+      "file": "194.mp3",
+      "sha256": "9656163f617c80f5970fc92ac8f5130b705203beeeb383424dcc52a0f5affd2f"
+    },
+    {
+      "id": 195,
+      "char": "魚",
+      "pinyin": "yú",
+      "synthesis_text": "魚。",
+      "file": "195.mp3",
+      "sha256": "059a78890ff420439bcec7c5c083a0cbaff8936958a66c75c77cd96599e00172"
+    },
+    {
+      "id": 196,
+      "char": "鳥",
+      "pinyin": "niǎo",
+      "synthesis_text": "鳥。",
+      "file": "196.mp3",
+      "sha256": "7e6010c16e510593d22f863d7d9bb599358ed9e09aee0b1b7827883d80e9ec16"
+    },
+    {
+      "id": 197,
+      "char": "鹵",
+      "pinyin": "lǔ",
+      "synthesis_text": "魯。",
+      "file": "197.mp3",
+      "sha256": "38d285f7288f0be12993188a190491c0da916da1cd0e24c5b27cf8f29b45d10b"
+    },
+    {
+      "id": 198,
+      "char": "鹿",
+      "pinyin": "lù",
+      "synthesis_text": "鹿。",
+      "file": "198.mp3",
+      "sha256": "6d45b24ec75da488d7be2ba34676c95b00a1af4415b0ff3bf824e03e65aae5be"
+    },
+    {
+      "id": 199,
+      "char": "麥",
+      "pinyin": "mài",
+      "synthesis_text": "麥。",
+      "file": "199.mp3",
+      "sha256": "44bb3ed55070b0e8a10431dfbf0c17e320b8fbb8a518606448482b551d11d5a2"
+    },
+    {
+      "id": 200,
+      "char": "麻",
+      "pinyin": "má",
+      "synthesis_text": "麻。",
+      "file": "200.mp3",
+      "sha256": "8ba4768f6bb3968225af9a0b3406758383a94dc948bd57b245dc79a71696d6f3"
+    },
+    {
+      "id": 201,
+      "char": "黃",
+      "pinyin": "huáng",
+      "synthesis_text": "黃。",
+      "file": "201.mp3",
+      "sha256": "4295b1a4698f2e9345704324e175febdf36407891ecef64d40bd10e6e50489ae"
+    },
+    {
+      "id": 202,
+      "char": "黍",
+      "pinyin": "shǔ",
+      "synthesis_text": "鼠。",
+      "file": "202.mp3",
+      "sha256": "94af7265839b28fc98ec7e91a80ad733e246035ede96f1284f92adcb22769a3d"
+    },
+    {
+      "id": 203,
+      "char": "黑",
+      "pinyin": "hēi",
+      "synthesis_text": "黑。",
+      "file": "203.mp3",
+      "sha256": "b38f5d2bf01295c3210b90ffaacb3817796884755b50d3a4ad9fb11cfd4c183b"
+    },
+    {
+      "id": 204,
+      "char": "黹",
+      "pinyin": "zhǐ",
+      "synthesis_text": "紙。",
+      "file": "204.mp3",
+      "sha256": "1de00ec26e73a3b6faff620025e126a0f94acd172e5f2a9e1103dc5ff6d56b83"
+    },
+    {
+      "id": 205,
+      "char": "黽",
+      "pinyin": "mǐn",
+      "synthesis_text": "敏。",
+      "file": "205.mp3",
+      "sha256": "2938cfc2a15abe4e20e96619a11f8e1dcd81a1fcdb88d35e5c20bf1017d65145"
+    },
+    {
+      "id": 206,
+      "char": "鼎",
+      "pinyin": "dǐng",
+      "synthesis_text": "鼎。",
+      "file": "206.mp3",
+      "sha256": "fa6485022b7e197176df6f84f2bc4257fd9526789fd19195fadf84cfe3f074e8"
+    },
+    {
+      "id": 207,
+      "char": "鼓",
+      "pinyin": "gǔ",
+      "synthesis_text": "鼓。",
+      "file": "207.mp3",
+      "sha256": "86c94d6179c11921914e5387252b43b1d83a28f8b987b718444b0367306dd964"
+    },
+    {
+      "id": 208,
+      "char": "鼠",
+      "pinyin": "shǔ",
+      "synthesis_text": "鼠。",
+      "file": "208.mp3",
+      "sha256": "94af7265839b28fc98ec7e91a80ad733e246035ede96f1284f92adcb22769a3d"
+    },
+    {
+      "id": 209,
+      "char": "鼻",
+      "pinyin": "bí",
+      "synthesis_text": "鼻。",
+      "file": "209.mp3",
+      "sha256": "cff062aec484dd925d04863d31082944d3418cc373b4f34b586f741fc742a07c"
+    },
+    {
+      "id": 210,
+      "char": "齊",
+      "pinyin": "qí",
+      "synthesis_text": "齊。",
+      "file": "210.mp3",
+      "sha256": "fd33357f7b60ca1d54611ebeda48e00dd1e093155e97622c5d14f89d03ae1e70"
+    },
+    {
+      "id": 211,
+      "char": "齒",
+      "pinyin": "chǐ",
+      "synthesis_text": "齒。",
+      "file": "211.mp3",
+      "sha256": "36c147bbf313072a7636e01d355d709c87fe425f5ac4ae17a20119b2368f59ee"
+    },
+    {
+      "id": 212,
+      "char": "龍",
+      "pinyin": "lóng",
+      "synthesis_text": "龍。",
+      "file": "212.mp3",
+      "sha256": "7a9fedb18fc1e0f6cfd748d2d24a626205b0e1c364408ec9ebe3702cc8d791e4"
+    },
+    {
+      "id": 213,
+      "char": "龜",
+      "pinyin": "guī",
+      "synthesis_text": "龜。",
+      "file": "213.mp3",
+      "sha256": "354ebe988719094b332c77de5ba770683764e44bf2dda36d9659eeb9d8194616"
+    },
+    {
+      "id": 214,
+      "char": "龠",
+      "pinyin": "yuè",
+      "synthesis_text": "月。",
+      "file": "214.mp3",
+      "sha256": "acbd9bf3eb077cef04026b3edb5b39a8a0cff134fd7d9ce63b1a7139efa7f79d"
+    }
+  ]
+}

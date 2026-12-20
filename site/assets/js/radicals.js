@@ -14,6 +14,84 @@
     if (!Array.isArray(saved)) throw new Error('Invalid progress');
     known = new Set(saved.filter(id => Number.isInteger(id) && validIds.has(id)));
   } catch { storageError(); }
+  const audioTimeoutMs = 15000;
+  let activeAudio = null, activeId = null, activeRate = 1, audioLoading = false, audioTimer = null, audioVersion = 0;
+  function syncAudioControls() {
+    document.querySelectorAll('[data-audio]').forEach(button => {
+      const active = Number(button.dataset.audio) === activeId && Number(button.dataset.rate) === activeRate;
+      button.hidden = false;
+      if (!button.dataset.audioLabel) button.dataset.audioLabel = button.getAttribute('aria-label');
+      button.setAttribute('aria-label', active ? `Dừng đọc bộ ${button.dataset.audio}` : button.dataset.audioLabel);
+      button.setAttribute('aria-pressed', String(active));
+      button.setAttribute('aria-busy', String(active && audioLoading));
+      button.querySelector('span').textContent = active ? (audioLoading ? 'Dừng tải' : 'Dừng âm') : (Number(button.dataset.rate) === 1 ? 'Nghe âm' : 'Nghe chậm');
+    });
+    $('rad-audio-stop').disabled = activeAudio === null;
+  }
+  function stopAudio(message = '') {
+    audioVersion++;
+    clearTimeout(audioTimer);
+    if (activeAudio) {
+      const previous = activeAudio;
+      activeAudio = null;
+      previous.pause();
+      previous.removeAttribute('src');
+      previous.load();
+    }
+    activeId = null; audioLoading = false;
+    $('rad-audio-host').replaceChildren();
+    syncAudioControls();
+    if (message) $('rad-audio-status').textContent = message;
+  }
+  function startAudio(button) {
+    const id = Number(button.dataset.audio), rate = Number(button.dataset.rate);
+    if (!validIds.has(id) || ![1,0.75].includes(rate)) return;
+    if (id === activeId && rate === activeRate) { stopAudio('Đã dừng đọc.'); return; }
+    stopAudio();
+    const version = audioVersion;
+    const card = cards[id - 1];
+    const label = `${card.querySelector('.rad-char').textContent} · ${card.querySelector('[lang="zh-Latn"]').textContent}`;
+    const player = new Audio();
+    activeAudio = player; activeId = id; activeRate = rate; audioLoading = true;
+    $('rad-audio-host').replaceChildren(player);
+    player.preload = 'none';
+    player.playbackRate = rate;
+    player.defaultPlaybackRate = rate;
+    player.preservesPitch = true;
+    const current = () => version === audioVersion && player === activeAudio;
+    const loading = () => {
+      if (!current()) return;
+      audioLoading = true; syncAudioControls();
+      clearTimeout(audioTimer);
+      audioTimer = setTimeout(() => {
+        if (current()) stopAudio('Tải âm thanh quá 15 giây. Kiểm tra mạng rồi bấm nghe để thử lại.');
+      }, audioTimeoutMs);
+    };
+    player.addEventListener('playing', () => {
+      if (!current()) return;
+      clearTimeout(audioTimer); audioLoading = false; syncAudioControls();
+      $('rad-audio-status').textContent = `Đang đọc ${label}${rate < 1 ? ' · tốc độ 75%' : ''}. Bấm lại nút nghe hoặc “Dừng đọc” để tắt.`;
+    });
+    player.addEventListener('waiting', loading);
+    player.addEventListener('ended', () => { if (current()) stopAudio(`Đã đọc ${label}. Bạn có thể bấm nghe lại.`); });
+    player.addEventListener('error', () => { if (current()) stopAudio('Không tải được âm thanh. Kiểm tra mạng và thử lại; kiểm tra âm lượng thiết bị nếu chưa nghe thấy.'); });
+    $('rad-audio-status').textContent = `Đang tải âm ${label}…`;
+    player.src = `assets/audio/radicals/${String(id).padStart(3,'0')}.mp3`;
+    loading();
+    player.play().catch(error => {
+      if (current()) stopAudio(error.name === 'NotAllowedError'
+        ? 'Trình duyệt chặn phát âm thanh. Bấm nghe lại để cho phép phát.'
+        : 'Không phát được âm thanh. Kiểm tra mạng, âm lượng thiết bị rồi thử lại.');
+    });
+    syncAudioControls();
+  }
+  $('rad-audio-stop').addEventListener('click', () => stopAudio('Đã dừng đọc.'));
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-audio]');
+    if (button) startAudio(button);
+  });
+  window.addEventListener('pagehide', () => stopAudio());
+  document.addEventListener('visibilitychange', () => { if (document.hidden && activeAudio) stopAudio('Đã dừng đọc khi chuyển khỏi trang.'); });
   function syncProgress() {
     $('rad-progress').textContent = `${known.size} / 214`;
     $('rad-reset').disabled = !known.size;
@@ -27,10 +105,13 @@
   }
   function renderFlash() {
     if ($('rad-flash').hidden) return;
+    if (activeAudio) stopAudio('Đã dừng đọc khi chuyển thẻ.');
     const card = filtered[position];
     if (!card) { closeFlash(); return; }
     $('rad-flash-position').textContent = `Thẻ ${position + 1} / ${filtered.length} · Bộ #${card.dataset.id}`;
     $('rad-flash-char').textContent = card.querySelector('.rad-char').textContent;
+    const audioButtons = card.querySelector('.rad-audio-actions').cloneNode(true);
+    $('rad-flash-audio').replaceChildren(...audioButtons.children);
     // Chỉ sao chép DOM học liệu tĩnh đã được escape khi build, không chèn dữ liệu nhập.
     const answer = card.cloneNode(true);
     answer.removeAttribute('class');
@@ -42,12 +123,15 @@
     $('rad-prev').disabled = position === 0;
     $('rad-next').disabled = position === filtered.length - 1;
     syncProgress();
+    syncAudioControls();
   }
   function closeFlash() {
+    if (activeAudio) stopAudio('Đã dừng đọc.');
     $('rad-flash').hidden = true;
     $('rad-study').setAttribute('aria-expanded', 'false');
   }
   function filterCards() {
+    if (activeAudio) stopAudio('Đã dừng đọc khi đổi bộ lọc.');
     const query = normalize($('rad-search').value);
     const group = $('rad-group').value, strokes = $('rad-strokes').value, state = $('rad-state').value;
     filtered = cards.filter(card => {
@@ -105,5 +189,7 @@
   $('rad-next').addEventListener('click', () => { if (position < filtered.length - 1) { position++; renderFlash(); $('rad-reveal').focus(); } });
   $('rad-close').addEventListener('click', () => { closeFlash(); $('rad-study').focus(); });
   $('rad-tools').hidden = false;
+  $('rad-audio-bar').hidden = false;
+  syncAudioControls();
   syncProgress(); filterCards();
 })();

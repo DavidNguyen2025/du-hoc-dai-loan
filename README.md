@@ -4,11 +4,16 @@ Website tĩnh (HTML/CSS/JS thuần, không framework), tạo bằng `tools/build
 
 ## Học tiếng Trung phồn thể: 214 bộ thủ
 
+Đầu trang học liệu giải thích lợi ích làm quen bộ thủ sớm qua bốn ví dụ: nhận diện cấu trúc, gợi nhớ nghĩa, tra chữ chưa biết âm và học phồn thể theo nhóm. Học song song với Pinyin, thanh điệu, từ vựng; không cần thuộc hết 214 bộ trước.
+
 Mở **Học 214 bộ thủ bằng liên tưởng** từ trang chủ, hoặc `site/hoc-bo-thu.html`. Học liệu dành cho học sinh Việt Nam chuẩn bị du học Đài Loan: đủ 214 bộ Khang Hy, Pinyin, tên Hán Việt, nghĩa Việt, dạng thường gặp, chú thích dễ nhầm và mẹo nhớ qua không gian/thời gian/đời sống. Có tìm kiếm bỏ dấu, lọc chủ đề/số nét/trạng thái, thẻ tự kiểm tra và tiến độ lưu trên trình duyệt. Đây là liên tưởng hỗ trợ học, không phải từ nguyên hoặc chứng nhận TOCFL.
 
 - Dữ liệu: `tools/radicals.py`; sinh trang: `tools/radicals_page.py`, gọi từ build chung. CSS/JS: `site/assets/css/radicals.css`, `site/assets/js/radicals.js`.
 - Chạy: `python tools/build.py`, sau đó `python -m http.server 8765 -d site`; mở `http://localhost:8765/hoc-bo-thu.html`.
-- Không cần backend, tài khoản, cấu hình hoặc dependency runtime mới. JavaScript cần cho lọc/tự kiểm tra/lưu tiến độ; tắt JavaScript vẫn đọc đủ học liệu. Chưa có audio, viết nét, import/export hoặc đồng bộ; font bộ hiếm phụ thuộc máy.
+- Mỗi bộ có hình SVG tự vẽ và file MP3 giọng tổng hợp Hoa ngữ Đài Loan: **Nghe âm**, **Nghe chậm** (75%, giữ cao độ khi được hỗ trợ), **Dừng đọc**. Có thể nghe ngay khi che nghĩa trong thẻ tự kiểm tra; hình chỉ hiện sau khi mở đáp án.
+- Không cần backend, tài khoản, cấu hình hoặc dependency runtime mới. JavaScript cần cho lọc/tự kiểm tra/lưu tiến độ; tắt JavaScript vẫn đọc, xem hình và nghe qua thanh audio chuẩn. Chưa có hoạt họa viết nét, import/export hoặc đồng bộ; font bộ hiếm phụ thuộc máy.
+- Media: `tools/radicals_media.py` tạo lại 214 SVG khi build. MP3 được lưu sẵn trong `site/assets/audio/radicals/` (khoảng 2,4 MB); cần mạng để tải file khi chưa có cache trình duyệt. Không gọi dịch vụ TTS khi người học sử dụng.
+- Để tạo lại MP3: `python -m pip install -r tools/requirements-media.txt`, rồi `python -X utf8 tools/generate_radicals_audio.py`. Dùng `edge-tts==7.4.2`, giọng `zh-TW-HsiaoChenNeural`; cần mạng và dịch vụ đang hoạt động. Build thông thường không cần package này. Manifest lưu Pinyin, chữ đưa vào máy đọc và checksum; các bộ cổ dùng chữ đồng âm khi cần. Âm là tham khảo, chưa được giáo viên thẩm định toàn bộ.
 - Tài liệu: [Hướng dẫn và danh mục điều khiển](docs/USER_GUIDE.md), [Thiết kế và kiểm tra](docs/TECHNICAL_DESIGN.md).
 - Kiểm tra: `python tools/check_site.py`, `node --check site/assets/js/radicals.js`, `python -X utf8 -m unittest discover -s tests -p test_radicals.py -v`. Test UI cần Playwright/Chromium; xem thiết kế để cài khi thiếu.
 - Học liệu dùng tiếng Việt; liên kết trên trang chủ EN/ZH có nhãn chỉ rõ. Cần giáo viên Hoa ngữ duyệt nội dung trước khi dùng làm giáo trình chính thức.

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+<title id="title">Tâm: tim; lòng</title>
+<desc id="desc">Minh họa liên tưởng: Buổi tối ngồi yên nghe tim, các chấm như nhịp đập quanh nét cong.</desc>
+<rect width="480" height="300" rx="20" fill="#e3e7ed"/>
+<path d="M0 231Q120 209 240 232T480 222V300H0Z" fill="#c5cdd6"/>
+<g fill="none" stroke="#426166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(397 16) scale(0.45)"><path d="M65 10A40 40 0 1 0 86 72A34 34 0 0 1 65 10Z" fill="#f2ca69" stroke="#af8744"/></g>
+<path d="M26 253H454" stroke="#a9bcb0" stroke-width="2"/>
+<ellipse cx="215" cy="249" rx="96" ry="9" fill="#7d9e91" fill-opacity=".12" stroke="none"/>
+<g transform="translate(34 154) scale(0.88)"><path d="M65 10A40 40 0 1 0 86 72A34 34 0 0 1 65 10Z" fill="#f2ca69" stroke="#af8744"/></g>
+<g transform="translate(130 40) scale(2.18)"><path d="M50 88L12 48Q-5 9 30 12Q45 13 50 28Q57 5 78 13Q110 29 85 56Z" fill="#e7a5a0" stroke="#bc6765"/></g>
+<path d="M343 163Q376 147 398 175M386 158L398 175L378 177" stroke="#c18a52" stroke-width="3" stroke-dasharray="4 6"/>
+<rect x="379" y="188" width="72" height="67" rx="14" fill="#fff9ed" stroke="#e1c496"/>
+</g><text x="415" y="235" text-anchor="middle" font-family="Microsoft JhengHei, Noto Serif TC, serif" font-size="42" fill="#b95045">心</text></svg>
