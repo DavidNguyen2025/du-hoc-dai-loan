@@ -261,8 +261,9 @@ class BrowserTests(unittest.TestCase):
         button.click()
         self.assertEqual(card.locator('canvas').count(), 0)
         self.assertEqual(button.inner_text(), 'Xem hình biến thành bộ')
-        # Chạy hết 4 giây rồi có nút xem lại.
+        # Đi qua đủ 4 bước (khoảng 6 giây) rồi có nút xem lại.
         button.click()
+        p.wait_for_function("document.querySelector('.rad-card[data-id=\"46\"] .rad-morph-status').textContent.startsWith('Bước 3/4')", timeout=8000)
         p.wait_for_function("document.querySelector('.rad-card[data-id=\"46\"] [data-morph]').textContent === 'Xem lại biến hình'", timeout=8000)
         self.assertIn('Đã biến thành bộ 山', card.locator('.rad-morph-status').inner_text())
         card.screenshot(path=str(ROOT/'_downloads/radicals-morph-end.png'), animations='disabled')

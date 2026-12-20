@@ -4,7 +4,38 @@
   const $ = id => document.getElementById(id);
   const cards = Array.from(document.querySelectorAll('.rad-card'));
   // One animation at a time; no timers or canvases for the other 213 cards.
-  const morphDurationMs = 4000, morphParticleLimit = 1400;
+  // Four visible stages (ms): real picture → simplified ink shape → moving into strokes → finished radical.
+  const morphStages = [900, 2000, 4800, 5800], morphParticleLimit = 3200;
+  const morphStageText = ['1 Hình vật', '2 Giản lược', '3 Biến thành nét', '4 Thành bộ'];
+  const morphInk = [41,79,90];
+  // Hilbert-curve order keeps neighbouring pixels together, so parts of the picture move as parts of the stroke.
+  function hilbertIndex(x, y) {
+    let d = 0;
+    for (let s = 256; s > 0; s >>= 1) {
+      const rx = (x & s) > 0 ? 1 : 0, ry = (y & s) > 0 ? 1 : 0;
+      d += s * s * ((3 * rx) ^ ry);
+      if (ry === 0) { if (rx === 1) { x = 511 - x; y = 511 - y; } [x, y] = [y, x]; }
+    }
+    return d;
+  }
+  const smooth = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
+  function drawMorphSteps(ctx, active) {
+    ctx.save();
+    ctx.font = '600 13px system-ui, "Segoe UI", sans-serif';
+    ctx.textBaseline = 'middle';
+    const widths = morphStageText.map(text => ctx.measureText(text).width + 18);
+    let x = (480 - widths.reduce((a, b) => a + b, 0) - 6 * 3) / 2;
+    morphStageText.forEach((text, i) => {
+      ctx.fillStyle = i === active ? '#294f5a' : i < active ? 'rgba(41,79,90,.18)' : 'rgba(255,255,255,.85)';
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(x, 270, widths[i], 24, 12); else ctx.rect(x, 270, widths[i], 24);
+      ctx.fill();
+      ctx.fillStyle = i === active ? '#fff' : '#294f5a';
+      ctx.fillText(text, x + 9, 282);
+      x += widths[i] + 6;
+    });
+    ctx.restore();
+  }
   let morph = null;
   function stopMorph() {
     if (!morph) return;
@@ -51,43 +82,75 @@
       sc.fillStyle = '#294f5a';
       sc.font = '220px "Microsoft JhengHei", "Noto Serif TC", "PMingLiU", serif';
       sc.textAlign = 'center'; sc.textBaseline = 'middle';
-      sc.fillText(button.dataset.morph,240,155);
+      sc.fillText(button.dataset.morph,240,146);
       const targetPixels = sc.getImageData(0,0,480,300).data, target = [];
       for (let y=20;y<280;y+=3) for (let x=90;x<390;x+=3) {
         if (targetPixels[(y*480+x)*4+3]>128) target.push({x,y});
       }
       if (!source.length || !target.length) throw new Error('Empty shape');
+      const byCurve = (a, b) => a.h - b.h;
+      source.forEach(p => { p.h = hilbertIndex(p.x, p.y); }); source.sort(byCurve);
+      target.forEach(p => { p.h = hilbertIndex(p.x, p.y); }); target.sort(byCurve);
       const count = Math.min(morphParticleLimit, Math.max(source.length,target.length));
       const particles = Array.from({length:count},(_,i)=>({
-        from: source[Math.floor(i*source.length/count)], to: target[Math.floor(i*target.length/count)]
+        from: source[Math.floor(i*source.length/count)], to: target[Math.floor(i*target.length/count)],
+        // Neighbouring groups leave in waves and travel on a gentle arc instead of a straight line.
+        delay: .35 * i / count, lift: 10 + 22 * Math.abs(Math.sin(i * 12.9898))
       }));
       figure.insertBefore(canvas,image);
       image.style.visibility = 'hidden';
-      state.status.textContent = 'Hình đang biến dần thành bộ ' + button.dataset.morph;
+      const char = button.dataset.morph;
+      const pinyin = figure.parentElement.querySelector('[lang="zh-Latn"]')?.textContent || '';
+      const stageStatus = [
+        'Bước 1/4: hình vật thật.',
+        'Bước 2/4: giản lược vật chính thành mảng mực, bỏ bớt cảnh nền.',
+        'Bước 3/4: từng phần của hình dịch dần thành nét chữ.',
+        'Bước 4/4: thành bộ ' + char + (pinyin ? ' (' + pinyin + ')' : '') + '.'
+      ];
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const [s1, s2, s3, s4] = morphStages;
       const started = performance.now();
+      let shownStage = -1;
       function draw(now) {
         if (morph !== state) return;
-        const progress = reduced ? 1 : Math.min(1,(now-started)/morphDurationMs);
-        const t = Math.max(0,Math.min(1,(progress-.15)/.75));
-        const eased = t*t*(3-2*t);
+        const t = reduced ? s4 : Math.min(s4, now - started);
+        const stage = t < s1 ? 0 : t < s2 ? 1 : t < s3 ? 2 : 3;
+        if (stage !== shownStage && t < s4) { shownStage = stage; state.status.textContent = stageStatus[stage]; }
+        const simplify = smooth((t - s1) / (s2 - s1));   // 0 → 1 during stage 2
+        const move = (t - s2) / (s3 - s2);                 // raw 0 → 1 during stage 3
+        const settle = smooth((t - s3) / (s4 - s3));       // 0 → 1 during stage 4
         ctx.fillStyle = '#f8f1e5'; ctx.fillRect(0,0,480,300);
-        ctx.globalAlpha = 1-eased;
+        // The original scene fades to a faint ghost so the learner still sees where the strokes came from.
+        ctx.globalAlpha = 1 - .85 * simplify - .15 * settle;
         ctx.drawImage(image,0,0,480,300);
         ctx.globalAlpha = 1;
-        for (const {from,to} of particles) {
-          const rgb = from.color.map((v,i)=>Math.round(v+( [41,79,90][i]-v)*eased));
-          ctx.fillStyle = `rgb(${rgb.join(',')})`;
-          ctx.fillRect(from.x+(to.x-from.x)*eased,from.y+(to.y-from.y)*eased,3.2,3.2);
-        }
-        if (progress < 1) state.frame = requestAnimationFrame(draw);
-        else {
-          ctx.fillStyle='#f8f1e5'; ctx.fillRect(0,0,480,300);
+        if (t >= s1) {
+          ctx.globalAlpha = 1 - settle;
+          const inkOnly = simplify >= 1;
+          if (inkOnly) ctx.fillStyle = `rgb(${morphInk.join(',')})`;
+          for (const p of particles) {
+            const k = smooth((move - p.delay) / .65);
+            if (!inkOnly) ctx.fillStyle = `rgb(${p.from.color.map((v,i)=>Math.round(v + (morphInk[i]-v) * simplify)).join(',')})`;
+            const size = 3.4 + .4 * simplify * (1 - k);
+            ctx.fillRect(p.from.x + (p.to.x - p.from.x) * k, p.from.y + (p.to.y - p.from.y) * k - p.lift * Math.sin(Math.PI * k), size, size);
+          }
+          ctx.globalAlpha = settle;
           ctx.drawImage(sample,0,0);
+          ctx.globalAlpha = 1;
+        }
+        if (stage === 3 && pinyin) {
+          ctx.save(); ctx.globalAlpha = settle;
+          ctx.fillStyle = '#294f5a'; ctx.font = '600 18px system-ui, "Segoe UI", sans-serif'; ctx.textAlign = 'center';
+          ctx.fillText(pinyin, 240, 34);
+          ctx.restore();
+        }
+        drawMorphSteps(ctx, stage);
+        if (t < s4) state.frame = requestAnimationFrame(draw);
+        else {
           state.running=false;
           button.textContent='Xem lại biến hình';
           button.setAttribute('aria-pressed','false');
-          state.status.textContent='Đã biến thành bộ ' + button.dataset.morph;
+          state.status.textContent='Đã biến thành bộ ' + char + '. Bấm “Xem lại biến hình” để xem lại 4 bước.';
         }
       }
       state.frame=requestAnimationFrame(draw);
