@@ -236,15 +236,21 @@ function drawRadical(scene, t) {
       const st = ex.marks[i];
       const pop = backOut((t - st) / .5), a = clamp((t - st) / .3) * (1 - outEx);
       if (a <= 0) return;
-      const cx = x + i * 240, w = 220;
+      const cx = x + i * 240, w = 220, y0 = slotY - 10, mid = cx + w / 2;
       const active = t >= st && (i === info.examples.length - 1 ? t < ex.end : t < ex.marks[i + 1]);
       ctx.save();
-      ctx.translate(cx + w / 2, slotY + 150); ctx.scale(.85 + .15 * pop, .85 + .15 * pop); ctx.translate(-(cx + w / 2), -(slotY + 150));
-      card(cx, slotY, w, 300, {alpha: a, border: active ? C.jade : null});
-      text(e.char, cx + w / 2, slotY + 140, {size: 112, weight: 600, font: ZH, align: 'center', alpha: a});
-      text(e.pinyin, cx + w / 2, slotY + 194, {size: 34, weight: 600, color: C.jade, align: 'center', alpha: a});
-      text('HV: ' + e.hv, cx + w / 2, slotY + 236, {size: 28, weight: 600, color: C.ink3, align: 'center', alpha: a});
-      text(e.meaning, cx + w / 2, slotY + 274, {size: 28, weight: 400, color: C.ink2, align: 'center', alpha: a});
+      ctx.translate(mid, y0 + 185); ctx.scale(.85 + .15 * pop, .85 + .15 * pop); ctx.translate(-mid, -(y0 + 185));
+      card(cx, y0, w, 370, {alpha: a, border: active ? C.jade : null});
+      text(e.char, mid, y0 + 118, {size: 100, weight: 600, font: ZH, align: 'center', alpha: a});
+      text(e.pinyin, mid, y0 + 164, {size: 32, weight: 600, color: C.jade, align: 'center', alpha: a});
+      text('HV: ' + e.hv, mid, y0 + 200, {size: 25, weight: 600, color: C.ink3, align: 'center', alpha: a});
+      text(e.meaning, mid, y0 + 232, {size: 25, weight: 400, color: C.ink2, align: 'center', alpha: a});
+      // Từ thông dụng chứa chữ này
+      ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = C.line; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(cx + 24, y0 + 254); ctx.lineTo(cx + w - 24, y0 + 254); ctx.stroke(); ctx.restore();
+      text(e.word, mid, y0 + 300, {size: 40, weight: 600, font: ZH, color: C.navy, align: 'center', alpha: a});
+      text(e.word_pinyin, mid, y0 + 330, {size: 22, weight: 600, color: C.jade, align: 'center', alpha: a});
+      text(e.word_meaning, mid, y0 + 357, {size: 23, weight: 400, color: C.ink2, align: 'center', alpha: a});
       ctx.restore();
     });
   }
@@ -343,7 +349,7 @@ window.init = async (timeline) => {
   await document.fonts.load(`800 40px "Be Vietnam Pro"`);
   await document.fonts.load(`600 40px "Be Vietnam Pro"`);
   await document.fonts.load(`400 40px "Be Vietnam Pro"`);
-  const allChars = TL.radicals.map(r => r.char + (r.variants || '') + r.examples.map(e => e.char).join('') + (r.caution || '')).join('');
+  const allChars = TL.radicals.map(r => r.char + (r.variants || '') + r.examples.map(e => e.char + e.word).join('') + (r.caution || '')).join('');
   await document.fonts.load(`600 40px "Noto Serif TC"`, allChars);
   await document.fonts.ready;
   for (const r of TL.radicals) {

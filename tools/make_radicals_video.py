@@ -122,7 +122,9 @@ async def build_timeline():
         radicals.append(dict(id=r['id'], char=r['char'], name=r['name'], pinyin=r['pinyin'], meaning=r['meaning'],
                              strokes=r['strokes'], variants=r['variants'], mnemonic=r['mnemonic'],
                              img=f"/site/assets/img/radicals/{r['id']:03}.svg", caution=item.get('caution'),
-                             examples=[dict(char=c, pinyin=p, hv=hv, meaning=m) for c, p, hv, m in item['examples']],
+                             examples=[dict(char=c, pinyin=p, hv=hv, meaning=m, word=S.WORDS[c][0],
+                                            word_pinyin=S.WORDS[c][1], word_meaning=S.WORDS[c][2])
+                                       for c, p, hv, m in item['examples']],
                              history=item['history']))
 
     # Mở đầu
@@ -164,9 +166,13 @@ async def build_timeline():
         ea, _ = await tl.say(f'Bộ {r["name"]} có trong:', gap=.2)
         marks = []
         for e in r['examples']:
+            # Chữ → nghĩa → từ thông dụng chứa chữ đó.
             m0, _ = tl.clip(await tts(e['char'] + '。', VOICE_ZH, RATE_ZH), gap=.1)
             marks.append(m0)
-            await tl.say(f"{e['hv']}, {e['meaning']}.", caption=f"{e['char']} {e['pinyin']} · Hán Việt: {e['hv']} · {e['meaning']}", gap=.3)
+            await tl.say(f"{e['hv']}, {e['meaning']}.", caption=f"{e['char']} {e['pinyin']} · Hán Việt: {e['hv']} · {e['meaning']}", gap=.25)
+            w0, w1 = tl.clip(await tts(e['word'] + '。', VOICE_ZH, RATE_ZH), gap=.1)
+            await tl.say(f"Từ: {e['word_meaning']}.", caption=False, gap=.35)
+            tl.captions.append(dict(start=w0, end=tl.t - .35, text=f"{e['word']} {e['word_pinyin']} · {e['word_meaning']}"))
         cues.append(dict(kind='examples', start=ea, end=tl.t - .3, marks=marks))
         if r['caution']:
             a, b = await tl.say('Lưu ý: ' + r['caution'], min_len=3)

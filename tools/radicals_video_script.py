@@ -59,6 +59,21 @@ RADICALS = [
          examples=[('想', 'xiǎng', 'tưởng', 'nghĩ, nhớ'), ('愛', 'ài', 'ái', 'yêu'), ('情', 'qíng', 'tình', 'tình cảm')]),
 ]
 
+# Từ thông dụng (dùng ở Đài Loan, chữ phồn thể) cho mỗi chữ ví dụ: chữ → (từ, pinyin, nghĩa).
+# Giọng Hoa đọc chữ rồi đọc từ; thẻ ví dụ hiện từ dưới chữ.
+WORDS = {
+    '明': ('明天', 'míngtiān', 'ngày mai'), '早': ('早安', "zǎo'ān", 'chào buổi sáng'), '時': ('時間', 'shíjiān', 'thời gian'),
+    '期': ('星期', 'xīngqí', 'tuần'), '朗': ('開朗', 'kāilǎng', 'cởi mở, vui vẻ'), '望': ('希望', 'xīwàng', 'hy vọng'),
+    '島': ('島嶼', 'dǎoyǔ', 'hải đảo'), '峰': ('高峰', 'gāofēng', 'đỉnh cao'), '岸': ('海岸', "hǎi'àn", 'bờ biển'),
+    '河': ('河流', 'héliú', 'sông ngòi'), '海': ('海邊', 'hǎibiān', 'bờ biển'), '洗': ('洗手', 'xǐshǒu', 'rửa tay'),
+    '炒': ('炒飯', 'chǎofàn', 'cơm rang'), '熱': ('熱水', 'rèshuǐ', 'nước nóng'), '燈': ('電燈', 'diàndēng', 'đèn điện'),
+    '林': ('樹林', 'shùlín', 'rừng cây'), '森': ('森林', 'sēnlín', 'rừng rậm'), '樹': ('大樹', 'dàshù', 'cây lớn'),
+    '你': ('你好', 'nǐhǎo', 'xin chào'), '他': ('他們', 'tāmen', 'họ'), '休': ('休息', 'xiūxí', 'nghỉ ngơi'),
+    '吃': ('吃飯', 'chīfàn', 'ăn cơm'), '喝': ('喝茶', 'hēchá', 'uống trà'), '問': ('問題', 'wèntí', 'câu hỏi'),
+    '打': ('打電話', 'dǎ diànhuà', 'gọi điện'), '拿': ('拿走', 'názǒu', 'cầm đi'), '找': ('找工作', 'zhǎo gōngzuò', 'tìm việc'),
+    '想': ('想念', 'xiǎngniàn', 'nhớ nhung'), '愛': ('愛情', 'àiqíng', 'tình yêu'), '情': ('心情', 'xīnqíng', 'tâm trạng'),
+}
+
 OUTRO = [
     'Mười bộ thủ, mười hình vẽ từ ba nghìn năm trước.',
     'Lần sau gặp một chữ lạ, hãy tìm xem bên trong có núi, có nước, có người hay có trái tim.',
