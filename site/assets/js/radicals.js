@@ -56,7 +56,9 @@
     const canvas = document.createElement('canvas');
     canvas.width = 480; canvas.height = 300;
     canvas.setAttribute('aria-hidden', 'true');
-    const state = {button, image, canvas, figure, auto, status: figure.querySelector('.rad-morph-status'), frame: 0, running: true};
+    // Automatic playback for reduced-motion users is gentle: no flying pixels, the ink shape cross-fades into the strokes.
+    const gentle = auto && reducedMotion.matches;
+    const state = {button, image, canvas, figure, auto, gentle, status: figure.querySelector('.rad-morph-status'), frame: 0, running: true};
     morph = state;
     if (auto) state.status.setAttribute('aria-live', 'off');
     button.textContent = 'Dừng hoạt ảnh';
@@ -107,7 +109,7 @@
       const stageStatus = [
         'Bước 1/4: hình vật thật.',
         'Bước 2/4: giản lược vật chính thành mảng mực, bỏ bớt cảnh nền.',
-        'Bước 3/4: từng phần của hình dịch dần thành nét chữ.',
+        gentle ? 'Bước 3/4: mảng mực mờ dần, nét chữ hiện dần ngay trên hình.' : 'Bước 3/4: từng phần của hình dịch dần thành nét chữ.',
         'Bước 4/4: thành bộ ' + char + (pinyin ? ' (' + pinyin + ')' : '') + '.'
       ];
       const [s1, s2, s3, s4] = morphStages;
@@ -115,8 +117,8 @@
       let shownStage = -1;
       function draw(now) {
         if (morph !== state) return;
-        // A click always plays all four steps: many Windows PCs turn off "Animation effects" for speed,
-        // which browsers report as reduced motion. That preference only blocks automatic playback below.
+        // A click always plays the full version: many Windows PCs turn off "Animation effects" for speed,
+        // which browsers report as reduced motion. That preference only makes automatic playback gentle.
         const t = Math.min(s4, now - started);
         const stage = t < s1 ? 0 : t < s2 ? 1 : t < s3 ? 2 : 3;
         if (stage !== shownStage && t < s4) { shownStage = stage; state.status.textContent = stageStatus[stage]; }
@@ -129,16 +131,17 @@
         ctx.drawImage(image,0,0,480,300);
         ctx.globalAlpha = 1;
         if (t >= s1) {
-          ctx.globalAlpha = 1 - settle;
+          const fadeIn = gentle ? Math.max(smooth(move), settle) : settle;
+          ctx.globalAlpha = gentle ? 1 - fadeIn : 1 - settle;
           const inkOnly = simplify >= 1;
           if (inkOnly) ctx.fillStyle = `rgb(${morphInk.join(',')})`;
           for (const p of particles) {
-            const k = smooth((move - p.delay) / .65);
+            const k = gentle ? 0 : smooth((move - p.delay) / .65);
             if (!inkOnly) ctx.fillStyle = `rgb(${p.from.color.map((v,i)=>Math.round(v + (morphInk[i]-v) * simplify)).join(',')})`;
             const size = 3.4 + .4 * simplify * (1 - k);
             ctx.fillRect(p.from.x + (p.to.x - p.from.x) * k, p.from.y + (p.to.y - p.from.y) * k - p.lift * Math.sin(Math.PI * k), size, size);
           }
-          ctx.globalAlpha = settle;
+          ctx.globalAlpha = fadeIn;
           ctx.drawImage(sample,0,0);
           ctx.globalAlpha = 1;
         }
@@ -171,15 +174,25 @@
     if (button) startMorph(button);
   });
   // Play each library picture once when it is mostly on screen, so the change is seen without looking for the button.
-  // Only one animation runs; a manual one is never interrupted. Reduced-motion users keep the still picture.
+  // Only one animation runs; a manual one is never interrupted. Learners can switch to "only when clicked".
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const morphModeKey = 'formosa.radicals.morph-mode.v1';
+  let morphMode = 'auto';
+  try { if (localStorage.getItem(morphModeKey) === 'click') morphMode = 'click'; } catch { /* storage blocked: keep default */ }
+  $('rad-morph-mode').value = morphMode;
+  $('rad-morph-mode').addEventListener('change', event => {
+    morphMode = event.target.value === 'click' ? 'click' : 'auto';
+    try { localStorage.setItem(morphModeKey, morphMode); } catch { /* choice still applies to this visit */ }
+    if (morphMode === 'click' && morph && morph.auto) stopMorph();
+    else scheduleAutoMorph();
+  });
   const autoPlayed = new WeakSet(), onScreen = new Set(), autoDelayMs = 500;
   let autoTimer = 0;
   function scheduleAutoMorph() {
     clearTimeout(autoTimer);
     // Wait briefly so fast scrolling does not start animations for pictures merely passing by.
     autoTimer = setTimeout(() => {
-      if (reducedMotion.matches || document.hidden || (morph && morph.running)) return;
+      if (morphMode !== 'auto' || document.hidden || (morph && morph.running)) return;
       const next = [...onScreen].filter(figure => !autoPlayed.has(figure))
         .sort((a, b) => a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)[0];
       if (!next) return;
@@ -386,8 +399,8 @@
     $('rad-reveal').setAttribute('aria-expanded','true');
     $('rad-reveal').hidden = true;
     $('rad-answer').querySelector('[data-known]').focus();
-    // Revealing the answer plays the picture-to-radical change once, unless reduced motion is requested.
-    if (!reducedMotion.matches) startMorph($('rad-answer').querySelector('[data-morph]'), true);
+    // Revealing the answer plays the picture-to-radical change once, unless the learner chose "only when clicked".
+    if (morphMode === 'auto') startMorph($('rad-answer').querySelector('[data-morph]'), true);
   });
   $('rad-prev').addEventListener('click', () => { if (position > 0) { position--; renderFlash(); $('rad-reveal').focus(); } });
   $('rad-next').addEventListener('click', () => { if (position < filtered.length - 1) { position++; renderFlash(); $('rad-reveal').focus(); } });

@@ -310,14 +310,33 @@ class BrowserTests(unittest.TestCase):
         p.locator('.rad-card[data-id="200"] figure').scroll_into_view_if_needed()
         p.wait_for_function("(() => { const c = document.querySelector('.rad-grid canvas'); return c && Number(c.closest('.rad-card').dataset.id) > 180; })()", timeout=3000)
         self.assertEqual(p.locator('canvas').count(), 1)
-        # Người dùng bật giảm chuyển động: không tự chạy.
+        # Chọn "Chỉ chạy khi bấm": hình tự chạy dừng, không chạy hình mới; lựa chọn được nhớ sau khi tải lại.
+        p.locator('#rad-morph-mode').select_option('click')
+        self.assertEqual(p.locator('canvas').count(), 0)
+        p.reload()
+        p.wait_for_selector('#rad-tools:not([hidden])')
+        self.assertEqual(p.locator('#rad-morph-mode').input_value(), 'click')
+        p.locator('.rad-card[data-id="10"] figure').scroll_into_view_if_needed()
+        p.wait_for_timeout(1500)
+        self.assertEqual(p.locator('canvas').count(), 0)
+        p.locator('#rad-morph-mode').select_option('auto')
+        p.wait_for_selector('.rad-grid canvas', timeout=3000)
+
+    def test_morph_gentle_when_reduced_motion(self):
+        # Máy tắt hiệu ứng (Windows "Animation effects" = Off): vẫn tự chạy, bản nhẹ không có điểm ảnh bay.
         with self.browser.new_context(reduced_motion='reduce', viewport={'width': 1440, 'height': 1000}) as context:
             q = context.new_page()
             q.goto(self.url)
             q.wait_for_selector('#rad-tools:not([hidden])')
-            q.locator('.rad-card[data-id="10"] figure').scroll_into_view_if_needed()
-            q.wait_for_timeout(1500)
-            self.assertEqual(q.locator('canvas').count(), 0)
+            q.locator('#rad-search').fill('46')
+            q.locator('.rad-card[data-id="46"] figure').scroll_into_view_if_needed()
+            status = "document.querySelector('.rad-card[data-id=\"46\"] .rad-morph-status').textContent"
+            q.wait_for_function(f"{status}.startsWith('Bước 3/4: mảng mực mờ dần')", timeout=6000)
+            q.locator('.rad-card[data-id="46"] figure').screenshot(path=str(ROOT/'_downloads/radicals-morph-gentle.png'))
+            q.wait_for_function(f"{status}.startsWith('Đã biến thành bộ')", timeout=6000)
+            # Bấm tay: bản đầy đủ với điểm ảnh bay thành nét.
+            q.locator('.rad-card[data-id="46"] [data-morph]').click()
+            q.wait_for_function(f"{status}.startsWith('Bước 3/4: từng phần')", timeout=6000)
 
     def test_media_screenshots(self):
         p = self.page
