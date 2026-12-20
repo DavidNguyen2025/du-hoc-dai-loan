@@ -277,11 +277,12 @@ class BrowserTests(unittest.TestCase):
         # Đổi bộ lọc thì hủy hoạt ảnh.
         p.locator('#rad-search').fill('4')
         self.assertEqual(card.locator('canvas').count(), 0)
-        # Giảm chuyển động: hiện kết quả ngay; lỗi hình: báo lỗi, không còn canvas.
+        # Giảm chuyển động (Windows tắt hiệu ứng): bấm tay vẫn chạy đủ các bước; lỗi hình: báo lỗi, không còn canvas.
         p.emulate_media(reduced_motion='reduce')
         p.locator('#rad-search').fill('85')
         p.locator('.rad-card[data-id="85"] [data-morph]').click()
-        p.wait_for_function("document.querySelector('.rad-card[data-id=\"85\"] [data-morph]').textContent === 'Xem lại biến hình'", timeout=3000)
+        p.wait_for_function("document.querySelector('.rad-card[data-id=\"85\"] .rad-morph-status').textContent.startsWith('Bước 2/4')", timeout=3000)
+        p.wait_for_function("document.querySelector('.rad-card[data-id=\"85\"] .rad-morph-status').textContent.startsWith('Bước 3/4')", timeout=4000)
         p.evaluate("() => { HTMLImageElement.prototype.decode = () => Promise.reject(new Error('x')); }")
         p.locator('#rad-search').fill('74')
         p.locator('.rad-card[data-id="74"] [data-morph]').click()

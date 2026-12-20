@@ -110,13 +110,14 @@
         'Bước 3/4: từng phần của hình dịch dần thành nét chữ.',
         'Bước 4/4: thành bộ ' + char + (pinyin ? ' (' + pinyin + ')' : '') + '.'
       ];
-      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const [s1, s2, s3, s4] = morphStages;
       const started = performance.now();
       let shownStage = -1;
       function draw(now) {
         if (morph !== state) return;
-        const t = reduced ? s4 : Math.min(s4, now - started);
+        // A click always plays all four steps: many Windows PCs turn off "Animation effects" for speed,
+        // which browsers report as reduced motion. That preference only blocks automatic playback below.
+        const t = Math.min(s4, now - started);
         const stage = t < s1 ? 0 : t < s2 ? 1 : t < s3 ? 2 : 3;
         if (stage !== shownStage && t < s4) { shownStage = stage; state.status.textContent = stageStatus[stage]; }
         const simplify = smooth((t - s1) / (s2 - s1));   // 0 → 1 during stage 2
