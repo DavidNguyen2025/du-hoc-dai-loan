@@ -1,0 +1,66 @@
+"""Kịch bản video giới thiệu bộ thủ (tập 1: 10 bộ nền tảng).
+
+Lời dẫn tiếng Việt viết để đọc thành tiếng: câu ngắn, mỗi câu một ý.
+Phần nguồn gốc chỉ nêu điều phổ biến trong sách chữ Hán (chữ cổ là hình vẽ sự vật);
+cần giáo viên Hoa ngữ duyệt trước khi đăng công khai.
+Mẹo nhớ lấy từ dữ liệu học liệu (tools/radicals.py) để video khớp với website.
+"""
+
+TITLE = '10 bộ thủ đầu tiên nên học'
+SUBTITLE = 'Chữ Hán bắt đầu từ những hình vẽ'
+
+INTRO = [
+    'Hơn ba nghìn năm trước, người Trung Hoa khắc chữ lên mai rùa và xương thú.',
+    'Họ viết bằng cách vẽ: núi là ba đỉnh nhọn, nước là dòng chảy, mặt trời là một vòng tròn.',
+    'Những hình vẽ ấy trở thành bộ thủ, viên gạch xây nên chữ Hán.',
+    'Hôm nay, mười bộ thủ đầu tiên nên học. Đi từ thiên nhiên, đến con người.',
+]
+
+# Chương nhỏ để người xem biết đang ở đâu.
+CHAPTERS = {72: 'Thiên nhiên', 9: 'Con người'}
+
+# history: lời dẫn trong lúc hình biến thành chữ.
+# examples: (chữ phồn thể, pinyin, Hán Việt, nghĩa) — chữ đều thuộc bộ đó theo Khang Hy.
+# caution: lưu ý dễ nhầm (tùy chọn).
+RADICALS = [
+    dict(id=72,
+         history='Chữ cổ vẽ mặt trời là một vòng tròn, có chấm ở giữa. Khi viết bằng bút lông, vòng tròn thành khung vuông, chấm thành nét ngang.',
+         examples=[('明', 'míng', 'minh', 'sáng'), ('早', 'zǎo', 'tảo', 'sớm'), ('時', 'shí', 'thời', 'giờ, thời gian')],
+         caution='Đừng nhầm với bộ Viết 曰, nghĩa là nói, dáng thấp và rộng hơn.'),
+    dict(id=74,
+         history='Chữ cổ vẽ vầng trăng khuyết. Trăng tròn rồi khuyết theo chu kỳ, nên 月 còn có nghĩa là tháng.',
+         examples=[('期', 'qī', 'kỳ', 'kỳ, thời hạn'), ('朗', 'lǎng', 'lãng', 'sáng sủa'), ('望', 'wàng', 'vọng', 'trông ngóng')],
+         caution='月 bên trái các chữ chỉ cơ thể như 肚 bụng, 腿 chân, thường là dạng của bộ Nhục 肉, nghĩa là thịt.'),
+    dict(id=46,
+         history='Chữ cổ vẽ ba ngọn núi nhô lên liền nhau. Hơn ba nghìn năm sau, chữ hôm nay vẫn giữ nguyên dáng ấy.',
+         examples=[('島', 'dǎo', 'đảo', 'hòn đảo'), ('峰', 'fēng', 'phong', 'đỉnh núi'), ('岸', 'àn', 'ngạn', 'bờ')]),
+    dict(id=85,
+         history='Chữ cổ vẽ dòng nước chảy ở giữa, các giọt nước bắn hai bên. Khi đứng bên trái chữ khác, nó thu gọn thành ba chấm thủy.',
+         examples=[('河', 'hé', 'hà', 'sông'), ('海', 'hǎi', 'hải', 'biển'), ('洗', 'xǐ', 'tẩy', 'rửa')]),
+    dict(id=86,
+         history='Chữ cổ vẽ ngọn lửa bốc lên nhiều đầu. Khi nằm dưới đáy chữ, lửa thành bốn chấm hỏa.',
+         examples=[('炒', 'chǎo', 'sao', 'xào'), ('熱', 'rè', 'nhiệt', 'nóng'), ('燈', 'dēng', 'đăng', 'đèn')]),
+    dict(id=75,
+         history='Chữ cổ vẽ một cái cây: cành vươn lên trên, rễ tỏa xuống dưới, thân ở giữa.',
+         examples=[('林', 'lín', 'lâm', 'rừng'), ('森', 'sēn', 'sâm', 'rừng rậm'), ('樹', 'shù', 'thụ', 'cây')]),
+    dict(id=9,
+         history='Chữ cổ vẽ một người nhìn nghiêng, hơi cúi, tay buông xuống. Đứng bên trái chữ khác, nó thành nhân đứng.',
+         examples=[('你', 'nǐ', 'nễ', 'bạn'), ('他', 'tā', 'tha', 'anh ấy'), ('休', 'xiū', 'hưu', 'nghỉ ngơi')],
+         caution='Chữ 休: một người tựa vào gốc cây, nghĩa là nghỉ ngơi.'),
+    dict(id=30,
+         history='Chữ cổ vẽ một cái miệng đang mở. Khi viết bằng bút lông, nét cong được kéo vuông lại.',
+         examples=[('吃', 'chī', 'cật', 'ăn'), ('喝', 'hē', 'hát', 'uống'), ('問', 'wèn', 'vấn', 'hỏi')],
+         caution='Đừng nhầm với bộ Vi 囗, khung lớn bao quanh chữ, như trong 國 nước.'),
+    dict(id=64,
+         history='Chữ cổ khắc trên đồ đồng vẽ bàn tay xòe năm ngón. Đứng bên trái chữ khác, tay thành ba nét gọn, gọi là tài gảy.',
+         examples=[('打', 'dǎ', 'đả', 'đánh'), ('拿', 'ná', 'nã', 'cầm'), ('找', 'zhǎo', 'trảo', 'tìm')]),
+    dict(id=61,
+         history='Chữ cổ vẽ hình quả tim. Người xưa cho rằng tim là nơi suy nghĩ và cảm xúc, nên chữ về tình cảm, ý nghĩ thường có bộ Tâm.',
+         examples=[('想', 'xiǎng', 'tưởng', 'nghĩ, nhớ'), ('愛', 'ài', 'ái', 'yêu'), ('情', 'qíng', 'tình', 'tình cảm')]),
+]
+
+OUTRO = [
+    'Mười bộ thủ, mười hình vẽ từ ba nghìn năm trước.',
+    'Lần sau gặp một chữ lạ, hãy tìm xem bên trong có núi, có nước, có người hay có trái tim.',
+    'Học đủ 214 bộ thủ, có hình minh họa và phát âm, tại Du Học Formosa.',
+]
