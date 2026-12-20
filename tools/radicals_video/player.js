@@ -135,7 +135,7 @@ function header(t, index) {
   ctx.save();
   ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(104, 66, 14, 0, Math.PI * 2); ctx.fill();
   text('Du Học Formosa', 132, 78, {size: 32, weight: 800, color: C.navy});
-  text('·  ' + TL.title, 412, 78, {size: 30, weight: 400, color: C.ink3});
+  text('·  ' + (TL.episode > 1 ? `Tập ${TL.episode}: ${TL.title}` : TL.title), 412, 78, {size: 30, weight: 400, color: C.ink3});
   if (index != null) {
     const n = TL.radicals.length;
     text(`${index + 1} / ${n}`, 1826, 78, {size: 32, weight: 800, color: C.navy, align: 'right'});
@@ -290,23 +290,47 @@ function drawIntro(scene, t) {
   } else {
     // 2: mười bộ thủ hiện dần
     text('Hình vẽ → bộ thủ → chữ Hán', W / 2, 200, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c2.start, .6)});
-    TL.radicals.forEach((r, i) => {
-      const st = c2.start + .3 + i * (c2.end - c2.start - .8) / 10;
-      const pop = backOut((t - st) / .5), a = clamp((t - st) / .3);
-      if (a <= 0) return;
-      const col = i % 5, row = Math.floor(i / 5), cx = 330 + col * 315, cy = 420 + row * 330;
-      ctx.save(); ctx.translate(cx, cy); ctx.scale(pop, pop);
-      ctx.globalAlpha = a; ctx.fillStyle = 'rgba(255,255,255,.08)'; roundRect(-130, -150, 260, 290, 28); ctx.fill();
-      text(r.char, 0, 40, {size: 150, weight: 600, font: ZH, color: '#fff', align: 'center'});
-      text(r.name, 0, 112, {size: 38, weight: 600, color: C.gold, align: 'center'});
-      ctx.restore();
-    });
+    radicalGrid(t, c2.start, c2.end, 420);
   }
   const out = smooth((t - (scene.end - .35)) / .35);
   if (out > 0) { ctx.fillStyle = `rgba(11,31,58,${out})`; ctx.fillRect(0, 0, W, H); }
 }
 
-const HAS_CJK = /[⺀-鿿豈-﫿]/;
+// Vị trí ô thứ i trong lưới 2 hàng (10 bộ: 5 + 5; 11 bộ: 6 + 5), mỗi hàng căn giữa.
+function gridPos(i, n, top, rowGap) {
+  const cols = Math.ceil(n / 2), colW = Math.min(315, 1700 / cols);
+  const row = i < cols ? 0 : 1, col = row ? i - cols : i, inRow = row ? n - cols : cols;
+  return {cx: W / 2 + (col - (inRow - 1) / 2) * colW, cy: top + row * rowGap};
+}
+
+// Các bộ của tập hiện dần trong ô thẻ.
+function radicalGrid(t, start, end, top) {
+  const n = TL.radicals.length;
+  TL.radicals.forEach((r, i) => {
+    const st = start + .3 + i * (end - start - .8) / n;
+    const pop = backOut((t - st) / .5), a = clamp((t - st) / .3);
+    if (a <= 0) return;
+    const {cx, cy} = gridPos(i, n, top, 330);
+    ctx.save(); ctx.translate(cx, cy); ctx.scale(pop, pop);
+    ctx.globalAlpha = a; ctx.fillStyle = 'rgba(255,255,255,.08)'; roundRect(-130, -150, 260, 290, 28); ctx.fill();
+    text(r.char, 0, 40, {size: 150, weight: 600, font: ZH, color: '#fff', align: 'center'});
+    text(r.name, 0, 112, {size: r.name.length > 7 ? 32 : 38, weight: 600, color: C.gold, align: 'center'});
+    ctx.restore();
+  });
+}
+
+// Tập 2 trở đi: lưới các bộ của tập + nhắc 4 bước.
+function drawGrid(scene, t) {
+  background(true);
+  const c = scene.cues[0];
+  text(scene.heading, W / 2, 170, {size: 64, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c.start - .2, .6)});
+  text(scene.note, W / 2, 232, {size: 34, weight: 600, color: '#dfe6f2', align: 'center', alpha: fade(t, c.start + .3, .6)});
+  radicalGrid(t, c.start, c.end, 440);
+  const out = smooth((t - (scene.end - .35)) / .35);
+  if (out > 0) { ctx.fillStyle = `rgba(11,31,58,${out})`; ctx.fillRect(0, 0, W, H); }
+}
+
+const HAS_CJK =/[⺀-鿿豈-﫿]/;
 
 // Cảnh nhiều ý (vì sao học bộ thủ trước / cách nhớ lâu): tiêu đề, rồi từng thẻ hiện ra theo lời đọc.
 function drawPoints(scene, t) {
@@ -342,9 +366,10 @@ function drawPoints(scene, t) {
 function drawTitle(scene, t) {
   background(true);
   const c = scene.cues[0], a = fade(t, c.start - .2, .6);
-  text('TẬP 1', W / 2, 360, {size: 44, weight: 800, color: C.red, align: 'center', alpha: a});
+  text('TẬP ' + TL.episode, W / 2, 360, {size: 44, weight: 800, color: C.red, align: 'center', alpha: a});
   text(TL.title, W / 2, 500, {size: 104, weight: 800, color: '#fff', align: 'center', alpha: a});
-  text('Thiên nhiên  →  Con người', W / 2, 610, {size: 52, weight: 600, color: C.gold, align: 'center', alpha: fade(t, c.start + .4, .6)});
+  text(TL.subtitle, W / 2, 610, {size: 52, weight: 600, color: C.gold, align: 'center', alpha: fade(t, c.start + .4, .6),
+    font: TL.episode > 1 ? ZH : VI});
   const out = smooth((t - (scene.end - .35)) / .35);
   if (out > 0) { ctx.fillStyle = `rgba(11,31,58,${out})`; ctx.fillRect(0, 0, W, H); }
 }
@@ -363,13 +388,15 @@ function drawOutro(scene, t) {
   background(true);
   const [c0, c1, c2] = scene.cues;
   if (t < c2.start) {
+    const n = TL.radicals.length;
     TL.radicals.forEach((r, i) => {
       const a = fade(t, c0.start + i * .12, .4);
-      const col = i % 5, row = Math.floor(i / 5), cx = 330 + col * 315, cy = 360 + row * 300;
+      const {cx, cy} = gridPos(i, n, 360, 300);
       text(r.char, cx, cy, {size: 140, weight: 600, font: ZH, color: '#fff', align: 'center', alpha: a});
-      text(`${r.name} · ${r.meaning.split(';')[0]}`, cx, cy + 70, {size: 32, weight: 600, color: C.gold, align: 'center', alpha: a});
+      const label = `${r.name} · ${r.meaning.split(';')[0]}`;
+      text(label, cx, cy + 70, {size: label.length > 18 || n > 10 ? 26 : 32, weight: 600, color: C.gold, align: 'center', alpha: a});
     });
-    if (t >= c1.start) text('Gặp chữ lạ? Tìm núi, nước, người, trái tim bên trong.', W / 2, 180, {size: 50, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .5)});
+    if (t >= c1.start) text(TL.tagline, W / 2, 180, {size: 50, weight: 800, color: C.gold, align: 'center', alpha: fade(t, c1.start, .5)});
   } else {
     const a = fade(t, c2.start, .6);
     ctx.fillStyle = C.red; ctx.globalAlpha = a; ctx.beginPath(); ctx.arc(W / 2, 330, 40, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1;
@@ -397,16 +424,17 @@ window.init = async (timeline) => {
 // Ảnh bìa: ngọn núi đang biến thành 山, tiêu đề lớn; không có phụ đề.
 window.renderThumbnail = () => {
   background(true);
-  const ri = TL.radicals.findIndex(r => r.id === 46);
+  const ri = Math.max(0, TL.radicals.findIndex(r => r.id === TL.thumbId));
   ctx.save(); ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 40;
   ctx.fillStyle = C.sheet; roundRect(70, 250, 880, 550, 30); ctx.fill(); ctx.restore();
   drawMorph(R[ri], .62, 90, 270, 1.75, .25);
   text('→', 1010, 560, {size: 110, weight: 800, color: C.gold, align: 'center'});
-  text('山', 1110, 640, {size: 300, weight: 600, font: ZH, color: '#fff'});
-  text('TẬP 1 · BỘ THỦ TIẾNG TRUNG', 1110, 300, {size: 40, weight: 800, color: C.red});
+  text(TL.radicals[ri].char, 1110, 640, {size: 300, weight: 600, font: ZH, color: '#fff'});
+  text(`TẬP ${TL.episode} · BỘ THỦ TIẾNG TRUNG`, 1110, 300, {size: 40, weight: 800, color: C.red});
   text('Từ hình vẽ', 1110, 760, {size: 64, weight: 800, color: '#fff'});
   text('thành chữ Hán', 1110, 840, {size: 64, weight: 800, color: C.gold});
-  text('10 bộ thủ đầu tiên nên học', W / 2, 160, {size: 84, weight: 800, color: '#fff', align: 'center'});
+  ctx.save(); ctx.font = `800 84px ${VI}`; const tw = ctx.measureText(TL.thumbTitle).width; ctx.restore();
+  text(TL.thumbTitle, W / 2, 160, {size: Math.min(84, Math.floor(84 * 1780 / tw)), weight: 800, color: '#fff', align: 'center'});
   text('Du Học Formosa', 90, 1010, {size: 36, weight: 800, color: '#dfe6f2'});
   return canvas.toDataURL('image/jpeg', .92);
 };
@@ -417,6 +445,7 @@ window.renderFrame = (t) => {
   if (scene.type === 'intro') drawIntro(scene, t);
   else if (scene.type === 'points') drawPoints(scene, t);
   else if (scene.type === 'title') drawTitle(scene, t);
+  else if (scene.type === 'grid') drawGrid(scene, t);
   else if (scene.type === 'chapter') drawChapter(scene, t);
   else if (scene.type === 'radical') drawRadical(scene, t);
   else drawOutro(scene, t);

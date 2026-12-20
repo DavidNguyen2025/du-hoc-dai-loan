@@ -112,3 +112,53 @@ OUTRO = [
     'Lần sau gặp một chữ lạ, hãy tìm xem bên trong có núi, có nước, có người hay có trái tim.',
     'Học đủ 214 bộ thủ, có hình minh họa và phát âm, tại Du Học Formosa.',
 ]
+
+# ---------------------------------------------------------------------------
+# Các tập sau (2–21): mỗi tập một file trong tools/radicals_video_episodes/epNN.py, khai báo EPISODE gồm
+#   hook: một câu giới thiệu chủ đề tập
+#   radicals: dict(id, history, examples=[(chữ, pinyin, Hán Việt, nghĩa, từ, pinyin từ, nghĩa từ)], caution)
+# Tên tập đặt ở đây để phần kết của mỗi tập giới thiệu được tập sau.
+EPISODE_TITLES = {
+    1: TITLE,
+    2: 'Con người và gia đình', 3: 'Khuôn mặt và giác quan', 4: 'Tay chân và cử động',
+    5: 'Cơ thể và sức khỏe', 6: 'Đất trời và thời tiết', 7: 'Màu sắc và hương vị',
+    8: 'Cây cỏ và mùa màng', 9: 'Vật nuôi, chim và cá', 10: 'Thú rừng và linh vật',
+    11: 'Nhà cửa và địa hình', 12: 'Ăn uống và đồ bếp', 13: 'Quần áo và đồ dùng',
+    14: 'Công cụ và vũ khí', 15: 'Chữ viết, lời nói và lễ nghi', 16: 'Đi lại và phương hướng',
+    17: 'Số đếm và nét cơ bản', 18: 'Khung bao và che phủ', 19: 'Phủ định, so sánh và địa chi',
+    20: 'Của cải, công việc và chức quyền', 21: 'Những bộ cuối cùng',
+}
+NUMBER_WORDS = {8: 'tám', 9: 'chín', 10: 'mười', 11: 'mười một', 12: 'mười hai'}
+
+
+def episode_numbers():
+    return sorted(EPISODE_TITLES)
+
+
+def get_episode(no):
+    """Trả về nội dung một tập ở dạng chung để công cụ dựng dùng."""
+    if no not in EPISODE_TITLES:
+        raise SystemExit(f'Không có tập {no}. Các tập: {episode_numbers()}')
+    nxt = EPISODE_TITLES.get(no + 1)
+    if no == 1:
+        radicals = [dict(item, examples=[(c, p, hv, m) + WORDS[c] for c, p, hv, m in item['examples']])
+                    for item in RADICALS]
+        return dict(no=1, title=TITLE, subtitle='Thiên nhiên  →  Con người', chapters=CHAPTERS, radicals=radicals,
+                    intro=INTRO, outro=OUTRO, tagline='Gặp chữ lạ? Tìm núi, nước, người, trái tim bên trong.',
+                    thumb_title='10 bộ thủ đầu tiên nên học', thumb_id=46, intro_morph=[46, 85, 72])
+    import importlib
+    ep = importlib.import_module(f'radicals_video_episodes.ep{no:02}').EPISODE
+    n = len(ep['radicals'])
+    count = NUMBER_WORDS.get(n, str(n))
+    title = EPISODE_TITLES[no]
+    return dict(
+        no=no, title=title, subtitle=ep.get('subtitle', ''), chapters={}, radicals=ep['radicals'],
+        intro=[f'Tập {no}: {title.lower()}.', ep['hook'],
+               'Mỗi bộ đi qua bốn bước: nhìn hình, nghe và đọc to, gắn vào từ, rồi ôn giãn cách.'],
+        outro=[f'Vậy là bạn đã làm quen {count} bộ thủ của tập {no}.',
+               'Hãy ôn lại sau một ngày, ba ngày và một tuần.' + (f' Tập sau: {nxt.lower()}.' if nxt else
+                                                                  ' Bạn đã học đủ 214 bộ thủ. Chúc mừng bạn!'),
+               OUTRO[-1]],
+        tagline='Ôn lại sau 1 ngày · 3 ngày · 7 ngày' + (f'   ·   Tập sau: {nxt}' if nxt else ''),
+        thumb_title=f'{count.capitalize()} bộ thủ: {title.lower()}', thumb_id=ep.get('thumb_id', ep['radicals'][0]['id']),
+        intro_morph=[])

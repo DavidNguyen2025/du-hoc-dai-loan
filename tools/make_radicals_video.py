@@ -48,7 +48,9 @@ async def tts(text, voice, rate):
     if target.exists() and target.stat().st_size > 1000:
         return target
     temp = target.with_suffix('.part')
-    for attempt in range(1, 6):
+    tries = 10
+    for attempt in range(1, tries + 1):
+        await asyncio.sleep(.6)   # gọi dồn dập dễ bị dịch vụ chặn tạm thời
         try:
             await asyncio.wait_for(edge_tts.Communicate(text, voice, rate=rate).save(str(temp)), timeout=30)
             if temp.stat().st_size < 1000:
@@ -57,10 +59,10 @@ async def tts(text, voice, rate):
             return target
         except Exception as exc:  # mạng/dịch vụ chập chờn: chờ lâu dần rồi thử lại
             temp.unlink(missing_ok=True)
-            print(f'  thử lại giọng đọc ({attempt}/5): {type(exc).__name__} {exc}', flush=True)
-            if attempt == 5:
+            print(f'  thử lại giọng đọc ({attempt}/{tries}): {type(exc).__name__}', flush=True)
+            if attempt == tries:
                 raise RuntimeError(f'Không tạo được giọng đọc: {text[:40]}…') from exc
-            await asyncio.sleep(4 * attempt)
+            await asyncio.sleep(min(90, 6 * attempt))
 
 
 def trimmed(path):
@@ -131,22 +133,43 @@ class Timeline:
         return start, start + length
 
 
-async def build_timeline():
+async def build_timeline(ep):
     rows = {r['id']: r for r in get_radicals()}
     tl = Timeline()
     radicals = []
-    for item in S.RADICALS:
+    for item in ep['radicals']:
         r = rows[item['id']]
         radicals.append(dict(id=r['id'], char=r['char'], name=r['name'], pinyin=r['pinyin'], meaning=r['meaning'],
                              strokes=r['strokes'], variants=r['variants'], mnemonic=r['mnemonic'],
                              img=f"/site/assets/img/radicals/{r['id']:03}.svg", caution=item.get('caution'),
-                             examples=[dict(char=c, pinyin=p, hv=hv, meaning=m, word=S.WORDS[c][0],
-                                            word_pinyin=S.WORDS[c][1], word_meaning=S.WORDS[c][2])
-                                       for c, p, hv, m in item['examples']],
+                             examples=[dict(char=c, pinyin=p, hv=hv, meaning=m, word=w, word_pinyin=wp, word_meaning=wm)
+                                       for c, p, hv, m, w, wp, wm in item['examples']],
                              history=item['history']))
+    subtitle = ep['subtitle'] or '  '.join(r['char'] for r in radicals)
 
-    # Mở đầu
-    start = tl.t
+    if ep['no'] == 1:
+        await intro_episode_1(tl)
+    else:
+        # Tập 2 trở đi: màn tên tập (2 câu) → lưới các bộ của tập + nhắc 4 bước.
+        t0, cues = tl.t, []
+        for line in ep['intro'][:2]:
+            a, b = await tl.say(line, gap=.5)
+            cues.append(dict(kind='title', start=a, end=b))
+        tl.scenes.append(dict(type='title', start=0, end=tl.t, cues=cues))
+        g0 = tl.t
+        a, b = await tl.say(ep['intro'][2], min_len=3 + .35 * len(radicals))
+        tl.scenes.append(dict(type='grid', start=g0 - .3, end=tl.t + .3, cues=[dict(kind='grid', start=a, end=b)],
+                              heading=f"Hôm nay: {len(radicals)} bộ thủ",
+                              note='Nhìn hình  ·  Nghe, đọc to  ·  Gắn vào từ  ·  Ôn giãn cách'))
+        tl.t += SCENE_GAP
+    await body(tl, ep, radicals)
+    return dict(episode=ep['no'], title=ep['title'], subtitle=subtitle, url=SITE_URL, fps=FPS, duration=tl.t,
+                radicals=radicals, introMorph=ep['intro_morph'], tagline=ep['tagline'], thumbTitle=ep['thumb_title'],
+                thumbId=ep['thumb_id'], scenes=tl.scenes, captions=tl.captions,
+                extraChars=''.join(p['glyph'] for blk in (S.WHY, S.METHOD) for p in blk['points'])), tl
+
+
+async def intro_episode_1(tl):
     cues = []
     for i, line in enumerate(S.INTRO):
         a, b = await tl.say(line, min_len=4.5 if i == 1 else 0)
@@ -170,13 +193,17 @@ async def build_timeline():
     tl.scenes.append(dict(type='title', start=t0 - .3, end=tl.t + .3, cues=[dict(kind='title', start=a, end=b)]))
     tl.t += SCENE_GAP
 
+
+async def body(tl, ep, radicals):
+    """Phần chính (từng bộ thủ) và phần kết, dùng chung cho mọi tập."""
+    chapters = ep['chapters']
     chapter_no = 0
     for index, r in enumerate(radicals):
-        if r['id'] in S.CHAPTERS:
+        if r['id'] in chapters:
             chapter_no += 1
-            title = S.CHAPTERS[r['id']]
+            title = chapters[r['id']]
             # Các bộ thuộc phần này: từ bộ hiện tại đến trước bộ mở phần tiếp theo.
-            nxt = next((j for j in range(index + 1, len(radicals)) if radicals[j]['id'] in S.CHAPTERS), len(radicals))
+            nxt = next((j for j in range(index + 1, len(radicals)) if radicals[j]['id'] in chapters), len(radicals))
             members = [x['char'] for x in radicals[index:nxt]]
             c0 = tl.t
             await tl.say(f'Phần {"một" if chapter_no == 1 else "hai"}. {title}.', min_len=1.6)
@@ -217,7 +244,7 @@ async def build_timeline():
 
     o0 = tl.t
     cues = []
-    for line in S.OUTRO:
+    for line in ep['outro']:
         a, b = await tl.say(line, gap=.5)
         cues.append(dict(kind='outro', start=a, end=b))
     tl.t += 1.5
@@ -225,9 +252,6 @@ async def build_timeline():
     # Cảnh liền nhau: mỗi cảnh kết thúc khi cảnh sau bắt đầu.
     for prev, nxt in zip(tl.scenes, tl.scenes[1:]):
         prev['end'] = nxt['start']
-    return dict(title=S.TITLE, url=SITE_URL, fps=FPS, duration=tl.t, radicals=radicals,
-                introMorph=[46, 85, 72], scenes=tl.scenes, captions=tl.captions,
-                extraChars=''.join(p['glyph'] for blk in (S.WHY, S.METHOD) for p in blk['points'])), tl
 
 
 def write_srt(captions, path):
@@ -416,7 +440,7 @@ def render(timeline, preview, out_video, audio_path):
             if preview:
                 for sec in preview:
                     data = page.evaluate('t => renderFrame(t)', sec)
-                    target = OUT / f'preview-{sec:06.1f}.jpg'
+                    target = OUT / f"preview-tap-{timeline['episode']}-{sec:06.1f}.jpg"
                     target.write_bytes(base64.b64decode(data.split(',', 1)[1]))
                     print('Đã ghi', target.relative_to(ROOT))
             else:
@@ -443,7 +467,7 @@ def render(timeline, preview, out_video, audio_path):
                     if enc.wait() != 0:
                         raise RuntimeError('ffmpeg báo lỗi khi mã hóa video')
             data = page.evaluate('() => renderThumbnail()')
-            (OUT / 'thumbnail.jpg').write_bytes(base64.b64decode(data.split(',', 1)[1]))
+            (OUT / f"thumbnail-tap-{timeline['episode']}.jpg").write_bytes(base64.b64decode(data.split(',', 1)[1]))
             if errors:
                 raise RuntimeError('Lỗi trong trang dựng hình: ' + '; '.join(errors))
             browser.close()
@@ -451,19 +475,42 @@ def render(timeline, preview, out_video, audio_path):
         server.shutdown()
 
 
+def parse_episodes(spec):
+    """'2' → [2]; '2-5' → [2,3,4,5]; '2,4' → [2,4]; 'all' → mọi tập."""
+    if spec == 'all':
+        return S.episode_numbers()
+    out = []
+    for part in spec.split(','):
+        a, _, b = part.partition('-')
+        out += list(range(int(a), int(b or a) + 1))
+    return out
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--episode', default='1', help='Số tập: 1, 2-5, 2,4 hoặc all (mặc định 1)')
     parser.add_argument('--preview', help='Danh sách giây cần xuất ảnh xem thử, ví dụ 5,40,62')
+    parser.add_argument('--skip-existing', action='store_true', help='Bỏ qua tập đã có file MP4')
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    timeline, tl = asyncio.run(build_timeline())
+    for no in parse_episodes(args.episode):
+        if args.skip_existing and not args.preview and (OUT / f'bo-thu-tap-{no}.mp4').exists():
+            print(f'Tập {no}: đã có video, bỏ qua.')
+            continue
+        make_episode(no, args.preview)
+
+
+def make_episode(no, preview=None):
+    ep = S.get_episode(no)
+    print(f'== Tập {no}: {ep["title"]}', flush=True)
+    timeline, tl = asyncio.run(build_timeline(ep))
     total = timeline['duration']
     print(f'Thời lượng: {int(total // 60)} phút {total % 60:.0f} giây · {len(tl.clips)} đoạn âm thanh')
-    (OUT / 'timeline.json').write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding='utf-8')
-    if args.preview:
-        render(timeline, [float(x) for x in args.preview.split(',')], None, None)
+    (OUT / f'timeline-tap-{no}.json').write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding='utf-8')
+    if preview:
+        render(timeline, [float(x) for x in preview.split(',')], None, None)
         return
-    name = 'bo-thu-tap-1'
+    name = f'bo-thu-tap-{no}'
     audio = OUT / f'{name}.wav'
     mix_audio(tl, total, audio)
     # Phụ đề đã in sẵn trên hình. File .srt chỉ để tải lên YouTube nếu cần, nên để ở thư mục riêng và
@@ -471,7 +518,7 @@ def main():
     # một lớp chữ lên phụ đề in sẵn, nhìn như chữ có bóng.
     (OUT / f'{name}.srt').unlink(missing_ok=True)
     (OUT / 'youtube').mkdir(exist_ok=True)
-    write_srt(timeline['captions'], OUT / 'youtube' / 'phu-de-tap-1-chi-dung-cho-youtube.srt')
+    write_srt(timeline['captions'], OUT / 'youtube' / f'phu-de-tap-{no}-chi-dung-cho-youtube.srt')
     video = OUT / f'{name}.mp4'
     render(timeline, None, video, audio)
     audio.unlink(missing_ok=True)
