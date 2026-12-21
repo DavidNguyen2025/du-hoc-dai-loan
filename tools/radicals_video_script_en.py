@@ -14,7 +14,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import radicals_video_script as VI  # noqa: E402
 
-BRAND = 'Khai Tri Study Abroad'
+BRAND = 'KhaitriTech'
+# Cách đọc tên cho giọng tiếng Anh (chữ trên hình và phụ đề vẫn ghi BRAND).
+SPEAK_FIX = {BRAND: 'Khai Tri Tech'}
 TITLE = 'The first 10 radicals to learn'
 
 INTRO = [

@@ -164,6 +164,8 @@ class Timeline:
         """Thêm một câu đọc; trả về (bắt đầu, kết thúc). Phụ đề giữ chữ Hán, giọng Việt/Anh bỏ chữ Hán."""
         voice, rate = voice or VOICE_MAIN, rate or RATE_MAIN
         spoken = text
+        for written, said in getattr(L, 'SPEAK_FIX', {}).items():
+            spoken = spoken.replace(written, said)
         if voice != VOICE_ZH:
             spoken = re.sub(r'[⺀-鿿豈-﫿]+', '', text)
             spoken = re.sub(r'\s+([,.:;])', r'\1', re.sub(r'\s{2,}', ' ', spoken)).replace(',,', ',').strip()
