@@ -2,9 +2,9 @@
 """English version. Keep the same keys/order as lang_vi.py (build.py checks this)."""
 from articles_en import ARTICLES
 
-NAME = "Formosa Study"
+NAME = "KhaitriTech"
 TAGLINE = "Study in Taiwan, explained"
-AUTHOR = "Formosa Study Editorial Team"
+AUTHOR = "KhaitriTech Editorial Team"
 
 HOME_FAQ = [
   ("Is Taiwan a good place to study?", "Taiwan offers high-quality education, especially in engineering, semiconductors and technology; costs are much lower than in most developed countries; there are many scholarships; students can work part-time legally; and it is close to Vietnam with a similar culture."),

@@ -1,4 +1,4 @@
-/* Du Học Formosa — interactions (vanilla JS, no dependencies) */
+/* Du Học Khai Trí — interactions (vanilla JS, no dependencies) */
 (() => {
   "use strict";
   const $ = (s, c = document) => c.querySelector(s);

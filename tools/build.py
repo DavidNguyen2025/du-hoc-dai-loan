@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Static site generator cho Du Học Formosa (3 ngôn ngữ: vi, en, zh-Hant).
+"""Static site generator cho Du Học Khai Trí (3 ngôn ngữ: vi, en, zh-Hant).
 
 Chạy:  python tools/build.py
 Kết quả nằm trong thư mục site/:
@@ -1100,7 +1100,7 @@ def seo_files():
         'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
         f'{urls}</urlset>\n', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE['url']}/sitemap.xml\n", encoding="utf-8")
-    (OUT / "site.webmanifest").write_text(json.dumps({"name": site_data.SITE["name"], "short_name": "Formosa", "start_url": "./index.html", "display": "standalone",
+    (OUT / "site.webmanifest").write_text(json.dumps({"name": site_data.SITE["name"], "short_name": "Khai Trí", "start_url": "./index.html", "display": "standalone",
         "background_color": "#ffffff", "theme_color": "#0b1f3a", "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "assets" / "favicon.svg").write_text(BRAND_MARK.replace(' class="brand__mark"', ' xmlns="http://www.w3.org/2000/svg"'), encoding="utf-8")
     print("wrote sitemap.xml, robots.txt, site.webmanifest, favicon.svg")

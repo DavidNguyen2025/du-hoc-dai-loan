@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Nội dung website Du Học Formosa: bài viết, trường, công ty, FAQ.
+"""Nội dung website Du Học Khai Trí: bài viết, trường, công ty, FAQ.
 
 Cú pháp đặc biệt trong body bài viết:
   [[fig:SLUG|alt text|chú thích]]     -> ảnh <figure> responsive kèm credit
@@ -8,7 +8,7 @@ Cú pháp đặc biệt trong body bài viết:
 """
 
 SITE = {
-    "name": "Du Học Formosa",
+    "name": "Du Học Khai Trí",
     "tagline": "Cổng thông tin du học Đài Loan",
     # ĐỔI thành tên miền thật trước khi đưa lên mạng (dùng cho canonical, sitemap, Open Graph)
     # Hiện đang chạy trên GitHub Pages. Khi có tên miền riêng, đổi thành ví dụ "https://globyte.vn" rồi build lại.
@@ -26,7 +26,7 @@ SITE = {
     "locale": "vi_VN",
 }
 
-AUTHOR = "Ban biên tập Du Học Formosa"
+AUTHOR = "Ban biên tập Du Học Khai Trí"
 
 # ---------------------------------------------------------------------------
 # Bài viết (cẩm nang)

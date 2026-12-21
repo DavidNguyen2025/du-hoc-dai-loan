@@ -1,4 +1,4 @@
-# Du Học Formosa – Website du học Đài Loan
+# Du Học Khai Trí – Website du học Đài Loan
 
 Website tĩnh (HTML/CSS/JS thuần, không framework), tạo bằng `tools/build.py`.
 
