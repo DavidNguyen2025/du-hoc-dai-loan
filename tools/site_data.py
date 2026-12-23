@@ -690,6 +690,138 @@ ARTICLES = [
   ("Làm sao biết trường còn tuyển sinh hay đã đóng cửa?", "Tra tên trường trong danh sách của Bộ Giáo dục Đài Loan hoặc bảng trong bài này (trường đang ngừng tuyển sinh được đánh dấu ⚠), và đọc thông báo tuyển sinh trên website chính thức của trường."),
 ],
 },
+# ---------------------------------------------------------------------------
+# Bài 10 – Lộ trình kỳ tháng 9/2027 (12/2026). Nguồn: thông báo học bổng 2026 của TECO TP.HCM
+# (https://www.roc-taiwan.org/vnsgn/cat/90.html), taiwanscholarship.moe.gov.tw, TMU OGE.
+{
+"slug": "lo-trinh-du-hoc-dai-loan-ky-thang-9-2027",
+"title": "Lộ trình du học Đài Loan kỳ tháng 9/2027: lịch từng tháng từ A–Z",
+"seo_title": "Lộ trình du học Đài Loan kỳ tháng 9/2027 – Lịch chuẩn bị từng tháng",
+"description": "Muốn nhập học Đài Loan tháng 9/2027 thì phải làm gì, khi nào? Lịch chuẩn bị từng tháng: chọn trường, thi TOCFL, học bổng MOE/HES, nộp hồ sơ, visa và nhập cảnh.",
+"category": "Kinh nghiệm",
+"cat": "kinh-nghiem",
+"date": "2026-12-23",
+"image": "ntnu-campus",
+"image_alt": "Các tòa nhà chính trong khuôn viên Đại học Sư phạm Quốc gia Đài Loan (NTNU), Đài Bắc",
+"takeaways": [
+  "Muốn nhập học tháng 9/2027, bạn cần bắt đầu ngay từ tháng 12/2026 – tháng 1/2027. Phần lớn hạn nộp hồ sơ trường và học bổng rơi vào tháng 2 đến tháng 4.",
+  "Học bổng Chính phủ (MOE, HES) năm 2026 nhận hồ sơ từ 01/02 đến 31/03. Năm 2027 nhiều khả năng tương tự nhưng phải chờ thông báo chính thức.",
+  "Hợp pháp hóa bằng cấp và thi chứng chỉ ngôn ngữ là hai việc tốn thời gian nhất, nên làm đầu tiên.",
+  "Sai lầm phổ biến nhất là chờ có kết quả học bổng rồi mới nộp hồ sơ vào trường. Thực tế, hai việc phải làm song song.",
+],
+"body": """
+<p class="lead">Mỗi năm, rất nhiều bạn trẻ lỡ kỳ nhập học tháng 9 không phải vì hồ sơ yếu, mà vì <strong>bắt đầu quá muộn</strong>. Đến tháng 5 mới hỏi “giờ nộp còn kịp không?” thì phần lớn học bổng và nhiều trường top đã đóng hồ sơ.</p>
+
+<p>Bài viết này đưa ra lịch chuẩn bị theo từng tháng cho kỳ <strong>tháng 9/2027</strong>. Các mốc học bổng dựa trên thông báo chính thức năm 2026 của Văn phòng Kinh tế và Văn hóa Đài Bắc (TECO) tại TP.HCM. Bạn hãy dùng làm khung kế hoạch và luôn đối chiếu với thông báo mới nhất của năm 2027.</p>
+
+<h2 id="tong-quan">Bảng tổng quan: 9 tháng chuẩn bị</h2>
+<table>
+<thead><tr><th>Thời gian</th><th>Việc chính</th></tr></thead>
+<tbody>
+<tr><td>Tháng 12/2026 – 1/2027</td><td>Chọn hệ, ngành, trường; đăng ký thi TOCFL/IELTS; làm hộ chiếu; bắt đầu hợp pháp hóa bằng cấp</td></tr>
+<tr><td>Cuối tháng 1/2027</td><td>Theo dõi thông báo học bổng MOE/HES của TECO (năm 2026 công bố ngày 31/01)</td></tr>
+<tr><td>Tháng 2 – 3/2027</td><td>Nộp hồ sơ học bổng online; nộp hồ sơ nhập học các trường</td></tr>
+<tr><td>Tháng 4 – 5/2027</td><td>Kết quả sơ tuyển, phỏng vấn học bổng; kết quả trúng tuyển của trường</td></tr>
+<tr><td>Tháng 6 – 7/2027</td><td>Xác nhận nhập học, đăng ký ký túc xá, khám sức khỏe, xin visa</td></tr>
+<tr><td>Tháng 8/2027</td><td>Vé máy bay, bảo hiểm, chuẩn bị tiền ban đầu</td></tr>
+<tr><td>Tháng 9/2027</td><td>Nhập học, làm thẻ cư trú (ARC)</td></tr>
+</tbody>
+</table>
+
+<h2 id="thang-12-thang-1">Tháng 12/2026 – tháng 1/2027: đặt nền móng</h2>
+<h3>1. Chọn hệ học và ngành</h3>
+<p>Trước tiên hãy trả lời: bạn đi <strong>học tiếng</strong>, <strong>đại học</strong>, hay <strong>thạc sĩ/tiến sĩ</strong>? Học bằng <strong>tiếng Trung</strong> hay <strong>tiếng Anh</strong>? Câu trả lời quyết định bạn cần thi chứng chỉ gì, nộp học bổng nào và có những trường nào để chọn. Nếu chưa chắc, đọc bài <a href="cac-he-du-hoc-dai-loan.html">Các hệ du học Đài Loan</a>.</p>
+
+<h3>2. Lập danh sách 5–8 trường</h3>
+<p>Nên chia thành 3 nhóm: 2 trường “mơ ước”, 3–4 trường “vừa sức”, 1–2 trường “an toàn”. Ghi lại cho từng trường: <strong>hạn nộp hồ sơ, yêu cầu ngôn ngữ, mức chứng minh tài chính, học bổng của trường</strong>. Bạn có thể tra thông tin cơ bản của 144 trường trong <a href="danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html">danh sách trường đại học Đài Loan</a>.</p>
+
+<h3>3. Đăng ký thi chứng chỉ ngôn ngữ</h3>
+<ul>
+<li>Chương trình dạy bằng tiếng Trung: <strong>TOCFL</strong>. Riêng học bổng MOE năm 2026 yêu cầu <strong>TOCFL cấp 3 (Tiến cấp) trở lên</strong> và không chấp nhận chứng chỉ khác.</li>
+<li>Chương trình dạy bằng tiếng Anh: <strong>IELTS/TOEFL</strong> theo yêu cầu của trường.</li>
+</ul>
+<p>Lịch thi TOCFL tại Việt Nam không diễn ra hằng tháng, và kết quả cũng cần thời gian để có. Hãy đăng ký <strong>đợt sớm nhất có thể</strong>. Nếu đến lúc nộp hồ sơ vẫn chưa có kết quả, thông báo học bổng 2026 cho phép nộp bản sao giấy báo dự thi, rồi xuất trình bản chính ở vòng phỏng vấn. Xem thêm <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">lộ trình học TOCFL</a>.</p>
+
+<h3>4. Hợp pháp hóa bằng cấp và bảng điểm: làm ngay</h3>
+<p>Đây là bước nhiều bạn để muộn nhất nhưng lại mất nhiều thời gian nhất. Quy trình cơ bản với công dân Việt Nam gồm 3 bước:</p>
+<ol>
+<li>Dịch thuật (sang tiếng Anh hoặc tiếng Trung) và công chứng.</li>
+<li>Hợp pháp hóa lãnh sự (Sở Ngoại vụ TP.HCM ở phía Nam; Cục Lãnh sự, Bộ Ngoại giao ở phía Bắc).</li>
+<li>Mang đến Văn phòng Kinh tế và Văn hóa Đài Bắc để chứng thực.</li>
+</ol>
+<p>Học sinh lớp 12 chưa có bằng tốt nghiệp vẫn nộp hồ sơ được bằng học bạ và giấy xác nhận đang học, rồi bổ sung bằng sau. Thông báo học bổng MOE 2026 yêu cầu nộp bổ sung bằng tốt nghiệp đã chứng thực <strong>trước ngày 28/7</strong>.</p>
+
+<h3>5. Chuẩn bị giấy tờ cá nhân</h3>
+<p>Hộ chiếu (còn hạn dài), ảnh 4x6 chụp gần đây, căn cước, giấy tờ chứng minh địa chỉ thường trú. Giấy tờ địa chỉ quan trọng vì học bổng MOE/HES <strong>chia theo khu vực</strong>: từ Đà Nẵng trở vào Nam nộp tại TP.HCM, từ Huế trở ra Bắc nộp tại Hà Nội.</p>
+
+<h3>6. Xin thư giới thiệu</h3>
+<p>Học bổng MOE yêu cầu <strong>2 thư giới thiệu</strong> của giáo viên, giảng viên hoặc lãnh đạo nơi học tập, làm việc. Hãy hỏi người viết thư từ bây giờ, vì giáo viên thường rất bận vào tháng 2–3.</p>
+
+<h2 id="thang-2-thang-3">Cuối tháng 1 – tháng 3/2027: cao điểm nộp hồ sơ</h2>
+<h3>Học bổng Chính phủ Đài Loan (MOE và HES)</h3>
+<p>Theo thông báo năm 2026 của TECO TP.HCM:</p>
+<ul>
+<li>Nộp hồ sơ <strong>online</strong> trên hệ thống taiwanscholarship.moe.gov.tw, <strong>từ 01/02 đến 31/03</strong>.</li>
+<li>Hồ sơ thiếu hoặc nộp trễ sẽ bị loại ngay.</li>
+</ul>
+<p>Giá trị, điều kiện của từng loại học bổng xem ở bài <a href="hoc-bong-du-hoc-dai-loan.html">Học bổng du học Đài Loan: Taiwan Scholarship, HES và học bổng trường</a>.</p>
+
+<h3>Hồ sơ nhập học các trường</h3>
+<p>Người xin học bổng MOE <strong>phải tự nộp hồ sơ vào trường</strong> đúng hạn của từng trường, và phải nộp <strong>bằng chứng đã nộp hồ sơ vào trường</strong> (biên lai lệ phí, email xác nhận…) cùng hồ sơ học bổng. Vì vậy, bạn không thể đợi có học bổng rồi mới nộp trường.</p>
+<p>Hạn nộp của nhiều trường rơi vào tháng 2–4, có trường đóng rất sớm. Ví dụ, hạn nộp hệ thạc sĩ cho sinh viên quốc tế của Đại học Y Đài Bắc (TMU) kỳ tháng 9/2026 là <strong>12/02/2026</strong>. Hãy kiểm tra hạn của từng trường ngay từ tháng 12.</p>
+
+<h2 id="thang-4-thang-5">Tháng 4 – 5/2027: chờ kết quả và phỏng vấn</h2>
+<p>Theo lịch năm 2026 (TECO TP.HCM):</p>
+<ul>
+<li><strong>Sơ tuyển học bổng:</strong> có kết quả trước 30/4 (MOE) và 20/4 (HES).</li>
+<li><strong>Vòng hai (phỏng vấn hoặc thi viết):</strong> giữa tháng 5 (MOE), đầu tháng 5 (HES). Ứng viên phải <strong>đến trực tiếp</strong> và mang <strong>toàn bộ hồ sơ bản giấy</strong> để đối chiếu.</li>
+<li><strong>Kết quả cuối:</strong> 29/5 (MOE), 20/5 (HES).</li>
+</ul>
+<p>Các trường thường gửi kết quả trúng tuyển trong khoảng tháng 4–6. Trong thời gian này, bạn nên luyện phỏng vấn, chuẩn bị câu trả lời về kế hoạch học tập và chuẩn bị hồ sơ tài chính (xem bài <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Hồ sơ xin visa du học Đài Loan</a>).</p>
+
+<h2 id="thang-6-thang-7">Tháng 6 – 7/2027: chốt trường, chuẩn bị đi</h2>
+<ul>
+<li><strong>Xác nhận nhập học</strong> với trường đúng hạn (một số trường yêu cầu đặt cọc hoặc ký xác nhận).</li>
+<li><strong>Đăng ký ký túc xá</strong> ngay khi trường mở, vì chỗ ở năm đầu thường hết rất nhanh.</li>
+<li><strong>Nộp giấy báo nhập học cho TECO</strong> nếu bạn đậu học bổng. Năm 2026, mốc này là <strong>10 giờ sáng ngày 10/7</strong> và phải đến trực tiếp. Vắng mặt sẽ bị hủy học bổng.</li>
+<li><strong>Khám sức khỏe</strong> theo mẫu, tại bệnh viện được chỉ định.</li>
+<li><strong>Xin visa</strong> tại TECO. Người nhận học bổng mang theo giấy chứng nhận học bổng. Checklist chi tiết ở bài <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Hồ sơ xin visa du học Đài Loan</a>.</li>
+</ul>
+
+<h2 id="thang-8">Tháng 8/2027: hậu cần</h2>
+[[fig:airport|Khu vực khởi hành Nhà ga 2, sân bay quốc tế Đào Viên|Tháng 8 là lúc chốt vé máy bay, bảo hiểm và tiền mặt ban đầu cho những tuần đầu ở Đài Loan.]]
+<ul>
+<li>Mua vé máy bay (sau khi có visa), mua bảo hiểm cho giai đoạn đầu.</li>
+<li>Chuẩn bị <strong>tiền mặt ban đầu</strong>. Ngay cả người nhận học bổng HES cũng được khuyến nghị chuẩn bị tối thiểu <strong>3.000 USD</strong> cho học phí, tiền cọc nhà và sinh hoạt, vì tiền học bổng tháng đầu thường về sau 1–2 tháng.</li>
+<li>Ước tính tổng ngân sách năm đầu bằng công cụ tính chi phí bên dưới, hoặc đọc bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a>.</li>
+</ul>
+[[calc]]
+
+<h2 id="thang-9">Tháng 9/2027: nhập học</h2>
+<p>Làm thủ tục nhập học, thẻ sinh viên, <strong>thẻ cư trú ARC</strong>, mở tài khoản, mua SIM. Người nhận học bổng chú ý: mỗi học kỳ phải nộp bản sao ARC cho trường đúng hạn. Nếu không nộp, học bổng có thể bị tạm ngưng.</p>
+
+<h2 id="sai-lam">5 sai lầm khiến bạn lỡ kỳ tháng 9</h2>
+<ol>
+<li><strong>Chờ học bổng rồi mới nộp trường.</strong> Học bổng MOE yêu cầu bằng chứng đã nộp trường.</li>
+<li><strong>Hợp pháp hóa bằng cấp sát hạn.</strong> Một lần sai dấu hoặc sai bản dịch có thể mất thêm vài tuần.</li>
+<li><strong>Chứng chỉ ngôn ngữ hết hạn trước tháng 9.</strong> Thông báo 2026 yêu cầu chứng chỉ còn hiệu lực đến tháng 9 của năm nhập học.</li>
+<li><strong>Chỉ nộp 1–2 trường.</strong> Rủi ro rất cao nếu trượt.</li>
+<li><strong>Không đọc thông báo bản tiếng Trung.</strong> Khi bản dịch và bản gốc không thống nhất, <strong>bản tiếng Trung được ưu tiên áp dụng</strong>.</li>
+</ol>
+
+<h2 id="lo-ky-thang-9">Nếu đã lỡ kỳ tháng 9 thì sao?</h2>
+<p>Một số trường có kỳ nhập học <strong>tháng 2</strong> (kỳ mùa xuân), thường nhận hồ sơ vào khoảng cuối năm trước. Bạn cũng có thể đi học tiếng trước tại trung tâm Hoa ngữ (nhiều trung tâm khai giảng theo quý) rồi chuyển lên đại học. Lưu ý: học bổng MOE và HES chỉ xét một lần mỗi năm.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Các mốc thời gian trong bài lấy từ “Hướng dẫn xin Học bổng Đài Loan và Học bổng tiếng Hoa năm 2026” của TECO TP.HCM (roc-taiwan.org) và hệ thống taiwanscholarship.moe.gov.tw. Lịch năm 2027 có thể thay đổi – hãy đọc thông báo mới nhất trước khi nộp.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Du học Đài Loan kỳ tháng 9 thì khi nào bắt đầu chuẩn bị?", "Nên bắt đầu từ tháng 11–12 năm trước. Hạn học bổng Chính phủ (năm 2026 là 31/3) và hạn nộp nhiều trường rơi vào tháng 2–4."),
+  ("Có thể nộp học bổng MOE trước rồi mới nộp trường không?", "Không nên. Thông báo năm 2026 yêu cầu ứng viên nộp kèm bằng chứng đã nộp hồ sơ nhập học kỳ tháng 9 vào trường đại học."),
+  ("Học sinh lớp 12 có nộp hồ sơ được không?", "Được. Bạn nộp học bạ và giấy chứng nhận đang học, rồi bổ sung bằng tốt nghiệp đã chứng thực trước hạn trường hoặc học bổng quy định."),
+],
+},
 ]
 
 # ---------------------------------------------------------------------------

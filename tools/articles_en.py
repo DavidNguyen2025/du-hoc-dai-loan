@@ -658,4 +658,133 @@ ARTICLES = [
   ("How can I tell whether a university is still admitting students?", "Look it up in the Ministry of Education's list or the table in this article (institutions that have stopped admissions are marked ⚠), and read the admission announcements on the institution's official website."),
 ],
 },
+{
+"slug": "lo-trinh-du-hoc-dai-loan-ky-thang-9-2027",
+"title": "Study in Taiwan for September 2027: a month-by-month timeline",
+"seo_title": "Study in Taiwan, September 2027 intake – month-by-month preparation timeline",
+"description": "Want to start studying in Taiwan in September 2027? What to do and when: choosing schools, TOCFL, MOE/HES scholarships, applications, visa and arrival.",
+"category": "Tips",
+"cat": "kinh-nghiem",
+"date": "2026-12-23",
+"image": "ntnu-campus",
+"image_alt": "Main campus buildings of National Taiwan Normal University (NTNU), Taipei",
+"takeaways": [
+  "To enrol in September 2027, start now – December 2026 to January 2027. Most university and scholarship deadlines fall between February and April.",
+  "In 2026 the Taiwan government scholarships (MOE, HES) accepted applications from 1 February to 31 March. 2027 will probably be similar, but wait for the official announcement.",
+  "Legalising your diplomas and taking a language test take the longest, so do them first.",
+  "The most common mistake is waiting for the scholarship result before applying to universities. In fact the two must be done in parallel.",
+],
+"body": """
+<p class="lead">Every year many students miss the September intake not because their application is weak, but because they <strong>start too late</strong>. By the time they ask in May “is it still possible to apply?”, most scholarships and many top universities have already closed.</p>
+
+<p>This article sets out a month-by-month preparation plan for the <strong>September 2027</strong> intake. The scholarship dates are based on the official 2026 announcement of the Taipei Economic and Cultural Office (TECO) in Ho Chi Minh City. Use it as a planning framework and always check it against the latest 2027 announcement.</p>
+
+<h2 id="tong-quan">Overview: nine months of preparation</h2>
+<table>
+<thead><tr><th>When</th><th>Main tasks</th></tr></thead>
+<tbody>
+<tr><td>Dec 2026 – Jan 2027</td><td>Choose your program, major and universities; register for TOCFL/IELTS; get a passport; start legalising your diplomas</td></tr>
+<tr><td>Late Jan 2027</td><td>Watch for TECO's MOE/HES scholarship announcement (published on 31 January in 2026)</td></tr>
+<tr><td>Feb – Mar 2027</td><td>Submit scholarship applications online; apply to universities</td></tr>
+<tr><td>Apr – May 2027</td><td>Scholarship shortlist and interviews; university admission results</td></tr>
+<tr><td>Jun – Jul 2027</td><td>Confirm enrolment, apply for a dormitory, health check, visa</td></tr>
+<tr><td>Aug 2027</td><td>Flights, insurance, initial cash</td></tr>
+<tr><td>Sep 2027</td><td>Enrolment, Alien Resident Certificate (ARC)</td></tr>
+</tbody>
+</table>
+
+<h2 id="thang-12-thang-1">December 2026 – January 2027: lay the foundations</h2>
+<h3>1. Choose your program and major</h3>
+<p>First decide: are you going for <strong>language study</strong>, a <strong>bachelor's</strong>, or a <strong>master's/PhD</strong>? Taught in <strong>Chinese</strong> or <strong>English</strong>? The answer determines which test you need, which scholarships you can apply for and which universities are open to you. If you are unsure, read <a href="cac-he-du-hoc-dai-loan.html">Study programs in Taiwan</a>.</p>
+
+<h3>2. Shortlist 5–8 universities</h3>
+<p>Split them into three groups: 2 “dream” schools, 3–4 “match” schools and 1–2 “safe” schools. For each, note the <strong>application deadline, language requirement, proof-of-funds amount and university scholarships</strong>. You can look up basic information on all 144 institutions in the <a href="danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html">list of universities in Taiwan</a>.</p>
+
+<h3>3. Register for a language test</h3>
+<ul>
+<li>Programs taught in Chinese: <strong>TOCFL</strong>. The 2026 MOE scholarship required <strong>TOCFL Level 3 (Threshold) or higher</strong> and accepted no other certificate.</li>
+<li>Programs taught in English: <strong>IELTS/TOEFL</strong> as required by the university.</li>
+</ul>
+<p>TOCFL is not held every month in Vietnam, and results take time to come out. Register for the <strong>earliest session you can</strong>. If you still have no result when you apply, the 2026 scholarship announcement allowed a copy of the test admission notice, with the original certificate shown at the interview. See also <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">the TOCFL study path</a>.</p>
+
+<h3>4. Legalise your diploma and transcripts – now</h3>
+<p>This is the step many students leave until last, yet it takes the longest. For Vietnamese citizens the basic process has three steps:</p>
+<ol>
+<li>Translation (into English or Chinese) and notarisation.</li>
+<li>Consular legalisation (the HCMC Department of Foreign Affairs in the south; the Consular Department of the Ministry of Foreign Affairs in the north).</li>
+<li>Authentication at the Taipei Economic and Cultural Office.</li>
+</ol>
+<p>Grade 12 students without a diploma yet can still apply with their school records and a certificate of enrolment, then submit the diploma later. The 2026 MOE scholarship announcement required the authenticated diploma to be submitted <strong>before 28 July</strong>.</p>
+
+<h3>5. Prepare personal documents</h3>
+<p>Passport (with long validity), a recent 4x6 photo, national ID card and proof of permanent address. Proof of address matters because MOE/HES scholarships are <strong>split by region</strong>: applicants from Da Nang southwards apply in Ho Chi Minh City, and from Hue northwards in Hanoi.</p>
+
+<h3>6. Ask for recommendation letters</h3>
+<p>The MOE scholarship requires <strong>2 recommendation letters</strong> from teachers, lecturers or supervisors at your school or workplace. Ask your referees now – teachers are usually very busy in February and March.</p>
+
+<h2 id="thang-2-thang-3">Late January – March 2027: peak application season</h2>
+<h3>Taiwan government scholarships (MOE and HES)</h3>
+<p>According to TECO HCMC's 2026 announcement:</p>
+<ul>
+<li>Applications are submitted <strong>online</strong> at taiwanscholarship.moe.gov.tw, <strong>from 1 February to 31 March</strong>.</li>
+<li>Incomplete or late applications are rejected outright.</li>
+</ul>
+<p>For the value and eligibility of each scholarship, see <a href="hoc-bong-du-hoc-dai-loan.html">Scholarships to study in Taiwan: Taiwan Scholarship, HES and university awards</a>.</p>
+
+<h3>University applications</h3>
+<p>MOE scholarship applicants <strong>must apply to universities themselves</strong> by each university's deadline, and must include <strong>proof of having applied</strong> (fee receipt, confirmation email…) in the scholarship application. So you cannot wait for the scholarship before applying to universities.</p>
+<p>Many universities close between February and April, and some close very early. For example, the deadline for international master's applicants at Taipei Medical University (TMU) for September 2026 was <strong>12 February 2026</strong>. Check every university's deadline in December.</p>
+
+<h2 id="thang-4-thang-5">April – May 2027: results and interviews</h2>
+<p>Based on the 2026 timeline (TECO HCMC):</p>
+<ul>
+<li><strong>Scholarship shortlist:</strong> results before 30 April (MOE) and 20 April (HES).</li>
+<li><strong>Second round (interview or written test):</strong> mid-May (MOE), early May (HES). Candidates must <strong>attend in person</strong> and bring <strong>all original paper documents</strong> for verification.</li>
+<li><strong>Final results:</strong> 29 May (MOE), 20 May (HES).</li>
+</ul>
+<p>Universities usually send admission results between April and June. Use this time to practise for interviews, prepare to explain your study plan and get your financial documents ready (see <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Taiwan student visa documents</a>).</p>
+
+<h2 id="thang-6-thang-7">June – July 2027: confirm your place, get ready to go</h2>
+<ul>
+<li><strong>Confirm enrolment</strong> with your university on time (some require a deposit or a signed confirmation).</li>
+<li><strong>Apply for a dormitory</strong> as soon as it opens – first-year places go fast.</li>
+<li><strong>Submit your admission letter to TECO</strong> if you won a scholarship. In 2026 the deadline was <strong>10 a.m. on 10 July</strong>, in person. Failing to attend cancels the scholarship.</li>
+<li><strong>Health check</strong> using the official form at a designated hospital.</li>
+<li><strong>Apply for your visa</strong> at TECO. Scholarship holders bring their scholarship certificate. The full checklist is in <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Taiwan student visa documents</a>.</li>
+</ul>
+
+<h2 id="thang-8">August 2027: logistics</h2>
+[[fig:airport|Terminal 2 departure area, Taoyuan International Airport|August is the time to lock in flights, insurance and the cash you need for your first weeks in Taiwan.]]
+<ul>
+<li>Buy your flight (after you have the visa) and insurance for the initial period.</li>
+<li>Prepare <strong>initial cash</strong>. Even HES scholarship holders are advised to bring at least <strong>US$3,000</strong> for tuition, a housing deposit and living costs, because the first scholarship payment usually arrives one to two months later.</li>
+<li>Estimate your first-year budget with the cost calculator below, or read <a href="chi-phi-du-hoc-dai-loan.html">The cost of studying in Taiwan</a>.</li>
+</ul>
+[[calc]]
+
+<h2 id="thang-9">September 2027: enrolment</h2>
+<p>Complete enrolment, get your student card and <strong>Alien Resident Certificate (ARC)</strong>, open a bank account and buy a SIM card. Scholarship holders note: you must submit a copy of your ARC to the university every semester on time, or the scholarship may be suspended.</p>
+
+<h2 id="sai-lam">5 mistakes that make you miss the September intake</h2>
+<ol>
+<li><strong>Waiting for the scholarship before applying to universities.</strong> The MOE scholarship requires proof that you have applied.</li>
+<li><strong>Legalising documents at the last minute.</strong> One wrong stamp or translation can cost several more weeks.</li>
+<li><strong>A language certificate that expires before September.</strong> The 2026 announcement required certificates to be valid through September of the year of enrolment.</li>
+<li><strong>Applying to only 1–2 universities.</strong> Very risky if you are rejected.</li>
+<li><strong>Not reading the Chinese version of the announcement.</strong> Where the translation and the original differ, <strong>the Chinese version prevails</strong>.</li>
+</ol>
+
+<h2 id="lo-ky-thang-9">What if you have missed the September intake?</h2>
+<p>Some universities have a <strong>February</strong> (spring) intake, usually with applications at the end of the previous year. You can also start with language study at a Mandarin center (many start courses every quarter) and then move on to university. Note: the MOE and HES scholarships are awarded only once a year.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> The dates in this article come from TECO HCMC's “2026 Taiwan Scholarship and Huayu Enrichment Scholarship application guide” (roc-taiwan.org) and the taiwanscholarship.moe.gov.tw system. The 2027 schedule may change – read the latest announcement before applying.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("When should I start preparing for a September intake in Taiwan?", "Start in November–December of the previous year. The government scholarship deadline (31 March in 2026) and many university deadlines fall between February and April."),
+  ("Can I apply for the MOE scholarship first and apply to universities later?", "It is not advisable. The 2026 announcement required applicants to include proof that they had applied to a university for the September intake."),
+  ("Can Grade 12 students apply?", "Yes. Submit your school records and a certificate of enrolment, then provide the authenticated diploma before the deadline set by the university or the scholarship."),
+],
+},
 ]
