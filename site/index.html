@@ -53,8 +53,10 @@
   </div>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="hero__media"><img src="assets/img/hero-taipei-800.webp" srcset="assets/img/hero-taipei-800.webp 800w, assets/img/hero-taipei.webp 1600w" sizes="100vw" width="1600" height="900" alt="Toàn cảnh Đài Bắc về đêm với tòa tháp Taipei 101" fetchpriority="high" decoding="async" data-full="assets/img/hero-taipei.webp"></div>
+<section class="hero" data-hero-slider aria-roledescription="carousel" aria-label="Hình ảnh Đài Loan">
+  <div class="hero__media"><div class="hero__slide is-active" data-place="Đài Bắc về đêm · Taipei 101"><img src="assets/img/hero-taipei-800.webp" srcset="assets/img/hero-taipei-800.webp 800w, assets/img/hero-taipei.webp 1600w" sizes="100vw" width="1600" height="900" alt="Toàn cảnh Đài Bắc về đêm với tòa tháp Taipei 101" fetchpriority="high" decoding="async" data-full="assets/img/hero-taipei.webp"></div><div class="hero__slide" data-place="Đại học Quốc gia Đài Loan (NTU)" aria-hidden="true"><img src="assets/img/ntu-fu-bell-800.webp" srcset="assets/img/ntu-fu-bell-800.webp 800w, assets/img/ntu-fu-bell.webp 1600w" sizes="100vw" width="1600" height="900" alt="Chuông Phó Chung trong khuôn viên Đại học Quốc gia Đài Loan" loading="lazy" decoding="async" data-full="assets/img/ntu-fu-bell.webp"></div><div class="hero__slide" data-place="Lễ hội thả đèn trời Bình Khê" aria-hidden="true"><img src="assets/img/lantern-800.webp" srcset="assets/img/lantern-800.webp 800w, assets/img/lantern.webp 1600w" sizes="100vw" width="1600" height="900" alt="Hàng nghìn đèn trời bay lên tại lễ hội Bình Khê" loading="lazy" decoding="async" data-full="assets/img/lantern.webp"></div><div class="hero__slide" data-place="Hồ Nhật Nguyệt · Nam Đầu" aria-hidden="true"><img src="assets/img/sun-moon-lake-800.webp" srcset="assets/img/sun-moon-lake-800.webp 800w, assets/img/sun-moon-lake.webp 1600w" sizes="100vw" width="1600" height="900" alt="Hồ Nhật Nguyệt giữa núi rừng miền trung Đài Loan" loading="lazy" decoding="async" data-full="assets/img/sun-moon-lake.webp"></div><div class="hero__slide" data-place="Chợ đêm Đài Loan" aria-hidden="true"><img src="assets/img/night-market-800.webp" srcset="assets/img/night-market-800.webp 800w, assets/img/night-market.webp 1600w" sizes="100vw" width="1600" height="900" alt="Một khu chợ đêm nhộn nhịp ở Đài Loan" loading="lazy" decoding="async" data-full="assets/img/night-market.webp"></div></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="container">
     <span class="eyebrow">Tuyển sinh 2027 · Kỳ tháng 2 &amp; tháng 9</span>
     <h1>Du học Đài Loan <em>thông minh</em>, tiết kiệm và an toàn</h1>
@@ -68,6 +70,11 @@
       <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Tư vấn 1–1 miễn phí</span>
       <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Cập nhật 23/12/2026</span>
     </div>
+  </div>
+  <div class="hero__bar">
+    <p class="hero__place" aria-live="polite"><span>Đài Bắc về đêm · Taipei 101</span></p>
+    <div class="hero__dots" role="group" aria-label="Hình ảnh Đài Loan"><button type="button" class="hero__dot is-active" aria-label="Xem ảnh 1: Đài Bắc về đêm · Taipei 101" aria-current="true"><span></span></button><button type="button" class="hero__dot" aria-label="Xem ảnh 2: Đại học Quốc gia Đài Loan (NTU)"><span></span></button><button type="button" class="hero__dot" aria-label="Xem ảnh 3: Lễ hội thả đèn trời Bình Khê"><span></span></button><button type="button" class="hero__dot" aria-label="Xem ảnh 4: Hồ Nhật Nguyệt · Nam Đầu"><span></span></button><button type="button" class="hero__dot" aria-label="Xem ảnh 5: Chợ đêm Đài Loan"><span></span></button></div>
+    <button class="hero__toggle" type="button" aria-pressed="false" aria-label="Tạm dừng trình chiếu" data-pause="Tạm dừng trình chiếu" data-play="Tiếp tục trình chiếu"><span></span></button>
   </div>
   <a class="scroll-cue" href="#vi-sao" aria-label="Cuộn xuống"></a>
 </section>

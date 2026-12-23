@@ -137,6 +137,70 @@
   onScroll();
   toTop && toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
 
+  /* ---------- Hero slideshow (banner động trang chủ) ---------- */
+  const hero = $("[data-hero-slider]");
+  if (hero) {
+    const slides = $$(".hero__slide", hero), dots = $$(".hero__dot", hero);
+    const place = $(".hero__place", hero), toggle = $(".hero__toggle", hero);
+    const DELAY = 6500;
+    hero.style.setProperty("--hero-delay", DELAY + "ms");
+    let cur = 0, timer = null, userPaused = reduceMotion, hoverPaused = false;
+    const show = (n) => {
+      n = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        const on = i === n;
+        s.classList.toggle("is-active", on);
+        on ? s.removeAttribute("aria-hidden") : s.setAttribute("aria-hidden", "true");
+        // Ảnh lazy: tải trước ảnh kế tiếp để chuyển cảnh không bị trắng
+        if (i === (n + 1) % slides.length) { const im = $("img", s); if (im) im.loading = "eager"; }
+      });
+      dots.forEach((d, i) => {
+        d.classList.toggle("is-active", i === n);
+        d.classList.toggle("is-done", i < n);
+        i === n ? d.setAttribute("aria-current", "true") : d.removeAttribute("aria-current");
+        // Khởi động lại animation thanh tiến trình
+        const bar = $("span", d); bar.style.animation = "none"; void bar.offsetWidth; bar.style.animation = "";
+      });
+      if (place) place.innerHTML = "<span>" + slides[n].dataset.place + "</span>";
+      cur = n;
+      schedule();
+    };
+    const schedule = () => {
+      clearTimeout(timer);
+      if (!userPaused && !hoverPaused && !document.hidden) timer = setTimeout(() => show(cur + 1), DELAY);
+    };
+    const setPaused = () => {
+      const p = userPaused || hoverPaused;
+      p ? hero.setAttribute("data-paused", "") : hero.removeAttribute("data-paused");
+    };
+    const setUserPaused = (v) => {
+      userPaused = v;
+      toggle.setAttribute("aria-pressed", String(v));
+      toggle.setAttribute("aria-label", v ? toggle.dataset.play : toggle.dataset.pause);
+      setPaused(); show(cur);
+    };
+    dots.forEach((d, i) => d.addEventListener("click", () => show(i)));
+    toggle.addEventListener("click", () => setUserPaused(!userPaused));
+    // Rê chuột vào thanh điều khiển / focus bàn phím trong banner → tạm dừng (WCAG 2.2.2)
+    const bar = $(".hero__bar", hero);
+    bar.addEventListener("mouseenter", () => { hoverPaused = true; setPaused(); clearTimeout(timer); });
+    bar.addEventListener("mouseleave", () => { hoverPaused = false; setPaused(); show(cur); });
+    hero.addEventListener("focusin", () => { hoverPaused = true; setPaused(); clearTimeout(timer); });
+    hero.addEventListener("focusout", (e) => { if (!hero.contains(e.relatedTarget)) { hoverPaused = false; setPaused(); show(cur); } });
+    document.addEventListener("visibilitychange", () => document.hidden ? clearTimeout(timer) : show(cur));
+    // Vuốt ngang trên điện thoại
+    let x0 = null, y0 = null;
+    hero.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    hero.addEventListener("touchend", (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(cur + (dx < 0 ? 1 : -1));
+      x0 = null;
+    }, { passive: true });
+    if (userPaused) { toggle.setAttribute("aria-pressed", "true"); toggle.setAttribute("aria-label", toggle.dataset.play); setPaused(); }
+    show(0);
+  }
+
   /* ---------- Reveal on scroll ---------- */
   const revealEls = $$(".reveal");
   if ("IntersectionObserver" in window && !reduceMotion) {

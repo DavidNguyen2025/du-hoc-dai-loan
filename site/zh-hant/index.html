@@ -53,8 +53,10 @@
   </div>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="hero__media"><img src="../assets/img/hero-taipei-800.webp" srcset="../assets/img/hero-taipei-800.webp 800w, ../assets/img/hero-taipei.webp 1600w" sizes="100vw" width="1600" height="900" alt="臺北夜景與臺北 101" fetchpriority="high" decoding="async" data-full="../assets/img/hero-taipei.webp"></div>
+<section class="hero" data-hero-slider aria-roledescription="carousel" aria-label="臺灣風景">
+  <div class="hero__media"><div class="hero__slide is-active" data-place="臺北夜景 · 臺北 101"><img src="../assets/img/hero-taipei-800.webp" srcset="../assets/img/hero-taipei-800.webp 800w, ../assets/img/hero-taipei.webp 1600w" sizes="100vw" width="1600" height="900" alt="臺北夜景與臺北 101" fetchpriority="high" decoding="async" data-full="../assets/img/hero-taipei.webp"></div><div class="hero__slide" data-place="國立臺灣大學" aria-hidden="true"><img src="../assets/img/ntu-fu-bell-800.webp" srcset="../assets/img/ntu-fu-bell-800.webp 800w, ../assets/img/ntu-fu-bell.webp 1600w" sizes="100vw" width="1600" height="900" alt="國立臺灣大學校園內的傅鐘" loading="lazy" decoding="async" data-full="../assets/img/ntu-fu-bell.webp"></div><div class="hero__slide" data-place="平溪天燈節" aria-hidden="true"><img src="../assets/img/lantern-800.webp" srcset="../assets/img/lantern-800.webp 800w, ../assets/img/lantern.webp 1600w" sizes="100vw" width="1600" height="900" alt="平溪天燈節上千盞天燈冉冉升空" loading="lazy" decoding="async" data-full="../assets/img/lantern.webp"></div><div class="hero__slide" data-place="日月潭 · 南投" aria-hidden="true"><img src="../assets/img/sun-moon-lake-800.webp" srcset="../assets/img/sun-moon-lake-800.webp 800w, ../assets/img/sun-moon-lake.webp 1600w" sizes="100vw" width="1600" height="900" alt="群山環繞的日月潭" loading="lazy" decoding="async" data-full="../assets/img/sun-moon-lake.webp"></div><div class="hero__slide" data-place="臺灣夜市" aria-hidden="true"><img src="../assets/img/night-market-800.webp" srcset="../assets/img/night-market-800.webp 800w, ../assets/img/night-market.webp 1600w" sizes="100vw" width="1600" height="900" alt="熱鬧的臺灣夜市" loading="lazy" decoding="async" data-full="../assets/img/night-market.webp"></div></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="container">
     <span class="eyebrow">2027 招生 · 2 月與 9 月入學</span>
     <h1><em>聰明</em>留學臺灣：省錢又安心</h1>
@@ -68,6 +70,11 @@
       <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 一對一免費諮詢</span>
       <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 更新於 2026年12月23日</span>
     </div>
+  </div>
+  <div class="hero__bar">
+    <p class="hero__place" aria-live="polite"><span>臺北夜景 · 臺北 101</span></p>
+    <div class="hero__dots" role="group" aria-label="臺灣風景"><button type="button" class="hero__dot is-active" aria-label="顯示圖片 1: 臺北夜景 · 臺北 101" aria-current="true"><span></span></button><button type="button" class="hero__dot" aria-label="顯示圖片 2: 國立臺灣大學"><span></span></button><button type="button" class="hero__dot" aria-label="顯示圖片 3: 平溪天燈節"><span></span></button><button type="button" class="hero__dot" aria-label="顯示圖片 4: 日月潭 · 南投"><span></span></button><button type="button" class="hero__dot" aria-label="顯示圖片 5: 臺灣夜市"><span></span></button></div>
+    <button class="hero__toggle" type="button" aria-pressed="false" aria-label="暫停輪播" data-pause="暫停輪播" data-play="繼續輪播"><span></span></button>
   </div>
   <a class="scroll-cue" href="#vi-sao" aria-label="向下捲動"></a>
 </section>

@@ -699,12 +699,22 @@ def home():
                     for pre, n, suf, lbl in h["stats"])
     mosaic = "".join(f'<figure>{img(p, s, alt, sizes=sz)}<figcaption>{cap}</figcaption></figure>' for s, sz, (alt, cap) in zip(MOSAIC, MOSAIC_SIZES, h["mosaic"]))
 
+    slides = "".join(
+        f'<div class="hero__slide{" is-active" if i == 0 else ""}" data-place="{esc(place)}"{"" if i == 0 else " aria-hidden=\"true\""}>'
+        f'{img(p, slug, alt, sizes="100vw", eager=(i == 0))}</div>'
+        for i, (slug, place, alt) in enumerate(h["slides"]))
+    dots = "".join(
+        f'<button type="button" class="hero__dot{" is-active" if i == 0 else ""}" aria-label="{h["slide_go"]} {i + 1}: {esc(place)}"'
+        f'{" aria-current=\"true\"" if i == 0 else ""}><span></span></button>'
+        for i, (_, place, _a) in enumerate(h["slides"]))
     jsonld = [org_ld(), {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": abs_url("index.html"), "inLanguage": L["in"]}, faq_ld(HOME_FAQ)]
     out = head(p, "index.html", h["title"].format(name=NAME), h["desc"], "hero-taipei", jsonld,
                extra=f'<link rel="preload" as="image" href="{root(p)}assets/img/hero-taipei.webp" imagesrcset="{root(p)}assets/img/hero-taipei-800.webp 800w, {root(p)}assets/img/hero-taipei.webp 1600w" imagesizes="100vw">\n') + header(p, "home", "index.html")
     out += f"""
-<section class="hero">
-  <div class="hero__media">{img(p, "hero-taipei", h["hero_alt"], sizes="100vw", eager=True)}</div>
+<section class="hero" data-hero-slider aria-roledescription="carousel" aria-label="{h["slides_label"]}">
+  <div class="hero__media">{slides}</div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__sparks" aria-hidden="true">{"<i></i>" * 14}</div>
   <div class="container">
     <span class="eyebrow">{h["eyebrow"]}</span>
     <h1>{h["h1"]}</h1>
@@ -718,6 +728,11 @@ def home():
       <span>{icon("check")} {h["trust2"]}</span>
       <span>{icon("check")} {h["trust3"]} {fmt_date(BUILD_DATE)}</span>
     </div>
+  </div>
+  <div class="hero__bar">
+    <p class="hero__place" aria-live="polite"><span>{h["slides"][0][1]}</span></p>
+    <div class="hero__dots" role="group" aria-label="{h["slides_label"]}">{dots}</div>
+    <button class="hero__toggle" type="button" aria-pressed="false" aria-label="{h["slide_pause"]}" data-pause="{h["slide_pause"]}" data-play="{h["slide_play"]}"><span></span></button>
   </div>
   <a class="scroll-cue" href="#vi-sao" aria-label="{h["scroll"]}"></a>
 </section>

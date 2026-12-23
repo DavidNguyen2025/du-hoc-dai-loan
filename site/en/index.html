@@ -53,8 +53,10 @@
   </div>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="hero__media"><img src="../assets/img/hero-taipei-800.webp" srcset="../assets/img/hero-taipei-800.webp 800w, ../assets/img/hero-taipei.webp 1600w" sizes="100vw" width="1600" height="900" alt="Taipei skyline at night with Taipei 101" fetchpriority="high" decoding="async" data-full="../assets/img/hero-taipei.webp"></div>
+<section class="hero" data-hero-slider aria-roledescription="carousel" aria-label="Scenes from Taiwan">
+  <div class="hero__media"><div class="hero__slide is-active" data-place="Taipei by night · Taipei 101"><img src="../assets/img/hero-taipei-800.webp" srcset="../assets/img/hero-taipei-800.webp 800w, ../assets/img/hero-taipei.webp 1600w" sizes="100vw" width="1600" height="900" alt="Taipei skyline at night with Taipei 101" fetchpriority="high" decoding="async" data-full="../assets/img/hero-taipei.webp"></div><div class="hero__slide" data-place="National Taiwan University (NTU)" aria-hidden="true"><img src="../assets/img/ntu-fu-bell-800.webp" srcset="../assets/img/ntu-fu-bell-800.webp 800w, ../assets/img/ntu-fu-bell.webp 1600w" sizes="100vw" width="1600" height="900" alt="The Fu Bell on the National Taiwan University campus" loading="lazy" decoding="async" data-full="../assets/img/ntu-fu-bell.webp"></div><div class="hero__slide" data-place="Pingxi Sky Lantern Festival" aria-hidden="true"><img src="../assets/img/lantern-800.webp" srcset="../assets/img/lantern-800.webp 800w, ../assets/img/lantern.webp 1600w" sizes="100vw" width="1600" height="900" alt="Thousands of sky lanterns rising at the Pingxi festival" loading="lazy" decoding="async" data-full="../assets/img/lantern.webp"></div><div class="hero__slide" data-place="Sun Moon Lake · Nantou" aria-hidden="true"><img src="../assets/img/sun-moon-lake-800.webp" srcset="../assets/img/sun-moon-lake-800.webp 800w, ../assets/img/sun-moon-lake.webp 1600w" sizes="100vw" width="1600" height="900" alt="Sun Moon Lake surrounded by the mountains of central Taiwan" loading="lazy" decoding="async" data-full="../assets/img/sun-moon-lake.webp"></div><div class="hero__slide" data-place="Taiwanese night market" aria-hidden="true"><img src="../assets/img/night-market-800.webp" srcset="../assets/img/night-market-800.webp 800w, ../assets/img/night-market.webp 1600w" sizes="100vw" width="1600" height="900" alt="A busy night market in Taiwan" loading="lazy" decoding="async" data-full="../assets/img/night-market.webp"></div></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="container">
     <span class="eyebrow">2027 admissions · February &amp; September intakes</span>
     <h1>Study in Taiwan the <em>smart</em> way – affordable and safe</h1>
@@ -68,6 +70,11 @@
       <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Free one-to-one advice</span>
       <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Updated Dec 23, 2026</span>
     </div>
+  </div>
+  <div class="hero__bar">
+    <p class="hero__place" aria-live="polite"><span>Taipei by night · Taipei 101</span></p>
+    <div class="hero__dots" role="group" aria-label="Scenes from Taiwan"><button type="button" class="hero__dot is-active" aria-label="Show slide 1: Taipei by night · Taipei 101" aria-current="true"><span></span></button><button type="button" class="hero__dot" aria-label="Show slide 2: National Taiwan University (NTU)"><span></span></button><button type="button" class="hero__dot" aria-label="Show slide 3: Pingxi Sky Lantern Festival"><span></span></button><button type="button" class="hero__dot" aria-label="Show slide 4: Sun Moon Lake · Nantou"><span></span></button><button type="button" class="hero__dot" aria-label="Show slide 5: Taiwanese night market"><span></span></button></div>
+    <button class="hero__toggle" type="button" aria-pressed="false" aria-label="Pause slideshow" data-pause="Pause slideshow" data-play="Play slideshow"><span></span></button>
   </div>
   <a class="scroll-cue" href="#vi-sao" aria-label="Scroll down"></a>
 </section>
