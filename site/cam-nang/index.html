@@ -42,6 +42,7 @@
     <a class="brand" href="../index.html" aria-label="Du Học Khai Trí – Trang chủ"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#d62839"/><g fill="#fff"><circle cx="20" cy="12.5" r="4.2"/><circle cx="27.1" cy="17.7" r="4.2"/><circle cx="24.4" cy="26" r="4.2"/><circle cx="15.6" cy="26" r="4.2"/><circle cx="12.9" cy="17.7" r="4.2"/></g><circle cx="20" cy="20" r="3.2" fill="#f2a541"/></svg><span>Du Học Khai Trí<small>Cổng thông tin du học Đài Loan</small></span></a>
     <nav class="nav" id="site-nav" aria-label="Điều hướng chính"><ul class="nav__list"><li><a class="nav__link" href="../index.html">Trang chủ</a></li><li><a class="nav__link" href="../truong-dai-hoc.html">Trường đại học</a></li><li><a class="nav__link" href="../tinh-chi-phi.html">Tính chi phí</a></li><li><a class="nav__link" href="../cam-nang/index.html" aria-current="page">Cẩm nang</a></li><li><a class="nav__link" href="../hoc-tap/index.html">Học tập</a></li><li><a class="nav__link" href="../cong-ty-tu-van.html">Công ty tư vấn</a></li><li><a class="nav__link" href="../lien-he.html">Liên hệ</a></li></ul></nav>
     <div class="header-actions">
+      <details class="hsearch"><summary class="icon-btn" aria-label="Tìm kiếm bài viết" title="Tìm kiếm bài viết"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></summary><form class="hsearch__panel" role="search" action="../cam-nang/index.html" method="get"><label class="sr-only" for="hsearch-q">Tìm trong cẩm nang</label><input id="hsearch-q" type="search" name="q" placeholder="Nhập từ khóa… (vd: học bổng, visa)" autocomplete="off" enterkeyhint="search" required><button class="btn btn--sm" type="submit">Tìm</button></form></details>
       <details class="lang"><summary class="lang__btn" aria-label="Chọn ngôn ngữ"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>VI</span><svg class="icon lang__chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary><ul class="lang__menu"><li><a href="../cam-nang/index.html" hreflang="vi" lang="vi" aria-current="true"><b>VI</b>Tiếng Việt</a></li><li><a href="../en/cam-nang/index.html" hreflang="en" lang="en"><b>EN</b>English</a></li><li><a href="../zh-hant/cam-nang/index.html" hreflang="zh-Hant" lang="zh-Hant"><b>中文</b>繁體中文</a></li></ul></details>
       <button class="icon-btn theme-toggle" type="button" aria-label="Chuyển giao diện sáng/tối" aria-pressed="false"><svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
       <a class="btn btn--sm" href="../lien-he.html"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Tư vấn miễn phí</a>
@@ -57,75 +58,76 @@
     <p>Hướng dẫn chi tiết, có nguồn tham khảo – từ chọn hệ, tính chi phí đến xin visa và cuộc sống tại Đài Loan.</p>
   </div>
 </section>
-<section class="section"><div class="container" data-filter-root>
+<section class="section"><div class="container" data-filter-root data-search-index="search-index.json">
   <div class="filter-bar">
     <div class="chips" role="group" aria-label="Lọc theo chủ đề"><button class="chip" type="button" data-filter="all" aria-pressed="true">Tất cả</button><button class="chip" type="button" data-filter="kinh-nghiem" aria-pressed="false">Kinh nghiệm</button><button class="chip" type="button" data-filter="truong" aria-pressed="false">Trường học</button><button class="chip" type="button" data-filter="cuoc-song" aria-pressed="false">Cuộc sống</button><button class="chip" type="button" data-filter="chi-phi" aria-pressed="false">Chi phí</button><button class="chip" type="button" data-filter="chuong-trinh" aria-pressed="false">Chương trình</button><button class="chip" type="button" data-filter="hoc-bong" aria-pressed="false">Học bổng</button><button class="chip" type="button" data-filter="visa" aria-pressed="false">Visa & Hồ sơ</button><button class="chip" type="button" data-filter="tieng-trung" aria-pressed="false">Tiếng Trung</button></div>
-    <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr-only">Tìm bài viết</span><input type="search" placeholder="Tìm bài viết… (vd: học bổng)"></label>
+    <form class="search" role="search" action="index.html" method="get"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><label class="sr-only" for="blog-q">Tìm bài viết</label><input id="blog-q" type="search" name="q" placeholder="Tìm bài viết… (vd: học bổng)" autocomplete="off" enterkeyhint="search"></form>
   </div>
-  <div class="grid grid--3"><a class="card post-card reveal" href="../cam-nang/lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html" data-item data-cat="kinh-nghiem">
+  <p class="search-status" data-search-status aria-live="polite"></p>
+  <div class="grid grid--3"><a class="card post-card reveal" href="../cam-nang/lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html" data-item data-cat="kinh-nghiem" data-slug="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027">
   <div class="post-card__media"><img src="../assets/img/ntnu-campus-800.webp" srcset="../assets/img/ntnu-campus-800.webp 800w, ../assets/img/ntnu-campus.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="803" alt="Các tòa nhà chính trong khuôn viên Đại học Sư phạm Quốc gia Đài Loan (NTNU), Đài Bắc" loading="lazy" decoding="async" data-full="../assets/img/ntnu-campus.webp"><span class="tag">Kinh nghiệm</span></div>
   <div class="card__body">
     <h3>Lộ trình du học Đài Loan kỳ tháng 9/2027: lịch từng tháng từ A–Z</h3>
     <p>Muốn nhập học Đài Loan tháng 9/2027 thì phải làm gì, khi nào? Lịch chuẩn bị từng tháng: chọn trường, thi TOCFL, học bổng MOE/HES, nộp hồ sơ, visa và nhập cảnh.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>23/12/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>7 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html" data-item data-cat="truong">
+</a><a class="card post-card reveal" href="../cam-nang/danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html" data-item data-cat="truong" data-slug="danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan">
   <div class="post-card__media"><img src="../assets/img/nycu-aerial-800.webp" srcset="../assets/img/nycu-aerial-800.webp 800w, ../assets/img/nycu-aerial.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="899" alt="Khuôn viên Đại học Dương Minh Giao Thông và Đại học Thanh Hoa nhìn từ trên cao, Tân Trúc" loading="lazy" decoding="async" data-full="../assets/img/nycu-aerial.webp"><span class="tag">Trường học</span></div>
   <div class="card__body">
     <h3>Danh sách đầy đủ 144 trường đại học và các viện nghiên cứu ở Đài Loan</h3>
     <p>Toàn bộ 144 trường đại học, học viện đang hoạt động ở Đài Loan (54 công lập, 90 tư thục) và 35 viện nghiên cứu lớn như Academia Sinica, ITRI, NIAR. Có bảng lọc theo vùng, loại hình và website chính thức.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>19/12/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>9 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/cuoc-song-du-hoc-sinh-dai-loan.html" data-item data-cat="cuoc-song">
+</a><a class="card post-card reveal" href="../cam-nang/cuoc-song-du-hoc-sinh-dai-loan.html" data-item data-cat="cuoc-song" data-slug="cuoc-song-du-hoc-sinh-dai-loan">
   <div class="post-card__media"><img src="../assets/img/lantern-800.webp" srcset="../assets/img/lantern-800.webp 800w, ../assets/img/lantern.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Hàng trăm chiếc đèn trời bay lên tại lễ hội đèn trời Bình Khê" loading="lazy" decoding="async" data-full="../assets/img/lantern.webp"><span class="tag">Cuộc sống</span></div>
   <div class="card__body">
     <h3>Cuộc sống du học sinh tại Đài Loan: làm thêm, ăn ở và khám phá</h3>
     <p>Trải nghiệm thực tế của du học sinh Việt Nam tại Đài Loan: quy định làm thêm 20 giờ/tuần, lương theo giờ, nhà ở, ăn uống, văn hóa và những địa điểm nên khám phá.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>01/12/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>3 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html" data-item data-cat="kinh-nghiem">
+</a><a class="card post-card reveal" href="../cam-nang/cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html" data-item data-cat="kinh-nghiem" data-slug="cach-chon-cong-ty-tu-van-du-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/taipei-101-800.webp" srcset="../assets/img/taipei-101-800.webp 800w, ../assets/img/taipei-101.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Tòa tháp Taipei 101 rực sáng pháo hoa đêm giao thừa" loading="lazy" decoding="async" data-full="../assets/img/taipei-101.webp"><span class="tag">Kinh nghiệm</span></div>
   <div class="card__body">
     <h3>Cách chọn công ty tư vấn du học Đài Loan uy tín: 9 điểm cần kiểm tra</h3>
     <p>Hướng dẫn kiểm tra giấy phép, hợp đồng, phí dịch vụ và cam kết của công ty tư vấn du học Đài Loan. Dấu hiệu cảnh báo lừa đảo và câu hỏi nên đặt ra trước khi ký.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>30/11/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>3 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/chi-phi-du-hoc-dai-loan.html" data-item data-cat="chi-phi">
+</a><a class="card post-card reveal" href="../cam-nang/chi-phi-du-hoc-dai-loan.html" data-item data-cat="chi-phi" data-slug="chi-phi-du-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/taipei-city-800.webp" srcset="../assets/img/taipei-city-800.webp 800w, ../assets/img/taipei-city.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Toàn cảnh thành phố Đài Bắc với tòa tháp Taipei 101" loading="lazy" decoding="async" data-full="../assets/img/taipei-city.webp"><span class="tag">Chi phí</span></div>
   <div class="card__body">
     <h3>Chi phí du học Đài Loan 2027: bảng tính chi tiết từng khoản</h3>
     <p>Du học Đài Loan mất bao nhiêu tiền một năm? Bảng chi tiết học phí, ký túc xá, ăn uống, bảo hiểm theo từng hệ và thành phố, kèm công cụ tự tính chi phí.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>28/11/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>4 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/cac-he-du-hoc-dai-loan.html" data-item data-cat="chuong-trinh">
+</a><a class="card post-card reveal" href="../cam-nang/cac-he-du-hoc-dai-loan.html" data-item data-cat="chuong-trinh" data-slug="cac-he-du-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/ntu-fu-bell-800.webp" srcset="../assets/img/ntu-fu-bell-800.webp 800w, ../assets/img/ntu-fu-bell.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Chuông Phó Chung và đài phun nước trong khuôn viên Đại học Quốc gia Đài Loan" loading="lazy" decoding="async" data-full="../assets/img/ntu-fu-bell.webp"><span class="tag">Chương trình</span></div>
   <div class="card__body">
     <h3>Các hệ du học Đài Loan: chọn hệ nào phù hợp với bạn?</h3>
     <p>So sánh chi tiết các hệ du học Đài Loan: hệ ngôn ngữ, đại học, thạc sĩ – tiến sĩ và chương trình hợp tác doanh nghiệp. Điều kiện, thời gian, chi phí và ai nên chọn.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>25/11/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>3 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/top-truong-dai-hoc-dai-loan.html" data-item data-cat="truong">
+</a><a class="card post-card reveal" href="../cam-nang/top-truong-dai-hoc-dai-loan.html" data-item data-cat="truong" data-slug="top-truong-dai-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/ncku-campus-800.webp" srcset="../assets/img/ncku-campus-800.webp 800w, ../assets/img/ncku-campus.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Bãi cỏ và hàng cây cổ thụ trong khuôn viên Đại học Thành Công, Đài Nam" loading="lazy" decoding="async" data-full="../assets/img/ncku-campus.webp"><span class="tag">Trường học</span></div>
   <div class="card__body">
     <h3>Top trường đại học Đài Loan được du học sinh Việt Nam lựa chọn</h3>
     <p>Giới thiệu các trường đại học hàng đầu Đài Loan: NTU, NTHU, NCKU, NYCU, NTUST, NCCU và các trường tư thục mạnh. Thế mạnh ngành, vị trí, học phí và gợi ý chọn trường.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>22/11/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>3 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/hoc-bong-du-hoc-dai-loan.html" data-item data-cat="hoc-bong">
+</a><a class="card post-card reveal" href="../cam-nang/hoc-bong-du-hoc-dai-loan.html" data-item data-cat="hoc-bong" data-slug="hoc-bong-du-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/nthu-campus-800.webp" srcset="../assets/img/nthu-campus-800.webp 800w, ../assets/img/nthu-campus.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Con đường rợp bóng cây trong khuôn viên Đại học Thanh Hoa (NTHU), Tân Trúc" loading="lazy" decoding="async" data-full="../assets/img/nthu-campus.webp"><span class="tag">Học bổng</span></div>
   <div class="card__body">
     <h3>Học bổng du học Đài Loan: Taiwan Scholarship, HES và học bổng trường</h3>
     <p>Tổng hợp các loại học bổng du học Đài Loan cho sinh viên Việt Nam: Taiwan Scholarship của Bộ Giáo dục, học bổng Hoa ngữ HES, học bổng trường. Giá trị, điều kiện và thời gian nộp.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>20/11/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>3 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/ho-so-xin-visa-du-hoc-dai-loan.html" data-item data-cat="visa">
+</a><a class="card post-card reveal" href="../cam-nang/ho-so-xin-visa-du-hoc-dai-loan.html" data-item data-cat="visa" data-slug="ho-so-xin-visa-du-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/airport-800.webp" srcset="../assets/img/airport-800.webp 800w, ../assets/img/airport.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Khu vực khởi hành nhà ga 2 sân bay quốc tế Đào Viên, Đài Loan" loading="lazy" decoding="async" data-full="../assets/img/airport.webp"><span class="tag">Visa &amp; Hồ sơ</span></div>
   <div class="card__body">
     <h3>Hồ sơ xin visa du học Đài Loan: checklist đầy đủ và quy trình</h3>
     <p>Checklist hồ sơ xin visa du học Đài Loan: giấy tờ cá nhân, hợp pháp hóa bằng cấp, chứng minh tài chính, khám sức khỏe, phỏng vấn. Quy trình và mẹo tránh bị từ chối.</p>
     <div class="meta"><span><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>18/11/2026</span><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>3 phút đọc</span></div>
   </div>
-</a><a class="card post-card reveal" href="../cam-nang/tieng-trung-tocfl-du-hoc-dai-loan.html" data-item data-cat="tieng-trung">
+</a><a class="card post-card reveal" href="../cam-nang/tieng-trung-tocfl-du-hoc-dai-loan.html" data-item data-cat="tieng-trung" data-slug="tieng-trung-tocfl-du-hoc-dai-loan">
   <div class="post-card__media"><img src="../assets/img/jiufen-800.webp" srcset="../assets/img/jiufen-800.webp 800w, ../assets/img/jiufen.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" width="1600" height="900" alt="Làng cổ Cửu Phần nằm trên sườn núi mờ sương" loading="lazy" decoding="async" data-full="../assets/img/jiufen.webp"><span class="tag">Tiếng Trung</span></div>
   <div class="card__body">
     <h3>TOCFL là gì? Lộ trình học tiếng Trung để du học Đài Loan</h3>

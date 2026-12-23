@@ -588,3 +588,22 @@ figcaption .credit a { color: inherit; }
 @media (max-width: 1400px) and (min-width: 1101px) { .header-actions .btn { display: none; } .nav__link { padding: 8px 10px; } .site-header .container { gap: 14px; } }
 .site-header .container { width: min(100% - 40px, 1320px); }
 .site-header .brand small { display: none; }
+
+/* ---------- Tìm bài viết: nút trên header + trạng thái kết quả ---------- */
+.hsearch { position: relative; }
+.hsearch > summary { list-style: none; }
+.hsearch > summary::-webkit-details-marker { display: none; }
+.hsearch > summary::marker { content: ""; }
+.hsearch > summary:focus-visible { outline: 2px solid var(--red-600); outline-offset: 2px; }
+.hsearch[open] > summary { background: var(--bg-soft); }
+.hsearch__panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 120; display: flex; gap: 8px; width: min(420px, calc(100vw - 32px)); padding: 10px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow-lg); animation: lang-in .18s ease-out; }
+.header-actions .hsearch__panel .btn { display: inline-flex; flex: none; }
+.hsearch__panel input { flex: 1; min-width: 0; padding: 10px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); font: 500 .95rem var(--font); }
+.hsearch__panel input:focus { outline: none; border-color: var(--red-600); box-shadow: 0 0 0 4px rgba(214, 40, 57, .12); }
+@media (max-width: 520px) { .hsearch { position: static; } .hsearch__panel { left: 16px; right: 16px; width: auto; } }
+form.search { margin: 0; }
+.search-status { margin: -12px 0 20px; color: var(--ink-2); font-weight: 600; min-height: 1px; }
+.search-status:empty { display: none; }
+.post-card__hit { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--bg-soft); font-size: .88rem; color: var(--ink-2); }
+.post-card__hit b { color: var(--ink); }
+.post-card__hit mark, .search-status mark { background: #ffe08a; color: #1a1a1a; padding: 0 2px; border-radius: 3px; }

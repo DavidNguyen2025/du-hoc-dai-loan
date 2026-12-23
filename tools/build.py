@@ -206,6 +206,15 @@ def brand(p, label=True):
     aria = f' aria-label="{esc(NAME)} – {U["nav"]["home"]}"' if label else ""
     return f'<a class="brand" href="{p}index.html"{aria}>{BRAND_MARK}<span>{esc(NAME)}<small>{esc(TAGLINE)}</small></span></a>'
 
+def site_search(p):
+    """Ô tìm bài viết trên header: form GET tới trang Cẩm nang (?q=…), chạy được cả khi không có JS."""
+    s = U["search"]
+    return (f'<details class="hsearch"><summary class="icon-btn" aria-label="{s["open"]}" title="{s["open"]}">{icon("search")}</summary>'
+            f'<form class="hsearch__panel" role="search" action="{p}cam-nang/index.html" method="get">'
+            f'<label class="sr-only" for="hsearch-q">{s["label"]}</label>'
+            f'<input id="hsearch-q" type="search" name="q" placeholder="{s["ph"]}" autocomplete="off" enterkeyhint="search" required>'
+            f'<button class="btn btn--sm" type="submit">{s["btn"]}</button></form></details>')
+
 def header(p, active, path):
     links = "".join(
         f'<li><a class="nav__link" href="{p}{href}"{" aria-current=\"page\"" if key == active else ""}>{U["nav"][key]}</a></li>'
@@ -219,6 +228,7 @@ def header(p, active, path):
     {brand(p)}
     <nav class="nav" id="site-nav" aria-label="{U["nav_label"]}"><ul class="nav__list">{links}</ul></nav>
     <div class="header-actions">
+      {site_search(p)}
       {lang_switch(p, path)}
       <button class="icon-btn theme-toggle" type="button" aria-label="{U["theme"]}" aria-pressed="false">{icon("sun","icon icon-sun")}{icon("moon","icon icon-moon")}</button>
       <a class="btn btn--sm" href="{p}lien-he.html">{icon("chat")} {U["free_consult"]}</a>
@@ -350,7 +360,7 @@ def cta_band(p, source):
 </div></div></section>"""
 
 def post_card(p, a, featured=False):
-    return f"""<a class="card post-card{" post-card--featured" if featured else ""} reveal" href="{p}cam-nang/{a['slug']}.html" data-item data-cat="{a['cat']}">
+    return f"""<a class="card post-card{" post-card--featured" if featured else ""} reveal" href="{p}cam-nang/{a['slug']}.html" data-item data-cat="{a['cat']}" data-slug="{a['slug']}">
   <div class="post-card__media">{img(p, a['image'], a['image_alt'], sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px")}<span class="tag">{esc(a['category'])}</span></div>
   <div class="card__body">
     <h3>{esc(a['title'])}</h3>
@@ -934,17 +944,28 @@ def blog_index():
     out = head(p, path, t["title"].format(name=NAME), t["desc"], "ntu-fu-bell", [breadcrumbs_ld(crumbs), itemlist]) + header(p, "blog", path)
     out += page_hero(p, crumbs, t["h1"], t["lead"], "ntu-fu-bell")
     out += f"""
-<section class="section"><div class="container" data-filter-root>
+<section class="section"><div class="container" data-filter-root data-search-index="search-index.json">
   <div class="filter-bar">
     <div class="chips" role="group" aria-label="{t["filter"]}">{chips}</div>
-    <label class="search">{icon("search")}<span class="sr-only">{t["search_sr"]}</span><input type="search" placeholder="{t["search_ph"]}"></label>
+    <form class="search" role="search" action="index.html" method="get">{icon("search")}<label class="sr-only" for="blog-q">{t["search_sr"]}</label><input id="blog-q" type="search" name="q" placeholder="{t["search_ph"]}" autocomplete="off" enterkeyhint="search"></form>
   </div>
+  <p class="search-status" data-search-status aria-live="polite"></p>
   <div class="grid grid--3">{cards}</div>
   <p class="empty">{t["empty"]}</p>
 </div></section>
 {cta_band(p, "blog")}
 """ + footer(p)
     write(path, out)
+    search_index(arts)
+
+def search_index(arts):
+    """Chỉ mục toàn văn cho ô tìm kiếm (JS chỉ tải khi người dùng bắt đầu gõ)."""
+    def txt(s):
+        return re.sub(r"\s+", " ", html.unescape(plain(s))).strip()
+    data = [{"s": a["slug"], "t": a["title"], "d": a["description"], "c": a["category"],
+             "b": txt(" ".join([*a["takeaways"], a["body"], *(f"{q} {x}" for q, x in a.get("faq", []))]))} for a in arts]
+    write("cam-nang/search-index.json", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+
 
 # ---------------------------------------------------------------------------
 # Học tập (hub học liệu, cạnh mục Cẩm nang)

@@ -30,6 +30,7 @@
       rate: v => fmt.format(v) + " ₫",
       zoom: "Xem ảnh lớn", copied: "Đã sao chép liên kết", copyFail: "Không sao chép được — hãy copy từ thanh địa chỉ",
       e_name: "Vui lòng nhập họ tên", e_phone: "Số điện thoại chưa đúng định dạng", e_email: "Email chưa đúng định dạng", e_req: "Vui lòng nhập thông tin này",
+      found: (n, q) => `Tìm thấy ${n} bài viết cho “${q}”`, inBody: "Khớp trong nội dung:",
       sending: "Đang gửi…", sent: "Cảm ơn bạn! Chúng tôi sẽ liên hệ trong 24 giờ làm việc.", sendFail: "Gửi chưa thành công, vui lòng thử lại hoặc gọi hotline."
     },
     en: {
@@ -51,6 +52,7 @@
       rate: v => nEn.format(v) + " VND",
       zoom: "View larger image", copied: "Link copied", copyFail: "Couldn't copy — please copy it from the address bar",
       e_name: "Please enter your full name", e_phone: "Please enter a valid phone number", e_email: "Please enter a valid email address", e_req: "This field is required",
+      found: (n, q) => `${n} article${n === 1 ? "" : "s"} found for “${q}”`, inBody: "Found in article:",
       sending: "Sending…", sent: "Thank you! We'll get back to you within 24 business hours.", sendFail: "Sending failed. Please try again or call our hotline."
     },
     zh: {
@@ -72,6 +74,7 @@
       rate: v => nZh.format(v) + " 越南盾",
       zoom: "檢視大圖", copied: "已複製連結", copyFail: "無法複製，請從網址列複製",
       e_name: "請輸入姓名", e_phone: "電話號碼格式不正確", e_email: "電子郵件格式不正確", e_req: "此欄位為必填",
+      found: (n, q) => `找到 ${n} 篇與「${q}」相關的文章`, inBody: "內文提到：",
       sending: "傳送中…", sent: "謝謝你！我們將在 24 個工作小時內與你聯繫。", sendFail: "傳送失敗，請再試一次或撥打熱線。"
     }
   }[LANG];
@@ -257,35 +260,115 @@
     update();
   }
 
+  /* ---------- Header search (ô tìm bài viết trên mọi trang) ---------- */
+  const hs = $(".hsearch");
+  if (hs) {
+    hs.addEventListener("toggle", () => { if (hs.open) $("input", hs).focus(); });
+    document.addEventListener("click", e => { if (hs.open && !hs.contains(e.target)) hs.open = false; });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && hs.open) { hs.open = false; $("summary", hs).focus(); } });
+  }
+
   /* ---------- Filterable lists (schools, directory, blog) ---------- */
+  // Bỏ dấu tiếng Việt + chữ thường để "hoc bong" khớp "Học bổng"
+  const norm = s => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
+  const escHtml = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // Trích đoạn quanh từ khóa đầu tiên tìm thấy; giữ bản đồ vị trí vì bỏ dấu có thể đổi độ dài chuỗi
+  const snippet = (text, terms) => {
+    let n = "", map = [];
+    for (let i = 0; i < text.length; i++) { const c = norm(text[i]); n += c; for (let k = 0; k < c.length; k++) map.push(i); }
+    let at = -1, len = 0;
+    for (const t of terms) { const j = n.indexOf(t); if (j >= 0 && (at < 0 || j < at)) { at = j; len = t.length; } }
+    if (at < 0) return "";
+    const a = map[at], b = map[at + len - 1] + 1;
+    let from = Math.max(0, a - 70), to = Math.min(text.length, b + 90);
+    if (from > 0) { const sp = text.indexOf(" ", from); if (sp > 0 && sp < a) from = sp + 1; }
+    if (to < text.length) { const sp = text.lastIndexOf(" ", to); if (sp > b) to = sp; }
+    return (from > 0 ? "…" : "") + escHtml(text.slice(from, a)) + "<mark>" + escHtml(text.slice(a, b)) + "</mark>" + escHtml(text.slice(b, to)) + (to < text.length ? "…" : "");
+  };
+
   $$("[data-filter-root]").forEach(root => {
     const items = $$("[data-item]", root);
     const chips = $$(".chip", root);
     const search = $("input[type=search]", root);
     const empty = $(".empty", root);
     const count = $("[data-count-out]", root);
-    let active = "all";
-    const norm = s => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
+    const status = $("[data-search-status]", root);
+    const indexUrl = root.dataset.searchIndex;
+    let active = "all", full = null, loading = null;
+    const flat = t => norm(t).replace(/\s+/g, " ");
+    const cardText = new Map(items.map(it => [it, flat(it.textContent)]));
+    const titleText = new Map(items.map(it => [it, flat(($("h3", it) || it).textContent)]));
+    const grid = items.length && items[0].parentElement;
+    const occ = (hay, t) => { let n = 0, i = hay.indexOf(t); while (i >= 0 && n < 8) { n++; i = hay.indexOf(t, i + t.length); } return n; };
+    // Điểm liên quan: khớp tiêu đề > mô tả/thẻ > số lần xuất hiện trong nội dung
+    const score = (it, body, terms) => terms.reduce((sc, t) => sc + (titleText.get(it).includes(t) ? 20 : 0)
+      + (cardText.get(it).includes(t) ? 6 : 0) + (body ? occ(body.n, t) : 0), 0);
+    // Chỉ mục toàn văn: tải 1 lần khi cần. Lỗi (vd. mở file trực tiếp) thì vẫn tìm theo tiêu đề/mô tả.
+    const loadIndex = () => loading || (loading = fetch(indexUrl).then(r => r.ok ? r.json() : [])
+      .then(d => { full = new Map(d.map(x => [x.s, { raw: x.b, n: norm(x.b) }])); }).catch(() => { full = new Map(); }));
     const apply = () => {
-      const q = norm(search && search.value.trim());
+      const raw = search ? search.value.trim() : "";
+      let terms = norm(raw).split(/\s+/).filter(Boolean);
+      const has = (it, ts) => { const b = full && full.get(it.dataset.slug); return ts.every(t => cardText.get(it).includes(t) || (b && b.n.includes(t))); };
+      // Tiếng Việt đơn âm tiết: ưu tiên khớp nguyên cụm ("ky tuc xa"), chỉ khi không bài nào có cụm mới khớp từng từ
+      if (terms.length > 1) { const ph = [terms.join(" ")]; if (items.some(it => has(it, ph))) terms = ph; }
       let shown = 0;
       items.forEach(it => {
         const okCat = active === "all" || (it.dataset.cat || "").split(" ").includes(active);
-        const okQ = !q || norm(it.textContent).includes(q);
+        const card = cardText.get(it);
+        const body = full && it.dataset.slug && full.get(it.dataset.slug);
+        const okQ = has(it, terms);
         const ok = okCat && okQ;
         it.classList.toggle("is-hidden", !ok);
         if (ok) shown++;
+        // Từ khóa chỉ có trong nội dung bài → hiện đoạn trích để người đọc biết vì sao bài khớp
+        let hit = $(".post-card__hit", it);
+        const needHit = ok && terms.length && body && !terms.every(t => card.includes(t));
+        if (needHit) {
+          if (!hit) { hit = document.createElement("p"); hit.className = "post-card__hit"; $(".card__body", it).appendChild(hit); }
+          hit.innerHTML = `<b>${T.inBody}</b> ` + snippet(body.raw, terms.filter(t => !card.includes(t)));
+        } else if (hit) hit.remove();
       });
+      // Sắp xếp theo độ liên quan khi đang tìm; xóa từ khóa thì trở về thứ tự gốc (mới nhất trước)
+      if (indexUrl && grid) {
+        const order = terms.length
+          ? items.map((it, i) => [it, score(it, full && full.get(it.dataset.slug), terms), i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0])
+          : items;
+        order.forEach(it => grid.appendChild(it));
+      }
       empty && empty.classList.toggle("is-visible", shown === 0);
       if (count) count.textContent = shown;
+      if (status) status.textContent = terms.length ? T.found(shown, raw) : "";
+    };
+    let timer;
+    const onInput = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (indexUrl) {
+          const u = new URL(location.href);
+          search.value.trim() ? u.searchParams.set("q", search.value.trim()) : u.searchParams.delete("q");
+          history.replaceState(null, "", u);
+          if (!full && search.value.trim()) { loadIndex().then(apply); }
+        }
+        apply();
+      }, 120);
     };
     chips.forEach(c => c.addEventListener("click", () => {
       active = c.dataset.filter;
       chips.forEach(x => x.setAttribute("aria-pressed", x === c));
       apply();
     }));
-    search && search.addEventListener("input", apply);
-    apply();
+    if (search) {
+      search.addEventListener("input", onInput);
+      const form = search.closest("form");
+      form && form.addEventListener("submit", e => { e.preventDefault(); clearTimeout(timer); onInput(); });
+    }
+    const q0 = indexUrl && new URLSearchParams(location.search).get("q");
+    if (q0 && search) {
+      search.value = q0;
+      apply();
+      loadIndex().then(() => { apply(); root.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" }); });
+    } else apply();
   });
 
   /* ---------- Table of contents + scrollspy ---------- */

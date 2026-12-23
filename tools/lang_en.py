@@ -70,6 +70,7 @@ UI = {
  "free_consult": "Free advice",
  "menu": "Open menu",
  "lang_label": "Choose language",
+ "search": {"open": "Search articles", "label": "Search the guides", "ph": "Enter keywords… (e.g. scholarship, visa)", "btn": "Search"},
  "float_aria": "Request free advice",
  "to_top": "Back to top",
  "all": "All",

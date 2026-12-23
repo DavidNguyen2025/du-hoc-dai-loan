@@ -70,6 +70,7 @@ UI = {
  "free_consult": "免費諮詢",
  "menu": "開啟選單",
  "lang_label": "選擇語言",
+ "search": {"open": "搜尋文章", "label": "搜尋留學指南", "ph": "輸入關鍵字……（例如：獎學金、簽證）", "btn": "搜尋"},
  "float_aria": "申請免費諮詢",
  "to_top": "回到頂端",
  "all": "全部",

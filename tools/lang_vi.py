@@ -19,6 +19,7 @@ UI = {
  "free_consult": "Tư vấn miễn phí",
  "menu": "Mở menu",
  "lang_label": "Chọn ngôn ngữ",
+ "search": {"open": "Tìm kiếm bài viết", "label": "Tìm trong cẩm nang", "ph": "Nhập từ khóa… (vd: học bổng, visa)", "btn": "Tìm"},
  "float_aria": "Đăng ký tư vấn miễn phí",
  "to_top": "Lên đầu trang",
  "all": "Tất cả",
