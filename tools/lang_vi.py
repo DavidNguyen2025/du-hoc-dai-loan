@@ -190,6 +190,9 @@ UI = {
   "rad_tag": "Tiếng Trung phồn thể", "rad_title": "214 bộ thủ phồn thể bằng liên tưởng",
   "rad_text": "Hình minh họa, tiếng đọc Hoa ngữ Đài Loan, Pinyin, nghĩa Việt và cảnh ghi nhớ. Có tìm kiếm, thẻ tự kiểm tra và lưu tiến độ.",
   "rad_btn": "Bắt đầu học bộ thủ", "rad_note": "",
+  "cr_tag": "Tiếng Trung phồn thể", "cr_title": "50 bộ thủ thông dụng: lộ trình 5 tuần",
+  "cr_text": "Bắt đầu với 50 bộ xuất hiện nhiều nhất trong chữ thường gặp, mỗi bộ kèm dạng hay gặp, nghĩa Việt và 3 chữ ví dụ.",
+  "cr_btn": "Học 50 bộ thông dụng",
   "read_k": "Đọc thêm", "read_t": "Bài viết liên quan",
  },
  "blog": {

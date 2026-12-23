@@ -52,3 +52,20 @@
 @media(max-width:580px){.rad-audio-bar{flex-wrap:wrap}.rad-audio-bar p{flex-basis:75%}.rad-audio-bar button{width:100%}}
 
 .rad-illustration{position:relative}.rad-illustration canvas{position:absolute;top:0;left:0;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;pointer-events:none}.rad-morph-play{width:100%;margin-top:8px}.rad-morph-status{display:block;font-size:.78rem;color:var(--ink-2);margin-top:5px;min-height:1.5em}
+
+/* Trang 50 bộ thủ thông dụng */
+.cr-toc{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.cr-toc a{display:block;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.85rem;color:var(--ink);text-decoration:none}
+.cr-toc a:hover{border-color:var(--jade-500)}.cr-toc strong{color:var(--red-600);margin-right:4px}
+.cr-week{margin-top:56px;scroll-margin-top:100px}.cr-week h2{margin:6px 0 20px}
+.cr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.cr-card{border:1px solid var(--line);border-radius:var(--radius);padding:18px;background:var(--card);display:flex;flex-direction:column;min-width:0}
+.cr-head{display:flex;align-items:center;gap:12px}.cr-head h3{font-size:1.05rem;margin:0}.cr-head p{margin:2px 0 0;font-size:.88rem;color:var(--ink-2)}
+.cr-char{font-size:2.6rem;line-height:1;font-weight:500}
+.cr-variant{font-size:1.3rem;color:var(--jade-500);padding:4px 8px;border-radius:8px;background:var(--bg-soft)}
+.cr-ex{list-style:none;padding:0;margin:14px 0 10px;display:grid;gap:8px}
+.cr-ex li{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:8px;background:var(--bg-warm)}
+.cr-ex-char{font-size:1.6rem;line-height:1}.cr-ex-text{display:flex;flex-direction:column;font-size:.85rem}.cr-ex-text .cr-mean{color:var(--ink-2)}
+.cr-more{margin-top:auto;font-size:.8rem;color:var(--red-600)}
+.cr-source{margin-top:48px;color:var(--ink-2)}
+.cr-quiz .cr-card{cursor:pointer}.cr-quiz .cr-card:not(.cr-show) .cr-mean{filter:blur(6px);user-select:none}

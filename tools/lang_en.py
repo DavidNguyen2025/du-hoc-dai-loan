@@ -241,6 +241,9 @@ UI = {
   "rad_tag": "Traditional Chinese", "rad_title": "The 214 radicals through visual associations",
   "rad_text": "Illustrations, Taiwan Mandarin audio, Pinyin and memory scenes, with search, self-test cards and saved progress.",
   "rad_btn": "Open the radicals resource", "rad_note": "Currently available in Vietnamese only.",
+  "cr_tag": "Traditional Chinese", "cr_title": "50 common radicals: a 5-week plan",
+  "cr_text": "Start with the 50 radicals you meet most in everyday characters, each with its common form, meaning and 3 example characters.",
+  "cr_btn": "Open the 50 common radicals",
   "read_k": "Further reading", "read_t": "Related articles",
  },
  "blog": {

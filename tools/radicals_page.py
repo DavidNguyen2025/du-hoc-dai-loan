@@ -3,6 +3,7 @@ import hashlib
 import html
 from radicals import get_radicals, GROUPS
 from radicals_media import build_illustrations
+from radicals_common import WEEKS, COMMON_IDS
 
 def entry(lang, prefix):
     texts = {
@@ -16,13 +17,14 @@ def entry(lang, prefix):
 def render(build):
     rows = get_radicals()
     build_illustrations(build.OUT)
+    COMMON_SET = set(COMMON_IDS)
     esc = html.escape
     cards = []
     for r in rows:
         variants = f'<p>Dạng thường gặp: <span lang="zh-Hant">{esc(r["variants"])}</span></p>' if r['variants'] else ''
         note = f'<p class="rad-note"><strong>Phân biệt:</strong> {esc(r["note"])}</p>' if r['note'] else ''
-        cards.append(f'''<article class="rad-card" data-id="{r['id']}" data-group="{r['group']}" data-strokes="{r['strokes']}">
-          <div class="rad-card-top"><span>#{r['id']:03} · {r['strokes']} nét</span><span class="rad-tag">{GROUPS[r['group']]}</span></div>
+        cards.append(f'''<article class="rad-card" id="bo-{r['id']:03}" data-id="{r['id']}" data-common="{1 if r['id'] in COMMON_SET else 0}" data-group="{r['group']}" data-strokes="{r['strokes']}">
+          <div class="rad-card-top"><span>#{r['id']:03} · {r['strokes']} nét</span><span class="rad-tag">{'★ Thông dụng · ' if r['id'] in COMMON_SET else ''}{GROUPS[r['group']]}</span></div>
           <div class="rad-heading"><span class="rad-char" lang="zh-Hant">{r['char']}</span><div><h2>{esc(r['name'])}</h2><p><span lang="zh-Latn">{r['pinyin']}</span> · {esc(r['meaning'])}</p></div></div>
           <figure class="rad-illustration"><img src="assets/img/radicals/{r['id']:03}.svg" alt="Liên tưởng bộ {esc(r['name'])}: {esc(r['mnemonic'])}" width="480" height="300" loading="lazy" decoding="async"><figcaption>Hình gợi nhớ · {esc(r['meaning'])}</figcaption><button type="button" class="rad-morph-play" data-morph="{r['char']}" aria-pressed="false" hidden>Xem hình biến thành bộ</button><span class="rad-morph-status" role="status"></span></figure>
           {audio_buttons(r)}
@@ -43,7 +45,7 @@ def render(build):
       <p class="rad-eyebrow">BƯỚC ĐẦU TIÊN · TIẾNG TRUNG DU HỌC ĐÀI LOAN</p>
       <h1>214 bộ thủ.<br><span>Nhớ bằng một khung cảnh.</span></h1>
       <p class="rad-lead">Đưa từng bộ vào căn phòng, con đường hay một thời điểm trong ngày. Xem hình minh họa, nghe tiếng đọc và tự kể lại để nhớ lâu hơn.</p>
-      <div class="rad-hero-links"><a class="btn" href="#rad-library">Bắt đầu học</a><a class="btn btn--outline" href="#rad-help">Hướng dẫn sử dụng</a></div>
+      <div class="rad-hero-links"><a class="btn" href="#rad-library">Bắt đầu học</a><a class="btn btn--outline" href="hoc-tap/bo-thu-thong-dung.html">50 bộ thủ thông dụng</a><a class="btn btn--outline" href="#rad-help">Hướng dẫn sử dụng</a></div>
       <div class="rad-stats"><span><strong>214</strong> bộ Khang Hy</span><span><strong>6</strong> nhóm liên tưởng</span><span><strong id="rad-progress">0 / 214</strong> bộ tự đánh dấu đã nhớ</span></div>
     </div></section>
     <section class="section" aria-labelledby="rad-why-title"><div class="container">
@@ -77,7 +79,7 @@ def render(build):
         <noscript><p>JavaScript đang tắt. Bạn vẫn đọc được toàn bộ 214 bộ, xem hình và nghe bằng thanh âm thanh; bật JavaScript để tìm kiếm, lọc, nghe chậm và lưu tiến độ.</p></noscript>
         <div class="rad-tools" id="rad-tools" hidden>
           <label class="rad-search">Tìm bộ thủ<input id="rad-search" type="search" maxlength="100" placeholder="Ví dụ: 水, thuy, shui, nước, 85…"></label>
-          <label>Chủ đề<select id="rad-group"><option value="">Tất cả chủ đề</option>{groups}</select></label>
+          <label>Chủ đề<select id="rad-group"><option value="">Tất cả chủ đề</option><option value="common">★ 50 bộ thông dụng</option>{groups}</select></label>
           <label>Số nét<select id="rad-strokes"><option value="">Tất cả số nét</option>{strokes}</select></label>
           <label>Trạng thái<select id="rad-state"><option value="">Tất cả</option><option value="new">Chưa nhớ</option><option value="known">Đã nhớ</option></select></label>
           <label>Hoạt ảnh hình<select id="rad-morph-mode"><option value="auto">Tự chạy khi cuộn tới</option><option value="click">Chỉ chạy khi bấm</option></select></label>
@@ -109,3 +111,50 @@ def audio_buttons(row):
       <button type="button" data-audio="{row['id']}" data-rate="1" aria-label="Nghe âm bộ {row['name']}, {row['pinyin']}" aria-pressed="false" hidden>{speaker}<span>Nghe âm</span></button>
       <button type="button" data-audio="{row['id']}" data-rate="0.75" aria-label="Nghe chậm bộ {row['name']}, {row['pinyin']}" aria-pressed="false" hidden>{speaker}<span>Nghe chậm</span></button>
     </div>'''
+
+COMMON_PATH = 'hoc-tap/bo-thu-thong-dung.html'
+
+def render_common(build):
+    """Trang 50 bộ thủ thông dụng (tiếng Việt), lộ trình 5 tuần, mỗi bộ 3 chữ ví dụ."""
+    esc = html.escape
+    rows = {r['id']: r for r in get_radicals()}
+    p = '../'
+    weeks_html, toc = [], []
+    for wi, (week, theme, items) in enumerate(WEEKS, 1):
+        cards = []
+        for rid, examples in items:
+            r = rows[rid]
+            variants = f'<span class="cr-variant" lang="zh-Hant" title="Dạng thường gặp">{esc(r["variants"])}</span>' if r['variants'] else ''
+            ex = ''.join(f'<li><span class="cr-ex-char" lang="zh-Hant">{c}</span><span class="cr-ex-text"><span lang="zh-Latn">{py}</span><span class="cr-mean">{esc(m)}</span></span></li>' for c, py, m in examples)
+            cards.append(f'''<article class="cr-card">
+          <div class="cr-head"><span class="cr-char" lang="zh-Hant">{r['char']}</span>{variants}
+            <div><h3>Bộ {esc(r['name'])}</h3><p><span lang="zh-Latn">{r['pinyin']}</span> · <span class="cr-mean">{esc(r['meaning'])}</span></p></div></div>
+          <ul class="cr-ex" aria-label="Chữ ví dụ có bộ {esc(r['name'])}">{ex}</ul>
+          <a class="cr-more" href="{p}hoc-bo-thu.html#bo-{rid:03}">Xem hình, nghe âm · #{rid:03}</a>
+        </article>''')
+        toc.append(f'<li><a href="#tuan-{wi}"><strong>{week}</strong> {esc(theme)}</a></li>')
+        weeks_html.append(f'''<section class="cr-week" id="tuan-{wi}" aria-labelledby="tuan-{wi}-h"><p class="rad-eyebrow">{week.upper()} · 10 BỘ</p><h2 id="tuan-{wi}-h">{esc(theme)}</h2>
+        <div class="cr-grid">{''.join(cards)}</div></section>''')
+    title = '50 bộ thủ thông dụng nhất: lộ trình 5 tuần kèm chữ ví dụ'
+    desc = '50 bộ thủ tiếng Trung phồn thể thông dụng nhất, chia lộ trình 5 tuần, mỗi bộ có dạng thường gặp, Pinyin, nghĩa Việt và 3 chữ ví dụ dùng hằng ngày ở Đài Loan.'
+    css = f'{p}{versioned(build, "assets/css/radicals.css")}'
+    out = build.head(p, COMMON_PATH, title, desc, 'jiufen', [], alternates=False, extra=f'<link rel="stylesheet" href="{css}">')
+    out += build.header(p, 'learn', 'hoc-tap/index.html').replace('<body>', '<body class="radicals-page">', 1)
+    out += f'''<section class="rad-hero"><div class="container">
+      <nav aria-label="Đường dẫn"><a href="{p}index.html">Trang chủ</a> / <a href="index.html">Học tập</a> / 50 bộ thủ thông dụng</nav>
+      <p class="rad-eyebrow">HỌC ÍT, DÙNG NHIỀU · TIẾNG TRUNG PHỒN THỂ</p>
+      <h1>50 bộ thủ thông dụng.<br><span>5 tuần, mỗi tuần 10 bộ.</span></h1>
+      <p class="rad-lead">Không cần thuộc hết 214 bộ ngay từ đầu. Bắt đầu với 50 bộ xuất hiện nhiều trong chữ thường gặp: mỗi bộ có dạng hay gặp khi đứng trong chữ, nghĩa Việt và 3 chữ ví dụ dùng hằng ngày ở Đài Loan.</p>
+      <div class="rad-hero-links"><a class="btn" href="#tuan-1">Bắt đầu tuần 1</a><button type="button" class="btn btn--outline" id="cr-quiz" aria-pressed="false" hidden>Che nghĩa để tự kiểm tra</button><a class="btn btn--outline" href="{p}hoc-bo-thu.html">Xem đủ 214 bộ</a></div>
+      <ol class="cr-toc">{''.join(toc)}</ol>
+    </div></section>
+    <section class="section"><div class="container" id="cr-root">
+      <div class="rad-learning-note"><p><strong>Cách học gợi ý:</strong> mỗi ngày 2 bộ. Nhìn bộ và dạng thường gặp, đọc 3 chữ ví dụ, rồi tự tìm bộ đó trong chữ. Cuối tuần bấm “Che nghĩa để tự kiểm tra” và ôn lại 10 bộ; chạm vào một thẻ để xem nghĩa. Muốn xem hình liên tưởng và nghe phát âm, bấm “Xem hình, nghe âm” trên từng thẻ.</p></div>
+      {''.join(weeks_html)}
+      <p class="cr-source"><small>Danh sách do ban biên tập Du Học Khai Trí chọn lọc, ưu tiên các bộ xuất hiện nhiều trong chữ thông dụng và từ vựng giao tiếp; đây không phải bảng tần suất chính thức. Bộ của mỗi chữ ví dụ và Pinyin đã được đối chiếu với cơ sở dữ liệu Unihan của Unicode (kRSUnicode, kMandarin). Nhiều chữ có hơn một cách đọc, ở đây ghi cách đọc theo nghĩa nêu bên cạnh.</small></p>
+    </div></section>
+    <script>(function(){{var b=document.getElementById('cr-quiz'),r=document.getElementById('cr-root');if(!b||!r)return;b.hidden=false;
+      b.addEventListener('click',function(){{var on=r.classList.toggle('cr-quiz');b.setAttribute('aria-pressed',on);b.textContent=on?'Hiện lại nghĩa':'Che nghĩa để tự kiểm tra';r.querySelectorAll('.cr-card.cr-show').forEach(function(c){{c.classList.remove('cr-show')}});}});
+      r.addEventListener('click',function(e){{if(!r.classList.contains('cr-quiz')||e.target.closest('a'))return;var c=e.target.closest('.cr-card');if(c)c.classList.toggle('cr-show');}});}})();</script>'''
+    out += build.footer(p)
+    build.write(COMMON_PATH, out)

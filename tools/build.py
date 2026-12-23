@@ -965,6 +965,14 @@ def learn_index():
     {note}<span class="btn btn--sm">{esc(t["rad_btn"])} {icon("arrow")}</span>
   </div>
 </a>"""
+    common = f"""<a class="card post-card reveal" href="{root(p)}hoc-tap/bo-thu-thong-dung.html"{vi_only}>
+  <div class="post-card__media"><img src="{root(p)}assets/img/radicals/009.svg" alt="" width="480" height="300" loading="lazy" decoding="async"><span class="tag">{esc(t["cr_tag"])}</span></div>
+  <div class="card__body">
+    <h3>{esc(t["cr_title"])}</h3>
+    <p>{esc(t["cr_text"])}</p>
+    {note}<span class="btn btn--sm">{esc(t["cr_btn"])} {icon("arrow")}</span>
+  </div>
+</a>"""
     related = [a for a in sorted(ARTICLES, key=lambda a: a["date"], reverse=True) if a["cat"] == "tieng-trung"]
     rel_html = ""
     if related:
@@ -978,7 +986,7 @@ def learn_index():
     out += f"""
 <section class="section"><div class="container">
   <span class="kicker">{t["tools_k"]}</span><h2>{t["tools_t"]}</h2>
-  <div class="grid grid--3 mt-lg">{rad}</div>
+  <div class="grid grid--3 mt-lg">{common}{rad}</div>
 </div></section>{rel_html}
 {cta_band(p, "learn")}
 """ + footer(p)
@@ -1134,6 +1142,7 @@ def seo_files():
             urls += (f'<url><loc>{abs_url(pg, code)}</loc><lastmod>{BUILD_DATE}</lastmod>'
                      f'<priority>{prio.get(pg, "0.6" if "cam-nang/" not in pg else "0.7")}</priority>{alts}{imgtag}</url>\n')
     urls += f'<url><loc>{abs_url("hoc-bo-thu.html", "vi")}</loc><lastmod>{BUILD_DATE}</lastmod></url>\n'
+    urls += f'<url><loc>{abs_url("hoc-tap/bo-thu-thong-dung.html", "vi")}</loc><lastmod>{BUILD_DATE}</lastmod></url>\n'
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
@@ -1171,4 +1180,5 @@ if __name__ == "__main__":
         for u in UNI_PAGES.values(): school_page(u)
     set_lang("vi")
     radicals_page.render(__import__(__name__))
+    radicals_page.render_common(__import__(__name__))
     seo_files()

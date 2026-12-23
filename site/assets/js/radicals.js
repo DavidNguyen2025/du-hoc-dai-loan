@@ -352,7 +352,7 @@
     filtered = cards.filter(card => {
       const learned = known.has(Number(card.dataset.id));
       const match = (!query || (/^\d+$/.test(query) ? Number(query) === Number(card.dataset.id) : searchText.get(card).includes(query)))
-        && (!group || card.dataset.group === group) && (!strokes || card.dataset.strokes === strokes)
+        && (!group || (group === 'common' ? card.dataset.common === '1' : card.dataset.group === group)) && (!strokes || card.dataset.strokes === strokes)
         && (!state || (state === 'known' ? learned : !learned));
       card.hidden = !match;
       return match;
