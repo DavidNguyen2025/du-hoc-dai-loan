@@ -63,7 +63,7 @@ COMPANIES = [
 ]
 
 UI = {
- "nav": {"home": "Home", "schools": "Universities", "calc": "Cost calculator", "blog": "Guides", "dir": "Agencies", "contact": "Contact"},
+ "nav": {"home": "Home", "schools": "Universities", "calc": "Cost calculator", "blog": "Guides", "learn": "Learning", "dir": "Agencies", "contact": "Contact"},
  "skip": "Skip to main content",
  "nav_label": "Main navigation",
  "theme": "Toggle light/dark mode",
@@ -81,7 +81,7 @@ UI = {
   "about": "Independent, transparent information about studying in Taiwan: programs, costs, scholarships, visas and how to choose an education agency.",
   "explore": "Explore",
   "l_schools": "Universities in Taiwan", "l_calc": "Cost calculator", "l_dir": "Agency directory",
-  "l_blog": "Study guides", "l_contact": "Request advice",
+  "l_blog": "Study guides", "l_learn": "Learn Chinese", "l_contact": "Request advice",
   "latest": "Latest articles",
   "nl_title": "Scholarship newsletter",
   "nl_text": "New scholarship announcements and application deadlines, 1–2 emails per month.",
@@ -231,6 +231,17 @@ UI = {
   "btn2": "Read the full cost breakdown",
   "faqs": [("How accurate is the cost calculator?", "Results are estimates based on common price ranges. Actual tuition depends on the university, field and year; always check the university's official announcements."),
            ("What is the NT$ to VND exchange rate?", "The rate changes daily. Drag the exchange-rate slider in the calculator to match your bank's current rate.")],
+ },
+ "learn": {
+  "title": "Learning: self-study Traditional Chinese for studying in Taiwan | {name}",
+  "desc": "Free learning resources for students preparing to study in Taiwan: the 214 Traditional Chinese radicals with visual associations and audio, plus TOCFL guidance and a Chinese study path.",
+  "h1": "Learning",
+  "lead": "Self-study resources for Traditional Chinese for students preparing to study in Taiwan – free, right in your browser.",
+  "tools_k": "Resources", "tools_t": "Self-study tools",
+  "rad_tag": "Traditional Chinese", "rad_title": "The 214 radicals through visual associations",
+  "rad_text": "Illustrations, Taiwan Mandarin audio, Pinyin and memory scenes, with search, self-test cards and saved progress.",
+  "rad_btn": "Open the radicals resource", "rad_note": "Currently available in Vietnamese only.",
+  "read_k": "Further reading", "read_t": "Related articles",
  },
  "blog": {
   "title": "Study in Taiwan Guides: Costs, Scholarships, Visas, Tips | {name}",

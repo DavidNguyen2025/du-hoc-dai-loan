@@ -12,7 +12,7 @@ COMPANIES = site_data.COMPANIES
 SCHOOLS = [(n, s, zh, "zh-Hant", c, cs, t, st, im) for (n, s, zh, c, cs, t, st, im) in site_data.SCHOOLS]
 
 UI = {
- "nav": {"home": "Trang chủ", "schools": "Trường đại học", "calc": "Tính chi phí", "blog": "Cẩm nang", "dir": "Công ty tư vấn", "contact": "Liên hệ"},
+ "nav": {"home": "Trang chủ", "schools": "Trường đại học", "calc": "Tính chi phí", "blog": "Cẩm nang", "learn": "Học tập", "dir": "Công ty tư vấn", "contact": "Liên hệ"},
  "skip": "Bỏ qua, đến nội dung chính",
  "nav_label": "Điều hướng chính",
  "theme": "Chuyển giao diện sáng/tối",
@@ -30,7 +30,7 @@ UI = {
   "about": "Thông tin độc lập, minh bạch về du học Đài Loan: chương trình, chi phí, học bổng, visa và kinh nghiệm chọn đơn vị tư vấn.",
   "explore": "Khám phá",
   "l_schools": "Trường đại học Đài Loan", "l_calc": "Công cụ tính chi phí", "l_dir": "Danh bạ công ty tư vấn",
-  "l_blog": "Cẩm nang du học", "l_contact": "Đăng ký tư vấn",
+  "l_blog": "Cẩm nang du học", "l_learn": "Học tiếng Trung", "l_contact": "Đăng ký tư vấn",
   "latest": "Bài viết mới",
   "nl_title": "Nhận bản tin học bổng",
   "nl_text": "Thông báo học bổng và hạn nộp hồ sơ mới nhất, 1–2 email mỗi tháng.",
@@ -180,6 +180,17 @@ UI = {
   "btn2": "Đọc phân tích chi phí chi tiết",
   "faqs": [("Công cụ tính chi phí có chính xác không?", "Kết quả là ước tính dựa trên khoảng giá phổ biến. Học phí thực tế phụ thuộc trường, ngành và năm học; hãy đối chiếu với thông báo chính thức của trường."),
            ("Tỷ giá Đài tệ sang VNĐ là bao nhiêu?", "Tỷ giá thay đổi hằng ngày. Bạn có thể kéo thanh tỷ giá trong công cụ để khớp với tỷ giá ngân hàng hiện tại.")],
+ },
+ "learn": {
+  "title": "Học tập: tự học tiếng Trung phồn thể để du học Đài Loan | {name}",
+  "desc": "Học liệu miễn phí cho người chuẩn bị du học Đài Loan: 214 bộ thủ phồn thể bằng hình liên tưởng và tiếng đọc, cùng hướng dẫn TOCFL và lộ trình học tiếng Trung.",
+  "h1": "Học tập",
+  "lead": "Học liệu tự học tiếng Trung phồn thể cho người chuẩn bị du học Đài Loan – học miễn phí ngay trên trình duyệt.",
+  "tools_k": "Học liệu", "tools_t": "Công cụ tự học",
+  "rad_tag": "Tiếng Trung phồn thể", "rad_title": "214 bộ thủ phồn thể bằng liên tưởng",
+  "rad_text": "Hình minh họa, tiếng đọc Hoa ngữ Đài Loan, Pinyin, nghĩa Việt và cảnh ghi nhớ. Có tìm kiếm, thẻ tự kiểm tra và lưu tiến độ.",
+  "rad_btn": "Bắt đầu học bộ thủ", "rad_note": "",
+  "read_k": "Đọc thêm", "read_t": "Bài viết liên quan",
  },
  "blog": {
   "title": "Cẩm nang du học Đài Loan: chi phí, học bổng, visa, kinh nghiệm | {name}",

@@ -146,7 +146,7 @@ def fig(p, slug, alt, caption):
 # Layout
 # ---------------------------------------------------------------------------
 NAV = [("index.html", "home"), ("truong-dai-hoc.html", "schools"), ("tinh-chi-phi.html", "calc"),
-       ("cam-nang/index.html", "blog"), ("cong-ty-tu-van.html", "dir"), ("lien-he.html", "contact")]
+       ("cam-nang/index.html", "blog"), ("hoc-tap/index.html", "learn"), ("cong-ty-tu-van.html", "dir"), ("lien-he.html", "contact")]
 
 def abs_url(path, code=None):
     lg = LANGS[code or LANG]
@@ -252,6 +252,7 @@ def footer(p):
           <li><a href="{p}tinh-chi-phi.html">{f["l_calc"]}</a></li>
           <li><a href="{p}cong-ty-tu-van.html">{f["l_dir"]}</a></li>
           <li><a href="{p}cam-nang/index.html">{f["l_blog"]}</a></li>
+          <li><a href="{p}hoc-tap/index.html">{f["l_learn"]}</a></li>
           <li><a href="{p}lien-he.html">{f["l_contact"]}</a></li>
         </ul>
       </div>
@@ -946,6 +947,44 @@ def blog_index():
     write(path, out)
 
 # ---------------------------------------------------------------------------
+# Học tập (hub học liệu, cạnh mục Cẩm nang)
+# ---------------------------------------------------------------------------
+def learn_index():
+    p = "../"
+    t = U["learn"]
+    path = "hoc-tap/index.html"
+    crumbs = [home_crumb(), (U["nav"]["learn"], path)]
+    # Trang bộ thủ hiện chỉ có bản tiếng Việt, luôn nằm ở gốc website.
+    vi_only = "" if LANG == "vi" else ' hreflang="vi"'
+    note = f'<p class="meta">{icon("globe")}{t["rad_note"]}</p>' if t["rad_note"] else ""
+    rad = f"""<a class="card post-card reveal" href="{root(p)}hoc-bo-thu.html"{vi_only}>
+  <div class="post-card__media"><img src="{root(p)}assets/img/radicals/085.svg" alt="" width="480" height="300" loading="lazy" decoding="async"><span class="tag">{esc(t["rad_tag"])}</span></div>
+  <div class="card__body">
+    <h3>{esc(t["rad_title"])}</h3>
+    <p>{esc(t["rad_text"])}</p>
+    {note}<span class="btn btn--sm">{esc(t["rad_btn"])} {icon("arrow")}</span>
+  </div>
+</a>"""
+    related = [a for a in sorted(ARTICLES, key=lambda a: a["date"], reverse=True) if a["cat"] == "tieng-trung"]
+    rel_html = ""
+    if related:
+        rel_html = f"""
+<section class="section section--soft"><div class="container">
+  <span class="kicker">{t["read_k"]}</span><h2>{t["read_t"]}</h2>
+  <div class="grid grid--3 mt-lg">{"".join(post_card(p, a) for a in related)}</div>
+</div></section>"""
+    out = head(p, path, t["title"].format(name=NAME), t["desc"], "jiufen", [breadcrumbs_ld(crumbs)]) + header(p, "learn", path)
+    out += page_hero(p, crumbs, t["h1"], t["lead"], "jiufen")
+    out += f"""
+<section class="section"><div class="container">
+  <span class="kicker">{t["tools_k"]}</span><h2>{t["tools_t"]}</h2>
+  <div class="grid grid--3 mt-lg">{rad}</div>
+</div></section>{rel_html}
+{cta_band(p, "learn")}
+""" + footer(p)
+    write(path, out)
+
+# ---------------------------------------------------------------------------
 # Directory
 # ---------------------------------------------------------------------------
 def directory_page():
@@ -1079,12 +1118,12 @@ def not_found():
 <p><a class="btn" href="{p}index.html">{t["home"]}</a> <a class="btn btn--outline" href="{p}cam-nang/index.html">{t["blog"]}</a></p></div></section>""" + footer(p)
     write("404.html", out)
 
-PAGES = ["index.html", "truong-dai-hoc.html", "tinh-chi-phi.html", "cong-ty-tu-van.html", "cam-nang/index.html", "lien-he.html",
+PAGES = ["index.html", "truong-dai-hoc.html", "tinh-chi-phi.html", "cong-ty-tu-van.html", "cam-nang/index.html", "hoc-tap/index.html", "lien-he.html",
          "chinh-sach-bao-mat.html", "ban-quyen-hinh-anh.html"]
 
 def seo_files():
     pages = PAGES + [f"cam-nang/{a['slug']}.html" for a in site_data.ARTICLES] + [f"truong/{s}.html" for s in UNI_PAGES]
-    prio = {"index.html": "1.0", "cam-nang/index.html": "0.8", "tinh-chi-phi.html": "0.8", "truong-dai-hoc.html": "0.8"}
+    prio = {"index.html": "1.0", "cam-nang/index.html": "0.8", "hoc-tap/index.html": "0.8", "tinh-chi-phi.html": "0.8", "truong-dai-hoc.html": "0.8"}
     art_img = {f"cam-nang/{a['slug']}.html": a["image"] for a in site_data.ARTICLES}
     urls = ""
     for code in LANGS:
@@ -1127,7 +1166,7 @@ if __name__ == "__main__":
     check_parity()
     for code in LANGS:
         set_lang(code)
-        home(); schools_page(); calc_page(); blog_index(); directory_page(); contact_page(); credits_page(); privacy_page(); not_found()
+        home(); schools_page(); calc_page(); blog_index(); learn_index(); directory_page(); contact_page(); credits_page(); privacy_page(); not_found()
         for a in ARTICLES: article_page(a)
         for u in UNI_PAGES.values(): school_page(u)
     set_lang("vi")

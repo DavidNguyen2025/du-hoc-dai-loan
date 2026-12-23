@@ -37,9 +37,9 @@ def render(build):
     # Đây là học liệu Việt ngữ, không khai báo bản dịch chưa tồn tại.
     out = build.head('', path, title, 'Học 214 bộ Khang Hy với hình minh họa, tiếng đọc Hoa ngữ Đài Loan, Pinyin, nghĩa Việt và mẹo nhớ theo không gian, thời gian, đời sống.', 'nthu-campus', [], alternates=False,
                      extra=f'<link rel="stylesheet" href="{versioned(build, "assets/css/radicals.css")}">')
-    out += build.header('', '', 'index.html').replace('<body>', '<body class="radicals-page">', 1)
+    out += build.header('', 'learn', 'hoc-tap/index.html').replace('<body>', '<body class="radicals-page">', 1)
     out += f'''<section class="rad-hero"><div class="container">
-      <nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / Tiếng Trung phồn thể</nav>
+      <nav aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> / <a href="hoc-tap/index.html">Học tập</a> / Tiếng Trung phồn thể</nav>
       <p class="rad-eyebrow">BƯỚC ĐẦU TIÊN · TIẾNG TRUNG DU HỌC ĐÀI LOAN</p>
       <h1>214 bộ thủ.<br><span>Nhớ bằng một khung cảnh.</span></h1>
       <p class="rad-lead">Đưa từng bộ vào căn phòng, con đường hay một thời điểm trong ngày. Xem hình minh họa, nghe tiếng đọc và tự kể lại để nhớ lâu hơn.</p>

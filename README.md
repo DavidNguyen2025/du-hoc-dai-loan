@@ -6,7 +6,7 @@ Website tĩnh (HTML/CSS/JS thuần, không framework), tạo bằng `tools/build
 
 Đầu trang học liệu giải thích lợi ích làm quen bộ thủ sớm qua bốn ví dụ: nhận diện cấu trúc, gợi nhớ nghĩa, tra chữ chưa biết âm và học phồn thể theo nhóm. Học song song với Pinyin, thanh điệu, từ vựng; không cần thuộc hết 214 bộ trước.
 
-Mở **Học 214 bộ thủ bằng liên tưởng** từ trang chủ, hoặc `site/hoc-bo-thu.html`. Học liệu dành cho học sinh Việt Nam chuẩn bị du học Đài Loan: đủ 214 bộ Khang Hy, Pinyin, tên Hán Việt, nghĩa Việt, dạng thường gặp, chú thích dễ nhầm và mẹo nhớ qua không gian/thời gian/đời sống. Có tìm kiếm bỏ dấu, lọc chủ đề/số nét/trạng thái, thẻ tự kiểm tra và tiến độ lưu trên trình duyệt. Đây là liên tưởng hỗ trợ học, không phải từ nguyên hoặc chứng nhận TOCFL.
+Mở mục **Học tập** trên menu (trang `site/hoc-tap/index.html`, có đủ 3 ngôn ngữ), mục **Học 214 bộ thủ bằng liên tưởng** ở trang chủ, hoặc `site/hoc-bo-thu.html`. Đường dẫn `hoc-bo-thu.html` giữ nguyên vì video bộ thủ đã ghi địa chỉ này. Học liệu dành cho học sinh Việt Nam chuẩn bị du học Đài Loan: đủ 214 bộ Khang Hy, Pinyin, tên Hán Việt, nghĩa Việt, dạng thường gặp, chú thích dễ nhầm và mẹo nhớ qua không gian/thời gian/đời sống. Có tìm kiếm bỏ dấu, lọc chủ đề/số nét/trạng thái, thẻ tự kiểm tra và tiến độ lưu trên trình duyệt. Đây là liên tưởng hỗ trợ học, không phải từ nguyên hoặc chứng nhận TOCFL.
 
 - Dữ liệu: `tools/radicals.py`; sinh trang: `tools/radicals_page.py`, gọi từ build chung. CSS/JS: `site/assets/css/radicals.css`, `site/assets/js/radicals.js`.
 - Chạy: `python tools/build.py`, sau đó `python -m http.server 8765 -d site`; mở `http://localhost:8765/hoc-bo-thu.html`.
