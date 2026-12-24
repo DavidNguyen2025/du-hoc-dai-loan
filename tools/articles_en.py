@@ -787,4 +787,133 @@ ARTICLES = [
   ("Can Grade 12 students apply?", "Yes. Submit your school records and a certificate of enrolment, then provide the authenticated diploma before the deadline set by the university or the scholarship."),
 ],
 },
+{
+"slug": "thu-tuc-xin-visa-du-lich-dai-loan",
+"title": "How to apply for a Taiwan tourist visa: documents, the online form and where to apply",
+"seo_title": "Taiwan tourist visa for Vietnamese citizens 2027 – documents, online form, TAC visa exemption, where to apply",
+"description": "A detailed guide to the Taiwan tourist visa for Vietnamese citizens: the conditional visa exemption (TAC), document checklist, how to fill in the online form, fees, and the TECO offices in Hanoi and Ho Chi Minh City.",
+"category": "Visas & Documents",
+"cat": "visa",
+"date": "2026-12-25",
+"image": "taipei-101",
+"image_alt": "Taipei 101 lit up by New Year's Eve fireworks",
+"takeaways": [
+  "If you hold a visa or residence permit (valid, or expired less than 10 years ago) from the US, Canada, the UK, Schengen, Australia or New Zealand, you can apply online for a free visa exemption (TAC).",
+  "Since 14 September 2023, Vietnamese citizens can no longer use a Japanese or Korean visa to apply for a TAC.",
+  "Tourist visa at TECO: 50 USD (5 working days) or 75 USD (2 working days), cash in USD only, stay of up to 14 days.",
+  "Fill in the form online at visawebapp.boca.gov.tw, print it, sign it and submit it with your paper documents.",
+],
+"body": """
+<p class="lead">Taiwan is close, affordable and increasingly popular with Vietnamese travellers, including parents who want to visit their children studying there. This article sets out the full Taiwan tourist visa procedure based on the official 2026 guidance of the Taipei Economic and Cultural Office (TECO): choosing the right route, preparing documents, filling in the form and where to apply.</p>
+
+<h2 id="chon-dien">Step 1: Choose the right route</h2>
+<table>
+<thead><tr><th>Your situation</th><th>What to do</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td>You hold, or have held (expired less than 10 years ago), a visa or residence permit from the US, Canada, the UK, the Schengen area, Australia or New Zealand, or a Taiwan visa</td><td><strong>Conditional visa exemption (TAC)</strong>, applied for online</td><td>Free</td></tr>
+<tr><td>You have none of the above</td><td><strong>Tourist visa</strong> applied for at TECO</td><td>50 USD or 75 USD</td></tr>
+<tr><td>You travel on a tour run by a travel agency designated by Taiwan</td><td>Group tourist visa</td><td>No proof of finances or employment required</td></tr>
+</tbody>
+</table>
+
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Important:</strong> from 10:00 on 14 September 2023, Vietnamese citizens <strong>can no longer use a Japanese or Korean visa</strong> to apply for a TAC. Some older guides still mention Japan/Korea and a 30-day stay – that information is out of date.</p></div>
+
+<h2 id="mien-visa-tac">Route A: Conditional visa exemption (TAC) – online</h2>
+<p><strong>Basic conditions</strong> (all must be met):</p>
+<ul>
+<li>An ordinary passport valid for more than 6 months <strong>on the date of entry</strong>.</li>
+<li>A return ticket or an onward ticket to a third country.</li>
+<li>You have never worked in Taiwan as a migrant worker and have no record of violations in Taiwan.</li>
+<li>Taiwan visas of type FL (migrant worker), X or the “Kuan Hung” programme do not qualify; expired Australian/New Zealand e-visas are not accepted either.</li>
+</ul>
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Go to the National Immigration Agency system: <a href="https://niaspeedy.immigration.gov.tw/nia_southeast/" rel="noopener" target="_blank">niaspeedy.immigration.gov.tw/nia_southeast</a>.</li>
+<li>Enter your passport details, the visa or residence permit you qualify with, your flight and your accommodation in Taiwan.</li>
+<li>Print the certificate (preferably in colour) and carry it with your passport and the original qualifying visa at check-in and on arrival.</li>
+</ol>
+<p>The certificate is <strong>valid for 90 days</strong> for multiple entries, with a stay of up to <strong>14 days</strong> each time, and can be used at most 6 times a year. If you make a mistake, you can re-apply immediately.</p>
+
+<h2 id="ho-so">Route B: Tourist visa documents for TECO</h2>
+[[fig:jiufen|Jiufen old village on a hillside overlooking the sea|Jiufen – a classic stop on a Taiwan itinerary. An itinerary is a required document in the visa application.]]
+<table>
+<thead><tr><th>#</th><th>Document</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Original passport</strong> valid for more than 6 months and signed, plus 1 copy of the photo page</td><td>Also copy pages with previous visas and entry/exit stamps</td></tr>
+<tr><td>2</td><td><strong>Online application form</strong> from visawebapp.boca.gov.tw, printed and signed</td><td>See the guide below</td></tr>
+<tr><td>3</td><td><strong>2 photos</strong> on a white background, taken within 6 months</td><td>TECO Ho Chi Minh City asks for 3.5×4.5 cm; the TECO Hanoi page says 4×6 – check, or bring both sizes</td></tr>
+<tr><td>4</td><td><strong>Proof of employment</strong>: labour contract, social and health insurance (originals and copies)</td><td>Business owners: business licence and tax payment receipts</td></tr>
+<tr><td>5</td><td><strong>Leave approval</strong> signed by your manager and stamped by the company</td><td>Leave dates must match the itinerary</td></tr>
+<tr><td>6</td><td><strong>Proof of finances</strong>: 6-month bank statement certified by the bank, savings book, property documents</td><td>Originals are returned after checking</td></tr>
+<tr><td>7</td><td><strong>Travel itinerary</strong> and <strong>hotel booking</strong></td><td>See the sample below</td></tr>
+<tr><td>8</td><td><strong>Return flight reservation</strong></td><td>You only have to show the ticket once the application is found valid – do not buy it yet</td></tr>
+<tr><td>9</td><td><strong>Fee</strong></td><td>50 USD (after 5 working days) or 75 USD (after 2 working days), USD only</td></tr>
+</tbody>
+</table>
+<p>The visa is valid for 3 months and allows a stay of up to 14 days. TECO may call you for an interview or ask for more documents. Students usually replace items 4–5 with a certificate of enrolment, and retirees submit their retirement decision or pension book – ask TECO in advance in these cases.</p>
+
+<h2 id="dien-to-khai">How to fill in the online form</h2>
+<p>The form at <a href="https://visawebapp.boca.gov.tw" rel="noopener" target="_blank">visawebapp.boca.gov.tw</a> is available in English and Chinese only. Write your name <strong>in capitals, without diacritics, exactly as in your passport</strong>. Field names may differ slightly; follow what you see on screen.</p>
+<table>
+<thead><tr><th>Field</th><th>Meaning</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Applying location</td><td>Where you submit</td><td>Taipei Economic and Cultural Office in Vietnam (Hanoi) or in Ho Chi Minh City</td></tr>
+<tr><td>Type of visa / Purpose</td><td>Visa type / purpose</td><td>Visitor Visa / Tourism</td></tr>
+<tr><td>Entries</td><td>Number of entries</td><td>Single</td></tr>
+<tr><td>Surname / Given name</td><td>Family name / middle and given names</td><td>NGUYEN / VAN AN</td></tr>
+<tr><td>Date / Place of birth</td><td>Date and place of birth</td><td>1990-05-20 / HA NOI, VIETNAM</td></tr>
+<tr><td>ID No.</td><td>Citizen ID number</td><td>12-digit ID number</td></tr>
+<tr><td>Passport No. / Issue / Expiry</td><td>Passport number and dates</td><td>Exactly as in the passport</td></tr>
+<tr><td>Occupation / Employer</td><td>Job / employer</td><td>ACCOUNTANT / company name</td></tr>
+<tr><td>Arrival date / Duration of stay</td><td>Arrival date / length of stay</td><td>Up to 14 days</td></tr>
+<tr><td>Address in Taiwan</td><td>Accommodation in Taiwan</td><td>Hotel for the first night, matching the booking</td></tr>
+<tr><td>Background questions</td><td>Background questions</td><td>Answer truthfully – false answers are a common reason for refusal</td></tr>
+</tbody>
+</table>
+<p>After submitting, the system produces a PDF with a barcode. Print it, sign it, attach a photo and note the application number in case you need to edit it.</p>
+
+<h2 id="mau-lich-trinh">Sample travel itinerary</h2>
+<p>Print the itinerary on A4 with your full name, passport number, travel dates and, for each day, the city, sights and hotel. A 7-day example:</p>
+<ol>
+<li><strong>Day 1:</strong> fly Hanoi/Ho Chi Minh City – Taipei, check in.</li>
+<li><strong>Day 2:</strong> Taipei 101, National Palace Museum, Shilin Night Market.</li>
+<li><strong>Day 3:</strong> Jiufen and Shifen (New Taipei).</li>
+<li><strong>Day 4:</strong> high-speed rail to Taichung.</li>
+<li><strong>Day 5:</strong> Sun Moon Lake.</li>
+<li><strong>Day 6:</strong> back to Taipei, shopping in Ximending.</li>
+<li><strong>Day 7:</strong> fly back to Vietnam.</li>
+</ol>
+<p>End the itinerary with “Funding: self-funded”, your phone number, email and signature. The leave approval should state the leave period (matching the itinerary), the purpose “tourism in Taiwan”, a commitment to return to work, the manager's signature and the company's red stamp.</p>
+
+<h2 id="noi-nop">Where to apply</h2>
+<ul>
+<li><strong>TECO Hanoi</strong> (northern provinces): 21st floor, PVI Tower, 1 Pham Van Bach, Cau Giay. Tel. 024-3833-5501. Open 8:30–12:00 and 13:30–17:30.</li>
+<li><strong>TECO Ho Chi Minh City</strong> (from Da Nang southwards): 336 Nguyen Tri Phuong, Ho Chi Minh City. Tel. 028-3834-9160. Monday to Friday, 8:00–12:00 and 13:30–17:30.</li>
+</ul>
+<p>Consular hours may differ from general office hours – call before you go. Passports are issued by the provincial police immigration office or through the National Public Service Portal; bank statements and balance certificates come from your bank.</p>
+
+<h2 id="visa-tham-than">Parents visiting their children: visiting-relatives visa</h2>
+<p>Parents of students in Taiwan usually apply for a tourist visa with the documents above, adding a birth certificate and the child's certificate of enrolment or residence card (ARC) to prove the relationship. If your child is married to a Taiwanese citizen, TECO also asks for the son-in-law's Taiwan household registration transcript (issued within 3 months), the marriage certificate with a Chinese translation legalised by TECO, a copy of the child's ARC and a guarantee letter on the official form. For student visas, see <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Taiwan student visa documents</a>.</p>
+
+<h2 id="tranh-bi-tu-choi">6 mistakes that get applications refused</h2>
+<ol>
+<li><strong>Inconsistent information</strong> between the leave approval, itinerary, bookings and form.</li>
+<li><strong>A savings book opened just before applying</strong>, with no statement showing regular cash flow.</li>
+<li><strong>Having worked or overstayed in Taiwan</strong>: you lose TAC eligibility and a visa becomes very hard to get.</li>
+<li><strong>False or missing information</strong> on the form.</li>
+<li><strong>Trusting “guaranteed, express visa” services</strong>: TECO itself warns against them, and forged documents can lead to an entry ban.</li>
+<li><strong>Buying the flight ticket</strong> before the visa is issued.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> the TECO Ho Chi Minh City tourist visa guide (March 2026), the TECO Hanoi guidance page and the notice on the online entry approval system on roc-taiwan.org. Fees and requirements may change – check again before applying.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("How long does a Taiwan tourist visa take?", "According to TECO, the standard service takes 5 working days (50 USD) and the express service 2 working days (75 USD). It may take longer in peak season."),
+  ("Does a Japanese or Korean visa give me a Taiwan visa exemption?", "No. Since 14 September 2023, Vietnamese citizens can no longer use a Japanese or Korean visa to apply for a TAC."),
+  ("How long can I stay on a Taiwan tourist visa?", "Both the tourist visa and the TAC allow a stay of up to 14 days per entry."),
+  ("Do I need to buy a flight ticket before applying?", "No. A reservation is enough; TECO will ask to see the ticket once your application is found valid."),
+],
+},
 ]

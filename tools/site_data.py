@@ -822,6 +822,135 @@ ARTICLES = [
   ("Học sinh lớp 12 có nộp hồ sơ được không?", "Được. Bạn nộp học bạ và giấy chứng nhận đang học, rồi bổ sung bằng tốt nghiệp đã chứng thực trước hạn trường hoặc học bổng quy định."),
 ],
 },
+{
+"slug": "thu-tuc-xin-visa-du-lich-dai-loan",
+"title": "Thủ tục xin visa du lịch Đài Loan: hồ sơ, cách điền tờ khai và nơi nộp",
+"seo_title": "Thủ tục xin visa Đài Loan 2027 – Hồ sơ, điền tờ khai online, miễn visa TAC, nơi nộp",
+"description": "Hướng dẫn chi tiết xin visa du lịch Đài Loan cho người Việt: miễn visa có điều kiện (TAC), checklist hồ sơ, cách điền tờ khai online, lệ phí, địa chỉ TECO Hà Nội và TP.HCM.",
+"category": "Visa & Hồ sơ",
+"cat": "visa",
+"date": "2026-12-25",
+"image": "taipei-101",
+"image_alt": "Tòa tháp Taipei 101 rực sáng pháo hoa đêm giao thừa",
+"takeaways": [
+  "Ai có visa hoặc thẻ cư trú (còn hạn hoặc hết hạn chưa quá 10 năm) của Mỹ, Canada, Anh, Schengen, Úc, New Zealand có thể xin miễn visa online (TAC), miễn phí.",
+  "Từ 14/9/2023, visa Nhật Bản và Hàn Quốc không còn được dùng để xin TAC đối với công dân Việt Nam.",
+  "Visa du lịch nộp tại TECO: lệ phí 50 USD (5 ngày làm việc) hoặc 75 USD (2 ngày làm việc), chỉ thu USD, lưu trú tối đa 14 ngày.",
+  "Tờ khai điền online tại visawebapp.boca.gov.tw, in ra, ký tên và nộp cùng hồ sơ giấy.",
+],
+"body": """
+<p class="lead">Đài Loan là điểm đến gần, chi phí hợp lý và ngày càng được người Việt yêu thích, kể cả phụ huynh muốn sang thăm con đang du học. Bài viết tổng hợp đầy đủ thủ tục xin visa du lịch Đài Loan theo hướng dẫn chính thức của Văn phòng Kinh tế và Văn hóa Đài Bắc (TECO) năm 2026: chọn đúng diện, chuẩn bị giấy tờ, điền tờ khai và nơi nộp.</p>
+
+<h2 id="chon-dien">Bước 1: Chọn đúng diện xin</h2>
+<table>
+<thead><tr><th>Trường hợp của bạn</th><th>Cách làm</th><th>Chi phí</th></tr></thead>
+<tbody>
+<tr><td>Đang có hoặc từng có (hết hạn chưa quá 10 năm) visa/thẻ cư trú của Mỹ, Canada, Anh, khối Schengen, Úc, New Zealand, hoặc visa Đài Loan</td><td><strong>Miễn visa có điều kiện (TAC)</strong>, đăng ký online</td><td>Miễn phí</td></tr>
+<tr><td>Không có các giấy tờ trên</td><td><strong>Visa du lịch</strong> nộp tại TECO</td><td>50 USD hoặc 75 USD</td></tr>
+<tr><td>Đi tour của công ty du lịch được Đài Loan chỉ định</td><td>Visa du lịch theo đoàn</td><td>Miễn nộp chứng minh tài chính và việc làm</td></tr>
+</tbody>
+</table>
+
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Lưu ý quan trọng:</strong> từ 10 giờ ngày 14/9/2023, công dân Việt Nam <strong>không còn được dùng visa Nhật Bản hoặc Hàn Quốc</strong> để xin TAC. Một số trang hướng dẫn cũ vẫn ghi Nhật/Hàn và thời gian lưu trú 30 ngày – thông tin đó đã lỗi thời.</p></div>
+
+<h2 id="mien-visa-tac">Cách A: Miễn visa có điều kiện (TAC) – làm online</h2>
+<p><strong>Điều kiện cơ bản</strong> (phải đáp ứng tất cả):</p>
+<ul>
+<li>Hộ chiếu phổ thông còn hạn trên 6 tháng <strong>tính đến ngày nhập cảnh</strong>.</li>
+<li>Có vé khứ hồi hoặc vé đi tiếp sang nước thứ ba.</li>
+<li>Chưa từng sang Đài Loan làm lao động, chưa có hồ sơ vi phạm tại Đài Loan.</li>
+<li>Visa Đài Loan diện FL (lao động), X hoặc diện “Quan Hồng” không được dùng làm điều kiện; e-visa Úc/New Zealand đã hết hạn cũng không được chấp nhận.</li>
+</ul>
+<p><strong>Các bước:</strong></p>
+<ol>
+<li>Vào hệ thống của Sở Di dân Đài Loan: <a href="https://niaspeedy.immigration.gov.tw/nia_southeast/" rel="noopener" target="_blank">niaspeedy.immigration.gov.tw/nia_southeast</a>.</li>
+<li>Điền thông tin hộ chiếu, visa/thẻ cư trú dùng làm điều kiện, chuyến bay và nơi ở tại Đài Loan.</li>
+<li>In giấy chứng nhận (nên in màu), mang theo cùng hộ chiếu và visa gốc khi làm thủ tục bay và nhập cảnh.</li>
+</ol>
+<p>Giấy chứng nhận có <strong>hiệu lực 90 ngày</strong>, nhập cảnh nhiều lần, mỗi lần lưu trú tối đa <strong>14 ngày</strong>; mỗi năm dùng tối đa 6 lần. Khai sai có thể đăng ký lại ngay.</p>
+
+<h2 id="ho-so">Cách B: Hồ sơ xin visa du lịch tại TECO</h2>
+[[fig:jiufen|Làng cổ Cửu Phần trên sườn núi nhìn ra biển|Cửu Phần – điểm đến quen thuộc trong lịch trình du lịch Đài Loan. Lịch trình là giấy tờ bắt buộc trong hồ sơ visa.]]
+<table>
+<thead><tr><th>#</th><th>Giấy tờ</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Hộ chiếu gốc</strong> còn hạn trên 6 tháng, có ký tên, kèm 1 bản photo trang thông tin</td><td>Nên photo thêm các trang visa và dấu xuất nhập cảnh cũ</td></tr>
+<tr><td>2</td><td><strong>Tờ khai online</strong> tại visawebapp.boca.gov.tw, in ra và ký tên</td><td>Xem hướng dẫn điền bên dưới</td></tr>
+<tr><td>3</td><td><strong>2 ảnh nền trắng</strong> chụp trong vòng 6 tháng</td><td>TECO TP.HCM yêu cầu 3,5×4,5 cm; trang TECO Hà Nội ghi 4×6 – nên hỏi lại hoặc mang cả hai cỡ</td></tr>
+<tr><td>4</td><td><strong>Chứng minh việc làm</strong>: hợp đồng lao động, BHXH, BHYT (bản gốc và photo)</td><td>Chủ doanh nghiệp: giấy phép kinh doanh và giấy nộp thuế</td></tr>
+<tr><td>5</td><td><strong>Đơn xin nghỉ phép</strong> có chữ ký thủ trưởng và dấu công ty</td><td>Thời gian nghỉ phải khớp lịch trình</td></tr>
+<tr><td>6</td><td><strong>Chứng minh tài chính</strong>: sao kê tài khoản 6 tháng có xác nhận ngân hàng, sổ tiết kiệm, giấy tờ nhà đất</td><td>Bản gốc đối chiếu xong trả lại</td></tr>
+<tr><td>7</td><td><strong>Lịch trình du lịch</strong> và <strong>đặt phòng khách sạn</strong></td><td>Xem mẫu bên dưới</td></tr>
+<tr><td>8</td><td><strong>Đặt chỗ vé máy bay khứ hồi</strong></td><td>Hồ sơ hợp lệ mới bị yêu cầu trình vé – chưa nên xuất vé</td></tr>
+<tr><td>9</td><td><strong>Lệ phí</strong></td><td>50 USD (sau 5 ngày làm việc) hoặc 75 USD (sau 2 ngày làm việc), chỉ thu USD</td></tr>
+</tbody>
+</table>
+<p>Visa được cấp có hiệu lực 3 tháng, cho phép lưu trú tối đa 14 ngày. TECO có quyền yêu cầu phỏng vấn hoặc bổ sung giấy tờ. Học sinh, sinh viên thường thay mục 4–5 bằng giấy xác nhận đang học; người nghỉ hưu nộp quyết định hoặc sổ hưu – nên hỏi TECO trước với các trường hợp này.</p>
+
+<h2 id="dien-to-khai">Cách điền tờ khai online</h2>
+<p>Tờ khai tại <a href="https://visawebapp.boca.gov.tw" rel="noopener" target="_blank">visawebapp.boca.gov.tw</a> chỉ có tiếng Anh và tiếng Trung. Viết tên <strong>IN HOA, không dấu, đúng như hộ chiếu</strong>. Tên trường trên hệ thống có thể khác đôi chút, hãy đối chiếu màn hình thực tế.</p>
+<table>
+<thead><tr><th>Trường</th><th>Ý nghĩa</th><th>Ví dụ</th></tr></thead>
+<tbody>
+<tr><td>Applying location</td><td>Nơi nộp hồ sơ</td><td>Taipei Economic and Cultural Office in Vietnam (Hà Nội) hoặc in Ho Chi Minh City</td></tr>
+<tr><td>Type of visa / Purpose</td><td>Loại visa / Mục đích</td><td>Visitor Visa / Tourism</td></tr>
+<tr><td>Entries</td><td>Số lần nhập cảnh</td><td>Single</td></tr>
+<tr><td>Surname / Given name</td><td>Họ / Tên đệm và tên</td><td>NGUYEN / VAN AN</td></tr>
+<tr><td>Date / Place of birth</td><td>Ngày, nơi sinh</td><td>1990-05-20 / HA NOI, VIETNAM</td></tr>
+<tr><td>ID No.</td><td>Số CCCD</td><td>Số căn cước 12 chữ số</td></tr>
+<tr><td>Passport No. / Issue / Expiry</td><td>Số, ngày cấp, ngày hết hạn hộ chiếu</td><td>Ghi đúng như hộ chiếu</td></tr>
+<tr><td>Occupation / Employer</td><td>Nghề nghiệp / Nơi làm việc</td><td>ACCOUNTANT / tên công ty</td></tr>
+<tr><td>Arrival date / Duration of stay</td><td>Ngày đến / Số ngày ở</td><td>Tối đa 14 ngày</td></tr>
+<tr><td>Address in Taiwan</td><td>Nơi ở tại Đài Loan</td><td>Khách sạn đêm đầu tiên, khớp booking</td></tr>
+<tr><td>Background questions</td><td>Câu hỏi lý lịch</td><td>Khai trung thực – khai sai là lý do bị từ chối phổ biến</td></tr>
+</tbody>
+</table>
+<p>Sau khi gửi, hệ thống tạo file PDF có mã vạch. In ra, ký tên, dán ảnh và ghi lại số đơn để sửa khi cần.</p>
+
+<h2 id="mau-lich-trinh">Mẫu lịch trình du lịch</h2>
+<p>Lịch trình nên in trên khổ A4, ghi rõ họ tên, số hộ chiếu, ngày đi – về, và mỗi ngày: thành phố, điểm tham quan, khách sạn. Ví dụ 7 ngày:</p>
+<ol>
+<li><strong>Ngày 1:</strong> bay Hà Nội/TP.HCM – Đài Bắc, nhận phòng khách sạn.</li>
+<li><strong>Ngày 2:</strong> Taipei 101, Bảo tàng Cố cung, chợ đêm Sĩ Lâm.</li>
+<li><strong>Ngày 3:</strong> Cửu Phần, Thập Phần (Tân Bắc).</li>
+<li><strong>Ngày 4:</strong> đi tàu cao tốc xuống Đài Trung.</li>
+<li><strong>Ngày 5:</strong> hồ Nhật Nguyệt.</li>
+<li><strong>Ngày 6:</strong> về Đài Bắc, mua sắm ở Tây Môn Đình.</li>
+<li><strong>Ngày 7:</strong> bay về Việt Nam.</li>
+</ol>
+<p>Cuối lịch trình ghi “Chi phí: tự túc”, số điện thoại, email và chữ ký. Đơn xin nghỉ phép cần nêu thời gian nghỉ (khớp lịch trình), mục đích “du lịch Đài Loan”, cam kết quay lại làm việc, chữ ký thủ trưởng và dấu đỏ công ty.</p>
+
+<h2 id="noi-nop">Nộp hồ sơ ở đâu?</h2>
+<ul>
+<li><strong>TECO Hà Nội</strong> (các tỉnh phía Bắc): Tầng 21, PVI Tower, số 1 Phạm Văn Bạch, Cầu Giấy. ĐT 024-3833-5501. Làm việc 8:30–12:00 và 13:30–17:30.</li>
+<li><strong>TECO TP.HCM</strong> (từ Đà Nẵng trở vào Nam): 336 Nguyễn Tri Phương, TP.HCM. ĐT 028-3834-9160. Thứ Hai – Thứ Sáu, 8:00–12:00 và 13:30–17:30.</li>
+</ul>
+<p>Giờ nhận hồ sơ lãnh sự có thể khác giờ làm việc chung – nên gọi trước khi đến. Hộ chiếu làm tại phòng Xuất nhập cảnh Công an tỉnh/thành hoặc qua Cổng Dịch vụ công; sao kê và xác nhận số dư làm tại ngân hàng.</p>
+
+<h2 id="visa-tham-than">Phụ huynh sang thăm con: visa thăm thân</h2>
+<p>Phụ huynh có con du học tại Đài Loan thường xin visa du lịch theo hồ sơ trên, kèm giấy khai sinh và giấy xác nhận sinh viên hoặc thẻ cư trú (ARC) của con để chứng minh quan hệ. Trường hợp có con lấy chồng/vợ Đài Loan, TECO yêu cầu thêm: trích lục hộ tịch Đài Loan của con rể (trong 3 tháng), giấy đăng ký kết hôn có bản dịch tiếng Trung đã hợp pháp hóa, bản photo ARC của con và giấy bảo lãnh theo mẫu. Visa du học xem bài <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Hồ sơ xin visa du học Đài Loan</a>.</p>
+
+<h2 id="tranh-bi-tu-choi">6 lỗi khiến hồ sơ bị từ chối</h2>
+<ol>
+<li><strong>Thông tin không khớp</strong> giữa đơn nghỉ phép, lịch trình, booking và tờ khai.</li>
+<li><strong>Sổ tiết kiệm mới mở</strong> sát ngày nộp, không có sao kê dòng tiền.</li>
+<li><strong>Từng lao động hoặc ở quá hạn tại Đài Loan</strong>: mất quyền xin TAC và rất khó đậu visa.</li>
+<li><strong>Khai sai hoặc giấu thông tin</strong> trên tờ khai.</li>
+<li><strong>Tin dịch vụ “bao đậu, làm nhanh”</strong>: chính TECO đã cảnh báo; hồ sơ giả có thể bị cấm nhập cảnh.</li>
+<li><strong>Xuất vé máy bay trước</strong> khi có visa.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Hướng dẫn thủ tục visa du lịch của TECO TP.HCM (03/2026), trang hướng dẫn của TECO Hà Nội và thông báo về hệ thống xét duyệt nhập cảnh qua mạng trên roc-taiwan.org. Lệ phí và yêu cầu có thể thay đổi – hãy kiểm tra lại trước khi nộp.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Xin visa du lịch Đài Loan mất bao lâu?", "Theo TECO, dịch vụ thường trả kết quả sau 5 ngày làm việc (50 USD), dịch vụ gấp sau 2 ngày làm việc (75 USD). Mùa cao điểm có thể lâu hơn."),
+  ("Có visa Nhật hoặc Hàn Quốc có được miễn visa Đài Loan không?", "Không. Từ 14/9/2023, công dân Việt Nam không còn được dùng visa Nhật Bản hoặc Hàn Quốc để xin giấy phép nhập cảnh TAC."),
+  ("Visa du lịch Đài Loan được ở bao lâu?", "Visa du lịch và giấy phép TAC đều cho phép lưu trú tối đa 14 ngày mỗi lần nhập cảnh."),
+  ("Có cần mua vé máy bay trước khi xin visa không?", "Không cần. Chỉ cần đặt chỗ; TECO sẽ yêu cầu trình vé khi hồ sơ được xét hợp lệ."),
+],
+},
 ]
 
 # ---------------------------------------------------------------------------

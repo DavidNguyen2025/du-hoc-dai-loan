@@ -787,4 +787,133 @@ ARTICLES = [
   ("高三學生可以申請嗎？", "可以。先繳交在校成績單與在學證明，再於學校或獎學金規定的期限前補交經驗證的畢業證書。"),
 ],
 },
+{
+"slug": "thu-tuc-xin-visa-du-lich-dai-loan",
+"title": "越南人申請臺灣觀光簽證：應備文件、線上表格填寫與受理地點",
+"seo_title": "2027 越南人申請臺灣觀光簽證——應備文件、線上申請表、免簽入境許可（TAC）、受理地點",
+"description": "越南人申請臺灣觀光簽證完整指南：有條件免簽（TAC）、文件清單、線上申請表填寫方式、規費，以及駐越南（河內）與駐胡志明市台北經濟文化辦事處資訊。",
+"category": "簽證與文件",
+"cat": "visa",
+"date": "2026-12-25",
+"image": "taipei-101",
+"image_alt": "跨年夜煙火照亮的臺北 101",
+"takeaways": [
+  "持有美國、加拿大、英國、申根、澳洲、紐西蘭的簽證或居留證（有效或過期未滿 10 年）者，可線上免費申請入境許可（TAC）。",
+  "自 2023 年 9 月 14 日起，越南籍人士不得再以日本或韓國簽證申請 TAC。",
+  "向辦事處申請觀光簽證：規費 50 美元（5 個工作天）或 75 美元（2 個工作天），僅收美元現金，每次停留最多 14 天。",
+  "於 visawebapp.boca.gov.tw 線上填寫申請表，列印簽名後連同紙本文件遞件。",
+],
+"body": """
+<p class="lead">臺灣距離近、花費合理，越來越受越南旅客歡迎，也有許多家長想來臺探望留學中的子女。本文依駐越南台北經濟文化辦事處（TECO）2026 年官方說明，整理臺灣觀光簽證的完整流程：選擇申請方式、準備文件、填寫表格與受理地點。</p>
+
+<h2 id="chon-dien">第一步：選擇正確的申請方式</h2>
+<table>
+<thead><tr><th>您的情況</th><th>申請方式</th><th>費用</th></tr></thead>
+<tbody>
+<tr><td>持有或曾持有（過期未滿 10 年）美國、加拿大、英國、申根、澳洲、紐西蘭的簽證或居留證，或臺灣簽證</td><td><strong>有條件免簽（TAC）</strong>，線上申請</td><td>免費</td></tr>
+<tr><td>沒有上述文件</td><td>向辦事處申請<strong>觀光簽證</strong></td><td>50 或 75 美元</td></tr>
+<tr><td>參加臺灣指定旅行社的團體旅遊</td><td>團體觀光簽證</td><td>免附財力及工作證明</td></tr>
+</tbody>
+</table>
+
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>重要提醒：</strong>自 2023 年 9 月 14 日上午 10 時起，越南籍人士<strong>不得再以日本或韓國簽證</strong>申請 TAC。部分舊資料仍寫日、韓簽證適用及停留 30 天，這些資訊已過時。</p></div>
+
+<h2 id="mien-visa-tac">方式 A：有條件免簽（TAC）——線上申請</h2>
+<p><strong>基本條件</strong>（須全部符合）：</p>
+<ul>
+<li>普通護照效期<strong>於入境時</strong>尚餘 6 個月以上。</li>
+<li>持有回程機票或前往第三國的機票。</li>
+<li>未曾在臺擔任外籍勞工，且無在臺違規紀錄。</li>
+<li>臺灣核發的 FL（外籍勞工）、X 或「觀宏專案」簽證不適用；已過期的澳洲、紐西蘭電子簽證亦不適用。</li>
+</ul>
+<p><strong>步驟：</strong></p>
+<ol>
+<li>進入內政部移民署系統：<a href="https://niaspeedy.immigration.gov.tw/nia_southeast/" rel="noopener" target="_blank">niaspeedy.immigration.gov.tw/nia_southeast</a>。</li>
+<li>填寫護照資料、作為申請條件的簽證或居留證、航班及在臺住宿資訊。</li>
+<li>列印入境許可（建議彩色列印），登機及入境時連同護照與條件簽證正本一併出示。</li>
+</ol>
+<p>入境許可<strong>效期 90 天</strong>，可多次入境，每次停留最多 <strong>14 天</strong>，每年最多使用 6 次。填寫錯誤可立即重新申請。</p>
+
+<h2 id="ho-so">方式 B：向辦事處申請觀光簽證的應備文件</h2>
+[[fig:jiufen|依山面海的九份老街|九份是臺灣旅遊行程的熱門景點。行程表是簽證申請的必備文件。]]
+<table>
+<thead><tr><th>#</th><th>文件</th><th>說明</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>護照正本</strong>（效期 6 個月以上，已簽名）及資料頁影本 1 份</td><td>建議另附舊簽證及出入境章頁面影本</td></tr>
+<tr><td>2</td><td>於 visawebapp.boca.gov.tw 填寫的<strong>線上申請表</strong>，列印並簽名</td><td>填寫方式見下文</td></tr>
+<tr><td>3</td><td>6 個月內白底<strong>照片 2 張</strong></td><td>駐胡志明市辦事處要求 3.5×4.5 公分；河內辦事處網頁寫 4×6，建議事先詢問或兩種尺寸都帶</td></tr>
+<tr><td>4</td><td><strong>工作證明</strong>：勞動契約、社會保險、健康保險（正本及影本）</td><td>企業負責人：營業登記證及納稅證明</td></tr>
+<tr><td>5</td><td>經主管簽名、公司蓋章的<strong>請假單</strong></td><td>假期須與行程相符</td></tr>
+<tr><td>6</td><td><strong>財力證明</strong>：銀行蓋章的近 6 個月存款明細、存摺、房地產證明</td><td>正本核對後退還</td></tr>
+<tr><td>7</td><td><strong>旅遊行程表</strong>及<strong>飯店訂房紀錄</strong></td><td>範例見下文</td></tr>
+<tr><td>8</td><td><strong>來回機票訂位紀錄</strong></td><td>審核合格後才需出示機票，先不要開票</td></tr>
+<tr><td>9</td><td><strong>規費</strong></td><td>50 美元（5 個工作天）或 75 美元（2 個工作天），僅收美元</td></tr>
+</tbody>
+</table>
+<p>簽證效期 3 個月，每次停留最多 14 天。辦事處得要求面談或補件。學生通常以在學證明取代第 4、5 項，退休人士則附退休證明，此類情況建議先向辦事處確認。</p>
+
+<h2 id="dien-to-khai">線上申請表填寫方式</h2>
+<p><a href="https://visawebapp.boca.gov.tw" rel="noopener" target="_blank">visawebapp.boca.gov.tw</a> 的申請表僅有英文及中文版本。姓名請以<strong>大寫英文、不加聲調、與護照完全一致</strong>填寫。系統欄位名稱可能略有不同，請以實際畫面為準。</p>
+<table>
+<thead><tr><th>欄位</th><th>說明</th><th>範例</th></tr></thead>
+<tbody>
+<tr><td>Applying location</td><td>遞件地點</td><td>Taipei Economic and Cultural Office in Vietnam（河內）或 in Ho Chi Minh City</td></tr>
+<tr><td>Type of visa / Purpose</td><td>簽證種類／目的</td><td>Visitor Visa（停留簽證）／Tourism</td></tr>
+<tr><td>Entries</td><td>入境次數</td><td>Single（單次）</td></tr>
+<tr><td>Surname / Given name</td><td>姓／名</td><td>NGUYEN / VAN AN</td></tr>
+<tr><td>Date / Place of birth</td><td>出生日期與地點</td><td>1990-05-20 / HA NOI, VIETNAM</td></tr>
+<tr><td>ID No.</td><td>身分證號</td><td>12 位數身分證號碼</td></tr>
+<tr><td>Passport No. / Issue / Expiry</td><td>護照號碼、發照及效期截止日</td><td>依護照填寫</td></tr>
+<tr><td>Occupation / Employer</td><td>職業／服務單位</td><td>ACCOUNTANT／公司名稱</td></tr>
+<tr><td>Arrival date / Duration of stay</td><td>抵臺日期／停留天數</td><td>最多 14 天</td></tr>
+<tr><td>Address in Taiwan</td><td>在臺住址</td><td>第一晚住宿飯店，須與訂房紀錄相符</td></tr>
+<tr><td>Background questions</td><td>背景問題</td><td>據實填答——不實填答是常見的拒簽原因</td></tr>
+</tbody>
+</table>
+<p>送出後，系統會產生附條碼的 PDF。列印、簽名、貼上照片，並記下申請編號以便日後修改。</p>
+
+<h2 id="mau-lich-trinh">旅遊行程表範例</h2>
+<p>行程表以 A4 列印，註明姓名、護照號碼、出發及回程日期，以及每天的城市、景點與住宿。7 天範例：</p>
+<ol>
+<li><strong>第 1 天：</strong>河內／胡志明市飛往臺北，入住飯店。</li>
+<li><strong>第 2 天：</strong>臺北 101、國立故宮博物院、士林夜市。</li>
+<li><strong>第 3 天：</strong>九份、十分（新北市）。</li>
+<li><strong>第 4 天：</strong>搭高鐵前往臺中。</li>
+<li><strong>第 5 天：</strong>日月潭。</li>
+<li><strong>第 6 天：</strong>返回臺北，西門町購物。</li>
+<li><strong>第 7 天：</strong>搭機返回越南。</li>
+</ol>
+<p>行程表最後註明「費用：自費」、電話、電子郵件並簽名。請假單須載明請假期間（與行程相符）、事由「赴臺灣觀光」、承諾如期返回工作崗位，並由主管簽名、加蓋公司印章。</p>
+
+<h2 id="noi-nop">受理地點</h2>
+<ul>
+<li><strong>駐越南台北經濟文化辦事處（河內）</strong>（北部省市）：河內市紙橋郡范文白路 1 號 PVI 大樓 21 樓。電話 024-3833-5501。辦公時間 8:30–12:00、13:30–17:30。</li>
+<li><strong>駐胡志明市台北經濟文化辦事處</strong>（峴港以南）：胡志明市阮知方路 336 號。電話 028-3834-9160。週一至週五 8:00–12:00、13:30–17:30。</li>
+</ul>
+<p>領務受理時間可能與一般辦公時間不同，前往前請先致電確認。護照向各省市公安出入境管理單位或透過國家公共服務入口網申辦；存款明細及餘額證明向往來銀行申請。</p>
+
+<h2 id="visa-tham-than">家長來臺探望子女：探親簽證</h2>
+<p>子女在臺留學的家長，通常依上述文件申請觀光簽證，另附出生證明及子女的在學證明或居留證（ARC）以證明親屬關係。若子女與臺灣人結婚，辦事處另要求：女婿的臺灣戶籍謄本（3 個月內）、附經辦事處驗證之中文譯本的結婚證書、子女的居留證影本及指定格式的保證書。留學簽證請參閱〈<a href="ho-so-xin-visa-du-hoc-dai-loan.html">臺灣留學簽證申請文件</a>〉。</p>
+
+<h2 id="tranh-bi-tu-choi">6 個常見拒簽原因</h2>
+<ol>
+<li>請假單、行程表、訂位紀錄與申請表的<strong>資訊不一致</strong>。</li>
+<li>遞件前才<strong>新開立的存摺</strong>，且無存款往來明細。</li>
+<li><strong>曾在臺工作或逾期停留</strong>：喪失 TAC 資格，也很難取得簽證。</li>
+<li>申請表<strong>填寫不實或隱瞞資訊</strong>。</li>
+<li><strong>相信「保證過件、快速辦理」的代辦服務</strong>：辦事處已發布警告，使用偽造文件可能遭禁止入境。</li>
+<li>取得簽證前<strong>就先開立機票</strong>。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong>駐胡志明市台北經濟文化辦事處觀光簽證說明（2026 年 3 月）、駐越南台北經濟文化辦事處說明網頁，以及 roc-taiwan.org 上有關線上入境許可審查系統的公告。規費與要求可能變動，遞件前請再次確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("臺灣觀光簽證要辦多久？", "依辦事處說明，一般件 5 個工作天（50 美元），速件 2 個工作天（75 美元）。旺季可能較久。"),
+  ("持有日本或韓國簽證可以免簽來臺嗎？", "不行。自 2023 年 9 月 14 日起，越南籍人士不得再以日本或韓國簽證申請 TAC 入境許可。"),
+  ("臺灣觀光簽證可以停留多久？", "觀光簽證及 TAC 入境許可每次入境均可停留最多 14 天。"),
+  ("申請簽證前需要先買機票嗎？", "不需要，訂位即可。審核合格後，辦事處會要求出示機票。"),
+],
+},
 ]
