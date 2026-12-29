@@ -916,4 +916,205 @@ ARTICLES = [
   ("申請簽證前需要先買機票嗎？", "不需要，訂位即可。審核合格後，辦事處會要求出示機票。"),
 ],
 },
+{
+"slug": "the-cu-tru-arc-du-hoc-sinh-dai-loan",
+"title": "留學生的外僑居留證（ARC）：去哪裡申請、要準備什麼、要多久？",
+"seo_title": "在臺留學生居留證 ARC：申請文件、規費與期限",
+"description": "外國留學生申請臺灣居留證（ARC）指南：入境後 30 日內申請、線上送件、每年規費新臺幣 1,000 元、延期辦法及應避免的罰鍰。",
+"category": "簽證與文件",
+"cat": "visa",
+"date": "2026-12-29",
+"image": "taipei-mrt",
+"image_alt": "臺北捷運淡水線列車停靠月臺",
+"takeaways": [
+  "留學簽證只讓你入境臺灣；要長期留下來讀書，必須取得外僑居留證（ARC）。",
+  "外國留學生應於入境後 30 日內申請居留，逾期可處新臺幣 2,000 至 10,000 元罰鍰。",
+  "透過內政部移民署（NIA）線上系統申請，審核 5 個工作天；規費為每年效期新臺幣 1,000 元。",
+  "應於居留期限屆滿前 3 個月內申請延期。自 2024 年 3 月 1 日起，逾期停留罰鍰最高 5 萬元，禁止入國期間最長 7 年。",
+],
+"body": """
+<p class="lead">很多同學以為拿到留學簽證就大功告成，其實飛機落地後，文件手續才正要開始。來臺第一個月最重要的事，就是辦理<strong>外僑居留證（Alien Resident Certificate，ARC）</strong>——你在臺灣的「身分證」。</p>
+
+<p>本文整理<strong>內政部移民署（National Immigration Agency，NIA）</strong>針對外國留學生的規定，數字均取自移民署官方說明。規定可能調整，申請前請再對照移民署網站及學校國際處的說明。</p>
+
+<h2 id="arc-la-gi">什麼是 ARC？為什麼一定要辦？</h2>
+<p>ARC 是移民署核發給獲准在臺長期居留之外國人的居留證，留學生的居留事由為<strong>「就學」</strong>。來臺後大多數手續都需要 ARC：</p>
+<ul>
+<li>開立銀行帳戶、申辦月租型手機門號。</li>
+<li>居留滿規定期間後加入<strong>全民健康保險（健保）</strong>。</li>
+<li>申請<strong>工作許可</strong>（工讀）。</li>
+<li>在居留證效期內出入境，不必重新申請簽證。</li>
+</ul>
+<p>剛抵臺的其他待辦事項，請參考〈<a href="cuoc-song-du-hoc-sinh-dai-loan.html">留學生在臺灣的生活</a>〉。</p>
+
+<h2 id="doi-tuong">哪些人可以申請就學居留？</h2>
+<p>依移民署外國留學生線上申請居留作業說明，主要包括：</p>
+<table>
+<thead><tr><th>對象</th><th>備註</th></tr></thead>
+<tbody>
+<tr><td>經核准招收外國學生之學校許可入學的學生</td><td>越南學生最常見的途徑</td></tr>
+<tr><td>就讀教育部認可大學附設華語文中心的學生</td><td>已就讀<strong>至少 4 個月</strong>，且繼續註冊<strong>3 個月以上</strong></td></tr>
+<tr><td>原以研習華語事由居留，後經學校許可入學者</td><td>由華語研習轉為正式學程</td></tr>
+</tbody>
+</table>
+<p>華語生每週一至週五上課須<strong>至少 15 小時</strong>，缺課時數（含請假）<strong>不得超過總時數的四分之一</strong>。</p>
+
+<h2 id="ho-so">首次申請 ARC 應備文件</h2>
+[[fig:airport|桃園國際機場第二航廈出境大廳|申請居留的 30 天期限，從你入境當天開始計算。]]
+<p><strong>共同文件：</strong></p>
+<ol>
+<li>護照。</li>
+<li>最近 2 年內所攝 2 吋彩色半身、脫帽照片（規格同國民身分證照片）。</li>
+</ol>
+<p><strong>首次申請居留另需（正式學程學生）：</strong></p>
+<ol>
+<li>居留簽證，或以就學為目的之停留簽證。</li>
+<li>入學許可，或學校於<strong>1 個月內</strong>核發的在學證明。</li>
+<li>在臺<strong>居住地址證明</strong>（例如租賃契約、宿舍證明）。</li>
+<li>持<strong>停留簽證</strong>入境者：另附<strong>3 個月內</strong>核發的健康檢查證明。</li>
+</ol>
+<p>國外製作的文件須附中文譯本，並經我國駐外館處驗證。出發前的簽證文件請見〈<a href="ho-so-xin-visa-du-hoc-dai-loan.html">臺灣留學簽證申請文件</a>〉。</p>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>實用小提醒：</strong>許多學校的國際處會帶新生集體辦理 ARC，開學第一週就先詢問說明會時間。</p></div>
+
+<h2 id="nop-online">線上申請步驟</h2>
+<p>移民署已將留學生居留業務改為<strong>線上辦理</strong>，網址為 <a href="https://coa.immigration.gov.tw/coa-frontend/student/entry" rel="noopener" target="_blank">coa.immigration.gov.tw</a>。</p>
+<ol>
+<li>在外國學生線上申請系統<strong>註冊帳號</strong>。</li>
+<li><strong>填寫資料並上傳文件。</strong>彩色圖檔或 PDF（JPG、JPEG、PNG、BMP、PDF），<strong>每檔不超過 512KB</strong>，內容清晰，檔名對應文件類型。照片須裁去多餘白邊，臉部約占畫面三分之二。</li>
+<li><strong>等待審核：</strong><strong>5 個工作天</strong>。文件不全者，應於通知後<strong>15 日內</strong>補件。</li>
+<li>核准後<strong>5 個工作天內繳費</strong>（網路 ATM、虛擬帳號或全國繳費網）。</li>
+<li><strong>領證：</strong>電子居留證（效期 6 個月以下）繳費後即可下載列印；晶片居留證則列印繳費收據，於繳費完成<strong>3 個工作天</strong>後到申請時選定的移民署服務站領取。</li>
+</ol>
+
+<h2 id="le-phi">ARC 規費多少？</h2>
+<table>
+<thead><tr><th>項目</th><th>移民署規費</th></tr></thead>
+<tbody>
+<tr><td>新申請／延期</td><td><strong>每年效期新臺幣 1,000 元</strong></td></tr>
+<tr><td>持停留簽證入境者</td><td>另加收<strong>新臺幣 2,200 元</strong></td></tr>
+<tr><td>因遺失、毀損或資料變更（姓名、出生日期、照片等）補發</td><td><strong>每張新臺幣 500 元</strong></td></tr>
+</tbody>
+</table>
+<p><strong>僑生</strong>規費減半。多數越南學生以外國學生身分申請，請以全額編列預算。第一年的其他費用請見〈<a href="chi-phi-du-hoc-dai-loan.html">臺灣留學費用</a>〉。</p>
+
+<h2 id="gia-han">居留延期：千萬不要逾期</h2>
+<ul>
+<li><strong>時間：</strong>於<strong>居留期限屆滿前 3 個月內</strong>申請。</li>
+<li><strong>文件：</strong>現持居留證及<strong>1 個月內</strong>核發的在學證明；華語生另附最近一學期出缺勤紀錄。</li>
+<li><strong>華語生：</strong>每次居留效期依在學證明效期核發（最長 6 個月），研習華語之停留及居留期間合計原則上<strong>不超過 2 年</strong>。</li>
+</ul>
+<p><strong>如果已經逾期：</strong>逾期<strong>未滿 30 日</strong>且原居留原因仍存在者，受罰後可重新申請居留；逾期<strong>30 日以上</strong>者，須出境後重新申請簽證入境。</p>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>罰則加重：</strong>依移民署說明，自<strong>2024 年 3 月 1 日</strong>起，逾期停留罰鍰由新臺幣 1 萬元提高至<strong>5 萬元</strong>，禁止入國期間最長可達<strong>7 年</strong>。請在手機設定提醒，至少在到期前 3 個月處理。</p></div>
+
+<h2 id="nghia-vu-khac">持有 ARC 期間的其他義務</h2>
+<ul>
+<li><strong>變更住址：</strong>應於變更翌日起<strong>30 日內</strong>辦理變更登記，未辦理可處新臺幣<strong>2,000 至 10,000 元</strong>罰鍰。</li>
+<li><strong>換發護照：</strong>在系統中更新護照資料。</li>
+<li><strong>遺失：</strong>填具遺失切結書或向警察機關報案後申請補發（新臺幣 500 元）。</li>
+</ul>
+
+<h2 id="loi-thuong-gap">新生常犯的 5 個錯誤</h2>
+<ol>
+<li><strong>忙著註冊而超過 30 天才申請。</strong>請把 ARC 當成第一個月的頭號任務。</li>
+<li><strong>照片不合規格</strong>（臉太小、超過 2 年）。</li>
+<li>送件時<strong>在學證明已超過 1 個月</strong>。</li>
+<li><strong>缺少住址證明</strong>，在校外租屋者尤其常見。</li>
+<li>持停留簽證入境卻<strong>忘了附健康檢查證明</strong>。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong>內政部移民署〈外國留學生及僑生線上申請居留、延期居留及變更登記作業說明〉（英文版 Guidelines）、外僑居留證申請文件說明（immigration.gov.tw），以及移民署關於 2024 年 3 月 1 日起逾期停留罰則的報導。規費與程序可能調整，申請前請再次確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("我的留學簽證是居留簽證，還需要辦 ARC 嗎？", "需要。居留簽證讓你以居留目的入境，入境臺灣後仍須於 30 日內申請外僑居留證。"),
+  ("可以請別人代為申請 ARC 嗎？", "留學生是用個人帳號線上申請。移民署一般說明允許部分情形委託他人代辦，須附委託書。請先詢問學校國際處。"),
+  ("ARC 效期多長？", "效期依居留事由證明文件（就學期間）由移民署核定，規費以每年效期新臺幣 1,000 元計算。"),
+  ("電子居留證和晶片居留證有什麼不同？", "依移民署說明，電子居留證適用效期 6 個月以下，繳費後即可列印；效期較長者，於繳費 3 個工作天後到服務站領取晶片居留證。"),
+],
+},
+{
+"slug": "o-lai-dai-loan-lam-viec-sau-tot-nghiep",
+"title": "畢業後留臺工作：外國留學生的新制規定",
+"seo_title": "畢業後留臺工作：最長 2 年免申請工作許可",
+"description": "在臺畢業的外國學生可申請延期居留求職 1+1 年，並在最長 2 年內免申請工作許可從事工作。條件、手續與準備事項一次看。",
+"category": "經驗分享",
+"cat": "kinh-nghiem",
+"date": "2026-12-29",
+"image": "graduation",
+"image_alt": "國立政治大學學生畢業典禮",
+"takeaways": [
+  "外國學生畢業後可申請延期居留求職 1 年，並可再延長 1 年，最長 2 年。",
+  "取得我國副學士以上學位者，以應屆畢業生身分獲准延期居留期間，在臺工作得免申請工作許可，工作類別不限，最長 2 年。",
+  "期滿後若要繼續工作，須依適當類別申請工作許可，例如僑外生留臺工作評點新制。",
+  "自 2024 年 3 月 1 日起，逾期停留罰鍰最高 5 萬元，禁止入國最長 7 年。",
+],
+"body": """
+<p class="lead">「畢業後可以留在臺灣工作嗎？」是每位學生和家長都會問的問題。好消息是，現行規定比過去<strong>寬鬆許多</strong>。本文整理自<strong>勞動部勞動力發展署（WDA）</strong>與<strong>內政部移民署（NIA）</strong>的官方資訊。</p>
+
+<h2 id="gia-han-tim-viec">第 1 步：申請延期居留求職（1 年＋1 年）</h2>
+<p>依移民署報導，在國立臺灣師範大學舉辦的外國學生求職講座中說明：</p>
+<ul>
+<li>外國學生畢業後，可持<strong>畢業證書、護照及居留證</strong>，到任一移民署服務站申請<strong>1 年求職期間</strong>。</li>
+<li>此期間可<strong>再延長 1 次</strong>，<strong>最長 2 年</strong>。</li>
+</ul>
+<p>移民署外僑居留證申請文件說明，也將「正式學校畢業證書」列為以<strong>其他事由</strong>申請延期居留時的證明文件，並須附延期事由說明書。</p>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>小提醒：</strong>不要等到就學居留證到期才辦理。一拿到畢業證書，就向學校國際處確認送件時程。</p></div>
+
+<h2 id="mien-giay-phep">第 2 步：延期居留期間免申請工作許可</h2>
+<p>這是最大的改變。勞動力發展署網頁（更新日期 115 年 1 月 30 日）說明：</p>
+<ul>
+<li>外國人取得我國<strong>副學士以上學位</strong>，以<strong>應屆畢業生身分</strong>依法取得移民署許可延期居留期間，在我國從事工作，<strong>得免申請工作許可</strong>。</li>
+<li><strong>從事工作類別無限制</strong>，<strong>最長 2 年</strong>。</li>
+<li>所從事的工作若依其他法規須先取得<strong>專業資格或執業登記</strong>（如醫師），仍應依規定取得。</li>
+</ul>
+<p>也就是說，這段期間你可以工作、嘗試不同職務，找到適合的方向，雇主不必替你申請工作許可。</p>
+
+<h3>畢業前後比較</h3>
+<table>
+<thead><tr><th>階段</th><th>工作許可</th><th>工時限制</th></tr></thead>
+<tbody>
+<tr><td>在學期間</td><td><strong>必須</strong>申請工讀工作許可</td><td>除寒暑假外，每週最長 20 小時</td></tr>
+<tr><td>畢業後延期居留期間（最長 2 年）</td><td><strong>免申請</strong></td><td>不適用學生工時限制</td></tr>
+<tr><td>期滿之後</td><td>須依適當類別申請許可</td><td>依勞動契約</td></tr>
+</tbody>
+</table>
+
+<h2 id="chuyen-dien">第 3 步：轉為一般工作許可類別</h2>
+[[fig:taipei-city|從高處俯瞰臺北與臺北 101|臺北聚集了許多聘用在臺畢業外國學生的企業。]]
+<p>免許可期間結束後，若要繼續工作，須由<strong>雇主</strong>依勞動力發展署公告的類別<strong>申請工作許可</strong>，例如：</p>
+<ol>
+<li><strong>一般途徑</strong>：依薪資、工作經驗等條件申請。</li>
+<li><strong>僑外生留臺工作評點新制</strong>：專為在臺畢業僑外生設計，依勞動力發展署公告的項目計分。</li>
+<li><strong>世界大學前 200 名畢業外國人</strong>申請從事專業工作（屬外國專業人才延攬類別，非專為在臺畢業生設計）。</li>
+</ol>
+<p>取得工作許可後，向移民署辦理<strong>變更居留事由為「工作」</strong>。依移民署說明，變更居留事由者須<strong>重新繳納</strong>居留證規費，居留效期重新核定。評點項目與門檻可能調整，準備轉換時請查閱勞動力發展署網站。</p>
+
+<h2 id="ke-hoach-4-nam">成功留臺的 4 年計畫</h2>
+<ul>
+<li><strong>第 1–2 年：</strong>認真學中文。在移民署講座中，一位在臺工作多年的越南畢業生強調，<strong>語言與溝通能力</strong>是融入職場的關鍵。依法申請工讀許可，累積實務經驗。</li>
+<li><strong>第 3–4 年：</strong>尋找本科系相關實習，參加學校就業博覽會與職涯講座。</li>
+<li><strong>畢業後立即：</strong>向移民署申請延期居留求職，開始工作。</li>
+<li><strong>免許可期間結束前：</strong>與雇主協商，依適當類別申請工作許可。</li>
+</ul>
+<p>如果還在選擇學制，可參考〈<a href="cac-he-du-hoc-dai-loan.html">臺灣留學學制介紹</a>〉及〈<a href="cuoc-song-du-hoc-sinh-dai-loan.html">留學生在臺灣的生活</a>〉。</p>
+
+<h2 id="sai-lam">應避免的錯誤</h2>
+<ol>
+<li><strong>居留證過期</strong>才辦延期。自<strong>2024 年 3 月 1 日</strong>起，逾期停留罰鍰上限由 1 萬元提高至<strong>5 萬元</strong>，禁止入國最長<strong>7 年</strong>。</li>
+<li><strong>誤以為「免工作許可」是永久的。</strong>僅適用於延期居留期間，最長 2 年。</li>
+<li><strong>不學中文</strong>，只靠英文，工作機會會少很多。</li>
+<li>從事<strong>須具執業資格</strong>的工作卻尚未取得資格。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong>勞動部勞動力發展署「外國人在臺工作服務網」〈應屆畢業生延期居留期間免申請工作許可〉（更新日期 115 年 1 月 30 日）、移民署關於畢業求職延期 1+1 年的報導，以及移民署外僑居留證申請文件說明。規定可能調整，辦理前請再次確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("華語生結業後也能免申請工作許可嗎？", "不行。勞動力發展署的免申請規定適用於取得我國副學士以上學位者。"),
+  ("畢業後延期居留求職可以多久？", "依移民署說明，外國學生畢業後可申請 1 年，並可延長 1 次，最長 2 年。"),
+  ("免工作許可期間可以同時做好幾份工作嗎？", "勞動力發展署說明工作類別無限制，但仍須遵守勞動法令及執業資格規定。"),
+],
+},
 ]

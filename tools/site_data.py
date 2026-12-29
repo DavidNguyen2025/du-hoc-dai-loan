@@ -951,6 +951,213 @@ ARTICLES = [
   ("Có cần mua vé máy bay trước khi xin visa không?", "Không cần. Chỉ cần đặt chỗ; TECO sẽ yêu cầu trình vé khi hồ sơ được xét hợp lệ."),
 ],
 },
+# ---------------------------------------------------------------------------
+# Bài 12 – Thẻ cư trú ARC (29/12/2026). Nguồn: NIA – hướng dẫn xin cư trú online cho du học sinh,
+# NIA – hướng dẫn hồ sơ ARC, NIA News (phạt quá hạn từ 1/3/2024).
+{
+"slug": "the-cu-tru-arc-du-hoc-sinh-dai-loan",
+"title": "Thẻ cư trú ARC cho du học sinh Đài Loan: xin ở đâu, cần gì, mất bao lâu?",
+"seo_title": "Thẻ cư trú ARC du học Đài Loan: hồ sơ, lệ phí, thời hạn",
+"description": "Hướng dẫn xin thẻ cư trú ARC cho du học sinh Đài Loan: hạn 30 ngày sau nhập cảnh, hồ sơ online, lệ phí 1.000 Đài tệ/năm, gia hạn và các khoản phạt cần tránh.",
+"category": "Visa & Hồ sơ",
+"cat": "visa",
+"date": "2026-12-29",
+"image": "taipei-mrt",
+"image_alt": "Tàu điện MRT tuyến Đạm Thủy tại sân ga ở Đài Bắc",
+"takeaways": [
+  "Visa du học chỉ cho bạn vào Đài Loan. Muốn ở lại học dài hạn, bạn phải có thẻ cư trú người nước ngoài (ARC).",
+  "Du học sinh phải nộp hồ sơ ARC trong vòng 30 ngày kể từ ngày nhập cảnh. Trễ hạn có thể bị phạt 2.000–10.000 Đài tệ.",
+  "Hồ sơ nộp online trên hệ thống của Sở Di dân (NIA), xử lý trong 5 ngày làm việc. Lệ phí 1.000 Đài tệ cho mỗi năm hiệu lực.",
+  "Nên xin gia hạn trong 3 tháng trước khi thẻ hết hạn. Từ 1/3/2024, phạt lưu trú quá hạn tối đa 50.000 Đài tệ, cấm nhập cảnh tới 7 năm.",
+],
+"body": """
+<p class="lead">Nhiều bạn nghĩ có visa du học là xong. Thực tế, khi máy bay hạ cánh, việc giấy tờ mới bắt đầu. Việc quan trọng nhất trong tháng đầu tiên là <strong>thẻ cư trú ARC</strong> (Alien Resident Certificate) – “chứng minh thư” của bạn tại Đài Loan.</p>
+
+<p>Bài viết tóm tắt quy định của <strong>Sở Di dân Đài Loan (National Immigration Agency – NIA)</strong> dành cho du học sinh. Các con số lấy từ văn bản hướng dẫn chính thức của NIA. Quy định có thể thay đổi, nên hãy đối chiếu lại với trang của NIA và phòng quốc tế của trường trước khi làm.</p>
+
+<h2 id="arc-la-gi">ARC là gì và vì sao bắt buộc phải có?</h2>
+<p>ARC là thẻ cư trú NIA cấp cho người nước ngoài được phép cư trú dài hạn tại Đài Loan. Với du học sinh, lý do cư trú là <strong>“đi học”</strong>. Bạn sẽ cần ARC cho hầu hết thủ tục sau khi sang:</p>
+<ul>
+<li>Mở tài khoản ngân hàng, đăng ký số điện thoại trả sau.</li>
+<li>Tham gia <strong>bảo hiểm y tế quốc gia (NHI)</strong> khi cư trú đủ thời gian quy định.</li>
+<li>Xin <strong>giấy phép làm thêm</strong> (work permit).</li>
+<li>Xuất nhập cảnh trong thời gian học mà không phải xin visa lại (trong thời hạn thẻ).</li>
+</ul>
+<p>Những việc cần làm khi mới sang được tổng hợp trong bài <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Cuộc sống du học sinh tại Đài Loan</a>.</p>
+
+<h2 id="doi-tuong">Ai được xin ARC theo diện du học?</h2>
+<p>Theo hướng dẫn xin cư trú online dành cho du học sinh của NIA, các nhóm chính gồm:</p>
+<table>
+<thead><tr><th>Nhóm</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td>Sinh viên được trường có phép tuyển sinh viên quốc tế nhận vào học</td><td>Diện phổ biến nhất của du học sinh Việt Nam</td></tr>
+<tr><td>Học viên trung tâm Hoa ngữ thuộc trường đại học được Bộ Giáo dục công nhận</td><td>Đã học <strong>ít nhất 4 tháng</strong> và tiếp tục đăng ký học <strong>trên 3 tháng</strong></td></tr>
+<tr><td>Người đang cư trú diện học tiếng, sau đó được trường nhận vào học</td><td>Chuyển từ học tiếng sang học chính quy</td></tr>
+</tbody>
+</table>
+<p>Với học viên Hoa ngữ, NIA yêu cầu <strong>tối thiểu 15 giờ học mỗi tuần</strong> (thứ Hai đến thứ Sáu). Số giờ vắng, kể cả có phép, <strong>không được quá 1/4</strong> tổng số giờ học.</p>
+
+<h2 id="ho-so">Hồ sơ xin ARC lần đầu</h2>
+[[fig:airport|Khu vực khởi hành Nhà ga 2, sân bay quốc tế Đào Viên|Đồng hồ 30 ngày để nộp hồ sơ ARC bắt đầu chạy từ ngày bạn nhập cảnh.]]
+<p><strong>Giấy tờ chung:</strong></p>
+<ol>
+<li>Hộ chiếu.</li>
+<li>Ảnh màu 2 inch, chụp nửa người, không đội mũ, chụp trong vòng 2 năm (tiêu chuẩn như ảnh căn cước Đài Loan).</li>
+</ol>
+<p><strong>Giấy tờ riêng khi xin cư trú lần đầu (sinh viên chính quy):</strong></p>
+<ol>
+<li>Visa cư trú, hoặc visa lưu trú ngắn hạn (visitor visa) có mục đích du học.</li>
+<li>Giấy báo nhập học, hoặc giấy xác nhận đang học do trường cấp <strong>trong vòng 1 tháng</strong>.</li>
+<li>Giấy tờ chứng minh <strong>địa chỉ cư trú</strong> tại Đài Loan (ví dụ hợp đồng thuê nhà, xác nhận ký túc xá).</li>
+<li>Nếu nhập cảnh bằng <strong>visa lưu trú ngắn hạn</strong>: nộp thêm <strong>giấy khám sức khỏe cấp trong vòng 3 tháng</strong>.</li>
+</ol>
+<p>Giấy tờ cấp ở nước ngoài phải kèm bản dịch tiếng Trung và được cơ quan đại diện của Đài Loan chứng thực. Hồ sơ visa trước khi sang xem bài <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Hồ sơ xin visa du học Đài Loan</a>.</p>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Mẹo thực tế:</strong> nhiều trường có phòng quốc tế hướng dẫn tân sinh viên làm ARC theo nhóm. Hãy hỏi lịch hướng dẫn ngay tuần đầu.</p></div>
+
+<h2 id="nop-online">Quy trình nộp online từng bước</h2>
+<p>NIA đã chuyển thủ tục cư trú của du học sinh sang <strong>hệ thống trực tuyến</strong> tại <a href="https://coa.immigration.gov.tw/coa-frontend/student/entry" rel="noopener" target="_blank">coa.immigration.gov.tw</a>.</p>
+<ol>
+<li><strong>Tạo tài khoản</strong> trên hệ thống dành cho sinh viên nước ngoài.</li>
+<li><strong>Khai thông tin và tải giấy tờ lên.</strong> File ảnh màu hoặc PDF (JPG, JPEG, PNG, BMP, PDF), <strong>mỗi file không quá 512KB</strong>, rõ nét, đặt tên đúng loại giấy tờ. Ảnh chân dung cắt bớt viền trắng, khuôn mặt chiếm khoảng 2/3 khung hình.</li>
+<li><strong>Chờ duyệt:</strong> <strong>5 ngày làm việc</strong>. Nếu thiếu giấy tờ, bạn có <strong>15 ngày</strong> để bổ sung kể từ khi nhận thông báo.</li>
+<li><strong>Nộp lệ phí trong vòng 5 ngày làm việc</strong> sau khi được duyệt (ATM online, tài khoản ảo hoặc hệ thống thanh toán điện tử).</li>
+<li><strong>Nhận thẻ:</strong> ARC điện tử (thời hạn từ 6 tháng trở xuống) tải và in ngay sau khi nộp tiền; ARC thẻ chip thì in biên lai, sau <strong>3 ngày làm việc</strong> đến trung tâm phục vụ của NIA đã chọn để nhận.</li>
+</ol>
+
+<h2 id="le-phi">Lệ phí ARC bao nhiêu?</h2>
+<table>
+<thead><tr><th>Loại</th><th>Lệ phí theo NIA</th></tr></thead>
+<tbody>
+<tr><td>Cấp mới / gia hạn</td><td><strong>1.000 Đài tệ cho mỗi năm hiệu lực</strong></td></tr>
+<tr><td>Người nhập cảnh bằng visa lưu trú ngắn hạn</td><td>Cộng thêm <strong>2.200 Đài tệ</strong></td></tr>
+<tr><td>Cấp lại do mất, hỏng, đổi thông tin (tên, ngày sinh, ảnh…)</td><td><strong>500 Đài tệ/thẻ</strong></td></tr>
+</tbody>
+</table>
+<p>Sinh viên <strong>Hoa kiều</strong> được giảm 50% lệ phí. Đa số du học sinh Việt Nam đi theo diện sinh viên quốc tế, nên hãy tính mức đầy đủ. Các khoản chi khác của năm đầu xem trong bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a>.</p>
+
+<h2 id="gia-han">Gia hạn ARC: đừng để quá hạn</h2>
+<ul>
+<li><strong>Thời điểm:</strong> nộp gia hạn <strong>trong vòng 3 tháng trước ngày hết hạn</strong>.</li>
+<li><strong>Hồ sơ:</strong> thẻ ARC hiện tại và giấy xác nhận đang học cấp <strong>trong vòng 1 tháng</strong>. Học viên Hoa ngữ nộp thêm bảng chuyên cần học kỳ gần nhất.</li>
+<li><strong>Học viên Hoa ngữ:</strong> thời hạn mỗi lần cấp theo thời hạn giấy xác nhận nhập học (tối đa 6 tháng); tổng thời gian lưu trú và cư trú để học tiếng, về nguyên tắc, <strong>không quá 2 năm</strong>.</li>
+</ul>
+<p><strong>Nếu lỡ quá hạn:</strong> quá hạn <strong>dưới 30 ngày</strong> và lý do cư trú vẫn còn thì có thể nộp lại hồ sơ sau khi nộp phạt; quá hạn <strong>từ 30 ngày trở lên</strong> thì phải xuất cảnh và xin visa mới.</p>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Phạt nặng:</strong> theo Sở Di dân, từ <strong>1/3/2024</strong> mức phạt lưu trú quá hạn đã tăng từ 10.000 lên <strong>50.000 Đài tệ</strong>, thời gian cấm nhập cảnh kéo dài tới <strong>7 năm</strong>. Hãy đặt lịch nhắc trên điện thoại trước ngày hết hạn ít nhất 3 tháng.</p></div>
+
+<h2 id="nghia-vu-khac">Các nghĩa vụ khác khi đang giữ ARC</h2>
+<ul>
+<li><strong>Đổi địa chỉ:</strong> đăng ký thay đổi <strong>trong vòng 30 ngày</strong> kể từ ngày hôm sau ngày chuyển nhà. Không đăng ký có thể bị phạt <strong>2.000–10.000 Đài tệ</strong>.</li>
+<li><strong>Đổi hộ chiếu:</strong> cập nhật hộ chiếu mới trên hệ thống.</li>
+<li><strong>Mất thẻ:</strong> làm tờ khai mất hoặc trình báo công an, rồi xin cấp lại (500 Đài tệ).</li>
+</ul>
+
+<h2 id="loi-thuong-gap">5 lỗi hay gặp của tân sinh viên</h2>
+<ol>
+<li><strong>Để quá 30 ngày mới nộp</strong> vì bận nhập học. Hãy coi ARC là việc số 1 của tháng đầu.</li>
+<li><strong>Ảnh không đạt chuẩn</strong> (mặt quá nhỏ, ảnh cũ hơn 2 năm).</li>
+<li><strong>Giấy xác nhận đang học cấp quá 1 tháng</strong> khi nộp.</li>
+<li><strong>Thiếu giấy tờ chứng minh chỗ ở</strong>, nhất là khi thuê nhà ngoài.</li>
+<li><strong>Quên giấy khám sức khỏe</strong> khi nhập cảnh bằng visa lưu trú ngắn hạn.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> “Guidelines for Online Application for Residence, Extension of Residence, and Registration of Changes for Foreign Students and Overseas Compatriot Students” và hướng dẫn hồ sơ ARC của Sở Di dân Đài Loan (immigration.gov.tw); tin của NIA về mức phạt quá hạn từ 1/3/2024. Lệ phí và thủ tục có thể thay đổi – hãy kiểm tra lại trước khi nộp.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Visa du học của tôi là visa cư trú, tôi có cần làm ARC không?", "Có. Visa cư trú cho phép bạn nhập cảnh với mục đích cư trú. Sau khi vào Đài Loan, bạn vẫn phải nộp hồ sơ ARC trong vòng 30 ngày."),
+  ("Tôi có thể nhờ người khác nộp hồ sơ ARC không?", "Hồ sơ du học sinh nộp online bằng tài khoản cá nhân. Hướng dẫn chung của NIA cho phép ủy quyền trong một số trường hợp, kèm giấy ủy quyền. Hãy hỏi phòng quốc tế của trường trước."),
+  ("ARC có thời hạn bao lâu?", "Thời hạn phụ thuộc giấy tờ chứng minh lý do cư trú (thời gian học) và do NIA quyết định. Lệ phí tính 1.000 Đài tệ cho mỗi năm hiệu lực."),
+  ("ARC điện tử và ARC thẻ chip khác nhau thế nào?", "Theo NIA, ARC điện tử dành cho thời hạn từ 6 tháng trở xuống, tải và in ngay sau khi nộp lệ phí. Thời hạn dài hơn sẽ nhận thẻ chip tại trung tâm phục vụ sau 3 ngày làm việc."),
+],
+},
+# ---------------------------------------------------------------------------
+# Bài 13 – Ở lại làm việc sau tốt nghiệp (29/12/2026). Nguồn: WDA ezworktaiwan (cập nhật 30/1/2026),
+# NIA News (gia hạn tìm việc 1+1 năm), NIA – hướng dẫn hồ sơ ARC.
+{
+"slug": "o-lai-dai-loan-lam-viec-sau-tot-nghiep",
+"title": "Ở lại Đài Loan làm việc sau tốt nghiệp: quy định mới cho sinh viên quốc tế",
+"seo_title": "Ở lại Đài Loan làm việc sau tốt nghiệp: 2 năm không cần giấy phép",
+"description": "Sinh viên quốc tế tốt nghiệp ở Đài Loan được gia hạn cư trú tìm việc 1+1 năm và làm việc không cần giấy phép tối đa 2 năm. Điều kiện, thủ tục, việc cần làm.",
+"category": "Kinh nghiệm",
+"cat": "kinh-nghiem",
+"date": "2026-12-29",
+"image": "graduation",
+"image_alt": "Lễ tốt nghiệp của sinh viên tại Đại học Chính trị Quốc gia Đài Loan",
+"takeaways": [
+  "Sau tốt nghiệp, sinh viên quốc tế có thể xin gia hạn cư trú để tìm việc 1 năm và gia hạn thêm 1 năm – tối đa 2 năm.",
+  "Người có bằng từ cao đẳng (副學士) trở lên của Đài Loan, trong thời gian gia hạn cư trú với tư cách sinh viên vừa tốt nghiệp, được làm việc không cần giấy phép lao động, không giới hạn ngành nghề, tối đa 2 năm.",
+  "Sau thời gian đó, muốn làm tiếp phải có giấy phép lao động theo diện phù hợp, ví dụ hệ thống tính điểm dành cho sinh viên quốc tế tốt nghiệp tại Đài Loan.",
+  "Quá hạn cư trú có thể bị phạt tới 50.000 Đài tệ và cấm nhập cảnh tới 7 năm (từ 1/3/2024).",
+],
+"body": """
+<p class="lead">“Học xong có ở lại Đài Loan làm việc được không?” là câu hỏi phụ huynh và học sinh nào cũng hỏi. Tin vui là quy định hiện nay <strong>thoáng hơn nhiều</strong> so với trước. Bài viết tổng hợp từ trang thông tin chính thức của <strong>Cơ quan Phát triển Lực lượng Lao động (WDA, Bộ Lao động)</strong> và <strong>Sở Di dân (NIA)</strong>.</p>
+
+<h2 id="gia-han-tim-viec">Bước 1: Gia hạn cư trú để tìm việc (1 năm + 1 năm)</h2>
+<p>Theo bài viết của Sở Di dân về hội thảo việc làm cho sinh viên quốc tế tại Đại học Sư phạm Quốc gia Đài Loan:</p>
+<ul>
+<li>Sau khi tốt nghiệp, sinh viên quốc tế có thể dùng <strong>bằng tốt nghiệp, hộ chiếu và thẻ cư trú</strong> để xin <strong>giai đoạn tìm việc 1 năm</strong> tại bất kỳ trạm dịch vụ nào của NIA.</li>
+<li>Giai đoạn này có thể <strong>gia hạn thêm 1 lần</strong>, tức <strong>tối đa 2 năm</strong>.</li>
+</ul>
+<p>Hướng dẫn chung của NIA về thẻ cư trú cũng liệt kê “bằng tốt nghiệp chính thức” là giấy tờ chứng minh khi xin gia hạn cư trú với <strong>lý do khác</strong>, kèm bản trình bày lý do gia hạn.</p>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Mẹo:</strong> đừng đợi thẻ cư trú diện du học hết hạn mới làm thủ tục. Hãy hỏi phòng quốc tế của trường lịch nộp cụ thể ngay khi có bằng.</p></div>
+
+<h2 id="mien-giay-phep">Bước 2: Làm việc không cần giấy phép trong thời gian gia hạn</h2>
+<p>Đây là thay đổi lớn nhất. Trang thông tin của WDA (cập nhật 30/1/2026) ghi:</p>
+<ul>
+<li>Người nước ngoài có <strong>bằng từ cao đẳng (副學士) trở lên</strong> của Đài Loan, khi được NIA cho <strong>gia hạn cư trú với tư cách sinh viên vừa tốt nghiệp</strong>, thì làm việc tại Đài Loan <strong>được miễn xin giấy phép lao động</strong>.</li>
+<li><strong>Không giới hạn loại công việc</strong>, <strong>tối đa 2 năm</strong>.</li>
+<li>Nếu công việc cần <strong>chứng chỉ hành nghề</strong> theo luật khác (ví dụ bác sĩ), bạn vẫn phải có chứng chỉ đó.</li>
+</ul>
+<p>Nghĩa là trong giai đoạn này, bạn có thể đi làm và thử nhiều công việc để tìm hướng đi phù hợp, mà công ty không phải xin giấy phép lao động cho bạn.</p>
+
+<h3>So sánh trước và sau tốt nghiệp</h3>
+<table>
+<thead><tr><th>Giai đoạn</th><th>Giấy phép lao động</th><th>Giới hạn giờ làm</th></tr></thead>
+<tbody>
+<tr><td>Đang học</td><td><strong>Bắt buộc</strong> có giấy phép làm thêm</td><td>Tối đa 20 giờ/tuần, trừ kỳ nghỉ đông và nghỉ hè</td></tr>
+<tr><td>Sau tốt nghiệp, trong thời gian gia hạn cư trú (tối đa 2 năm)</td><td><strong>Miễn</strong></td><td>Không áp dụng giới hạn của sinh viên</td></tr>
+<tr><td>Sau đó</td><td>Phải có giấy phép theo diện phù hợp</td><td>Theo hợp đồng lao động</td></tr>
+</tbody>
+</table>
+
+<h2 id="chuyen-dien">Bước 3: Chuyển sang diện lao động chính thức</h2>
+[[fig:taipei-city|Đài Bắc nhìn từ trên cao với tòa tháp Taipei 101|Đài Bắc tập trung nhiều doanh nghiệp tuyển sinh viên quốc tế tốt nghiệp tại Đài Loan.]]
+<p>Khi hết thời gian miễn giấy phép, muốn tiếp tục làm việc bạn cần <strong>chủ thuê xin giấy phép lao động</strong> theo một trong các diện WDA đang công bố, ví dụ:</p>
+<ol>
+<li><strong>Diện thông thường</strong>, xét theo các điều kiện như mức lương, kinh nghiệm làm việc.</li>
+<li><strong>Hệ thống tính điểm dành cho sinh viên quốc tế tốt nghiệp tại Đài Loan</strong> (僑外生留臺工作評點新制) – con đường riêng, đánh giá ứng viên theo thang điểm với các tiêu chí do WDA công bố.</li>
+<li>Diện dành cho <strong>người tốt nghiệp từ 200 trường đại học hàng đầu thế giới</strong> xin phép làm công việc chuyên môn (thuộc nhóm thu hút nhân tài nước ngoài, không riêng cho sinh viên tốt nghiệp tại Đài Loan).</li>
+</ol>
+<p>Sau khi có giấy phép, bạn làm thủ tục <strong>đổi lý do cư trú sang “làm việc”</strong> với NIA. Theo NIA, người đổi lý do cư trú phải <strong>nộp lại lệ phí</strong> thẻ cư trú và thời hạn cư trú được tính lại. Tiêu chí, ngưỡng điểm cụ thể có thể điều chỉnh, hãy xem trang của WDA khi chuẩn bị chuyển diện.</p>
+
+<h2 id="ke-hoach-4-nam">Kế hoạch 4 năm để ở lại thành công</h2>
+<ul>
+<li><strong>Năm 1–2:</strong> học tiếng Trung nghiêm túc. Tại hội thảo của NIA, một cựu sinh viên Việt Nam đã làm việc nhiều năm ở Đài Loan nhấn mạnh <strong>kỹ năng ngôn ngữ và giao tiếp</strong> là yếu tố then chốt để hòa nhập nơi làm việc. Xin giấy phép làm thêm hợp pháp để tích lũy kinh nghiệm.</li>
+<li><strong>Năm 3–4:</strong> tìm thực tập đúng ngành, tham gia hội chợ việc làm và hội thảo hướng nghiệp của trường.</li>
+<li><strong>Ngay sau tốt nghiệp:</strong> làm thủ tục gia hạn cư trú tìm việc với NIA và bắt đầu đi làm.</li>
+<li><strong>Trước khi hết thời gian miễn giấy phép:</strong> thương lượng với công ty để xin giấy phép lao động theo diện phù hợp.</li>
+</ul>
+<p>Nếu đang chọn hệ học, đọc thêm bài <a href="cac-he-du-hoc-dai-loan.html">Các hệ du học Đài Loan</a> và <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Cuộc sống du học sinh tại Đài Loan</a>.</p>
+
+<h2 id="sai-lam">Những sai lầm cần tránh</h2>
+<ol>
+<li><strong>Để thẻ cư trú hết hạn</strong> trước khi làm thủ tục gia hạn. Từ <strong>1/3/2024</strong>, phạt lưu trú quá hạn tối đa tăng từ 10.000 lên <strong>50.000 Đài tệ</strong>, cấm nhập cảnh có thể tới <strong>7 năm</strong>.</li>
+<li><strong>Hiểu nhầm “miễn giấy phép” là vĩnh viễn.</strong> Chỉ áp dụng trong thời gian gia hạn cư trú, tối đa 2 năm.</li>
+<li><strong>Không học tiếng Trung</strong>, chỉ dựa vào tiếng Anh – cơ hội việc làm sẽ hẹp hơn nhiều.</li>
+<li><strong>Làm ngành cần chứng chỉ hành nghề</strong> mà chưa có chứng chỉ.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> trang “應屆畢業生延期居留期間免申請工作許可” trên cổng ezworktaiwan.wda.gov.tw của Bộ Lao động (cập nhật 30/1/2026), tin của Sở Di dân về gia hạn tìm việc 1+1 năm và hướng dẫn hồ sơ ARC của NIA. Quy định có thể thay đổi – hãy kiểm tra lại trước khi làm thủ tục.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Học hệ Hoa ngữ (học tiếng) có được miễn giấy phép lao động sau khi học xong không?", "Không. Quy định miễn giấy phép của WDA áp dụng cho người có bằng từ cao đẳng (副學士) trở lên của Đài Loan."),
+  ("Giai đoạn gia hạn cư trú tìm việc kéo dài bao lâu?", "Theo Sở Di dân, sinh viên quốc tế tốt nghiệp được xin 1 năm và gia hạn thêm 1 lần, tối đa 2 năm."),
+  ("Trong thời gian miễn giấy phép, tôi có được làm nhiều việc cùng lúc không?", "WDA ghi không giới hạn loại công việc. Bạn vẫn phải tuân thủ luật lao động và quy định về chứng chỉ hành nghề."),
+],
+},
 ]
 
 # ---------------------------------------------------------------------------

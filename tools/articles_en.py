@@ -916,4 +916,205 @@ ARTICLES = [
   ("Do I need to buy a flight ticket before applying?", "No. A reservation is enough; TECO will ask to see the ticket once your application is found valid."),
 ],
 },
+{
+"slug": "the-cu-tru-arc-du-hoc-sinh-dai-loan",
+"title": "Alien Resident Certificate (ARC) for students in Taiwan: where to apply, what you need and how long it takes",
+"seo_title": "Taiwan ARC for International Students: Documents, Fees and Deadlines",
+"description": "How international students apply for a Taiwan ARC: the 30-day deadline after entry, the online application, the NT$1,000-per-year fee, extensions and the fines to avoid.",
+"category": "Visas & Documents",
+"cat": "visa",
+"date": "2026-12-29",
+"image": "taipei-mrt",
+"image_alt": "A Danshui line MRT train at a platform in Taipei",
+"takeaways": [
+  "A student visa only gets you into Taiwan. To stay and study long-term, you need an Alien Resident Certificate (ARC).",
+  "Students must apply for an ARC within 30 days of entry. Applying late can bring a fine of NT$2,000–10,000.",
+  "You apply online through the National Immigration Agency (NIA) system; processing takes 5 working days. The fee is NT$1,000 per year of validity.",
+  "Apply for an extension within 3 months before expiry. Since 1 March 2024, overstaying can cost up to NT$50,000 and an entry ban of up to 7 years.",
+],
+"body": """
+<p class="lead">Many students think that once they have a student visa, the paperwork is done. In reality, it starts again when the plane lands. The most important task in your first month is the <strong>Alien Resident Certificate (ARC)</strong> – your “ID card” in Taiwan.</p>
+
+<p>This article summarises the rules of Taiwan’s <strong>National Immigration Agency (NIA)</strong> for international students. The figures come from official NIA guidance. Rules can change, so always check the NIA website and your university’s international office before you apply.</p>
+
+<h2 id="arc-la-gi">What is an ARC and why do you need one?</h2>
+<p>The ARC is the residence card the NIA issues to foreign nationals allowed to reside in Taiwan long-term. For students, the purpose of residence is <strong>“study”</strong>. You will need an ARC for most things after you arrive:</p>
+<ul>
+<li>Opening a bank account and getting a post-paid phone plan.</li>
+<li>Joining <strong>National Health Insurance (NHI)</strong> once you have resided for the required period.</li>
+<li>Applying for a <strong>student work permit</strong>.</li>
+<li>Leaving and re-entering Taiwan during your studies without a new visa (while the card is valid).</li>
+</ul>
+<p>For other first-month tasks, see <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Student life in Taiwan</a>.</p>
+
+<h2 id="doi-tuong">Who can apply for a student ARC?</h2>
+<p>According to the NIA’s online residence guidelines for students, the main groups are:</p>
+<table>
+<thead><tr><th>Group</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Students admitted by schools approved to enrol international students</td><td>The most common route for Vietnamese students</td></tr>
+<tr><td>Students at Mandarin centres affiliated with MOE-accredited universities</td><td>Have studied <strong>at least 4 months</strong> and continue to register for <strong>more than 3 months</strong></td></tr>
+<tr><td>People residing to study Mandarin who are then admitted by a university</td><td>Moving from language study to a degree programme</td></tr>
+</tbody>
+</table>
+<p>Mandarin students must attend <strong>at least 15 hours of classes per week</strong> (Monday to Friday), and absences, including approved leave, <strong>must not exceed one quarter</strong> of total class hours.</p>
+
+<h2 id="ho-so">Documents for your first ARC</h2>
+[[fig:airport|Departure area of Terminal 2, Taoyuan International Airport|The 30-day clock for your ARC application starts on the day you enter Taiwan.]]
+<p><strong>Common documents:</strong></p>
+<ol>
+<li>Passport.</li>
+<li>A recent 2-inch colour photo, half-body, head uncovered, taken within the last 2 years (same specifications as a Taiwanese ID photo).</li>
+</ol>
+<p><strong>Additional documents for a first application (degree students):</strong></p>
+<ol>
+<li>A resident visa, or a visitor visa issued for the purpose of study.</li>
+<li>An admission letter, or proof of enrolment issued <strong>within the last month</strong>.</li>
+<li>Proof of your <strong>residential address</strong> in Taiwan (e.g. a lease or dormitory confirmation).</li>
+<li>If you entered on a <strong>visitor visa</strong>: a <strong>health examination certificate issued within the last 3 months</strong>.</li>
+</ol>
+<p>Documents issued abroad must come with a Chinese translation and be authenticated by a Taiwanese overseas mission. For the documents you need before departure, see <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Taiwan student visa documents</a>.</p>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Practical tip:</strong> many universities’ international offices walk new students through the ARC application in groups. Ask for the schedule in your first week.</p></div>
+
+<h2 id="nop-online">Applying online, step by step</h2>
+<p>The NIA has moved student residence procedures to an <strong>online system</strong> at <a href="https://coa.immigration.gov.tw/coa-frontend/student/entry" rel="noopener" target="_blank">coa.immigration.gov.tw</a>.</p>
+<ol>
+<li><strong>Register an account</strong> on the system for international students.</li>
+<li><strong>Fill in your details and upload documents.</strong> Colour images or PDF (JPG, JPEG, PNG, BMP, PDF), <strong>max 512KB per file</strong>, clear and named by document type. Crop white margins from your photo so the face takes up about two-thirds of the image.</li>
+<li><strong>Wait for review:</strong> <strong>5 working days</strong>. If documents are missing, you have <strong>15 days</strong> from notification to supply them.</li>
+<li><strong>Pay within 5 working days</strong> of approval (online ATM, virtual account or e-Bill payment network).</li>
+<li><strong>Collect your card:</strong> an electronic ARC (valid for 6 months or less) can be downloaded and printed right after payment; for a smart-chip ARC, print the receipt and collect the card at the NIA service centre you chose, <strong>3 working days</strong> after payment.</li>
+</ol>
+
+<h2 id="le-phi">How much does an ARC cost?</h2>
+<table>
+<thead><tr><th>Item</th><th>NIA fee</th></tr></thead>
+<tbody>
+<tr><td>New card / extension</td><td><strong>NT$1,000 per year of validity</strong></td></tr>
+<tr><td>Applicants who entered on a visitor visa</td><td>An additional <strong>NT$2,200</strong></td></tr>
+<tr><td>Reissue for loss, damage or changed details (name, date of birth, photo…)</td><td><strong>NT$500 per card</strong></td></tr>
+</tbody>
+</table>
+<p><strong>Overseas compatriot (Chinese-heritage) students</strong> pay 50% of the fee. Most Vietnamese students apply as international students, so budget for the full amount. For other first-year costs, see <a href="chi-phi-du-hoc-dai-loan.html">Cost of studying in Taiwan</a>.</p>
+
+<h2 id="gia-han">Extending your ARC: don’t overstay</h2>
+<ul>
+<li><strong>When:</strong> apply <strong>within 3 months before the expiry date</strong>.</li>
+<li><strong>Documents:</strong> your current ARC and proof of enrolment issued <strong>within the last month</strong>. Mandarin students also submit attendance records for the latest term.</li>
+<li><strong>Mandarin students:</strong> each extension follows the validity of the enrolment proof (max 6 months); total stay and residence for language study should, in principle, <strong>not exceed 2 years</strong>.</li>
+</ul>
+<p><strong>If you overstay:</strong> under <strong>30 days</strong>, with the reason for residence still valid, you may reapply after paying a fine; <strong>30 days or more</strong>, you must leave Taiwan and apply for a new visa.</p>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Heavy penalties:</strong> according to the NIA, since <strong>1 March 2024</strong> the overstay fine has risen from NT$10,000 to <strong>NT$50,000</strong>, and the entry ban can be up to <strong>7 years</strong>. Set a phone reminder at least 3 months before your card expires.</p></div>
+
+<h2 id="nghia-vu-khac">Other obligations while you hold an ARC</h2>
+<ul>
+<li><strong>Change of address:</strong> register it <strong>within 30 days</strong> from the day after you move. Failing to do so can bring a fine of <strong>NT$2,000–10,000</strong>.</li>
+<li><strong>New passport:</strong> update your passport details in the system.</li>
+<li><strong>Lost card:</strong> make a loss declaration or police report, then apply for a replacement (NT$500).</li>
+</ul>
+
+<h2 id="loi-thuong-gap">5 common mistakes made by new students</h2>
+<ol>
+<li><strong>Missing the 30-day deadline</strong> while busy with enrolment. Make the ARC your number-one task in the first month.</li>
+<li><strong>A non-compliant photo</strong> (face too small, older than 2 years).</li>
+<li><strong>Proof of enrolment older than one month</strong> at the time of application.</li>
+<li><strong>No proof of address</strong>, especially when renting off campus.</li>
+<li><strong>Forgetting the health certificate</strong> after entering on a visitor visa.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> the NIA “Guidelines for Online Application for Residence, Extension of Residence, and Registration of Changes for Foreign Students and Overseas Compatriot Students” and its ARC document instructions (immigration.gov.tw); NIA news on overstay penalties from 1 March 2024. Fees and procedures may change – check again before applying.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("My student visa is a resident visa. Do I still need an ARC?", "Yes. A resident visa lets you enter for the purpose of residence. After arriving in Taiwan you must still apply for an ARC within 30 days."),
+  ("Can someone else apply for my ARC?", "Student applications are submitted online through your own account. The NIA’s general guidance allows applications by an authorised person in some cases, with a letter of authorisation. Ask your international office first."),
+  ("How long is an ARC valid?", "Validity depends on the documents supporting your reason for residence (your period of study) and is decided by the NIA. The fee is NT$1,000 per year of validity."),
+  ("What is the difference between an electronic ARC and a smart-chip ARC?", "According to the NIA, an electronic ARC is for validity of 6 months or less and is printed right after payment. Longer validity means a smart-chip card collected at a service centre after 3 working days."),
+],
+},
+{
+"slug": "o-lai-dai-loan-lam-viec-sau-tot-nghiep",
+"title": "Staying in Taiwan to work after graduation: the new rules for international students",
+"seo_title": "Working in Taiwan After Graduation: Up to 2 Years Without a Work Permit",
+"description": "International graduates in Taiwan can extend their residence 1+1 years to look for work and work without a permit for up to 2 years. Conditions, procedures and next steps.",
+"category": "Tips",
+"cat": "kinh-nghiem",
+"date": "2026-12-29",
+"image": "graduation",
+"image_alt": "Graduation ceremony at National Chengchi University, Taiwan",
+"takeaways": [
+  "After graduating, international students can apply for a 1-year residence extension to look for work and extend it once more – up to 2 years.",
+  "Holders of a Taiwanese associate degree (副學士) or higher who have a residence extension as new graduates can work without a work permit, in any type of job, for up to 2 years.",
+  "After that, you need a work permit under a suitable category, such as the points-based system for international graduates of Taiwanese universities.",
+  "Overstaying can bring a fine of up to NT$50,000 and an entry ban of up to 7 years (since 1 March 2024).",
+],
+"body": """
+<p class="lead">“Can I stay and work in Taiwan after I graduate?” is a question every student and parent asks. The good news is that today’s rules are <strong>much more flexible</strong> than before. This article draws on official information from the <strong>Workforce Development Agency (WDA, Ministry of Labor)</strong> and the <strong>National Immigration Agency (NIA)</strong>.</p>
+
+<h2 id="gia-han-tim-viec">Step 1: Extend your residence to look for work (1 year + 1 year)</h2>
+<p>According to an NIA article about a job-seeking seminar for international students at National Taiwan Normal University:</p>
+<ul>
+<li>After graduating, international students can use their <strong>diploma, passport and residence permit</strong> to apply for a <strong>1-year job-seeking period</strong> at any NIA service station.</li>
+<li>This period can be <strong>extended once</strong>, for a <strong>maximum of 2 years</strong>.</li>
+</ul>
+<p>The NIA’s general ARC guidance also lists a “formal school graduation certificate” as supporting evidence when extending residence for <strong>other reasons</strong>, together with a statement of the reason for the extension.</p>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Tip:</strong> don’t wait until your student ARC expires. Ask your international office about the exact timing as soon as you receive your diploma.</p></div>
+
+<h2 id="mien-giay-phep">Step 2: Work without a permit during the extension</h2>
+<p>This is the biggest change. The WDA information page (updated 30 January 2026) states:</p>
+<ul>
+<li>Foreign nationals with a Taiwanese <strong>associate degree (副學士) or higher</strong> who are granted a <strong>residence extension as new graduates</strong> by the NIA are <strong>exempt from applying for a work permit</strong>.</li>
+<li><strong>No restriction on type of work</strong>, for <strong>up to 2 years</strong>.</li>
+<li>If a job requires a <strong>professional licence</strong> under other laws (e.g. physicians), you must still obtain it.</li>
+</ul>
+<p>In other words, during this period you can work and try different jobs to find the right path, without your employer applying for a work permit for you.</p>
+
+<h3>Before and after graduation</h3>
+<table>
+<thead><tr><th>Stage</th><th>Work permit</th><th>Working hours limit</th></tr></thead>
+<tbody>
+<tr><td>While studying</td><td>Student work permit <strong>required</strong></td><td>Max 20 hours/week, except winter and summer vacations</td></tr>
+<tr><td>After graduation, during the residence extension (max 2 years)</td><td><strong>Exempt</strong></td><td>Student limits no longer apply</td></tr>
+<tr><td>After that</td><td>A permit under a suitable category is required</td><td>According to your employment contract</td></tr>
+</tbody>
+</table>
+
+<h2 id="chuyen-dien">Step 3: Move to a regular work category</h2>
+[[fig:taipei-city|Taipei from above with Taipei 101|Taipei is home to many companies that hire international graduates of Taiwanese universities.]]
+<p>When the permit exemption ends, your <strong>employer must apply for a work permit</strong> under one of the categories published by the WDA, for example:</p>
+<ol>
+<li><strong>The general route</strong>, assessed on conditions such as salary and work experience.</li>
+<li><strong>The points-based system for international graduates of Taiwanese universities</strong> (僑外生留臺工作評點新制) – a dedicated route that scores applicants against criteria published by the WDA.</li>
+<li>The category for <strong>graduates of the world’s top 200 universities</strong> seeking professional work (part of the foreign talent schemes, not specific to graduates of Taiwanese universities).</li>
+</ol>
+<p>Once you have a permit, you <strong>change your purpose of residence to “employment”</strong> with the NIA. According to the NIA, anyone changing their reason for residence must <strong>pay the ARC fee again</strong>, and the period of residence is set anew. Criteria and score thresholds can change, so check the WDA website when you prepare to switch.</p>
+
+<h2 id="ke-hoach-4-nam">A 4-year plan for staying on</h2>
+<ul>
+<li><strong>Years 1–2:</strong> take Chinese seriously. At the NIA seminar, a Vietnamese graduate who has worked in Taiwan for many years stressed that <strong>language and communication skills</strong> are key to fitting into the workplace. Get a legal work permit for part-time jobs to build experience.</li>
+<li><strong>Years 3–4:</strong> look for internships in your field and attend your university’s job fairs and career seminars.</li>
+<li><strong>Right after graduation:</strong> apply to the NIA for the job-seeking residence extension and start working.</li>
+<li><strong>Before the exemption ends:</strong> negotiate with your employer to apply for a work permit under a suitable category.</li>
+</ul>
+<p>If you are still choosing a programme, read <a href="cac-he-du-hoc-dai-loan.html">Types of study programmes in Taiwan</a> and <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Student life in Taiwan</a>.</p>
+
+<h2 id="sai-lam">Mistakes to avoid</h2>
+<ol>
+<li><strong>Letting your ARC expire</strong> before applying for an extension. Since <strong>1 March 2024</strong>, the maximum overstay fine has risen from NT$10,000 to <strong>NT$50,000</strong>, and the entry ban can be up to <strong>7 years</strong>.</li>
+<li><strong>Thinking the exemption is permanent.</strong> It applies only during the residence extension, for up to 2 years.</li>
+<li><strong>Not learning Chinese</strong> and relying on English only – your job options will be much narrower.</li>
+<li><strong>Working in a licensed profession</strong> without the required licence.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> the page “應屆畢業生延期居留期間免申請工作許可” on the Ministry of Labor’s ezworktaiwan.wda.gov.tw portal (updated 30 January 2026), NIA news on the 1+1-year job-seeking extension and the NIA’s ARC document instructions. Rules may change – check again before applying.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Do Mandarin language students get the work permit exemption after their course?", "No. The WDA exemption applies to holders of a Taiwanese associate degree (副學士) or higher."),
+  ("How long is the job-seeking residence extension?", "According to the NIA, international graduates can apply for 1 year and extend it once, for a maximum of 2 years."),
+  ("Can I hold several jobs at once during the exemption?", "The WDA says there is no restriction on the type of work. You must still follow labour law and any professional licensing rules."),
+],
+},
 ]
