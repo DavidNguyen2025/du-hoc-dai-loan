@@ -1351,5 +1351,986 @@ ARTICLES = [
   ("保證金可以退還嗎？", "退還條件依各校宿舍規定。入住時請問清楚並保留收據。"),
   ("華語中心學員可以住宿舍嗎？", "視學校而定。報名前請直接詢問華語中心，並預先準備在外租屋的方案。"),
 ],
+},# New article (2026-12-30): hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc
+{
+"slug": "hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc",
+"title": "國際學生在臺灣讀大學的學雜費：公立與私立差多少？",
+"seo_title": "臺灣大學學雜費 2026–2027：國際學生公立與私立比較",
+"description": "對國際學生來說，臺灣的公立大學並沒有比私立便宜多少。2026–2027 學年：臺大每學期 50,460–79,120 元，元智 47,879–56,239 元。",
+"category": "費用",
+"cat": "chi-phi",
+"date": "2026-12-30",
+"image": "ntu-library",
+"image_alt": "國立臺灣大學紅磚建築的總圖書館",
+"takeaways": [
+  "在臺灣，國際學生依外國學生收費標準繳費，與本地生不同。",
+  "依教育部規定，外國學生收費標準不得低於同級私立學校。因此讀公立大學並沒有比私立便宜多少。",
+  "2026–2027 學年數據：臺大（公立）學士班每學期約 50,460–79,120 元；元智（私立）每學期約 47,879–56,239 元。",
+  "學雜費依學院差異很大：醫學、工程類高於社會科學類。",
+],
+"body": """
+<p class="lead">許多越南家長習慣認為「公立便宜、私立貴」。在臺灣，這對本地生成立，但對國際學生<strong>不見得如此</strong>。本文說明原因，並列出 2026–2027 學年（115 學年度）的實際學雜費。</p>
+
+<h2 id="hoc-phi-dai-loan-gom-nhung">臺灣的學雜費包含哪些項目？</h2>
+
+<p>臺灣大學的繳費單通常分成：</p>
+
+<ul>
+<li><strong>學費</strong>：教學費用。</li>
+<li><strong>雜費</strong>：設施與活動費用。</li>
+<li>兩者合稱<strong>學雜費</strong>，每學期繳一次，一年有 2 學期。</li>
+<li><strong>學分費</strong>：部分學制收取（通常是研究所，或延長修業時）。</li>
+<li>其他：保險費、網路使用費、新生健康檢查費等。</li>
+</ul>
+
+<p>比較學校時，請比較<strong>每學期學雜費總額</strong>，而不是只看「學費」一欄。</p>
+
+<h2 id="vi-sao-truong-cong-khong-re">為什麼公立大學對國際學生不會便宜很多？</h2>
+
+<p>《外國學生來臺就學辦法》第 21 條將外國學生的收費分為 3 類：</p>
+
+<ol>
+<li>比照本國學生入學者、經駐外館處推薦之<strong>外交部臺灣獎學金受獎生</strong>，以及在臺具<strong>永久居留</strong>身分者：依<strong>本國學生標準</strong>收費。</li>
+<li>依<strong>教育合作協議</strong>入學者：依協議收費。</li>
+<li><strong>其他外國學生</strong>（大多數越南學生）：依學校的<strong>外國學生收費標準</strong>，且<strong>不得低於同級私立學校收費</strong>。</li>
+</ol>
+
+<p>因此公立大學向國際學生收取的費用往往接近本地生的兩倍，與私立學校相當。</p>
+
+<h2 id="vi-du-1-dai-hoc-quoc">例一：國立臺灣大學（公立）</h2>
+
+<p>依臺大 115 學年度繳費標準（115 年 5 月 26 日行政會議通過），<strong>100 學年度起入學之學士班國際學位生</strong>每學期學雜費如下（新臺幣）：</p>
+
+<table>
+<thead><tr><th>學院</th><th>國際學生</th><th>本地生（比較用）</th></tr></thead>
+<tbody>
+<tr><td>文學院、社會科學院、法律學院</td><td>50,460</td><td>25,230</td></tr><tr><td>理學院、生農學院</td><td>58,520</td><td>29,260</td></tr><tr><td>工學院、電資學院、創新設計學院、公共衛生學院</td><td>58,940</td><td>29,470</td></tr><tr><td>醫學系</td><td>79,120</td><td>39,560</td></tr>
+</tbody>
+</table>
+
+<p>可以看出，國際學生約繳<strong>兩倍</strong>於本地生的費用。只有<strong>外交部臺灣獎學金受獎生</strong>與具永久居留身分者依本地生標準收費。</p>
+
+<h2 id="vi-du-2-dai-hoc-yuan">例二：元智大學（私立）</h2>
+
+<p>依元智大學（桃園）115 學年度<strong>外籍生</strong>學雜費收費標準，每學期（含保險費 199 元）：</p>
+
+<table>
+<thead><tr><th>學院</th><th>一年級</th><th>二至四年級</th></tr></thead>
+<tbody>
+<tr><td>工程、資訊、電機通訊</td><td>56,239</td><td>55,729</td></tr><tr><td>管理</td><td>49,109</td><td>48,599</td></tr><tr><td>人文</td><td>48,389</td><td>47,879</td></tr><tr><td>醫護</td><td>56,239</td><td>55,729</td></tr>
+</tbody>
+</table>
+
+<h2 id="so-sanh-nhanh-cong-lap-va">快速比較：公立與私立</h2>
+
+<table>
+<thead><tr><th>領域</th><th>臺大（公立）</th><th>元智（私立）</th></tr></thead>
+<tbody>
+<tr><td>工程／資訊</td><td>58,940</td><td>56,239（一年級）</td></tr><tr><td>人文／社會</td><td>50,460</td><td>48,389（一年級）</td></tr>
+</tbody>
+</table>
+
+<p><strong>結論：</strong>在這個例子中，頂尖公立大學與私立大學每學期只差約 <strong>2,000–3,000 元</strong>。不要只因為「公立應該比較便宜」就選校，請比較<strong>系所品質、獎學金與城市生活費</strong>。</p>
+
+<p><em>注意：以上只是兩所學校的例子，其他學校可能更高或更低。請務必查詢目標學校入學當年的官方收費標準。</em></p>
+
+<h2 id="hoc-phi-ca-khoa-cu-nhan">讀完學士學位要多少學雜費？</h2>
+
+<p>以臺大工學院 2026–2027 學年標準為例：</p>
+
+<ul>
+<li>1 學期：58,940 元</li>
+<li>1 年（2 學期）：<strong>117,880 元</strong></li>
+<li>4 年：約 <strong>471,520 元</strong>，尚未計入各年度可能的調整。</li>
+</ul>
+
+<p>除學雜費外，還要預算<strong>住宿、飲食、健保、書籍與交通</strong>。請參考〈<a href="chi-phi-du-hoc-dai-loan.html">臺灣留學費用</a>〉並使用<a href="../tinh-chi-phi.html">費用試算工具</a>估算總預算。</p>
+
+<h2 id="cach-giam-hoc-phi">如何減輕學雜費</h2>
+
+<ul>
+<li><strong>學校獎學金。</strong>許多學校為優秀國際學生減免學費。例如臺師大國際學生獎學金減免學士班第一學年學雜費，且須<strong>與入學申請同時</strong>提出。</li>
+<li><strong>教育部臺灣獎學金。</strong>依臺師大獎學金頁面，教育部獎學金包含<strong>每月生活費</strong>（學士 15,000 元，碩博士 20,000 元）及每學期<strong>部分學費補助</strong>。</li>
+<li><strong>依預算選擇科系。</strong>同一所學校，社會科學類比工程、醫學類便宜。</li>
+</ul>
+
+<p>詳見〈<a href="hoc-bong-du-hoc-dai-loan.html">臺灣留學獎學金</a>〉與〈<a href="hoc-bong-cua-truong-dai-hoc-dai-loan.html">臺灣各大學的國際學生獎學金</a>〉。</p>
+
+<h2 id="nhung-diem-de-nham">常見誤解</h2>
+
+<ul>
+<li><strong>看錯收費欄位。</strong>臺灣學校的收費表通常有多欄：本地生、僑生、國際學生、某學年度以前入學者等。請找<strong>國際學位生／外籍生</strong>那一欄。</li>
+<li><strong>把學期當學年。</strong>表中數字是<strong>每學期</strong>，乘以 2 才是一年。</li>
+<li><strong>忘了其他費用。</strong>學分費、保險、網路費等單筆不大，但加起來不少。</li>
+<li><strong>匯率換算錯誤。</strong>學雜費以新臺幣收取，請以繳費當時的銀行匯率計算。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 教育部〈外國學生來臺就學辦法〉第 21 條 (edu.law.moe.gov.tw)；國立臺灣大學 115 學年度學士班繳費標準 (ntuinfo.ntu.edu.tw)；元智大學 115 學年度學雜費收費標準（外籍生及陸生） (yzu.edu.tw)；國立臺灣師範大學國際學生獎學金頁面 (bds.oia.ntnu.edu.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("越南學生可以按本地生標準繳費嗎？", "可以，但須符合第 21 條所列身分，例如經駐外館處推薦的外交部臺灣獎學金受獎生，或具永久居留身分者。大多數自費生依外國學生收費標準繳費。"),
+  ("學雜費每年都會漲嗎？", "學校每學年公布收費標準。本文引用的是 2026–2027 學年的標準。規劃 4 年預算時，建議預留可能調整的空間。"),
+  ("什麼時候繳學雜費？", "通常在每學期註冊前或註冊時繳交，學校會透過系統寄發繳費單。第一學期如何從國外繳費，請向國際處詢問。"),
+],
 },
+# New article (2026-12-30): hoc-thac-si-tai-dai-loan
+{
+"slug": "hoc-thac-si-tai-dai-loan",
+"title": "2027 年 9 月入學臺灣碩士班：申請文件、時程與獎學金",
+"seo_title": "臺灣碩士班 2027 秋季入學：申請文件、時程、獎學金",
+"description": "2027 年 9 月入學臺灣碩士班指南：成大、政大、北科大申請時程，應備文件，簽證語言門檻與隨入學申請審查的獎學金。",
+"category": "學制",
+"cat": "chuong-trinh",
+"date": "2026-12-30",
+"image": "ncku-campus",
+"image_alt": "臺南國立成功大學校園的草坪與老樹",
+"takeaways": [
+  "國際學生直接向各校申請，不需參加聯合考試。每所學校都有自己的線上申請系統與截止日。",
+  "2027 年 9 月入學，多所學校已開放申請：成大 2026/12/11 – 2027/3/3；北科大 2026/12/1 – 2027/3/10；政大 2027/1/19 – 2027/3/4。",
+  "碩士班申請通常包括：學士學位證書、成績單、讀書計畫、履歷／自傳、推薦信、財力證明、語言能力證明。",
+  "申請學生簽證時，駐越南臺北經濟文化辦事處（河內）要求 TOCFL 第 2 級（華語授課）或最低英語成績（英語授課）。",
+],
+"body": """
+<p class="lead">碩士班是越南學生來臺最常選擇的學制之一：修業時間短（例如成大碩士獎學金最長 2 年）、有英語授課學程，畢業後也有留臺工作的管道。本文依各校官方公告，協助你準備 <strong>2027 年 9 月入學</strong>的申請。</p>
+
+<h2 id="ai-duoc-nop-ho-so-dien">誰可以用國際學生身分申請？</h2>
+
+<p>依教育部〈外國學生來臺就學辦法〉，<strong>具外國國籍且未曾具中華民國國籍</strong>者，可以國際學生身分直接向學校申請。</p>
+
+<p>需注意：</p>
+
+<ul>
+<li>以此身分申請來臺就學<strong>以一次為限</strong>。但在該校<strong>完成學業</strong>後，可依各校規定申請<strong>碩士以上</strong>學位。</li>
+<li>在<strong>臺灣</strong>完成大學學業者，以臺灣學校的學位證書與成績單申請碩士班。</li>
+<li>外國學生<strong>不得就讀</strong>夜間、週末上課或在職專班，但已在臺合法居留或經教育部專案核准者除外。</li>
+</ul>
+
+<h2 id="lich-nop-ho-so-ky-thang">部分學校 2027 年 9 月入學申請時程</h2>
+
+<table>
+<thead><tr><th>學校</th><th>申請期間</th><th>放榜</th><th>備註</th></tr></thead>
+<tbody>
+<tr><td>國立成功大學（成大）</td><td>2026/12/11 – 2027/3/3</td><td>2027/5/25（錄取及獎學金結果）</td><td>2027 年 6 月下旬寄發入學許可</td></tr><tr><td>國立臺北科技大學（北科大）</td><td>2026/12/1 – 2027/3/10</td><td>2027 年 4 月下旬</td><td>2027 年 9 月初開學</td></tr><tr><td>國立政治大學（政大）</td><td>2027/1/19 – 2027/3/4（臺灣時間 17:00）</td><td>—</td><td>2027/3/23 後資料不全者視為無效</td></tr>
+</tbody>
+</table>
+
+<p>其他學校的時程通常相近（12 月至 3 月）。請至目標學校的國際學生招生（International Admission）頁面確認。</p>
+
+<p><strong>注意：</strong>成大每人只能註冊<strong>一個帳號</strong>，最多選 <strong>3 個系所</strong>。北科大每人最多選 <strong>2 個系所／學程</strong>。北科大特別提醒：<strong>繳費完成不等於送出申請</strong>，必須在截止前按下正式送出。</p>
+
+<h2 id="ho-so-thac-si-gom-nhung">碩士班要準備哪些文件？</h2>
+
+<p>以下整理自成大與北科大的招生頁面，各系所可能另有要求。</p>
+
+<table>
+<thead><tr><th>文件</th><th>說明</th></tr></thead>
+<tbody>
+<tr><td>線上報名表</td><td>於學校招生系統填寫</td></tr><tr><td>學士學位證書</td><td>英文或中文譯本；可能需驗證</td></tr><tr><td>正式成績單</td><td>大學全部學年</td></tr><tr><td>讀書計畫（Study Plan）</td><td>北科大碩士班要求</td></tr><tr><td>履歷／自傳</td><td>學經歷與選擇該領域的原因</td></tr><tr><td>推薦信</td><td>成大：<strong>至少 2 封</strong>；北科大：<strong>1 封</strong></td></tr><tr><td>財力證明</td><td>北科大：至少 <strong>新臺幣 150,000 元</strong></td></tr><tr><td>語言能力證明</td><td>依各系所要求</td></tr><tr><td>自我介紹影片</td><td>北科大要求</td></tr><tr><td>切結書（Declaration）</td><td>成大有專用表格</td></tr>
+</tbody>
+</table>
+
+<p><strong>成大推薦信</strong>可用 3 種方式繳交：申請人自行上傳；推薦人透過通知信中的連結上傳；或推薦人直接寄給學校。</p>
+
+<p><strong>小提醒：</strong>北科大建議<strong>至少在截止前兩週</strong>備齊文件，因為公證文件可能需要數週。越南申請人也要把學歷翻譯與驗證的時間算進去。</p>
+
+<h2 id="yeu-cau-ngoai-ngu-khi-xin">簽證的語言門檻</h2>
+
+<p>除了學校要求外，駐越南臺北經濟文化辦事處（河內）的學生簽證要求為：</p>
+
+<table>
+<thead><tr><th>學程</th><th>簽證最低要求</th></tr></thead>
+<tbody>
+<tr><td>華語授課</td><td>TOCFL <strong>第 2 級以上</strong></td></tr><tr><td>英語授課</td><td>TOEFL iBT 26／pBT 385，或 TOEIC 375，或 IELTS 3.0</td></tr>
+</tbody>
+</table>
+
+<p>這只是簽證的最低門檻，<strong>系所要求通常高出許多</strong>。請詳讀系所的招生簡章。</p>
+
+<h2 id="hoc-bong-nop-kem-ho-so">隨入學申請一併審查的獎學金</h2>
+
+<p>一個重要差異：許多學校獎學金<strong>與入學申請同時審查</strong>，沒有另外的申請梯次。</p>
+
+<ul>
+<li><strong>成大</strong>國際學生優秀獎學金（適用 2026–2027 學年起新生）：碩士生<strong>減免學雜費</strong>（含基本學分費），<strong>每月生活費由各學院決定</strong>。不需另外申請；碩士申請人須參加系所<strong>面試</strong>（實體或線上）。<strong>延後入學</strong>者喪失獎學金資格。</li>
+<li><strong>成大</strong>也提醒：原則上政府部會獎學金與成大獎學金<strong>不得同時領取</strong>。</li>
+<li><strong>北科大</strong>：部分獎學金須<strong>與入學申請同時</strong>提出。</li>
+<li><strong>教育部臺灣獎學金</strong>：向駐越南臺北辦事處申請。2026 年胡志明市辦事處受理期間為 2026/2/1 – 3/31；2027 年時程請等候最新公告。請參考〈<a href="hoc-bong-du-hoc-dai-loan.html">臺灣留學獎學金</a>〉與〈<a href="hoc-bong-cua-truong-dai-hoc-dai-loan.html">臺灣各大學的國際學生獎學金</a>〉。</li>
+</ul>
+
+<h2 id="lo-trinh-goi-y-cho-ky">2027 年 9 月入學建議時程</h2>
+
+<table>
+<thead><tr><th>時間</th><th>待辦事項</th></tr></thead>
+<tbody>
+<tr><td>2026 年 12 月 – 2027 年 1 月</td><td>選定 3–5 所學校，閱讀招生簡章；聯絡推薦人</td></tr><tr><td>2027 年 1 – 2 月</td><td>完成讀書計畫與履歷；翻譯並驗證學位證書與成績單</td></tr><tr><td>各校截止前（2027 年 3 月）</td><td>線上報名、繳費、正式送出</td></tr><tr><td>2027 年 4 – 5 月</td><td>面試（如有）、放榜</td></tr><tr><td>2027 年 6 – 7 月</td><td>收到入學許可、健康檢查、申請簽證</td></tr><tr><td>2027 年 8 – 9 月</td><td>來臺報到，入境 30 日內申請居留證</td></tr>
+</tbody>
+</table>
+
+<p>詳細時程請見〈<a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">2027 年 9 月入學臺灣留學時程</a>〉。</p>
+
+<h2 id="co-nen-lien-he-giao-su">要先聯絡教授嗎？</h2>
+
+<p>研究型碩士需要論文<strong>指導教授</strong>。成大 2024–2026 學年入學的博士生獎學金中，曾有部分生活費由<strong>指導教授提撥</strong>，可見指導教授的角色相當重要。依作者經驗，寫一封簡短的信向合適的教授介紹自己與研究興趣是值得的，尤其是理工科。但這並非本文所引官方資料中的必要條件。</p>
+
+<p>寫信時，請說明你讀過教授的哪篇論文、為什麼有興趣，並附上履歷。不要把同一封信大量寄給多位教授。</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 國立成功大學 2027 秋季／2028 春季國際學生招生時程 (oia.ncku.edu.tw)；國立成功大學申請方式（推薦信、表格） (oia.ncku.edu.tw)；國立成功大學國際學生獎學金（2026/12/16 更新） (oia.ncku.edu.tw)；國立政治大學 2027 國際學生申請流程 (nccuadmission.nccu.edu.tw)；國立臺北科技大學國際學生招生頁面（時程、文件） (oia.ntut.edu.tw)；教育部〈外國學生來臺就學辦法〉第 2、4、8、10 條 (edu.law.moe.gov.tw)；駐越南臺北經濟文化辦事處學位生簽證須知 (roc-taiwan.org)；駐胡志明市臺北經濟文化辦事處 2026 年臺灣獎學金（教育部）申請須知 (roc-taiwan.org)；內政部移民署外國學生線上申請居留須知（入境 30 日內申請） (immigration.gov.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("需要考入學考試嗎？", "以國際學生身分申請，學校主要採書面審查。部分系所另有面試（例如成大的獎學金面試）。系所簡章會清楚說明。"),
+  ("大學成績普通也能申請嗎？", "本文引用的資料中，各校沒有公布統一的成績門檻。審查是綜合評估：成績、讀書計畫、推薦信與經歷。成績較弱時，可用有說服力的讀書計畫與相關經驗補強。"),
+  ("讀完碩士可以留臺工作嗎？", "有讓國際畢業生留臺求職與工作的管道。請見〈畢業後留臺工作〉。"),
+],
+},
+# New article (2026-12-30): hoc-bong-cua-truong-dai-hoc-dai-loan
+{
+"slug": "hoc-bong-cua-truong-dai-hoc-dai-loan",
+"title": "臺灣各大學的國際學生獎學金：有哪些類型？如何申請？",
+"seo_title": "臺灣大學校內國際學生獎學金：類型與申請方式",
+"description": "由臺灣各大學自行提供的獎學金：學雜費減免與生活費。以成大、臺師大 2026–2027 學年為例，說明隨入學申請審查的方式與續領條件。",
+"category": "獎學金",
+"cat": "hoc-bong",
+"date": "2026-12-30",
+"image": "ntnu-campus",
+"image_alt": "國立臺灣師範大學校本部主要建築，臺北",
+"takeaways": [
+  "除了教育部與外交部獎學金，臺灣各大學也自行提供獎學金給國際學生。教育部規定允許學校自籌經費設置獎學金。",
+  "常見形式：學費／學雜費減免與每月生活費。",
+  "許多學校獎學金與入學申請同時審查，不需另外申請。入學申請太晚，也就失去獎學金機會。",
+  "通常不得同時領取政府獎學金與學校獎學金（例如成大的規定）。",
+],
+"body": """
+<p class="lead">一提到「臺灣留學獎學金」，很多人只想到教育部或國合會獎學金。其實<strong>由各大學自行提供</strong>的獎學金名額相當可觀，申請方式也不同。本文說明一般機制，並以各校官方頁面為例。</p>
+
+<h2 id="co-so-phap-ly">法源依據</h2>
+
+<p>〈外國學生來臺就學辦法〉第 15 條規定：</p>
+
+<ul>
+<li>教育部得<strong>設置或補助學校設置</strong>外國優秀學生獎學金。</li>
+<li>學校得<strong>自行編列經費</strong>，設置外國學生獎助學金。</li>
+</ul>
+
+<p>因此各校有各自的獎學金辦法，金額與條件不同。</p>
+
+<h2 id="vi-du-1-dai-hoc-quoc">例一：國立成功大學（成大）</h2>
+
+<p>依成大國際學生獎學金頁面（2026/12/16 更新）：</p>
+
+<h3>國際學生優秀獎學金（適用 2026–2027 學年起新生）</h3>
+
+<table>
+<thead><tr><th>學制</th><th>獎勵內容</th></tr></thead>
+<tbody>
+<tr><td>學士班</td><td><strong>減免學費</strong>；每月生活費由各學院決定</td></tr><tr><td>碩士班、博士班</td><td><strong>減免學雜費</strong>（含基本學分費）；每月生活費由各學院決定</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>不需另外申請。</strong>招生委員會依入學申請資料審查第一學年獎學金。</li>
+<li><strong>碩博士</strong>申請人須參加系所<strong>面試</strong>（實體或線上）。</li>
+<li>第二年起可依學院條件<strong>申請續領</strong>。</li>
+<li><strong>延後入學</strong>者喪失獎學金資格。持<strong>工作</strong>居留證者不得領取。</li>
+</ul>
+
+<h3>菁英博士生獎學金（適用 2026–2027 學年起）</h3>
+
+<ul>
+<li>適用一至四年級全職博士生。</li>
+<li><strong>全額減免學雜費</strong>（含基本學分費），每月生活費<strong>最高 25,000 元</strong>。</li>
+</ul>
+
+<p><strong>時程：</strong>2027 年 9 月入學，成大受理申請期間為 <strong>2026/12/11 – 2027/3/3</strong>，<strong>2027/5/25 公布錄取及獎學金結果</strong>。</p>
+
+<p><strong>成大提醒：</strong>原則上政府部會獎學金與成大獎學金<strong>不得同時領取</strong>。國際學生優秀獎學金受獎生仍可另領系所獎學金。獲得獎學金<strong>不代表</strong>錄取，仍須通過入學審查。</p>
+
+<h2 id="vi-du-2-dai-hoc-su">例二：國立臺灣師範大學（臺師大）</h2>
+
+<p>依臺師大國際事務處獎學金頁面：</p>
+
+<h3>臺師大國際學生獎學金</h3>
+
+<ul>
+<li><strong>對象：</strong>學位班一年級新生，且<strong>未獲</strong>臺灣政府機關獎學金者。</li>
+<li><strong>獎勵內容：</strong><ul><li>學士班：<strong>減免一學年</strong>每學期學雜費。</li><li>碩士班：減免一學年的基本學費與基本學分費。</li><li>博士班：第一學年減免；第二、三學年經系所推薦可繼續。</li></ul></li>
+<li><strong>申請方式：</strong><strong>與入學申請同時</strong>透過國際學生招生管道提出。<strong>獎學金截止日與入學申請截止日相同。</strong></li>
+<li><strong>審查：</strong>由各系所決定受獎人。</li>
+<li><strong>注意：</strong>未註冊、延後入學、休學、退學或轉學者，撤銷獎學金。中途離校者須依實際就讀期間比例<strong>繳回</strong>減免的費用。</li>
+</ul>
+
+<h2 id="vi-du-3-dai-hoc-khoa">例三：國立臺北科技大學（北科大）</h2>
+
+<p>北科大招生頁面表示，學校為國際學生提供<strong>多種獎學金</strong>，其中<strong>部分須與入學申請同時提出</strong>。2027 年 9 月入學的申請期間為 <strong>2026/12/1 – 2027/3/10</strong>。</p>
+
+<h2 id="so-sanh-nhanh-cac-loai-hoc">快速比較</h2>
+
+<table>
+<thead><tr><th>項目</th><th>學校獎學金</th><th>教育部獎學金</th></tr></thead>
+<tbody>
+<tr><td>申請管道</td><td>學校招生系統</td><td>駐越南臺北辦事處</td></tr><tr><td>申請時間</td><td>與入學申請同時</td><td>另有梯次（2026 年：2/1 – 3/31）</td></tr><tr><td>常見內容</td><td>減免學費，可能有生活費</td><td>每月生活費＋部分學費補助</td></tr><tr><td>期限</td><td>通常 1 年，審查後續領</td><td>依學制（例如學士最長 4 年）</td></tr><tr><td>同時領取</td><td>通常不得與政府獎學金同時領取</td><td>—</td></tr>
+</tbody>
+</table>
+
+<p><em>教育部獎學金資訊依臺師大獎學金頁面（學士每月 15,000 元，碩博士每月 20,000 元，並補助部分學費）。詳見〈<a href="hoc-bong-du-hoc-dai-loan.html">臺灣留學獎學金</a>〉。</em></p>
+
+<h2 id="lam-sao-tang-co-hoi-nhan">如何提高獲得學校獎學金的機會？</h2>
+
+<ol>
+<li><strong>及早、完整申請。</strong>獎學金與入學資料一起審查，缺件可能兩頭落空。</li>
+<li><strong>詳讀獎學金辦法</strong>，尤其是「不得同時領取」的部分。</li>
+<li><strong>讀書計畫要清楚。</strong>由系所決定受獎人，資料要展現你與系所的契合度。</li>
+<li><strong>準備面試</strong>（研究所）：說明研究方向與選擇系所的原因。</li>
+<li><strong>亮眼成就：</strong>學業成績、語言證照、獎項、研究成果。</li>
+<li><strong>維持續領條件。</strong>許多獎學金只發第一年，續領看學業表現。</li>
+</ol>
+
+<h2 id="nhung-hieu-lam-hay-gap">常見誤解</h2>
+
+<ul>
+<li><strong>「拿到獎學金就一定錄取。」</strong>錯。成大明確表示獲得獎學金不保證錄取。</li>
+<li><strong>「同時領越多獎學金越好。」</strong>可能違反規定，被撤銷並須繳回。</li>
+<li><strong>「延後入學一年仍保有獎學金。」</strong>成大與臺師大都規定延後入學即喪失獎學金。</li>
+</ul>
+
+<p>另可參考〈<a href="hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc.html">臺灣大學學雜費</a>〉，了解學費減免的實際價值。</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 國立成功大學國際學生獎學金（2026/12/16 更新） (oia.ncku.edu.tw)；國立成功大學 2027 秋季國際學生招生時程 (oia.ncku.edu.tw)；國立臺灣師範大學國際學生獎學金頁面 (bds.oia.ntnu.edu.tw)；國立臺北科技大學國際學生招生頁面 (oia.ntut.edu.tw)；教育部〈外國學生來臺就學辦法〉第 15 條 (edu.law.moe.gov.tw)；駐胡志明市臺北經濟文化辦事處 2026 年臺灣獎學金（教育部）申請須知 (roc-taiwan.org)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("學校獎學金需要另外申請嗎？", "依學校而定。成大依入學資料審查，不需另外申請；臺師大須透過招生管道同時申請。請詳讀各校招生簡章中的「Scholarship」說明。"),
+  ("學費減免包含宿舍費嗎？", "本文引用資料中的獎勵內容只提到學費／學雜費減免與生活費，未包含宿舍、保險等費用，請預先準備並向學校確認。"),
+  ("已領教育部獎學金，還能申請學校獎學金嗎？", "成大原則上不行。臺師大國際學生獎學金也只審查未獲臺灣政府機關獎學金者。"),
+],
+},
+# New article (2026-12-30): cau-truc-de-thi-tocfl-nghe-doc
+{
+"slug": "cau-truc-de-thi-tocfl-nghe-doc",
+"title": "TOCFL 聽力與閱讀測驗題型：各等級考什麼？留學臺灣該考哪一級？",
+"seo_title": "TOCFL 聽讀測驗題型：入門基礎、進階高階、流利精通級怎麼選",
+"description": "TOCFL 聽力與閱讀測驗有哪些部分、幾題、考多久？80 分量尺分數怎麼算、建議學習時數，以及申請臺灣學生簽證需要的 TOCFL 等級。",
+"category": "中文",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "lantern",
+"image_alt": "平溪天燈節上數百盞天燈冉冉升空",
+"takeaways": [
+  "TOCFL 聽讀測驗依等級分卷：入門基礎級（Band A，第 1–2 級）、進階高階級（Band B，第 3–4 級）、流利精通級（Band C，第 5–6 級），另有給初學者的準備級（Novice）。",
+  "聽力與閱讀測驗各 50 題，約 60 分鐘。",
+  "成績採量尺分數，滿分 80 分。考一個等級卷，成績會顯示你達到該卷的較低或較高級別。",
+  "申請大學以上華語授課學位的學生簽證，駐胡志明市臺北辦事處要求 TOCFL 第 2 級以上。",
+],
+"body": """
+<p class="lead">本站的〈<a href="tieng-trung-tocfl-du-hoc-dai-loan.html">TOCFL 是什麼？</a>〉已介紹各級別與考場。本文進一步說明：<strong>考卷長什麼樣子</strong>、<strong>每部分有幾題</strong>，以及<strong>該報考哪一卷</strong>，避免浪費金錢與時間。資料來自<strong>國家華語測驗推動工作委員會（SC-TOP）</strong>與<strong>教育部</strong>的官方說明。</p>
+
+<h2 id="khung-cap-do-tocfl-va-cefr">TOCFL 等級與 CEFR</h2>
+
+<p>依教育部對照表，TOCFL 共 4 卷、8 個級別：</p>
+
+<table>
+<thead><tr><th>卷別</th><th>級別</th><th>CEFR 對應</th></tr></thead>
+<tbody>
+<tr><td>準備級（Novice）</td><td>準備一級、準備二級</td><td>Pre-A1</td></tr><tr><td>入門基礎級（Band A）</td><td>第 1 級（入門級）</td><td>A1</td></tr><tr><td>入門基礎級（Band A）</td><td>第 2 級（基礎級）</td><td>A2</td></tr><tr><td>進階高階級（Band B）</td><td>第 3 級（進階級）</td><td>B1</td></tr><tr><td>進階高階級（Band B）</td><td>第 4 級（高階級）</td><td>B2</td></tr><tr><td>流利精通級（Band C）</td><td>第 5 級（流利級）</td><td>C1</td></tr><tr><td>流利精通級（Band C）</td><td>第 6 級（精通級）</td><td>C2</td></tr>
+</tbody>
+</table>
+
+<p><strong>重點：</strong>你<strong>不是報考「第 2 級」</strong>，而是報考<strong>入門基礎級</strong>。分數達到較高門檻即認證為第 2 級；只達較低門檻則為第 1 級。所以選對卷別非常重要。</p>
+
+<h2 id="bai-thi-nghe-tocfl-listening">聽力測驗（TOCFL Listening）</h2>
+
+<p><strong>入門基礎級：4 部分，50 題，約 60 分鐘：</strong></p>
+
+<ol>
+<li><strong>看圖回答</strong>：聽一句話，選出相符的圖片。</li>
+<li><strong>問答理解</strong>（圖片選項）。</li>
+<li><strong>對話理解</strong>（圖片選項）。</li>
+<li><strong>對話</strong>（文字選項）。</li>
+</ol>
+
+<p>前三部分為三選一單選題，第四部分為四選一單選題。</p>
+
+<p><strong>進階高階級與流利精通級：2 部分，50 題，約 60 分鐘：</strong></p>
+
+<ol>
+<li><strong>對話</strong>（文字選項）。</li>
+<li><strong>段落</strong>（短講、短課；文字選項）。</li>
+</ol>
+
+<p>全部為四選一單選題。</p>
+
+<h2 id="bai-thi-doc-tocfl-reading">閱讀測驗（TOCFL Reading）</h2>
+
+<p><strong>入門基礎級：5 部分，60 分鐘：</strong></p>
+
+<ol>
+<li>單句理解。</li>
+<li>看圖釋義。</li>
+<li>選詞填空。</li>
+<li>完成段落。</li>
+<li>閱讀理解。</li>
+</ol>
+
+<p>共 <strong>40 題三選一</strong>、<strong>5 題四選一</strong>及 <strong>5 題配合題</strong>。</p>
+
+<p><strong>進階高階級與流利精通級：2 部分，50 題四選一，60 分鐘：</strong></p>
+
+<ol>
+<li>選詞填空。</li>
+<li>閱讀理解。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>專家觀點：</strong>入門基礎級大量使用<strong>圖片</strong>，適合初學者。從進階高階級開始全部是<strong>文字</strong>，篇幅也較長。不少考生考到第 2 級不難，卻在進階高階級因閱讀速度卡關。請及早練習閱讀長文。</p></div>
+
+<h2 id="cach-tinh-diem">成績怎麼算</h2>
+
+<ul>
+<li>TOCFL 採<strong>量尺分數</strong>，每項技能<strong>滿分 80 分</strong>。</li>
+<li>量尺分數以統計模型（Rasch 模型）計算，依據<strong>題目難度</strong>與<strong>答對題數</strong>。因此考卷難易略有不同，也不會讓分數有太大偏差。</li>
+<li>每個級別的聽力與閱讀各有<strong>通過門檻</strong>，門檻表公布於 SC-TOP 的資料中。考前請至官網查看最新版本。</li>
+</ul>
+
+<h2 id="can-hoc-bao-nhieu-gio-cho">每個級別要學多少小時？</h2>
+
+<p>SC-TOP 提供的<strong>參考</strong>學習時數，依你是在<strong>華語地區</strong>（如臺灣）或<strong>非華語地區</strong>（如越南）學習而不同：</p>
+
+<table>
+<thead><tr><th>級別</th><th>在華語地區學習</th><th>在非華語地區學習</th></tr></thead>
+<tbody>
+<tr><td>第 1 級（A1）</td><td>120–240 小時</td><td>240–480 小時</td></tr><tr><td>第 2 級（A2）</td><td>240–360 小時</td><td>480–720 小時</td></tr><tr><td>第 3 級（B1）</td><td>360–480 小時</td><td>720–960 小時</td></tr><tr><td>第 4 級（B2）</td><td>480–960 小時</td><td>960–1,920 小時</td></tr><tr><td>第 5 級（C1）</td><td>960–1,920 小時</td><td>1,920–3,840 小時</td></tr><tr><td>第 6 級（C2）</td><td>1,920 小時以上</td><td>3,840 小時以上</td></tr>
+</tbody>
+</table>
+
+<p>例如在越南每週學 6 小時，要達第 2 級（480–720 小時）約需 <strong>1.5–2.3 年</strong>。在臺灣的華語中心密集學習會快很多。每週學習計畫請見〈<a href="tocfl-cap-2-bao-lau-thi-dat.html">TOCFL 第 2 級要學多久？</a>〉</p>
+
+<h2 id="chon-band-nao-cho-dung-muc">依目標選擇卷別</h2>
+
+<p><strong>1. 申請華語授課學位的學生簽證</strong> 依駐胡志明市臺北辦事處的學位生簽證須知：</p>
+
+<ul>
+<li>攻讀<strong>大學以上</strong>學位：須 <strong>TOCFL 第 2 級以上</strong> → 報考<strong>入門基礎級</strong>，目標第 2 級。</li>
+<li><strong>第一年修習華語的專班</strong>：依教育部規定須<strong>第 1 級或第 2 級以上</strong>。</li>
+</ul>
+
+<p><strong>2. 人文社會科系或華語文相關科系</strong> SC-TOP 資料引用研究結果：就讀<strong>中文／華語文相關系所</strong>宜達<strong>第 5 級</strong>；其他<strong>人文</strong>類系所宜達<strong>第 4 級</strong>。非人文類系所由各系自訂門檻，SC-TOP 建議至少<strong>第 2 級</strong>以應付日常溝通。</p>
+
+<p><strong>3. 英語授課學程</strong> 簽證可能要求英語證明而非 TOCFL。不過，有 TOCFL 成績對申請獎學金與日常生活仍有幫助。</p>
+
+<p><strong>選卷原則：</strong></p>
+
+<ul>
+<li>模擬測驗「穩定」在第 2 級：報考<strong>入門基礎級</strong>。</li>
+<li>明顯超過第 2 級、需要第 3–4 級：報考<strong>進階高階級</strong>。不要考入門基礎級，因為最高只能拿到第 2 級。</li>
+<li>不確定時：到 SC-TOP 官網（tocfl.edu.tw）找<strong>樣題</strong>，先自我測驗再報名。</li>
+</ul>
+
+<h2 id="meo-on-thi-theo-tung-phan">各部分準備技巧</h2>
+
+<ul>
+<li><strong>入門基礎級聽力：</strong>練習數字、時間、價錢、方向。圖片常在小細節設陷阱。</li>
+<li><strong>入門基礎級閱讀：</strong>紮實學習<strong>主題詞彙</strong>與基本句型。配合題需要快速閱讀。</li>
+<li><strong>進階高階級：</strong>多讀新聞、公告、短篇電子郵件；聽 1–2 分鐘的談話並記下重點。</li>
+<li><strong>共通：</strong>臺灣日常與學習都使用<strong>繁體字</strong>。若你學的是簡體字，請及早熟悉繁體字。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> SC-TOP 華語文能力測驗（TOCFL 聽力與閱讀）簡介 (tocfl.edu.tw)；教育部 TOCFL 級別與 CEFR 對照 (ws.moe.edu.tw)；駐胡志明市臺北經濟文化辦事處學位生簽證須知 (roc-taiwan.org)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("我考入門基礎級只拿到第 1 級，需要重考嗎？", "如果目標是第 2 級（例如申請大學學位簽證），就需要重考並達到第 2 級門檻。"),
+  ("為什麼本文只談聽力與閱讀？", "SC-TOP 的官方介紹說明的是 TOCFL 聽讀測驗，而聽讀證書也是申請簽證與入學最常被要求的。若學校要求其他技能，請詳讀招生簡章。"),
+  ("在越南哪裡考 TOCFL？費用多少？", "越南的考期、考場與報名費由駐越南臺北辦事處每年公告。請參考〈TOCFL 是什麼？〉及辦事處最新公告。"),
+],
+},
+# New article (2026-12-30): kham-suc-khoe-xin-visa-du-hoc-dai-loan
+{
+"slug": "kham-suc-khoe-xin-visa-du-hoc-dai-loan",
+"title": "申請臺灣學生簽證的健康檢查：去哪裡檢查、效期多久、要注意什麼？",
+"seo_title": "臺灣學生簽證健康檢查：越南指定醫院與注意事項",
+"description": "申請臺灣學生簽證的健康檢查證明須使用臺灣衛福部格式、在指定醫院檢查，效期 3 個月。指定醫院名單與注意事項。",
+"category": "簽證與文件",
+"cat": "visa",
+"date": "2026-12-30",
+"image": "taichung",
+"image_alt": "臺中市區街景",
+"takeaways": [
+  "駐胡志明市臺北辦事處的學位生簽證申請，須附依臺灣衛生福利部格式、在指定醫院檢查、3 個月內有效的健康檢查證明。",
+  "胡志明市辦事處列出 4 家醫院：統一醫院、峴港醫院、慶和省綜合醫院、芹苴中央綜合醫院。",
+  "河內辦事處公布 17 家指定醫院／診所，供越南人申請赴臺簽證時檢查。",
+  "檢查太早，證明可能在送件前過期；太晚則可能趕不上時程。請掌握好時間。",
+],
+"body": """
+<p class="lead">健康檢查證明是學生簽證文件中最常需要<strong>重做</strong>的項目之一。常見原因：醫院不對、表格不對，或送件時證明已過期。本文依駐越南<strong>臺北經濟文化辦事處（TECO）</strong>的官方說明，幫助你一次做對。</p>
+
+<h2 id="yeu-cau-chinh-thuc-ve-giay">健康檢查證明的官方要求</h2>
+
+<p>依駐胡志明市臺北辦事處的<strong>學位生簽證須知</strong>，健康檢查證明必須<strong>同時符合 3 項條件</strong>：</p>
+
+<ol>
+<li><strong>使用臺灣衛生福利部規定的格式。</strong>不能用越南一般的健檢表。</li>
+<li><strong>在指定醫院檢查。</strong></li>
+<li><strong>3 個月內有效。</strong></li>
+</ol>
+
+<p>缺少任何一項，都可能被要求補件或重做。</p>
+
+<h2 id="danh-sach-benh-vien-chi-dinh">指定醫院名單</h2>
+
+<h3>駐胡志明市臺北辦事處（學位生簽證須知所列）</h3>
+
+<table>
+<thead><tr><th>編號</th><th>醫院</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>統一醫院（Thong Nhat）</td></tr><tr><td>2</td><td>峴港醫院</td></tr><tr><td>3</td><td>慶和省綜合醫院</td></tr><tr><td>4</td><td>芹苴中央綜合醫院</td></tr>
+</tbody>
+</table>
+
+<h3>駐越南臺北辦事處（河內）（越南人申請赴臺簽證指定醫院）</h3>
+
+<table>
+<thead><tr><th>編號</th><th>醫院／診所</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>白梅醫院（Bach Mai）</td></tr><tr><td>2</td><td>順化中央醫院</td></tr><tr><td>3</td><td>大水鑊醫院（Cho Ray）</td></tr><tr><td>4</td><td>聖保祿醫院（Saint Paul）</td></tr><tr><td>5</td><td>中央交通運輸醫院</td></tr><tr><td>6</td><td>統一醫院（Thong Nhat）</td></tr><tr><td>7</td><td>長安私立綜合醫院（Trang An）</td></tr><tr><td>8</td><td>鴻玉私立綜合醫院（Hong Ngoc）</td></tr><tr><td>9</td><td>E 醫院</td></tr><tr><td>10</td><td>海防醫藥大學醫院</td></tr><tr><td>11</td><td>峴港醫院</td></tr><tr><td>12</td><td>慶和綜合醫院</td></tr><tr><td>13</td><td>芹苴中央綜合醫院</td></tr><tr><td>14</td><td>河內國家大學梁世榮街 182 號綜合診所</td></tr><tr><td>15</td><td>明安綜合醫院（Minh An）</td></tr><tr><td>16</td><td>昇龍綜合醫院（Thang Long）</td></tr><tr><td>17</td><td>綠十字綜合醫院（Chu Thap Xanh）</td></tr>
+</tbody>
+</table>
+
+<p><strong>重要：</strong>兩份名單<strong>並不相同</strong>。你向哪個辦事處送件，就<strong>優先選擇該辦事處名單上的醫院</strong>。名單可能變動，請在檢查前再上辦事處網站確認。</p>
+
+<p>向哪個辦事處送件？依駐越南臺北辦事處（河內）公告，戶籍在<strong>順化以北</strong>者由河內辦事處受理，<strong>峴港以南</strong>者由胡志明市辦事處受理。詳見〈<a href="ho-so-xin-visa-du-hoc-dai-loan.html">臺灣學生簽證申請文件</a>〉。</p>
+
+<h2 id="khi-nao-nen-di-kham">什麼時候去檢查？</h2>
+
+<p>健康檢查證明<strong>只有 3 個月效期</strong>，所以不要太早檢查。</p>
+
+<p>建議順序（參考）：</p>
+
+<ol>
+<li>等拿到<strong>入學許可</strong>（或確定即將拿到）。</li>
+<li>備妥其他文件：畢業證書、經翻譯驗證的成績單、財力證明、讀書計畫。</li>
+<li><strong>去做健康檢查</strong>，結果通常需要幾天。</li>
+<li>在<strong>證明仍有充足效期時</strong>送出簽證申請，以防被要求補件。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>實務經驗：</strong>先打電話給醫院，說明要做<strong>「赴臺留學格式」</strong>的健康檢查，詢問報告時間與應攜帶的文件（通常是護照與照片）。報告時間與費用由各醫院自訂。</p></div>
+
+<h2 id="giay-kham-suc-khoe-con-dung">健康檢查證明還會用在哪裡？</h2>
+
+<p>除了簽證，健康檢查證明也和在臺灣申請<strong>外僑居留證（ARC）</strong>有關。依內政部移民署給外國學生的須知（另請參考〈<a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">留學生居留證 ARC</a>〉）：</p>
+
+<ul>
+<li>以<strong>停留簽證</strong>（visitor visa）來臺就學者，申請居留證時須附 <strong>3 個月內的健康檢查合格證明</strong>。</li>
+<li>健康檢查須依<strong>衛生福利部公告的檢查項目</strong>。</li>
+<li>在國外檢查者，證明須經<strong>我國駐外館處驗證</strong>。</li>
+<li><strong>檢查項目不足</strong>時，須在臺灣的指定醫院補檢。</li>
+</ul>
+
+<p>因此送出簽證後，請<strong>保留一份影本</strong>，之後可能還會用到。</p>
+
+<h2 id="nhung-loi-thuong-gap">常見錯誤</h2>
+
+<ol>
+<li><strong>在名單以外的醫院檢查</strong>：必須重做。</li>
+<li><strong>用錯表格</strong>（工作用健檢表、國內健檢表）。</li>
+<li>送件時<strong>證明已超過 3 個月</strong>：通常是等入學許可太久。</li>
+<li><strong>個人資料與護照不符</strong>（姓名拼錯、生日錯誤）。離開醫院前請仔細檢查。</li>
+<li><strong>沒有保留影本</strong>，等到申請居留證時才發現沒有。</li>
+</ol>
+
+<h2 id="checklist-truoc-khi-di-kham">檢查前確認清單</h2>
+
+<ul>
+<li>已確定要向哪個臺北辦事處送件（河內或胡志明市）。</li>
+<li>已查看該辦事處最新的醫院名單。</li>
+<li>已打電話詢問醫院赴臺留學健檢的時間。</li>
+<li>攜帶護照（及醫院要求的其他文件）。</li>
+<li>算好日期：送出簽證時證明仍在效期內。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 駐胡志明市臺北經濟文化辦事處學位生簽證須知 (roc-taiwan.org)；駐越南臺北經濟文化辦事處（河內）越南人申請赴臺簽證指定醫院名單 (roc-taiwan.org)；駐越南臺北經濟文化辦事處（河內）2026 年國合會獎學金公告（河內／胡志明市受理轄區） (roc-taiwan.org)；內政部移民署外國學生線上申請居留須知 (immigration.gov.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("我住河內，可以到大水鑊醫院檢查嗎？", "大水鑊醫院在河內辦事處的名單上。重點是醫院要在你送件辦事處的名單上，且送件時證明仍有效。"),
+  ("健康檢查證明效期多久？", "依胡志明市辦事處學位生簽證須知：3 個月。"),
+  ("赴臺留學健檢要多少錢？", "費用由各醫院自訂，且可能調整。預約時請直接詢問醫院。"),
+],
+},
+# New article (2026-12-30): kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so
+{
+"slug": "kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so",
+"title": "申請前如何查核一所臺灣大學：避開風險的 7 個步驟",
+"seo_title": "申請前查核臺灣大學的 7 個步驟",
+"description": "申請前自行查核臺灣大學的 7 個步驟：外國學生招生規定、申請資格、簽證要求與警訊。",
+"category": "大學",
+"cat": "truong",
+"date": "2026-12-30",
+"image": "tunghai-chapel",
+"image_alt": "臺中東海大學校園內的路思義教堂",
+"takeaways": [
+  "依教育部統計，114 學年度（2025–2026）全國共有 139 所大專校院，並非每一所都適合你。",
+  "依教育部規定，招收外國學生的學校須訂定經教育部核定的招生規定，並自行公告招生簡章（系所、修業期限、名額、申請資格、甄選方式）。",
+  "外國學生在學校規定期間內直接向學校申請，經審查合格者由學校發給入學許可。",
+  "不要只聽介紹。請自行核對官方招生簡章、臺北辦事處的簽證要求以及自己的條件。",
+],
+"body": """
+<p class="lead">每年都有不少越南家庭只憑介紹、說明會或傳單就選擇臺灣的學校。大多數情況沒有問題，但也有不少案例在繳費後才發現<strong>選錯學程</strong>、<strong>誤解權益</strong>或<strong>不符簽證條件</strong>。本文依教育部官方規定與臺北經濟文化辦事處的簽證要求，提供家長與學生<strong>可以自己完成</strong>的 7 個查核步驟。</p>
+
+<h2 id="boi-canh-he-thong-truong-cua">背景：臺灣的大專校院體系</h2>
+
+<p>依教育部 114 學年度各級教育統計概況：</p>
+
+<table>
+<thead><tr><th>類型</th><th>校數（114 學年度）</th></tr></thead>
+<tbody>
+<tr><td>大學</td><td>121</td></tr><tr><td>獨立學院</td><td>6</td></tr><tr><td>專科學校</td><td>12</td></tr><tr><td><strong>合計</strong></td><td><strong>139</strong></td></tr>
+</tbody>
+</table>
+
+<p>與 109 學年度相比<strong>減少 13 所</strong>。教育部也指出，5 學年間大專校院學生數減少約 <strong>14.7 萬人</strong>，主要是少子女化使學士班學生減少。</p>
+
+<p>這有兩面。一方面，許多學校積極招收國際學生，你的選擇更多；另一方面，做決定前更需要<strong>仔細了解</strong>學校與學程。</p>
+
+<h2 id="buoc-1-xac-nhan-ban-du">步驟 1：確認你具備「外國學生」資格</h2>
+
+<p>教育部〈外國學生來臺就學辦法〉規定，可用外國學生身分申請者，須<strong>具外國國籍且未曾具有中華民國國籍</strong>，並且<strong>未曾以僑生身分在臺就學</strong>。</p>
+
+<p>辦法也規定：外國學生依本辦法申請入學<strong>以一次為限</strong>。之後要繼續升學，原則上比照本國學生的入學方式，但有例外（例如完成學業後申請碩士以上學位，依各校規定辦理）。因操行、學業成績不及格或重大違規<strong>遭退學</strong>者，<strong>不得</strong>再依本辦法申請。</p>
+
+<p>→ <strong>實際意義：</strong>第一次選校非常重要。不要想著「先去再說，不合適再轉學」。</p>
+
+<h2 id="buoc-2-tim-thong-bao-tuyen">步驟 2：找到學校的官方招生簡章</h2>
+
+<p>依辦法，招收外國學生的學校須訂定<strong>公開的招生規定</strong>，報<strong>教育部核定</strong>後，自行公告<strong>招生簡章</strong>，載明：</p>
+
+<ul>
+<li>招生系所。</li>
+<li>修業期限。</li>
+<li>招生名額。</li>
+<li>申請資格。</li>
+<li>甄選方式。</li>
+</ul>
+
+<p><strong>查核方式：</strong>進入學校<strong>官方網站</strong>（通常以 <code>.edu.tw</code> 結尾），找到外國學生招生（International Admission）專區，下載你預計入學年度的招生簡章。如果介紹人拿不出這份簡章，就要提高警覺。</p>
+
+<h2 id="buoc-3-nop-ho-so-truc">步驟 3：直接向學校申請，了解正確流程</h2>
+
+<p>依教育部規定，外國學生在學校指定期間內<strong>直接向學校申請</strong>。基本文件包括<strong>入學申請表</strong>與<strong>學歷證明</strong>（國外學歷須依規定認定），以及其他規定文件。審查合格後，由學校發給<strong>入學許可</strong>。</p>
+
+<p>→ 你可以請顧問機構協助準備文件，但<strong>務必清楚</strong>資料送到<strong>哪所學校、哪個系所、哪個學制</strong>，並<strong>保留影本</strong>。另請參考〈<a href="cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html">如何選擇臺灣留學顧問公司</a>〉。</p>
+
+<h2 id="buoc-4-doi-chieu-yeu-cau">步驟 4：一開始就核對簽證要求</h2>
+
+<p>有入學許可<strong>不代表</strong>一定拿到簽證。依駐胡志明市臺北辦事處的<strong>學位生簽證須知</strong>：</p>
+
+<ul>
+<li>高中或專科畢業者，<strong>每學年各科平均須達 6.0 以上</strong>。</li>
+<li><strong>華語授課</strong>學程：攻讀大學以上學位須 <strong>TOCFL 第 2 級以上</strong>。</li>
+<li><strong>英語授課</strong>學程：須達規定的 TOEFL／TOEIC／IELTS 成績（例如 IELTS 3.0 以上）。</li>
+<li>須附<strong>財力證明</strong>、<strong>讀書計畫</strong>，以及指定醫院的<strong>健康檢查證明</strong>。</li>
+</ul>
+
+<p>此外，依駐胡志明市臺北辦事處公告，<strong>自 2026 學年度起</strong>，胡志明市與河內辦事處<strong>只受理已取得正式高中畢業證書者</strong>的留學簽證申請（不接受臨時畢業證明）。</p>
+
+<p>→ <strong>先檢查：</strong>你的成績單是否有任何一年低於 6.0？能否在簽證截止前取得正式畢業證書？如果不行，請在繳交<strong>任何費用之前</strong>重新規劃。</p>
+
+<h2 id="buoc-5-hieu-ro-chuong-trinh">步驟 5：了解你報名的學程</h2>
+
+<p>同一所學校可能有多種學程：華語授課學位班、英語授課學程、第一年修習華語的專班、產學合作專班等。每種學程的<strong>語言要求、費用、課程安排與權益都不同</strong>。</p>
+
+<p>請詢問並索取書面資料確認：</p>
+
+<ul>
+<li>學程是否頒發<strong>正式學位</strong>（學士／碩士／博士）？</li>
+<li>授課語言是什麼？</li>
+<li>修業期限多久？</li>
+<li>每學期學雜費、宿舍費多少？</li>
+<li>有沒有實習？在哪裡實習、有沒有薪水、由誰安排？</li>
+</ul>
+
+<h2 id="buoc-6-kiem-tra-dieu-kien">步驟 6：確認來臺後的條件</h2>
+
+<p>好的學校會協助你<strong>合法安頓生活</strong>。請詢問學校：</p>
+
+<ul>
+<li>是否有<strong>國際處</strong>協助辦理<strong>居留證（ARC）</strong>？依內政部移民署規定，學生須在入境後 <strong>30 日內</strong>申請居留。</li>
+<li>宿舍是否足夠容納國際新生？</li>
+<li>學校是否說明如何合法申請<strong>工作許可</strong>打工？</li>
+</ul>
+
+<p>移民署只核發就學居留給<strong>經主管機關核准招收外國學生之學校</strong>所錄取的學生，這也是步驟 2 重要的原因。</p>
+
+<h2 id="buoc-7-nhan-dien-dau-hieu">步驟 7：辨識警訊</h2>
+
+<p>遇到下列情況，請停下來仔細查核：</p>
+
+<ul>
+<li>學校官網上<strong>沒有</strong>所介紹學程的<strong>官方招生簡章</strong>。</li>
+<li>成績單有一年低於 6.0 或缺少規定的語言證明，卻被保證<strong>「一定拿到簽證」</strong>。</li>
+<li>在拿到入學許可前就被要求<strong>繳交大筆費用</strong>，且沒有清楚的合約。</li>
+<li>被承諾<strong>「邊讀邊打工、收入高」</strong>，卻沒有說明工作許可規定與工時上限。</li>
+<li>沒有拿到已送出<strong>申請資料的影本</strong>。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 教育部〈外國學生來臺就學辦法〉（2021/1/22 修正發布） (edu.law.moe.gov.tw)；教育部 114 學年度各級教育統計概況分析 (stats.moe.gov.tw)；駐胡志明市臺北經濟文化辦事處學位生簽證須知 (roc-taiwan.org)；駐胡志明市臺北經濟文化辦事處：僅受理持正式高中畢業證書之留學簽證申請公告 (roc-taiwan.org)；內政部移民署外國學生線上申請居留須知 (immigration.gov.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("臺灣的私立大學比國立大學差嗎？", "無法一概而論。有些私立大學在特定領域非常強。請依具體科系、課程及對國際學生的支持來評估。"),
+  ("我已經有入學許可，一定能拿到簽證嗎？", "不一定。臺北辦事處依自己的審查項目審核簽證，並有權面談或要求補件。"),
+  ("我可以不透過顧問公司，自己向學校申請嗎？", "可以。依規定，外國學生直接向學校申請。顧問服務只是輔助選項，並非必要。"),
+],
+},
+# New article (2026-12-30): trung-tam-hoa-ngu-dai-loan-chon-the-nao
+{
+"slug": "trung-tam-hoa-ngu-dai-loan-chon-the-nao",
+"title": "如何選擇臺灣的華語中心：繳費前要確認的 7 項標準",
+"seo_title": "選擇臺灣華語中心：繳費前確認的 7 項標準",
+"description": "如何選擇臺灣的華語中心：查核教育部名單、每週 15 小時課程、出缺席規定、住宿，以及簽證與居留證文件協助。",
+"category": "中文",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "fju-campus",
+"image_alt": "新北市輔仁大學校園",
+"takeaways": [
+  "只選擇列在教育部〈大學校院附設華語文教學中心可境外招生一覽表〉上的中心（作者找到的最新版本日期為 114 年 2 月 4 日）。",
+  "要在就讀滿 4 個月後申請居留證（ARC），課程須為週一至週五每週至少 15 小時，且缺課時數不得超過四分之一。",
+  "依 SC-TOP 的架構，在臺灣學習達到各級 TOCFL 所需時數約只有在越南學習的一半。",
+  "繳費前請問清楚：開課日期、班級人數、住宿、退費規定、簽證與居留證文件協助。",
+],
+"body": """
+<p class="lead">來臺灣學華語是進入大學前常見的跳板。但選錯中心可能導致你<strong>無法申請居留證</strong>、浪費時間，甚至必須回國。本文依教育部與內政部移民署的規定，提出 7 項具體標準。</p>
+
+<h2 id="tieu-chi-1-co-trong-danh">標準 1：是否在教育部名單上？</h2>
+
+<p>教育部公布<strong>〈我國各大學校院附設華語文教學中心可境外招生一覽表〉</strong>。作者找到的版本日期為 <strong>114 年 2 月 4 日</strong>，依地區列出各中心的名稱、網址、地址與聯絡方式。</p>
+
+<p>名單上的部分中心（以北部為例）：</p>
+
+<ul>
+<li>國立中央大學語言中心</li>
+<li>國立臺北教育大學華語文中心</li>
+<li>國立臺灣大學文學院語文中心（華語教學組）與國際華語研習所（ICLP）</li>
+<li>國立臺灣師範大學國語教學中心（MTC）</li>
+<li>國立陽明交通大學語言教學與研究中心（華語）</li>
+<li>國立政治大學華語文教學中心</li>
+</ul>
+
+<p><strong>為什麼重要？</strong>移民署只允許在<strong>經教育部認可之大學附設華語中心</strong>就讀的學員，以學習華語事由申請居留證。若在名單以外的地方學習，可能無法取得長期居留。</p>
+
+<p>名單可能變動。報名前請上教育部網站查詢最新版本，或詢問駐越南臺北辦事處。</p>
+
+<h2 id="tieu-chi-2-khoa-hoc-co">標準 2：課程是否達每週 15 小時？</h2>
+
+<p>依移民署須知（115 年 5 月 6 日版），就讀滿 4 個月後申請居留證時，在學證明須證明你<strong>週一至週五每週至少上課 15 小時</strong>。</p>
+
+<p>許多中心同時開設正規班（時數足夠）與短期班、夜間班、一對一課程（時數可能較少）。若打算長期留臺並申請居留證，請選擇<strong>每週 15 小時的正規班</strong>。</p>
+
+<h2 id="tieu-chi-3-quy-dinh-diem">標準 3：出缺席規定如何？</h2>
+
+<p>教育部要求華語中心<strong>通報</strong>缺課<strong>超過課程總時數四分之一</strong>的學員。移民署申請及延長居留證時也要求<strong>出席紀錄</strong>：缺課（<strong>含請假</strong>）不得超過四分之一。</p>
+
+<p>請詢問中心：</p>
+
+<ul>
+<li>遲到幾分鐘算缺課？</li>
+<li>附醫師證明的病假是否扣除？</li>
+<li>學員接近上限時，中心如何提醒？</li>
+</ul>
+
+<h2 id="tieu-chi-4-lich-khai-giang">標準 4：開課日期與每期長度</h2>
+
+<p>各中心通常分期上課（按季或按學期）。開課日期會影響：</p>
+
+<ul>
+<li>申請簽證與購買機票的時間。</li>
+<li>申請居留證的 <strong>4 個月</strong>時間點。</li>
+<li>能否趕上 TOCFL 考試與大學申請。</li>
+</ul>
+
+<p>依移民署須知，以學習華語事由延長居留，每次效期<strong>最長 6 個月</strong>，總停留及居留期間<strong>原則上不得逾 2 年</strong>。請在此範圍內規劃學習。</p>
+
+<h2 id="tieu-chi-5-hoc-phi-cho">標準 5：學費、住宿與退費規定</h2>
+
+<p>各中心學費不同，每年也會調整。本文不列出費用，因為須依各期課程至各中心網站查詢。</p>
+
+<p>比較時，請計算整段學習期間的<strong>總費用</strong>，包括：</p>
+
+<ul>
+<li>每期學費、報名費、教材費。</li>
+<li><strong>住宿</strong>：中心有宿舍還是須自行租屋？若租屋，當地租金多少？</li>
+<li><strong>保險</strong>：依外國學生相關規定第 22、26 條，新生註冊時須有自入境日起至少 6 個月有效的醫療及傷害保險。</li>
+<li>簽證被拒或必須停課時的<strong>退費規定</strong>。</li>
+</ul>
+
+<p>各城市生活費比較請見〈<a href="chi-phi-du-hoc-dai-loan.html">臺灣留學費用</a>〉。</p>
+
+<h2 id="tieu-chi-6-ho-tro-giay">標準 6：簽證與居留證文件協助</h2>
+
+<p>中心須提供：</p>
+
+<ul>
+<li>申請華語學習簽證所需的<strong>入學許可</strong>。</li>
+<li>申請及延長居留證所需的<strong>在學證明、註冊證明與出席紀錄</strong>。</li>
+</ul>
+
+<p>駐胡志明市臺北辦事處的華語學習簽證須知要求語言證明：<strong>TOCFL 第 1 級以上</strong>，或英語成績（TOEFL iBT 18、TOEIC 300、IELTS 2.5），或在越南就讀中文／英文相關科系且成績符合條件。請詢問中心是否有協助越南學員的經驗。</p>
+
+<h2 id="tieu-chi-7-phu-hop-muc">標準 7：是否符合你的目標</h2>
+
+<table>
+<thead><tr><th>目標</th><th>優先考慮</th></tr></thead>
+<tbody>
+<tr><td>之後進入同校大學部</td><td>你想就讀之大學附設的華語中心</td></tr><tr><td>快速取得 TOCFL</td><td>時數足夠的正規班、小班制、有模擬測驗</td></tr><tr><td>華語文獎學金（HES）</td><td>詳讀當年 HES 公告中對華語中心的條件</td></tr><tr><td>節省開支</td><td>生活費較低城市的中心</td></tr><tr><td>體驗大城市</td><td>臺北、新北</td></tr>
+</tbody>
+</table>
+
+<h2 id="hoc-o-dai-loan-nhanh-hon">在臺灣學習快多少？</h2>
+
+<p>詳細時數與學習計畫請見〈<a href="tocfl-cap-2-bao-lau-thi-dat.html">TOCFL 第 2 級要學多久？</a>〉</p>
+
+<p>依 SC-TOP 的學習時數架構，要達到 <strong>TOCFL 第 2 級</strong>：</p>
+
+<ul>
+<li>在華語地區學習：<strong>240–360 小時</strong>。</li>
+<li>在非華語地區學習：<strong>480–720 小時</strong>。</li>
+</ul>
+
+<p>以每週 15 小時計算，240–360 小時約為 <strong>16–24 週</strong>。這是依 SC-TOP 架構推算，並非任何中心的保證。</p>
+
+<h2 id="cau-hoi-nen-gui-email-cho">可以寫信詢問中心的問題</h2>
+
+<ol>
+<li>中心是否在教育部可境外招生名單上？</li>
+<li>正規班每週幾小時？每班幾人？</li>
+<li>未來 12 個月的開課日期？</li>
+<li>學費、報名費與退費規定？</li>
+<li>是否有宿舍或協助找房？</li>
+<li>出缺席規定與缺課計算方式？</li>
+<li>是否協助學員申請該校的學位課程？</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 教育部〈我國各大學校院附設華語文教學中心可境外招生一覽表〉（114 年 2 月 4 日版） (ws.moe.edu.tw)；內政部移民署外國學生線上申請居留須知（115 年 5 月 6 日版） (immigration.gov.tw)；教育部〈外國學生來臺就學辦法〉第 22、26 條 (edu.law.moe.gov.tw)；駐胡志明市臺北經濟文化辦事處華語學習簽證須知 (roc-taiwan.org)；SC-TOP 華語文能力測驗簡介（各級學習時數） (tocfl.edu.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("可以在大學以外的私人語言學校學習嗎？", "可以學習，但要申請華語學習簽證及以學習華語事由申請居留證，移民署要求中心須附設於經教育部認可之大學。報名前請仔細查核。"),
+  ("華語中心學員可以打工嗎？", "學員須取得工作許可才能打工，且華語生另有條件。接任何工作前，請先向中心詢問現行規定。"),
+  ("要透過顧問公司報名嗎？", "你可以直接向中心報名。若使用顧問服務，請參考〈如何選擇臺灣留學顧問公司〉。"),
+],
+},
+# New article (2026-12-30): dai-hoc-quoc-lap-dai-loan-va-ky-thuat-khac-gi
+{
+"slug": "dai-hoc-quoc-lap-dai-loan-va-ky-thuat-khac-gi",
+"title": "臺灣的一般大學與科技大學有什麼不同？該選哪一種？",
+"seo_title": "臺灣一般大學與科技大學的差異與選擇",
+"description": "臺灣有一般大學（學術導向）與科技大學（應用導向、連結產業）。比較培育目標、師資、實習與選校方式。",
+"category": "大學",
+"cat": "truong",
+"date": "2026-12-30",
+"image": "nycu-aerial",
+"image_alt": "從空中俯瞰新竹的陽明交通大學與清華大學校園",
+"takeaways": [
+  "臺灣高等教育分為兩大體系：一般大學，以及由科技大學、技術學院和專科學校組成的技職體系。",
+  "依教育部說明：技職體系教授應用科學與技術、培育實用專業人才；一般大學研究高深學術、培育專門人才。",
+  "2025–2026 學年，臺灣共有 139 所大專校院。",
+  "兩種學校的學士學位都是大學學位。請依職涯目標、科系與學習方式選擇，而不是看校名。",
+],
+"body": """
+<p class="lead">看臺灣學校名單時，越南學生常問：「科技大學」是不是比「大學」差？答案是：<strong>不是比較差，而是定位不同</strong>。本文依臺灣法規與教育部統計說明兩者的差異。</p>
+
+<h2 id="he-thong-dai-hoc-dai-loan">臺灣的大專校院包含哪些？</h2>
+
+<p>依教育部 114 學年度（2025–2026）統計報告的名詞解釋，大專校院包括：</p>
+
+<table>
+<thead><tr><th>學校類型</th><th>中文名稱</th><th>教育部所述定位</th></tr></thead>
+<tbody>
+<tr><td>大學</td><td>一般大學</td><td>研究高深學術、培育專門人才</td></tr><tr><td>獨立學院</td><td>獨立學院</td><td>同上</td></tr><tr><td>科技大學</td><td>科技大學</td><td>教授應用科學與技術、培育實用專業人才</td></tr><tr><td>技術學院</td><td>技術學院</td><td>同上</td></tr><tr><td>專科學校</td><td>專科學校</td><td>同上</td></tr>
+</tbody>
+</table>
+
+<p>同一份報告指出，2025–2026 學年大專校院共 <strong>139 所</strong>，比前一學年少 1 所，比 2020–2021 學年少 13 所。</p>
+
+<h2 id="luat-giao-duc-ky-thuat-va">〈技術及職業教育法〉怎麼規定？</h2>
+
+<p>〈技術及職業教育法〉將<strong>技專校院</strong>定義為<strong>專科學校、技術學院及科技大學</strong>。以下規定清楚呈現實務導向：</p>
+
+<ul>
+<li><strong>課程與產業連結。</strong>學校得與產業共同規劃專業課程；技專校院須依各部會公布的職能基準，<strong>每年檢討課程內容</strong>（第 11 條）。</li>
+<li><strong>實習。</strong>學校得依科系性質開設實習課程，包括校外實習（第 12 條）。</li>
+<li><strong>教師具業界經驗。</strong>專業科目或技術科目教師須具備<strong>一年以上</strong>與任教領域相關的<strong>業界實務工作經驗</strong>（第 25 條，本法施行前已任教者等情形除外）。</li>
+<li><strong>教師定期回到產業。</strong>專業科目教師<strong>每任教滿 6 年</strong>，應至相關產業進行研習或研究；技專校院教師的研習期間<strong>至少半年</strong>（第 26 條）。</li>
+</ul>
+
+<p>簡單來說：技職體系的設計就是要<strong>更貼近產業</strong>。</p>
+
+<h2 id="so-sanh-hai-loai-truong">兩類學校比較</h2>
+
+<table>
+<thead><tr><th>項目</th><th>一般大學</th><th>科技大學</th></tr></thead>
+<tbody>
+<tr><td>培育目標</td><td>學術、研究</td><td>應用、實作</td></tr><tr><td>課程</td><td>理論較多、基礎廣</td><td>連結職能基準，每年檢討</td></tr><tr><td>師資</td><td>以研究型教師為主</td><td>依法專業教師須具業界經驗</td></tr><tr><td>實習</td><td>視科系而定</td><td>法律鼓勵，相當普遍</td></tr><tr><td>適合對象</td><td>想讀碩博士、從事研究者</td><td>想早點就業、喜歡從實作中學習者</td></tr><tr><td>學位</td><td>學士、碩士、博士</td><td>部分學校設有學士、碩士、博士（例如北科大三種學制皆招生）</td></tr>
+</tbody>
+</table>
+
+<p><em>「適合對象」一列為作者依培育定位所做的判斷，並非法規。</em></p>
+
+<h2 id="hieu-lam-khoa-hoc-ky-thuat">誤解：「科技大學」＝比較弱的學校？</h2>
+
+<p>不對。技職體系中有許多強校，例如<strong>國立臺灣科技大學（臺科大）</strong>與<strong>國立臺北科技大學（北科大）</strong>。反過來說，一般大學的品質也不盡相同。</p>
+
+<p>評估學校時，請看：</p>
+
+<ul>
+<li><strong>公立或私立</strong>，是否經教育部認可。</li>
+<li>你要讀的<strong>具體科系品質</strong>，而不只是校名。</li>
+<li><strong>產學合作與就業率</strong>（可向學校索取數據）。</li>
+<li><strong>獎學金與費用。</strong>例如北科大招生頁面列出財力證明至少新臺幣 150,000 元，並為國際學生提供多種獎學金。</li>
+</ul>
+
+<p>另請參考〈<a href="top-truong-dai-hoc-dai-loan.html">臺灣頂尖大學</a>〉與〈<a href="danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html">大學與研究機構名單</a>〉。</p>
+
+<h2 id="nguong-tieng-trung-co-khac-khong">華語門檻有不同嗎？</h2>
+
+<p>依 SC-TOP 說明，教育部規定以華語授課的系所，應訂定華語文入學門檻，至少達 <strong>TOCFL 第 2 級（A2）</strong>，但<strong>國際專修部</strong>、<strong>新南向國際產學合作專班</strong>等另有規定的班別<strong>除外</strong>。</p>
+
+<p>申請簽證時，駐越南臺北辦事處（河內）要求：</p>
+
+<ul>
+<li>大學以上（華語授課）：TOCFL <strong>第 2 級以上</strong>。</li>
+<li><strong>專班</strong>（第一年修習華語）：TOCFL <strong>第 1 級以上</strong>。</li>
+</ul>
+
+<p>第一年修習華語的班別通常是學校依專案開設。報名前請仔細確認：是否經教育部核准、第一年學什麼、能否打工、畢業條件為何。詳見〈<a href="cac-he-du-hoc-dai-loan.html">臺灣留學學制</a>〉。</p>
+
+<h2 id="nen-chon-loai-truong-nao">該選哪一類學校？</h2>
+
+<p>問自己 4 個問題：</p>
+
+<ol>
+<li><strong>畢業後想做什麼？</strong>想立即投入工程、製造、服務業 → 技職體系是好選擇；想做研究、教學 → 一般大學較有優勢。</li>
+<li><strong>喜歡什麼學習方式？</strong>喜歡專題、實作、實習 → 技職體系；喜歡理論、大量閱讀 → 一般大學。</li>
+<li><strong>哪個科系？</strong>依作者觀察，醫學、法律、基礎科學等學術性強的科系多在一般大學；工程、管理、設計則兩類學校都有。請查詢各校的系所名單。</li>
+<li><strong>預算？</strong>比較具體學校的學費與獎學金。對國際學生而言，公立學校不一定便宜很多。例如 2026–2027 學年，臺大工學院學士班國際學生每學期 <strong>58,940 元</strong>（見〈<a href="hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc.html">臺灣大學學雜費</a>〉）。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 〈技術及職業教育法〉第 3、11、12、25、26 條，全國法規資料庫 (law.moj.gov.tw)；教育部 114 學年度（2025–2026）各級教育基本統計概況分析 (stats.moe.gov.tw)；SC-TOP 華語文能力測驗證書來臺就學用途 (tocfl.edu.tw)；駐越南臺北經濟文化辦事處學位生簽證須知 (roc-taiwan.org)；國立臺北科技大學國際學生招生頁面 (oia.ntut.edu.tw)；國立臺灣大學 115 學年度繳費標準 (ntuinfo.ntu.edu.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("科技大學的學位和一般大學一樣被承認嗎？", "兩者都在臺灣高等教育體系中授予學士、碩士、博士學位。回越南辦理學歷認證時，兩者都適用越南的相關程序。"),
+  ("讀科技大學後，可以到一般大學讀碩士嗎？", "可以。在臺灣大學畢業的國際學生，可依教育部及申請學校的規定，以臺灣的學位證書與成績單申請碩士班。"),
+  ("專科學校適合越南學生嗎？", "專科學校的學制低於大學。請仔細考量取得的學歷與升學條件。本文以大學階段為主。"),
+],
+},
+
 ]

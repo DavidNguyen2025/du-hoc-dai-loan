@@ -1351,5 +1351,986 @@ ARTICLES = [
   ("Is the deposit refundable?", "Refund conditions are set by each university's dorm rules. Ask when you move in and keep your receipt."),
   ("Can Mandarin center students live in dorms?", "It depends on the university. Ask the Mandarin center directly before enrolling and have a rental plan ready in case there is no space."),
 ],
+},# New article (2026-12-30): hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc
+{
+"slug": "hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc",
+"title": "University tuition in Taiwan for international students: how much do public and private universities differ?",
+"seo_title": "Taiwan University Tuition 2026–2027: Public vs Private for International Students",
+"description": "For international students, public universities in Taiwan are not much cheaper than private ones. 2026–2027: NTU NT$50,460–79,120, Yuan Ze NT$47,879–56,239 per semester.",
+"category": "Costs",
+"cat": "chi-phi",
+"date": "2026-12-30",
+"image": "ntu-library",
+"image_alt": "The red-brick main library of National Taiwan University (NTU)",
+"takeaways": [
+  "International students in Taiwan pay tuition under a separate fee schedule for foreign students, not the rate for Taiwanese students.",
+  "Under Ministry of Education rules, the fee schedule for foreign students may not be lower than that of private universities at the same level. So a public university is not much cheaper than many people expect.",
+  "2026–2027 figures: NTU (public) charges about NT$50,460–79,120 per semester for bachelor's programs; Yuan Ze (private) about NT$47,879–56,239 per semester.",
+  "Tuition varies a lot by field: medicine and engineering cost more than the social sciences.",
+],
+"body": """
+<p class="lead">Many Vietnamese parents assume that "public is cheap, private is expensive". In Taiwan that holds for local students, but <strong>not necessarily for international students</strong>. This article explains why and gives real tuition figures for the 2026–2027 academic year (academic year 115 in the Taiwanese calendar).</p>
+
+<h2 id="hoc-phi-dai-loan-gom-nhung">What does tuition in Taiwan include?</h2>
+
+<p>A Taiwanese university bill is usually split into:</p>
+
+<ul>
+<li><strong>Tuition (學費)</strong>: the teaching fee.</li>
+<li><strong>Miscellaneous fees (雜費)</strong>: facilities and activities.</li>
+<li>Together they are called <strong>tuition and miscellaneous fees (學雜費)</strong>, paid every semester. There are 2 semesters a year.</li>
+<li><strong>Credit fees (學分費)</strong>: charged in some programs (usually graduate programs, or when study is extended).</li>
+<li>Other items: insurance, Internet fee, new-student health check…</li>
+</ul>
+
+<p>When comparing universities, compare the <strong>total tuition and miscellaneous fees per semester</strong>, not just the "tuition" line.</p>
+
+<h2 id="vi-sao-truong-cong-khong-re">Why are public universities not much cheaper for international students?</h2>
+
+<p>Article 21 of the Regulations Regarding International Students Undertaking Studies in Taiwan (外國學生來臺就學辦法) splits foreign students into 3 groups for fees:</p>
+
+<ol>
+<li>Students admitted in the same way as Taiwanese students, <strong>recipients of the Taiwan Scholarship of the Ministry of Foreign Affairs</strong> recommended by a representative office, and holders of <strong>permanent residence</strong> in Taiwan: pay the <strong>Taiwanese student rate</strong>.</li>
+<li>Students admitted under an <strong>educational cooperation agreement</strong>: pay as set in the agreement.</li>
+<li><strong>All other foreign students</strong> (most Vietnamese students): pay the university's <strong>fee schedule for foreign students</strong>, which <strong>may not be lower than the rate of private universities at the same level</strong>.</li>
+</ol>
+
+<p>As a result, public universities often charge international students nearly double the local rate, bringing tuition up to private-university levels.</p>
+
+<h2 id="vi-du-1-dai-hoc-quoc">Example 1: National Taiwan University (NTU) – public</h2>
+
+<p>According to NTU's 2026–2027 fee schedule (approved on 26 May 2026), tuition and miscellaneous fees per semester for <strong>international bachelor's students admitted from academic year 2011 onward</strong> are (NT$):</p>
+
+<table>
+<thead><tr><th>Field</th><th>International students</th><th>Taiwanese students (for comparison)</th></tr></thead>
+<tbody>
+<tr><td>Liberal Arts, Social Sciences, Law</td><td>50,460</td><td>25,230</td></tr><tr><td>Science, Bio-Resources &amp; Agriculture</td><td>58,520</td><td>29,260</td></tr><tr><td>Engineering, EECS, Design &amp; Innovation, Public Health</td><td>58,940</td><td>29,470</td></tr><tr><td>Medicine (School of Medicine – MD program)</td><td>79,120</td><td>39,560</td></tr>
+</tbody>
+</table>
+
+<p>International students pay <strong>about twice</strong> the local rate. Only <strong>Taiwan Scholarship (MOFA) recipients</strong> and permanent residents pay the local rate.</p>
+
+<h2 id="vi-du-2-dai-hoc-yuan">Example 2: Yuan Ze University – private</h2>
+
+<p>According to Yuan Ze University's 2026–2027 fee schedule for <strong>foreign students</strong> (Taoyuan), per semester (including NT$199 insurance):</p>
+
+<table>
+<thead><tr><th>College</th><th>First year</th><th>Years 2–4</th></tr></thead>
+<tbody>
+<tr><td>Engineering, Informatics, Electrical &amp; Communication Engineering</td><td>56,239</td><td>55,729</td></tr><tr><td>Management</td><td>49,109</td><td>48,599</td></tr><tr><td>Humanities</td><td>48,389</td><td>47,879</td></tr><tr><td>Health &amp; Nursing</td><td>56,239</td><td>55,729</td></tr>
+</tbody>
+</table>
+
+<h2 id="so-sanh-nhanh-cong-lap-va">Quick comparison: public vs private</h2>
+
+<table>
+<thead><tr><th>Field</th><th>NTU (public)</th><th>Yuan Ze (private)</th></tr></thead>
+<tbody>
+<tr><td>Engineering / IT</td><td>58,940</td><td>56,239 (first year)</td></tr><tr><td>Humanities / Social sciences</td><td>50,460</td><td>48,389 (first year)</td></tr>
+</tbody>
+</table>
+
+<p><strong>Bottom line:</strong> in this example the gap between a top public university and a private one is only about <strong>NT$2,000–3,000 per semester</strong>. Don't pick a university just because "public must be cheaper". Compare <strong>program quality, scholarships and the city's living costs</strong>.</p>
+
+<p><em>Note: these are just two examples. Other universities may charge more or less. Always check the official fee schedule of your university for your year of entry.</em></p>
+
+<h2 id="hoc-phi-ca-khoa-cu-nhan">How much does a full bachelor's degree cost?</h2>
+
+<p>Example: Engineering at NTU at the 2026–2027 rate:</p>
+
+<ul>
+<li>1 semester: NT$58,940</li>
+<li>1 year (2 semesters): <strong>NT$117,880</strong></li>
+<li>4 years: about <strong>NT$471,520</strong>, before any fee adjustments over the years.</li>
+</ul>
+
+<p>On top of tuition you need to budget for <strong>dorms, food, health insurance, books and transport</strong>. See <a href="chi-phi-du-hoc-dai-loan.html">Cost of studying in Taiwan</a> and use the <a href="../tinh-chi-phi.html">cost calculator</a> to estimate your total budget.</p>
+
+<h2 id="cach-giam-hoc-phi">How to reduce tuition</h2>
+
+<ul>
+<li><strong>University scholarships.</strong> Many universities waive tuition for strong international students. For example, NTNU's International Student Scholarship waives tuition and miscellaneous fees for the first year of a bachelor's program, and NTNU requires you to apply <strong>together with your admission application</strong>.</li>
+<li><strong>Taiwan MOE Scholarship.</strong> According to NTNU's scholarship page, the MOE scholarship includes a <strong>monthly stipend</strong> (NT$15,000 for bachelor's, NT$20,000 for master's and PhD) and a <strong>partial tuition waiver</strong> each semester.</li>
+<li><strong>Choose a field that fits your budget.</strong> At the same university, social sciences cost less than engineering or medicine.</li>
+</ul>
+
+<p>See <a href="hoc-bong-du-hoc-dai-loan.html">Scholarships to study in Taiwan</a> and <a href="hoc-bong-cua-truong-dai-hoc-dai-loan.html">University scholarships in Taiwan</a> for more.</p>
+
+<h2 id="nhung-diem-de-nham">Common mistakes</h2>
+
+<ul>
+<li><strong>Reading the wrong line.</strong> Taiwanese fee tables often have many lines: local students, overseas Chinese students, international students, students admitted before a certain year. Find the line for <strong>國際學位生 / 外籍生 (international students)</strong>.</li>
+<li><strong>Confusing semester and year.</strong> Figures in the table are <strong>per semester</strong>. Multiply by 2 for a year.</li>
+<li><strong>Forgetting extra fees.</strong> Credit fees, insurance, Internet… small on their own, but they add up.</li>
+<li><strong>Using the wrong exchange rate.</strong> Tuition is charged in NT$. Use your bank's rate at the time of payment.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Ministry of Education, Taiwan – Regulations Regarding International Students Undertaking Studies in Taiwan, Article 21 (edu.law.moe.gov.tw); National Taiwan University – Fee schedule, academic year 115 (2026–2027), bachelor's programs (ntuinfo.ntu.edu.tw); Yuan Ze University – Tuition and fees, academic year 115 (foreign and mainland students) (yzu.edu.tw); National Taiwan Normal University – Scholarships for international students (bds.oia.ntnu.edu.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Can Vietnamese students pay the same tuition as Taiwanese students?", "Yes, if they fall into a group allowed under Article 21: for example Taiwan Scholarship (MOFA) recipients recommended by a representative office, or permanent residents. Most self-funded students pay the foreign-student fee schedule."),
+  ("Does tuition rise every year?", "Universities publish their fee schedule for each academic year. The tables in this article are for 2026–2027. When planning for 4 years, set aside a buffer for possible adjustments."),
+  ("When is tuition paid?", "Usually before or at registration each semester. The university issues the bill through its system. Ask the international office how to pay from abroad for your first semester."),
+],
 },
+# New article (2026-12-30): hoc-thac-si-tai-dai-loan
+{
+"slug": "hoc-thac-si-tai-dai-loan",
+"title": "Master's degree in Taiwan for September 2027: documents, deadlines and scholarships",
+"seo_title": "Master's in Taiwan, Fall 2027: Application Documents, Deadlines & Scholarships",
+"description": "How to apply for a master's degree in Taiwan for September 2027: application windows at NCKU, NCCU and Taipei Tech, required documents, visa language requirements and scholarships.",
+"category": "Programs",
+"cat": "chuong-trinh",
+"date": "2026-12-30",
+"image": "ncku-campus",
+"image_alt": "Lawn and old trees on the National Cheng Kung University campus, Tainan",
+"takeaways": [
+  "International students apply directly to each university; there is no joint entrance exam. Each university has its own online portal and deadline.",
+  "For September 2027, many universities have opened applications: NCKU 11 Dec 2026 – 3 Mar 2027; Taipei Tech 1 Dec 2026 – 10 Mar 2027; NCCU 19 Jan 2027 – 4 Mar 2027.",
+  "A master's application usually includes: bachelor's degree, transcripts, study plan, CV/autobiography, recommendation letters, proof of finances and language certificates.",
+  "For the student visa, the Taipei Economic and Cultural Office in Hanoi requires TOCFL Level 2 (Chinese-taught programs) or a minimum English score (English-taught programs).",
+],
+"body": """
+<p class="lead">A master's degree is a popular choice for Vietnamese students in Taiwan: it is short (NCKU's master's scholarship, for example, runs for at most 2 years), many programs are taught in English, and graduates can stay on to work. This guide helps you prepare for <strong>September 2027 entry</strong>, based on the universities' official announcements.</p>
+
+<h2 id="ai-duoc-nop-ho-so-dien">Who can apply as an international student?</h2>
+
+<p>Under the Ministry of Education's Regulations Regarding International Students Undertaking Studies in Taiwan, people who <strong>hold a foreign nationality and have never held ROC (Taiwan) nationality</strong> may apply directly to universities as international students.</p>
+
+<p>Key points:</p>
+
+<ul>
+<li>You may use this channel to enter Taiwan for study <strong>only once</strong>. However, once you have <strong>completed a degree</strong> at a university, you may apply for <strong>master's level or above</strong> under each university's rules.</li>
+<li>If you graduated from a university <strong>in Taiwan</strong>, use your Taiwanese diploma and transcript to apply for a master's.</li>
+<li>Foreign students <strong>may not enroll</strong> in evening-only, weekend-only or in-service master's classes, unless they already hold legal residence in Taiwan or the class has been specially approved by the Ministry of Education.</li>
+</ul>
+
+<h2 id="lich-nop-ho-so-ky-thang">Application windows for September 2027</h2>
+
+<table>
+<thead><tr><th>University</th><th>Applications</th><th>Results</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>National Cheng Kung University (NCKU)</td><td>11 Dec 2026 – 3 Mar 2027</td><td>25 May 2027 (admission and scholarship results)</td><td>Admission letters sent in late June 2027</td></tr><tr><td>National Taipei University of Technology (Taipei Tech)</td><td>1 Dec 2026 – 10 Mar 2027</td><td>Late April 2027</td><td>Semester starts early September 2027</td></tr><tr><td>National Chengchi University (NCCU)</td><td>19 Jan 2027 – 4 Mar 2027 (5:00 pm Taiwan time)</td><td>—</td><td>Incomplete applications after 23 Mar 2027 are treated as invalid</td></tr>
+</tbody>
+</table>
+
+<p>Other universities usually follow a similar timeline (December to March). Check the International Admission page of your chosen university for exact dates.</p>
+
+<p><strong>Note:</strong> at NCKU, each applicant may create <strong>only one account</strong> and choose <strong>up to 3 departments</strong>. At Taipei Tech, each applicant may choose <strong>up to 2 programs</strong>. Taipei Tech stresses that <strong>paying the fee is not the same as submitting</strong>: you must click the final submission before the deadline.</p>
+
+<h2 id="ho-so-thac-si-gom-nhung">What documents does a master's application need?</h2>
+
+<p>The list below combines NCKU's and Taipei Tech's admission pages. Departments may ask for more.</p>
+
+<table>
+<thead><tr><th>Document</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Online application form</td><td>Filled in on the university's admission portal</td></tr><tr><td>Bachelor's diploma</td><td>English/Chinese translation; may need legalization</td></tr><tr><td>Official transcript</td><td>For the full bachelor's program</td></tr><tr><td>Study plan</td><td>Required by Taipei Tech for master's applicants</td></tr><tr><td>CV / autobiography</td><td>Your studies, experience and why you chose the field</td></tr><tr><td>Recommendation letters</td><td>NCKU: <strong>at least 2</strong>; Taipei Tech: <strong>1</strong></td></tr><tr><td>Proof of financial support</td><td>Taipei Tech: at least <strong>NT$150,000</strong></td></tr><tr><td>Language certificate</td><td>As required by each department</td></tr><tr><td>Self-introduction video</td><td>Required by Taipei Tech</td></tr><tr><td>Declaration</td><td>NCKU has its own form</td></tr>
+</tbody>
+</table>
+
+<p><strong>Recommendation letters at NCKU</strong> can be submitted in 3 ways: you upload them yourself; your recommenders upload them via the link in the notification email; or your recommenders email them directly to the university.</p>
+
+<p><strong>Tip:</strong> Taipei Tech recommends having all documents ready <strong>at least two weeks before the deadline</strong>, because notarized documents can take several weeks. For Vietnamese applicants, also allow time to translate and legalize your degree.</p>
+
+<h2 id="yeu-cau-ngoai-ngu-khi-xin">Language requirements for the visa</h2>
+
+<p>Besides the university's requirements, the Taipei Economic and Cultural Office in Hanoi requires the following for a student visa:</p>
+
+<table>
+<thead><tr><th>Program</th><th>Minimum for the visa</th></tr></thead>
+<tbody>
+<tr><td>Taught in Chinese</td><td>TOCFL <strong>Level 2 or above</strong></td></tr><tr><td>Taught in English</td><td>TOEFL iBT 26 / pBT 385, or TOEIC 375, or IELTS 3.0</td></tr>
+</tbody>
+</table>
+
+<p>These are visa minimums. <strong>Department requirements are usually much higher.</strong> Read the admission announcement of your department carefully.</p>
+
+<h2 id="hoc-bong-nop-kem-ho-so">Scholarships reviewed with your admission application</h2>
+
+<p>An important difference: many university scholarships are <strong>reviewed together with your admission application</strong>, with no separate round.</p>
+
+<ul>
+<li><strong>NCKU</strong> – Distinguished International Student Scholarship (for new students from 2026–2027): master's students receive a <strong>waiver of tuition and miscellaneous fees</strong> (including basic credit fees) and a <strong>monthly stipend set by each college</strong>. No separate form is needed; master's applicants must attend an <strong>interview</strong> with the department (in person or online). Recipients who defer enrollment <strong>lose the scholarship</strong>.</li>
+<li><strong>NCKU</strong> also notes that, as a general principle, Taiwan government scholarships and NCKU scholarships <strong>may not be received concurrently</strong>.</li>
+<li><strong>Taipei Tech</strong>: some scholarships require <strong>applying at the same time as admission</strong>.</li>
+<li><strong>Taiwan MOE Scholarship</strong>: applied for through the Taipei office in Vietnam. In 2026 the Ho Chi Minh City office accepted applications from 1 Feb to 31 Mar 2026; the 2027 schedule has yet to be announced. See <a href="hoc-bong-du-hoc-dai-loan.html">Scholarships to study in Taiwan</a> and <a href="hoc-bong-cua-truong-dai-hoc-dai-loan.html">University scholarships in Taiwan</a>.</li>
+</ul>
+
+<h2 id="lo-trinh-goi-y-cho-ky">Suggested timeline for September 2027</h2>
+
+<table>
+<thead><tr><th>When</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Dec 2026 – Jan 2027</td><td>Shortlist 3–5 universities, read the admission announcements; contact your referees</td></tr><tr><td>Jan – Feb 2027</td><td>Finish your study plan and CV; translate and legalize your diploma and transcript</td></tr><tr><td>Before each deadline (March 2027)</td><td>Apply online, pay the fee, click final submission</td></tr><tr><td>Apr – May 2027</td><td>Interviews (if any), results</td></tr><tr><td>Jun – Jul 2027</td><td>Receive the admission letter, health check, visa application</td></tr><tr><td>Aug – Sep 2027</td><td>Fly to Taiwan, enroll, apply for your ARC within 30 days</td></tr>
+</tbody>
+</table>
+
+<p>See <a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">Study in Taiwan roadmap for September 2027</a> for a detailed schedule.</p>
+
+<h2 id="co-nen-lien-he-giao-su">Should you contact a professor first?</h2>
+
+<p>A research master's needs a <strong>thesis advisor</strong>. At NCKU, the doctoral scholarship for students admitted in 2024–2026 included a stipend portion <strong>contributed by the advisor</strong>, which shows how important the advisor's role is. In the author's experience, sending a short email introducing yourself and your research interests to a suitable professor is worthwhile, especially in engineering and science. It is not a requirement in the official sources used for this article.</p>
+
+<p>In your email, mention which of the professor's papers you have read, why you are interested, and attach your CV. Don't send the same message to many professors at once.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> NCKU – International admission schedule, Fall 2027 / Spring 2028 (oia.ncku.edu.tw); NCKU – How to apply (recommendation letters, forms) (oia.ncku.edu.tw); NCKU – Scholarships for international students (updated 16 Dec 2026) (oia.ncku.edu.tw); NCCU – International student application process 2027 (nccuadmission.nccu.edu.tw); Taipei Tech – International admission page (dates, documents) (oia.ntut.edu.tw); Ministry of Education, Taiwan – Regulations Regarding International Students Undertaking Studies in Taiwan, Articles 2, 4, 8, 10 (edu.law.moe.gov.tw); Taipei Economic and Cultural Office in Vietnam – Student visa guide for degree programs (roc-taiwan.org); Taipei Economic and Cultural Office in Ho Chi Minh City – Taiwan (MOE) Scholarship 2026 (roc-taiwan.org); National Immigration Agency – Online residence application guide for foreign students (apply within 30 days of entry) (immigration.gov.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Is there an entrance exam?", "For international applicants, universities mainly review documents. Some departments add an interview (such as the scholarship interview at NCKU). The department's announcement will say so."),
+  ("Can I apply with an average bachelor's GPA?", "The sources used here do not set a common minimum GPA. Applications are assessed as a whole: grades, study plan, recommendation letters, experience. If your grades are low, make up for them with a convincing study plan and relevant experience."),
+  ("Can I stay in Taiwan to work after a master's?", "Yes, there are routes for international graduates to stay, look for work and work. See Staying in Taiwan to work after graduation."),
+],
+},
+# New article (2026-12-30): hoc-bong-cua-truong-dai-hoc-dai-loan
+{
+"slug": "hoc-bong-cua-truong-dai-hoc-dai-loan",
+"title": "University scholarships in Taiwan for international students: what types exist and how to apply",
+"seo_title": "Taiwan University Scholarships for International Students: How to Apply",
+"description": "Scholarships awarded by Taiwanese universities themselves: tuition waivers and monthly stipends. NCKU and NTNU examples for 2026–2027, how they are reviewed with your application, and how to keep them.",
+"category": "Scholarships",
+"cat": "hoc-bong",
+"date": "2026-12-30",
+"image": "ntnu-campus",
+"image_alt": "Main campus buildings of National Taiwan Normal University (NTNU), Taipei",
+"takeaways": [
+  "Besides the Ministry of Education (MOE) and Ministry of Foreign Affairs scholarships, Taiwanese universities award their own scholarships to international students. MOE rules allow universities to fund scholarships from their own budgets.",
+  "Common forms: tuition (and miscellaneous fee) waivers and monthly stipends.",
+  "Many university scholarships are reviewed together with your admission application, with no separate form. Apply late and you lose the scholarship chance too.",
+  "You usually cannot hold a Taiwan government scholarship and a university scholarship at the same time (NCKU's rule, for example).",
+],
+"body": """
+<p class="lead">When people say "scholarships to study in Taiwan", most think only of the MOE or ICDF scholarships. In fact, the number of scholarships <strong>awarded by the universities themselves</strong> is significant, and the way to apply is different. This article explains how they work and gives concrete examples from universities' official pages.</p>
+
+<h2 id="co-so-phap-ly">Legal basis</h2>
+
+<p>Article 15 of the Regulations Regarding International Students Undertaking Studies in Taiwan states:</p>
+
+<ul>
+<li>The Ministry of Education may <strong>establish, or help universities establish,</strong> scholarships for outstanding foreign students.</li>
+<li>Universities <strong>may allocate their own funds</strong> to establish scholarships and grants for foreign students.</li>
+</ul>
+
+<p>So each university has its own scholarship rules, amounts and conditions.</p>
+
+<h2 id="vi-du-1-dai-hoc-quoc">Example 1: National Cheng Kung University (NCKU)</h2>
+
+<p>According to NCKU's scholarship page for international students (updated 16 Dec 2026):</p>
+
+<h3>Distinguished International Student Scholarship (new students from 2026–2027)</h3>
+
+<table>
+<thead><tr><th>Level</th><th>Benefits</th></tr></thead>
+<tbody>
+<tr><td>Bachelor's</td><td><strong>Tuition waiver</strong>; monthly stipend set by each college</td></tr><tr><td>Master's, PhD</td><td><strong>Waiver of tuition and miscellaneous fees</strong> (including basic credit fees); monthly stipend set by each college</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>No separate application form.</strong> The admissions committee reviews your admission documents to decide the first-year scholarship.</li>
+<li><strong>Master's and PhD</strong> applicants must attend an <strong>interview</strong> with the department (in person or online).</li>
+<li>From the second year, you may <strong>apply for renewal</strong> under the college's conditions.</li>
+<li>Recipients who <strong>defer enrollment</strong> lose the scholarship. Holders of an ARC for <strong>employment</strong> purposes are not eligible.</li>
+</ul>
+
+<h3>Elite Doctoral Scholarship (from 2026–2027)</h3>
+
+<ul>
+<li>For full-time doctoral students in years 1–4.</li>
+<li><strong>Full waiver of tuition and miscellaneous fees</strong> (including basic credit fees) and a <strong>monthly stipend of up to NT$25,000</strong>.</li>
+</ul>
+
+<p><strong>Timeline:</strong> for September 2027, NCKU accepts applications from <strong>11 Dec 2026 to 3 Mar 2027</strong> and announces <strong>admission and scholarship results on 25 May 2027</strong>.</p>
+
+<p><strong>NCKU's note:</strong> as a general principle, Taiwan government scholarships and NCKU scholarships <strong>may not be received concurrently</strong>. Distinguished International Student Scholarship recipients may still receive departmental scholarships. A scholarship <strong>does not guarantee</strong> admission; you still go through the admission review.</p>
+
+<h2 id="vi-du-2-dai-hoc-su">Example 2: National Taiwan Normal University (NTNU)</h2>
+
+<p>According to the scholarship page of NTNU's Office of International Affairs:</p>
+
+<h3>NTNU International Student Scholarship</h3>
+
+<ul>
+<li><strong>Who:</strong> first-year degree students who have <strong>not been awarded</strong> a scholarship by a Taiwan government institution.</li>
+<li><strong>Benefits:</strong><ul><li>Bachelor's: <strong>waiver of tuition and miscellaneous fees</strong> each semester for <strong>one academic year</strong>.</li><li>Master's: waiver of baseline tuition and basic credit fees for one academic year.</li><li>PhD: waived in the first year; the second and third years may continue on the department's recommendation.</li></ul></li>
+<li><strong>How to apply:</strong> apply <strong>together with your admission application</strong> through the international student channel. <strong>The scholarship deadline is the same as the admission deadline.</strong></li>
+<li><strong>Selection:</strong> each department decides who receives it.</li>
+<li><strong>Note:</strong> the scholarship is revoked if you do not register, defer admission, suspend your studies, are expelled or transfer out. If you stop partway, you must <strong>return</strong> the waived fees in proportion to the time actually studied.</li>
+</ul>
+
+<h2 id="vi-du-3-dai-hoc-khoa">Example 3: National Taipei University of Technology (Taipei Tech)</h2>
+
+<p>Taipei Tech's admission page says the university offers <strong>several scholarships</strong> for international students, and <strong>some require applying at the same time as admission</strong>. For September 2027, applications run from <strong>1 Dec 2026 to 10 Mar 2027</strong>.</p>
+
+<h2 id="so-sanh-nhanh-cac-loai-hoc">Quick comparison</h2>
+
+<table>
+<thead><tr><th>Criteria</th><th>University scholarship</th><th>MOE scholarship</th></tr></thead>
+<tbody>
+<tr><td>Where to apply</td><td>The university's admission portal</td><td>The Taipei office in Vietnam</td></tr><tr><td>When</td><td>Together with the admission application</td><td>Separate round (2026: 1 Feb – 31 Mar)</td></tr><tr><td>Typical benefits</td><td>Tuition waiver, sometimes a stipend</td><td>Monthly stipend + partial tuition support</td></tr><tr><td>Duration</td><td>Often 1 year, renewable on review</td><td>By degree level (e.g. up to 4 years for bachelor's)</td></tr><tr><td>Holding both</td><td>Usually not allowed with a government scholarship</td><td>—</td></tr>
+</tbody>
+</table>
+
+<p><em>MOE scholarship details are from NTNU's scholarship page (NT$15,000/month for bachelor's, NT$20,000/month for master's and PhD, plus a partial tuition waiver). See <a href="hoc-bong-du-hoc-dai-loan.html">Scholarships to study in Taiwan</a> for details.</em></p>
+
+<h2 id="lam-sao-tang-co-hoi-nhan">How to improve your chances</h2>
+
+<ol>
+<li><strong>Apply early and completely.</strong> Because scholarships are reviewed with your admission file, a missing document can cost you both.</li>
+<li><strong>Read the scholarship rules</strong>, especially the part on holding more than one scholarship.</li>
+<li><strong>Write a clear study plan.</strong> Departments decide awards, so show that you fit the department.</li>
+<li><strong>Prepare for the interview</strong> (for graduate programs): your research interests and why you chose the department.</li>
+<li><strong>Stand-out achievements:</strong> grades, language certificates, awards, research.</li>
+<li><strong>Keep the renewal conditions.</strong> Many scholarships cover only the first year and are renewed based on your results.</li>
+</ol>
+
+<h2 id="nhung-hieu-lam-hay-gap">Common misconceptions</h2>
+
+<ul>
+<li><strong>"A scholarship means I'm admitted."</strong> Wrong. NCKU states clearly that a scholarship does not guarantee admission.</li>
+<li><strong>"The more scholarships at once, the better."</strong> This may break the rules, leading to revocation and repayment.</li>
+<li><strong>"I can defer a year and keep the scholarship."</strong> Both NCKU and NTNU state that deferring enrollment cancels the scholarship.</li>
+</ul>
+
+<p>See also <a href="hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc.html">University tuition in Taiwan</a> to see how much a tuition waiver is worth.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> NCKU – Scholarships for international students (updated 16 Dec 2026) (oia.ncku.edu.tw); NCKU – International admission schedule, Fall 2027 (oia.ncku.edu.tw); NTNU – Scholarships for international students (bds.oia.ntnu.edu.tw); Taipei Tech – International admission page (oia.ntut.edu.tw); Ministry of Education, Taiwan – Regulations Regarding International Students Undertaking Studies in Taiwan, Article 15 (edu.law.moe.gov.tw); Taipei Economic and Cultural Office in Ho Chi Minh City – Taiwan (MOE) Scholarship 2026 (roc-taiwan.org). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Do university scholarships need a separate application?", "It depends. NCKU decides scholarships from your admission file with no separate form. NTNU requires you to apply for the scholarship at the same time through the admission channel. Read the \"Scholarship\" section of each university's admission announcement."),
+  ("Does a tuition waiver cover the dorm?", "The benefits in the sources used here only mention tuition/miscellaneous fee waivers and stipends. Dorms and insurance are not listed, so plan to pay for them yourself and check with the university."),
+  ("If I already have the MOE scholarship, can I also get a university scholarship?", "At NCKU, as a general principle, no. NTNU also only considers students who have not received a Taiwan government scholarship."),
+],
+},
+# New article (2026-12-30): cau-truc-de-thi-tocfl-nghe-doc
+{
+"slug": "cau-truc-de-thi-tocfl-nghe-doc",
+"title": "TOCFL listening and reading test format: what each band covers and which level to take for study in Taiwan",
+"seo_title": "TOCFL Listening & Reading Test Format: Bands A, B, C and Choosing a Level",
+"description": "What sections are in the TOCFL listening and reading tests, how many questions, how long? How the 80-point scale works, suggested study hours, and the TOCFL level needed for a Taiwan student visa.",
+"category": "Chinese",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "lantern",
+"image_alt": "Hundreds of sky lanterns rising at the Pingxi Sky Lantern Festival",
+"takeaways": [
+  "The TOCFL listening and reading tests are organized by band: Band A (Levels 1–2), Band B (Levels 3–4), Band C (Levels 5–6). There is also a Novice band for beginners.",
+  "The listening and reading tests each have 50 questions and take about 60 minutes.",
+  "Results are given as scale scores, up to 80. You sit one band, and your result shows whether you reached the lower or higher level of that band.",
+  "For a student visa for bachelor's study or above taught in Chinese, the Taipei office in Ho Chi Minh City requires TOCFL Level 2 or above.",
+],
+"body": """
+<p class="lead">Our overview <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">What is TOCFL?</a> introduced the levels and test locations. This article goes deeper: <strong>what the test looks like</strong>, <strong>how many questions each part has</strong>, and <strong>which band to register for</strong> so you don't waste money and effort. The information comes from official materials of the <strong>Steering Committee for the Test Of Proficiency – Huayu (SC-TOP)</strong> and Taiwan's <strong>Ministry of Education</strong>.</p>
+
+<h2 id="khung-cap-do-tocfl-va-cefr">TOCFL levels and CEFR</h2>
+
+<p>According to the Ministry of Education's table, TOCFL has 4 bands and 8 levels in total:</p>
+
+<table>
+<thead><tr><th>Band</th><th>Level</th><th>CEFR equivalent</th></tr></thead>
+<tbody>
+<tr><td>Novice</td><td>Novice 1, Novice 2</td><td>Pre-A1</td></tr><tr><td>Band A</td><td>Level 1 (Entry)</td><td>A1</td></tr><tr><td>Band A</td><td>Level 2 (Basic)</td><td>A2</td></tr><tr><td>Band B</td><td>Level 3 (Advanced)</td><td>B1</td></tr><tr><td>Band B</td><td>Level 4 (High-Intermediate)</td><td>B2</td></tr><tr><td>Band C</td><td>Level 5 (Proficiency)</td><td>C1</td></tr><tr><td>Band C</td><td>Level 6 (Mastery)</td><td>C2</td></tr>
+</tbody>
+</table>
+
+<p><strong>Key point:</strong> you <strong>do not register for "Level 2"</strong>. You register for <strong>Band A</strong>. If your score reaches the higher threshold you are certified at Level 2; if only the lower one, Level 1. That's why choosing the right band matters.</p>
+
+<h2 id="bai-thi-nghe-tocfl-listening">TOCFL Listening</h2>
+
+<p><strong>Band A – 4 sections, 50 questions, about 60 minutes:</strong></p>
+
+<ol>
+<li><strong>Picture Description</strong> – listen to a sentence and choose the matching picture.</li>
+<li><strong>Single-round Dialogue</strong> (picture options).</li>
+<li><strong>Multiple-round Dialogue</strong> (picture options).</li>
+<li><strong>Dialogue</strong> (text options).</li>
+</ol>
+
+<p>The first three sections have 3 options per question. Section 4 has 4 options.</p>
+
+<p><strong>Band B and Band C – 2 sections, 50 questions, about 60 minutes:</strong></p>
+
+<ol>
+<li><strong>Dialogue</strong> (text options).</li>
+<li><strong>Monologue</strong> (short talks or lectures; text options).</li>
+</ol>
+
+<p>All questions have 4 options.</p>
+
+<h2 id="bai-thi-doc-tocfl-reading">TOCFL Reading</h2>
+
+<p><strong>Band A – 5 sections, 60 minutes:</strong></p>
+
+<ol>
+<li>Sentence Comprehension.</li>
+<li>Picture Description.</li>
+<li>Gap Filling.</li>
+<li>Paragraph Completion.</li>
+<li>Reading Comprehension.</li>
+</ol>
+
+<p>There are <strong>40 three-option questions</strong>, <strong>5 four-option questions</strong> and <strong>5 matching questions</strong>.</p>
+
+<p><strong>Band B and Band C – 2 sections, 50 four-option questions, 60 minutes:</strong></p>
+
+<ol>
+<li>Gap Filling.</li>
+<li>Reading Comprehension.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Expert note:</strong> Band A uses lots of <strong>pictures</strong>, which suits beginners. From Band B on, everything is <strong>text</strong> and passages are longer. Many students reach Level 2 fairly easily but stumble at Band B because of reading speed. Start practising long texts early.</p></div>
+
+<h2 id="cach-tinh-diem">How scoring works</h2>
+
+<ul>
+<li>TOCFL uses <strong>scale scores</strong>, with a <strong>maximum of 80</strong> for each skill.</li>
+<li>Scale scores are calculated with a statistical model (the Rasch model) based on <strong>item difficulty</strong> and <strong>how many questions you answer correctly</strong>. So a slightly harder or easier test form does not shift your score much.</li>
+<li>Each level has its own <strong>pass threshold</strong> for listening and reading. Thresholds are published in SC-TOP's materials. Check the latest table on the official site before your test.</li>
+</ul>
+
+<h2 id="can-hoc-bao-nhieu-gio-cho">How many hours of study per level?</h2>
+
+<p>SC-TOP gives <strong>reference</strong> study hours, which differ depending on whether you study <strong>in a Chinese-speaking region</strong> (such as Taiwan) or <strong>outside one</strong> (such as Vietnam):</p>
+
+<table>
+<thead><tr><th>Level</th><th>In a Chinese-speaking region</th><th>Outside a Chinese-speaking region</th></tr></thead>
+<tbody>
+<tr><td>Level 1 (A1)</td><td>120–240 hours</td><td>240–480 hours</td></tr><tr><td>Level 2 (A2)</td><td>240–360 hours</td><td>480–720 hours</td></tr><tr><td>Level 3 (B1)</td><td>360–480 hours</td><td>720–960 hours</td></tr><tr><td>Level 4 (B2)</td><td>480–960 hours</td><td>960–1,920 hours</td></tr><tr><td>Level 5 (C1)</td><td>960–1,920 hours</td><td>1,920–3,840 hours</td></tr><tr><td>Level 6 (C2)</td><td>Over 1,920 hours</td><td>Over 3,840 hours</td></tr>
+</tbody>
+</table>
+
+<p>Example: studying in Vietnam for 6 hours a week, reaching Level 2 (480–720 hours) takes about <strong>1.5–2.3 years</strong>. Studying more intensively at a Mandarin center in Taiwan is considerably faster. A week-by-week plan is in <a href="tocfl-cap-2-bao-lau-thi-dat.html">How long does it take to reach TOCFL Level 2?</a></p>
+
+<h2 id="chon-band-nao-cho-dung-muc">Which band fits your goal?</h2>
+
+<p><strong>1. Student visa for a Chinese-taught degree program</strong> According to the degree-program student visa guide of the Taipei office in Ho Chi Minh City:</p>
+
+<ul>
+<li><strong>Bachelor's degree or above</strong>: <strong>TOCFL Level 2 or above</strong> → register for <strong>Band A</strong> and aim for Level 2.</li>
+<li><strong>Bachelor's programs with a first-year Chinese language component</strong>: <strong>Level 1 or Level 2 and above</strong>, depending on Ministry of Education requirements.</li>
+</ul>
+
+<p><strong>2. Humanities, social sciences or Chinese-language majors</strong> SC-TOP's materials cite research findings: to study <strong>Chinese language/literature</strong> you should reach <strong>Level 5</strong>; other <strong>humanities</strong> majors should reach <strong>Level 4</strong>. Non-humanities departments set their own thresholds, and SC-TOP recommends at least <strong>Level 2</strong> for daily communication.</p>
+
+<p><strong>3. English-taught programs</strong> The visa may require an English certificate instead of TOCFL. Even so, a TOCFL level helps your scholarship application and daily life.</p>
+
+<p><strong>Rules of thumb for choosing a band:</strong></p>
+
+<ul>
+<li>If your practice tests show a "safe" Level 2: take <strong>Band A</strong>.</li>
+<li>If you are clearly past Level 2 and need Level 3–4: take <strong>Band B</strong>. Don't take Band A, because the highest you can get is Level 2.</li>
+<li>If unsure: find the <strong>sample tests</strong> on SC-TOP's official site (tocfl.edu.tw) and try them before registering.</li>
+</ul>
+
+<h2 id="meo-on-thi-theo-tung-phan">Study tips by section</h2>
+
+<ul>
+<li><strong>Band A listening:</strong> practise numbers, times, prices and directions. The pictures often "trap" you on small details.</li>
+<li><strong>Band A reading:</strong> learn <strong>vocabulary by topic</strong> and basic sentence patterns well. The matching section requires fast reading.</li>
+<li><strong>Band B:</strong> read news, notices and short emails. Listen to 1–2 minute talks and note the main points.</li>
+<li><strong>General:</strong> Taiwan uses <strong>traditional characters</strong> in daily life and study. If you learned simplified characters, get used to traditional ones early.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> SC-TOP – Test of Chinese as a Foreign Language brochure (TOCFL Listening &amp; Reading) (tocfl.edu.tw); Ministry of Education, Taiwan – TOCFL levels and CEFR correspondence (ws.moe.edu.tw); Taipei Economic and Cultural Office in Ho Chi Minh City – Student visa guide for degree programs (roc-taiwan.org). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("I took Band A but only reached Level 1. Do I have to retake it?", "If your goal is Level 2 (for example, for a bachelor's student visa), you need to retake the test and reach the Level 2 threshold."),
+  ("Why does this article only cover listening and reading?", "SC-TOP's official introduction describes the TOCFL listening and reading tests, and the listening-reading certificate is the one usually required for visas and admission. If a university asks for other skills, read its admission announcement carefully."),
+  ("Where can I take TOCFL in Vietnam, and how much does it cost?", "Dates, venues and fees in Vietnam are announced by the Taipei offices each year. See What is TOCFL? and the office's latest announcement."),
+],
+},
+# New article (2026-12-30): kham-suc-khoe-xin-visa-du-hoc-dai-loan
+{
+"slug": "kham-suc-khoe-xin-visa-du-hoc-dai-loan",
+"title": "Health check for a Taiwan student visa: where to go, how long it is valid, and what to watch out for",
+"seo_title": "Health Check for a Taiwan Student Visa: Designated Hospitals in Vietnam",
+"description": "The health certificate for a Taiwan student visa must follow the Taiwan Ministry of Health form, be issued by a designated hospital and be valid for 3 months. Hospital lists and tips.",
+"category": "Visas & Documents",
+"cat": "visa",
+"date": "2026-12-30",
+"image": "taichung",
+"image_alt": "Downtown Taichung cityscape",
+"takeaways": [
+  "The degree-program student visa application at the Taipei office in Ho Chi Minh City requires a health certificate on the Taiwan Ministry of Health and Welfare form, from a designated hospital, valid for 3 months.",
+  "The Ho Chi Minh City office lists 4 hospitals: Thong Nhat, Da Nang, Khanh Hoa General and Can Tho Central General.",
+  "The Hanoi office publishes a list of 17 hospitals/clinics designated to examine Vietnamese visa applicants for Taiwan.",
+  "Too early and the certificate expires before you apply; too late and you may miss your schedule. Time it carefully.",
+],
+"body": """
+<p class="lead">The health certificate is one of the documents most often <strong>redone</strong> in a student visa application. Common reasons: the wrong hospital, the wrong form, or a certificate that had expired by the time it was submitted. This guide helps you get it right the first time, based on official guidance from the <strong>Taipei Economic and Cultural Office (TECO)</strong> in Vietnam.</p>
+
+<h2 id="yeu-cau-chinh-thuc-ve-giay">Official requirements for the health certificate</h2>
+
+<p>According to the <strong>Student visa guide for degree programs</strong> of the Taipei office in Ho Chi Minh City, the health certificate must meet <strong>all 3 conditions</strong>:</p>
+
+<ol>
+<li><strong>On the form prescribed by Taiwan's Ministry of Health.</strong> A standard Vietnamese health check form is not accepted.</li>
+<li><strong>Issued by a designated hospital.</strong></li>
+<li><strong>Valid for 3 months.</strong></li>
+</ol>
+
+<p>If any condition is missing, you may be asked to supplement or redo your application.</p>
+
+<h2 id="danh-sach-benh-vien-chi-dinh">Designated hospitals</h2>
+
+<h3>Taipei office in Ho Chi Minh City (in its student visa guide)</h3>
+
+<table>
+<thead><tr><th>No.</th><th>Hospital</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Thong Nhat Hospital</td></tr><tr><td>2</td><td>Da Nang Hospital</td></tr><tr><td>3</td><td>Khanh Hoa Provincial General Hospital</td></tr><tr><td>4</td><td>Can Tho Central General Hospital</td></tr>
+</tbody>
+</table>
+
+<h3>Taipei office in Hanoi (designated for Vietnamese visa applicants for Taiwan)</h3>
+
+<table>
+<thead><tr><th>No.</th><th>Hospital / clinic</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Bach Mai Hospital</td></tr><tr><td>2</td><td>Hue Central Hospital</td></tr><tr><td>3</td><td>Cho Ray Hospital</td></tr><tr><td>4</td><td>Saint Paul Hospital</td></tr><tr><td>5</td><td>Central Transport Hospital</td></tr><tr><td>6</td><td>Thong Nhat Hospital</td></tr><tr><td>7</td><td>Trang An Private General Hospital</td></tr><tr><td>8</td><td>Hong Ngoc Private General Hospital</td></tr><tr><td>9</td><td>E Hospital</td></tr><tr><td>10</td><td>Hai Phong Medical University Hospital</td></tr><tr><td>11</td><td>Da Nang Hospital</td></tr><tr><td>12</td><td>Khanh Hoa General Hospital</td></tr><tr><td>13</td><td>Can Tho Central General Hospital</td></tr><tr><td>14</td><td>General Clinic at 182 Luong The Vinh, Vietnam National University, Hanoi</td></tr><tr><td>15</td><td>Minh An General Hospital</td></tr><tr><td>16</td><td>Thang Long General Hospital</td></tr><tr><td>17</td><td>Chu Thap Xanh (Green Cross) General Hospital</td></tr>
+</tbody>
+</table>
+
+<p><strong>Important:</strong> the two lists are <strong>not the same</strong>. Whichever office you apply to, <strong>prefer a hospital on that office's list</strong>. The lists may change, so check the office's website right before your appointment.</p>
+
+<p>Which office? According to the Taipei office in Hanoi, applicants whose household registration is <strong>from Hue northward</strong> belong to the Hanoi office, and those <strong>from Da Nang southward</strong> belong to the Ho Chi Minh City office. See <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Taiwan student visa documents</a> for details.</p>
+
+<h2 id="khi-nao-nen-di-kham">When should you get the check-up?</h2>
+
+<p>The certificate is <strong>only valid for 3 months</strong>, so don't go too early.</p>
+
+<p>A suggested sequence (for reference):</p>
+
+<ol>
+<li>Wait until you have your <strong>admission letter</strong> (or are sure it is coming).</li>
+<li>Prepare all other documents: diploma, translated and legalized transcripts, proof of finances, study plan.</li>
+<li><strong>Get the check-up</strong> – results usually take a few days.</li>
+<li>Submit your visa application <strong>while the certificate still has plenty of validity left</strong>, in case you are asked for more documents.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Practical tip:</strong> call the hospital first, say you need the <strong>"health check for study in Taiwan" form</strong>, and ask how long results take and what to bring (usually your passport and photos). Turnaround time and fees are set by each hospital.</p></div>
+
+<h2 id="giay-kham-suc-khoe-con-dung">Where else is the health certificate used?</h2>
+
+<p>Besides the visa, the health certificate also matters for your <strong>Alien Resident Certificate (ARC)</strong> in Taiwan. According to the National Immigration Agency's guide for foreign students (see also <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">ARC for international students</a>):</p>
+
+<ul>
+<li>If you enter on a <strong>visitor visa</strong> for study purposes, your ARC application needs a <strong>health certificate issued within the last 3 months</strong>.</li>
+<li>The certificate must follow the <strong>check-up items published by Taiwan's Ministry of Health and Welfare</strong>.</li>
+<li>If issued abroad, it must be <strong>verified by a Taiwan representative office</strong>.</li>
+<li>If <strong>items are missing</strong>, you must complete them at a designated hospital in Taiwan.</li>
+</ul>
+
+<p>So <strong>keep a copy</strong> of your health certificate after submitting your visa application. You may need it again.</p>
+
+<h2 id="nhung-loi-thuong-gap">Common mistakes</h2>
+
+<ol>
+<li><strong>Using a hospital that is not on the list</strong> – you will have to redo it.</li>
+<li><strong>Wrong form</strong> (employment check-up, domestic form).</li>
+<li><strong>Certificate older than 3 months</strong> at submission – usually from waiting too long for the admission letter.</li>
+<li><strong>Personal details not matching the passport</strong> (misspelled name, wrong date of birth). Check before leaving the hospital.</li>
+<li><strong>No copy kept</strong>, so you don't have it when you need it for your ARC.</li>
+</ol>
+
+<h2 id="checklist-truoc-khi-di-kham">Checklist before your check-up</h2>
+
+<ul>
+<li>You know which Taipei office you will apply to (Hanoi or Ho Chi Minh City).</li>
+<li>You have checked that office's latest hospital list.</li>
+<li>You have called the hospital about the study-in-Taiwan check-up.</li>
+<li>Bring your passport (and whatever the hospital asks for).</li>
+<li>Count the days: the certificate will still be valid when you submit your visa application.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Taipei Economic and Cultural Office in Ho Chi Minh City – Student visa guide for degree programs (roc-taiwan.org); Taipei Economic and Cultural Office in Vietnam (Hanoi) – List of hospitals designated for Vietnamese visa applicants for Taiwan (roc-taiwan.org); Taipei Economic and Cultural Office in Vietnam (Hanoi) – ICDF scholarship 2026 notice (Hanoi/Ho Chi Minh City service areas) (roc-taiwan.org); National Immigration Agency – Online residence application guide for foreign students (immigration.gov.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("I live in Hanoi. Can I get checked at Cho Ray Hospital?", "Cho Ray Hospital is on the Hanoi office's list. What matters is that the hospital is on the list of the office you apply to, and that the certificate is still valid when you submit."),
+  ("How long is the health certificate valid?", "According to the Ho Chi Minh City office's student visa guide: 3 months."),
+  ("How much does the health check cost?", "Fees are set by each hospital and may change. Ask the hospital directly when booking."),
+],
+},
+# New article (2026-12-30): kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so
+{
+"slug": "kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so",
+"title": "How to check a Taiwanese university before you apply: 7 steps to avoid risk",
+"seo_title": "How to Check a Taiwanese University Before Applying: 7 Steps",
+"description": "7 steps to check a Taiwanese university yourself before applying: international admission rules, application requirements, visa requirements and warning signs.",
+"category": "Universities",
+"cat": "truong",
+"date": "2026-12-30",
+"image": "tunghai-chapel",
+"image_alt": "Luce Memorial Chapel on the Tunghai University campus, Taichung",
+"takeaways": [
+  "According to Taiwan's Ministry of Education, in academic year 114 (2025–2026) the country had 139 universities and colleges. Not every one will suit you.",
+  "Under MOE regulations, a university that recruits international students must have admission rules approved by the Ministry and publish its own public admission announcement (programs, duration, quotas, eligibility, selection method).",
+  "International students apply directly to the university within its application period; successful applicants receive an admission letter.",
+  "Don't rely on what you are told. Check the official admission announcement, the Taipei office's visa requirements and your own eligibility yourself.",
+],
+"body": """
+<p class="lead">Every year many Vietnamese families choose a Taiwanese university based only on a recommendation, a seminar or a leaflet. Most of the time that works out. But there are also cases of <strong>choosing the wrong program</strong>, <strong>misunderstanding the benefits</strong>, or <strong>not meeting visa requirements</strong> after money has been paid. This article gives 7 checks that parents and students <strong>can do themselves</strong>, based on the Ministry of Education's official regulations and the visa requirements of the Taipei Economic and Cultural Office.</p>
+
+<h2 id="boi-canh-he-thong-truong-cua">Background: Taiwan's higher education system</h2>
+
+<p>According to the Ministry of Education's overview statistics for academic year 114:</p>
+
+<table>
+<thead><tr><th>Type</th><th>Number (academic year 114)</th></tr></thead>
+<tbody>
+<tr><td>Universities (大學)</td><td>121</td></tr><tr><td>Independent colleges (獨立學院)</td><td>6</td></tr><tr><td>Junior colleges (專科學校)</td><td>12</td></tr><tr><td><strong>Total</strong></td><td><strong>139</strong></td></tr>
+</tbody>
+</table>
+
+<p>That is <strong>13 fewer</strong> institutions than in academic year 109. The Ministry also reports that university and college enrollment fell by about <strong>147,000 students</strong> over 5 years, mostly at bachelor's level because of the low birth rate.</p>
+
+<p>This cuts both ways. Many universities are actively recruiting international students, which widens your options. On the other hand, you need to <strong>research carefully</strong> before deciding.</p>
+
+<h2 id="buoc-1-xac-nhan-ban-du">Step 1: Confirm you qualify as an "international student"</h2>
+
+<p>The Ministry of Education's <strong>Regulations Regarding International Students Undertaking Studies in Taiwan (外國學生來臺就學辦法)</strong> define eligible applicants as people who <strong>hold a foreign nationality and have never held ROC nationality</strong>, and who <strong>have not studied in Taiwan as overseas Chinese students</strong>.</p>
+
+<p>The regulations also state that international students <strong>may apply under this channel only once</strong>. Further study afterwards follows the same admission routes as Taiwanese students, with some exceptions (for example, after graduating you may apply for master's level or above under each university's rules). People who were <strong>expelled</strong> for misconduct, poor academic performance or serious violations <strong>may not</strong> apply again under this channel.</p>
+
+<p>→ <strong>In practice:</strong> your first choice of university matters a lot. Don't think "I'll just go and switch schools later if it doesn't work out".</p>
+
+<h2 id="buoc-2-tim-thong-bao-tuyen">Step 2: Find the university's official admission announcement</h2>
+
+<p>Under the regulations, a university recruiting international students must draw up <strong>public admission rules</strong>, have them <strong>approved by the Ministry of Education</strong>, and then publish an <strong>admission announcement</strong> stating:</p>
+
+<ul>
+<li>Programs open for admission.</li>
+<li>Duration of study.</li>
+<li>Quotas.</li>
+<li>Eligibility requirements.</li>
+<li>Selection method.</li>
+</ul>
+
+<p><strong>How to check:</strong> go to the university's <strong>official website</strong> (usually ending in <code>.edu.tw</code>) and find the international admission section (International Admission / 外國學生招生). Download the admission prospectus (簡章) for the year you plan to start. If the person recommending the program cannot point you to this announcement, be cautious.</p>
+
+<h2 id="buoc-3-nop-ho-so-truc">Step 3: Apply directly to the university – understand the process</h2>
+
+<p>Under MOE rules, international students <strong>apply directly to the university</strong> within the period it sets. The basic file includes an <strong>application form</strong> and <strong>proof of academic qualifications</strong> (foreign diplomas must be recognized according to the regulations), plus other documents as required. If you pass the review, the university issues an <strong>admission letter</strong>.</p>
+
+<p>→ You can get help from a consultancy to prepare your file. But <strong>make sure you know</strong> which <strong>university, program and level</strong> you applied to, and <strong>keep copies</strong>. See <a href="cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html">How to choose a study-abroad consultancy for Taiwan</a>.</p>
+
+<h2 id="buoc-4-doi-chieu-yeu-cau">Step 4: Check visa requirements from the start</h2>
+
+<p>An admission letter <strong>does not guarantee</strong> a visa. According to the <strong>Student visa guide for degree programs</strong> of the Taipei office in Ho Chi Minh City:</p>
+
+<ul>
+<li>High school or college graduates must have an <strong>average score of 6.0 or above in every year</strong>.</li>
+<li><strong>Chinese-taught</strong> programs: <strong>TOCFL Level 2 or above</strong> for bachelor's level and above.</li>
+<li><strong>English-taught</strong> programs: TOEFL/TOEIC/IELTS at the required level (for example IELTS 3.0 or above).</li>
+<li><strong>Proof of finances</strong>, a <strong>study plan</strong> and a <strong>health certificate</strong> from a designated hospital are required.</li>
+</ul>
+
+<p>In addition, according to the Taipei office in Ho Chi Minh City, <strong>from the 2026 academic year</strong> the offices in Ho Chi Minh City and Hanoi <strong>only accept student visa applications from people who hold an official high school diploma</strong> (temporary graduation certificates are not accepted).</p>
+
+<p>→ <strong>Check first:</strong> do your school records have any year below 6.0? Will you have your official diploma in time for the visa? If not, rethink your plan <strong>before</strong> paying any fees.</p>
+
+<h2 id="buoc-5-hieu-ro-chuong-trinh">Step 5: Understand the program you are applying for</h2>
+
+<p>The same university may offer several kinds of programs: regular Chinese-taught degrees, English-taught programs, programs with a first year of Chinese, industry-academia cooperation programs… Each has <strong>different language requirements, fees, schedules and conditions</strong>.</p>
+
+<p>Ask for written confirmation of:</p>
+
+<ul>
+<li>Does the program award a <strong>regular degree</strong> (bachelor's/master's/PhD)?</li>
+<li>What is the language of instruction?</li>
+<li>How long is the program?</li>
+<li>How much are tuition, miscellaneous fees and the dorm per semester?</li>
+<li>Is there an internship? Where, is it paid, and who arranges it?</li>
+</ul>
+
+<h2 id="buoc-6-kiem-tra-dieu-kien">Step 6: Check what happens after you arrive</h2>
+
+<p>A good university helps you <strong>settle in legally</strong>. Ask:</p>
+
+<ul>
+<li>Is there an <strong>international office</strong> that helps with the <strong>ARC</strong>? According to the National Immigration Agency, students must apply for residence <strong>within 30 days</strong> of entry.</li>
+<li>Are there enough dorm places for new international students?</li>
+<li>Does the university explain how to get a legal <strong>work permit</strong> for part-time work?</li>
+</ul>
+
+<p>The National Immigration Agency only grants student residence to students admitted by <strong>universities authorized by the competent authority to recruit international students</strong>. That is another reason step 2 matters.</p>
+
+<h2 id="buoc-7-nhan-dien-dau-hieu">Step 7: Recognize warning signs</h2>
+
+<p>Stop and check carefully if you see any of the following:</p>
+
+<ul>
+<li><strong>No official admission announcement</strong> on the university's website for the program being promoted.</li>
+<li>A promise of a <strong>"guaranteed visa"</strong> even though your school records have a year below 6.0 or you lack the required language certificate.</li>
+<li>A request to <strong>pay a large sum</strong> before you have an admission letter, without a clear contract.</li>
+<li>A promise of <strong>"study and work with high income"</strong> without any explanation of work permit rules and working-hour limits.</li>
+<li>Not being given <strong>copies of the documents</strong> submitted on your behalf.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Ministry of Education, Taiwan – Regulations Regarding International Students Undertaking Studies in Taiwan (version of 22 Jan 2021) (edu.law.moe.gov.tw); Ministry of Education, Taiwan – Overview statistics of all education levels, academic year 114 (stats.moe.gov.tw); Taipei Economic and Cultural Office in Ho Chi Minh City – Student visa guide for degree programs (roc-taiwan.org); Taipei Economic and Cultural Office in Ho Chi Minh City – Notice on accepting only official high school diplomas (roc-taiwan.org); National Immigration Agency – Online residence application guide for foreign students (immigration.gov.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Are private universities in Taiwan worse than national ones?", "There is no general answer. Some private universities are very strong in certain fields. Judge by the specific program, the curriculum and the support for international students."),
+  ("I have an admission letter. Am I sure to get a visa?", "No. The Taipei office reviews visa applications against its own checklist and may interview you or ask for more documents."),
+  ("Can I apply to a university myself without a consultancy?", "Yes. Under the regulations, international students apply directly to the university. Consultancy services are optional."),
+],
+},
+# New article (2026-12-30): trung-tam-hoa-ngu-dai-loan-chon-the-nao
+{
+"slug": "trung-tam-hoa-ngu-dai-loan-chon-the-nao",
+"title": "Choosing a Mandarin center in Taiwan: 7 things to check before you pay",
+"seo_title": "Choosing a Mandarin Center in Taiwan: 7 Things to Check",
+"description": "How to choose a Mandarin center in Taiwan: check the Ministry of Education list, 15-hour-a-week courses, attendance rules, housing and support with visa and ARC documents.",
+"category": "Chinese",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "fju-campus",
+"image_alt": "Fu Jen Catholic University campus, New Taipei",
+"takeaways": [
+  "Only choose a center on the Ministry of Education's list of university-affiliated Mandarin centers allowed to recruit overseas students (the latest version the author found is dated 4 Feb 2025).",
+  "To qualify for an ARC after 4 months, the course must have at least 15 hours a week, Monday to Friday, and you may not miss more than a quarter of class hours.",
+  "Studying in Taiwan, the hours needed for each TOCFL level are only about half of those needed in Vietnam (according to SC-TOP's framework).",
+  "Before paying, ask clearly about start dates, class size, housing, refund policy, and documents for your visa and ARC.",
+],
+"body": """
+<p class="lead">Going to Taiwan to study Chinese is a common stepping stone before university. But choosing the wrong center can mean you <strong>cannot get a residence permit</strong>, lose time, or even have to go home. This article gives 7 concrete criteria, based on the rules of Taiwan's Ministry of Education and National Immigration Agency.</p>
+
+<h2 id="tieu-chi-1-co-trong-danh">Criterion 1: Is it on the Ministry of Education's list?</h2>
+
+<p>Taiwan's Ministry of Education publishes a <strong>"List of Mandarin centers affiliated with universities that may recruit overseas students"</strong> (我國各大學校院附設華語文教學中心可境外招生一覽表). The version the author found is dated <strong>4 Feb 2025</strong> and lists each center's name, website, address and contact details by region.</p>
+
+<p>Some centers on the list (examples from northern Taiwan):</p>
+
+<ul>
+<li>Language Center – National Central University (NCU)</li>
+<li>Chinese Language Education Center – National Taipei University of Education (NTUE)</li>
+<li>Language Center (Chinese division) and the International Chinese Language Program (ICLP) – National Taiwan University (NTU)</li>
+<li>Mandarin Training Center (MTC) – National Taiwan Normal University (NTNU)</li>
+<li>Language Teaching and Research Center (Mandarin) – National Yang Ming Chiao Tung University (NYCU)</li>
+<li>Chinese Language Center – National Chengchi University (NCCU)</li>
+</ul>
+
+<p><strong>Why it matters:</strong> the National Immigration Agency only lets language students apply for an ARC if they study at a <strong>Mandarin center affiliated with a university recognized by the Ministry of Education</strong>. If you study somewhere not on the list, you may not be able to get long-term residence.</p>
+
+<p>The list may change. Before enrolling, check the latest version on the Ministry of Education website or ask the Taipei office in Vietnam.</p>
+
+<h2 id="tieu-chi-2-khoa-hoc-co">Criterion 2: Does the course have 15 hours a week?</h2>
+
+<p>According to the National Immigration Agency's guide (version of 6 May 2026), to apply for an ARC after 4 months of study, the center's certificate must show that you study <strong>at least 15 hours a week, Monday to Friday</strong>.</p>
+
+<p>Many centers offer both regular (full-hour) courses and short, evening or one-to-one courses (which may have fewer hours). If you plan to stay long and apply for an ARC, choose a <strong>regular course with 15 hours a week</strong>.</p>
+
+<h2 id="tieu-chi-3-quy-dinh-diem">Criterion 3: What are the attendance rules?</h2>
+
+<p>Taiwan's Ministry of Education requires Mandarin centers to <strong>report</strong> students who <strong>miss more than a quarter of total course hours</strong>. The National Immigration Agency also requires an <strong>attendance record</strong> when you apply for or extend your ARC: absences (<strong>including excused absences</strong>) may not exceed one quarter.</p>
+
+<p>Ask the center:</p>
+
+<ul>
+<li>How many minutes late counts as an absence?</li>
+<li>Do sick days with a doctor's note count?</li>
+<li>How does the center warn students who are close to the limit?</li>
+</ul>
+
+<h2 id="tieu-chi-4-lich-khai-giang">Criterion 4: Start dates and term length</h2>
+
+<p>Centers usually run terms (quarterly or by semester). Start dates affect:</p>
+
+<ul>
+<li>When you apply for your visa and buy your ticket.</li>
+<li>The <strong>4-month</strong> point for your ARC application.</li>
+<li>Whether you have time to take TOCFL and apply to university.</li>
+</ul>
+
+<p>According to the National Immigration Agency, each ARC extension for language study is valid for <strong>up to 6 months</strong>, and the total period of stay and residence for language study is, <strong>in principle, no more than 2 years</strong>. Plan your studies within that limit.</p>
+
+<h2 id="tieu-chi-5-hoc-phi-cho">Criterion 5: Fees, housing and refund policy</h2>
+
+<p>Fees vary between centers and change every year. This article does not list fees because you need to check each center's website for the right term.</p>
+
+<p>When comparing, calculate the <strong>total cost</strong> for your whole period of study, including:</p>
+
+<ul>
+<li>Tuition per term, registration fee, materials fee.</li>
+<li><strong>Housing</strong>: does the center have a dorm, or do you rent yourself? If renting, what are local rents?</li>
+<li><strong>Insurance</strong>: under Articles 22 and 26 of the regulations on foreign students, new language students must have medical and accident insurance valid for at least 6 months from the date of entry when they register.</li>
+<li><strong>Refund policy</strong> if your visa is refused or you have to stop studying.</li>
+</ul>
+
+<p>For living costs in different cities, see <a href="chi-phi-du-hoc-dai-loan.html">Cost of studying in Taiwan</a>.</p>
+
+<h2 id="tieu-chi-6-ho-tro-giay">Criterion 6: Support with visa and ARC documents</h2>
+
+<p>The center should provide:</p>
+
+<ul>
+<li>An <strong>admission letter</strong> for your language-study visa.</li>
+<li>A <strong>certificate of enrollment, registration certificate and attendance record</strong> for applying for and extending your ARC.</li>
+</ul>
+
+<p>The Chinese-language study visa checklist of TECO in Ho Chi Minh City requires a language certificate: <strong>TOCFL Level 1 or above</strong>, or English (TOEFL iBT 18, TOEIC 300, IELTS 2.5), or current enrollment in a Chinese/English major in Vietnam with conditions on grades. Ask whether the center has experience supporting Vietnamese students.</p>
+
+<h2 id="tieu-chi-7-phu-hop-muc">Criterion 7: Does it fit your goal?</h2>
+
+<table>
+<thead><tr><th>Goal</th><th>Prioritize</th></tr></thead>
+<tbody>
+<tr><td>Go on to university at the same school</td><td>The center belonging to the university you want</td></tr><tr><td>Reach TOCFL quickly</td><td>Regular full-hour course, small classes, test practice</td></tr><tr><td>Huayu Enrichment Scholarship (HES)</td><td>Read the center requirements in the HES announcement for your year</td></tr><tr><td>Save money</td><td>A center in a city with lower living costs</td></tr><tr><td>Big-city experience</td><td>Taipei, New Taipei</td></tr>
+</tbody>
+</table>
+
+<h2 id="hoc-o-dai-loan-nhanh-hon">How much faster is studying in Taiwan?</h2>
+
+<p>Detailed hours and a study plan are in <a href="tocfl-cap-2-bao-lau-thi-dat.html">How long does it take to reach TOCFL Level 2?</a></p>
+
+<p>According to SC-TOP's study-hour framework, to reach <strong>TOCFL Level 2</strong>:</p>
+
+<ul>
+<li>Studying in a Chinese-speaking region: <strong>240–360 hours</strong>.</li>
+<li>Studying outside a Chinese-speaking region: <strong>480–720 hours</strong>.</li>
+</ul>
+
+<p>On a 15-hour-a-week course, 240–360 hours is about <strong>16–24 weeks</strong>. This is a calculation based on SC-TOP's framework, not a promise from any center.</p>
+
+<h2 id="cau-hoi-nen-gui-email-cho">Questions to email the center</h2>
+
+<ol>
+<li>Is the center on the Ministry of Education's list of centers allowed to recruit overseas students?</li>
+<li>How many hours a week is the regular course? How many students per class?</li>
+<li>What are the start dates for the next 12 months?</li>
+<li>Tuition, registration fee, refund policy?</li>
+<li>Is there a dorm or help finding housing?</li>
+<li>What are the attendance rules and how are absences counted?</li>
+<li>Is there support for moving on to the university's degree programs?</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Ministry of Education, Taiwan – List of university-affiliated Mandarin centers allowed to recruit overseas students (version of 4 Feb 2025) (ws.moe.edu.tw); National Immigration Agency – Online residence application guide for foreign students (version of 6 May 2026) (immigration.gov.tw); Ministry of Education, Taiwan – Regulations Regarding International Students Undertaking Studies in Taiwan, Articles 22, 26 (edu.law.moe.gov.tw); Taipei Economic and Cultural Office in Ho Chi Minh City – Chinese-language study visa guide (roc-taiwan.org); SC-TOP – TOCFL brochure (study hours by level) (tocfl.edu.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Can I study at a private language school outside a university?", "You can still study there, but for a language-study visa and an ARC on language-study grounds, the National Immigration Agency requires the center to belong to a university recognized by the Ministry of Education. Check carefully before enrolling."),
+  ("Can Mandarin center students work part-time?", "Students may only work with a work permit, under separate conditions for Mandarin language students. Ask the center about the current rules before taking any job."),
+  ("Should I enroll through a consultancy?", "You can enroll directly with the center. If you use a consultancy, see How to choose a study-abroad consultancy for Taiwan."),
+],
+},
+# New article (2026-12-30): dai-hoc-quoc-lap-dai-loan-va-ky-thuat-khac-gi
+{
+"slug": "dai-hoc-quoc-lap-dai-loan-va-ky-thuat-khac-gi",
+"title": "Universities vs universities of science and technology in Taiwan: what's the difference and which to choose?",
+"seo_title": "Taiwan Universities vs Universities of Science & Technology: Differences",
+"description": "Taiwan has general universities (academic) and universities of science and technology (applied, industry-linked). Compare their aims, faculty, internships and how to choose.",
+"category": "Universities",
+"cat": "truong",
+"date": "2026-12-30",
+"image": "nycu-aerial",
+"image_alt": "Aerial view of the National Yang Ming Chiao Tung University and National Tsing Hua University campuses, Hsinchu",
+"takeaways": [
+  "Taiwan's higher education has two main branches: general universities (一般大學) and the technological and vocational system, made up of universities of science and technology (科技大學), institutes of technology (技術學院) and junior colleges (專科學校).",
+  "According to the Ministry of Education: the technological system teaches applied science and technology and trains practical professionals; general universities pursue advanced academic research and train specialists.",
+  "In 2025–2026 Taiwan had 139 universities and colleges (university and junior college level).",
+  "A bachelor's degree from either type is a university degree. Choose based on your career goals, field and how you like to learn, not on the name.",
+],
+"body": """
+<p class="lead">Looking at lists of Taiwanese universities, Vietnamese students often ask: is a "University of Science and Technology" "worse" than a "University"? The answer is <strong>it's not worse, it has a different orientation</strong>. This article explains the difference based on Taiwan's laws and Ministry of Education statistics.</p>
+
+<h2 id="he-thong-dai-hoc-dai-loan">What does Taiwan's higher education system include?</h2>
+
+<p>According to the glossary in the Ministry of Education's statistical report for 2025–2026 (academic year 114), higher education institutions (大專校院) include:</p>
+
+<table>
+<thead><tr><th>Type</th><th>Chinese name</th><th>Orientation according to the Ministry of Education</th></tr></thead>
+<tbody>
+<tr><td>(General) university</td><td>一般大學</td><td>Advanced academic research, training specialists</td></tr><tr><td>Independent college</td><td>獨立學院</td><td>Same as above</td></tr><tr><td>University of science and technology</td><td>科技大學</td><td>Applied science and technology, training practical professionals</td></tr><tr><td>Institute of technology</td><td>技術學院</td><td>Same as above</td></tr><tr><td>Junior college</td><td>專科學校</td><td>Same as above</td></tr>
+</tbody>
+</table>
+
+<p>The same report shows a total of <strong>139 institutions</strong> at this level in 2025–2026, 1 fewer than the previous year and 13 fewer than in 2020–2021.</p>
+
+<h2 id="luat-giao-duc-ky-thuat-va">What does the Technical and Vocational Education Act say?</h2>
+
+<p>The Technical and Vocational Education Act (技術及職業教育法) defines <strong>"technical and vocational colleges" (技專校院)</strong> as <strong>junior colleges, institutes of technology and universities of science and technology</strong>. Several provisions show the practical orientation clearly:</p>
+
+<ul>
+<li><strong>Curricula linked to industry.</strong> Schools may design specialized courses together with companies. Technical colleges must <strong>review course content every year</strong> against occupational competency standards published by the ministries (Article 11).</li>
+<li><strong>Internships.</strong> Schools may offer internship courses according to the field, including off-campus internships (Article 12).</li>
+<li><strong>Teachers with industry experience.</strong> Teachers of specialized and technical subjects must have <strong>at least 1 year of relevant industry work experience</strong> (Article 25, with exceptions for those who were already teaching before the Act took effect).</li>
+<li><strong>Teachers return to industry regularly.</strong> For every <strong>6 years</strong> of teaching, teachers of specialized subjects must undertake study or research at a related company; at technical colleges this lasts <strong>at least half a year</strong> (Article 26).</li>
+</ul>
+
+<p>In short: the technological system is designed to be <strong>closer to industry</strong>.</p>
+
+<h2 id="so-sanh-hai-loai-truong">Comparing the two types</h2>
+
+<table>
+<thead><tr><th>Criteria</th><th>General university</th><th>University of science and technology</th></tr></thead>
+<tbody>
+<tr><td>Training goal</td><td>Academic, research</td><td>Applied, practical</td></tr><tr><td>Curriculum</td><td>More theory, broad foundations</td><td>Linked to occupational standards, reviewed yearly</td></tr><tr><td>Faculty</td><td>Mainly research faculty</td><td>By law, specialized teachers have industry experience</td></tr><tr><td>Internships</td><td>Depends on the field</td><td>Encouraged by law, common</td></tr><tr><td>Suits</td><td>Those aiming for a master's, PhD or research</td><td>Those wanting to start work early and learn by doing</td></tr><tr><td>Degrees</td><td>Bachelor's, master's, PhD</td><td>Some offer bachelor's, master's and PhD (e.g. Taipei Tech admits all three levels)</td></tr>
+</tbody>
+</table>
+
+<p><em>The "suits" row is the author's view based on the training orientation, not a regulation.</em></p>
+
+<h2 id="hieu-lam-khoa-hoc-ky-thuat">Misconception: "science and technology" = weak university?</h2>
+
+<p>Not true. The technological system includes many strong universities, such as <strong>National Taiwan University of Science and Technology (NTUST)</strong> and <strong>National Taipei University of Technology (Taipei Tech)</strong>. Conversely, general universities vary in quality too.</p>
+
+<p>When assessing a university, look at:</p>
+
+<ul>
+<li><strong>Public or private</strong>, and whether it is recognized by the Ministry of Education.</li>
+<li><strong>The quality of the specific program</strong> you plan to study, not just the university's name.</li>
+<li><strong>Industry links and employment rates</strong> (ask the university for figures).</li>
+<li><strong>Scholarships and costs.</strong> For example, Taipei Tech's admission page states a minimum proof of finances of NT$150,000 and offers many scholarships for international students.</li>
+</ul>
+
+<p>See also <a href="top-truong-dai-hoc-dai-loan.html">Top universities in Taiwan</a> and <a href="danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html">List of universities and research institutes</a>.</p>
+
+<h2 id="nguong-tieng-trung-co-khac-khong">Are the Chinese-language thresholds different?</h2>
+
+<p>According to SC-TOP, the Ministry of Education requires Chinese-taught departments to set a minimum of <strong>TOCFL Level 2 (A2)</strong>, <strong>except</strong> for certain classes with their own rules such as <strong>international foundation programs (國際專修部)</strong> and <strong>New Southbound industry-academia cooperation classes</strong> (新南向國際產學合作專班).</p>
+
+<p>For the visa, the Taipei office in Hanoi requires:</p>
+
+<ul>
+<li>Bachelor's level and above (Chinese-taught): TOCFL <strong>Level 2 or above</strong>.</li>
+<li><strong>Specialized classes</strong> (first year of Chinese study): TOCFL <strong>Level 1 or above</strong>.</li>
+</ul>
+
+<p>Classes with a first year of Chinese are usually run by universities under special projects. Before enrolling, check: is the class approved by the Ministry of Education, what do you study in the first year, can you work part-time, and what are the graduation requirements? See <a href="cac-he-du-hoc-dai-loan.html">Study programs in Taiwan</a> for more.</p>
+
+<h2 id="nen-chon-loai-truong-nao">Which type should you choose?</h2>
+
+<p>Ask yourself 4 questions:</p>
+
+<ol>
+<li><strong>What do you want to do after graduating?</strong> Start working right away in engineering, manufacturing or services → the technological system is a good choice. Research or teaching → general universities have an edge.</li>
+<li><strong>How do you like to learn?</strong> Projects, hands-on work, internships → the technological system. Theory and lots of reading → a general university.</li>
+<li><strong>Which field?</strong> In the author's observation, academic fields such as medicine, law and basic sciences are usually at general universities; engineering, management and design are offered by both. Check each university's list of programs.</li>
+<li><strong>Budget?</strong> Compare tuition and scholarships at specific universities. For international students, public universities are not always much cheaper. For example, in 2026–2027 NTU charges international bachelor's students in engineering <strong>NT$58,940 per semester</strong> (see <a href="hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc.html">University tuition in Taiwan</a>).</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Technical and Vocational Education Act (技術及職業教育法), Articles 3, 11, 12, 25, 26 – Laws &amp; Regulations Database of the Republic of China (Taiwan) (law.moj.gov.tw); Ministry of Education, Taiwan – Summary analysis of basic statistics for all education levels, academic year 114 (2025–2026) (stats.moe.gov.tw); SC-TOP – Using TOCFL certificates to study in Taiwan (tocfl.edu.tw); Taipei Economic and Cultural Office in Vietnam – Student visa guide for degree programs (roc-taiwan.org); Taipei Tech – International admission page (oia.ntut.edu.tw); National Taiwan University – Fee schedule, academic year 115 (2026–2027) (ntuinfo.ntu.edu.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Is a degree from a university of science and technology recognized like one from a regular university?", "Both award bachelor's, master's and PhD degrees within Taiwan's higher education system. For degree recognition back in Vietnam, Vietnam's procedures apply to both."),
+  ("After a university of science and technology, can I do a master's at a general university?", "Yes. International students who graduated from a university in Taiwan can use their Taiwanese diploma and transcript to apply for a master's, under Ministry of Education rules and those of the receiving university."),
+  ("Are junior colleges (專科) suitable for Vietnamese students?", "Junior colleges train below bachelor's level. Consider carefully the qualification you will receive and the conditions for further study. This article focuses on bachelor's level."),
+],
+},
+
 ]

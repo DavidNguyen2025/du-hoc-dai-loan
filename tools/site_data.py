@@ -1399,7 +1399,988 @@ ARTICLES = [
   ("Tiền cọc có được trả lại không?", "Điều kiện hoàn cọc do quy định ký túc xá của từng trường đặt ra. Hãy hỏi rõ khi nhận phòng và giữ biên lai."),
   ("Học viên trung tâm Hoa ngữ có được ở ký túc xá không?", "Tùy từng trường. Hãy hỏi trực tiếp trung tâm Hoa ngữ trước khi đăng ký học và chuẩn bị phương án thuê nhà nếu trung tâm không có chỗ."),
 ],
+},# Bài mới (2026-12-30) – hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc
+{
+"slug": "hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc",
+"title": "Học phí đại học Đài Loan cho sinh viên quốc tế: công lập và tư thục chênh nhau bao nhiêu?",
+"seo_title": "Học phí đại học Đài Loan 2026–2027: công lập vs tư thục",
+"description": "Với sinh viên quốc tế, trường công Đài Loan không rẻ hơn tư thục bao nhiêu. Năm 2026–2027: NTU 50.460–79.120, Yuan Ze 47.879–56.239 Đài tệ/kỳ.",
+"category": "Chi phí",
+"cat": "chi-phi",
+"date": "2026-12-30",
+"image": "ntu-library",
+"image_alt": "Thư viện chính Đại học Quốc gia Đài Loan (NTU) với kiến trúc gạch đỏ",
+"takeaways": [
+  "Ở Đài Loan, sinh viên quốc tế đóng học phí theo biểu phí dành cho sinh viên nước ngoài, khác với sinh viên Đài Loan.",
+  "Theo quy định của Bộ Giáo dục Đài Loan, biểu phí cho sinh viên nước ngoài không được thấp hơn mức của trường tư thục cùng cấp. Vì vậy, học trường công lập không rẻ hơn nhiều như nhiều người nghĩ.",
+  "Số liệu năm học 2026–2027: NTU (công lập) khoảng 50.460–79.120 Đài tệ/học kỳ cho hệ cử nhân; Yuan Ze (tư thục) khoảng 47.879–56.239 Đài tệ/học kỳ.",
+  "Học phí thay đổi mạnh theo ngành: y khoa, kỹ thuật đắt hơn khoa học xã hội.",
+],
+"body": """
+<p class="lead">Nhiều phụ huynh Việt Nam quen nghĩ "trường công rẻ, trường tư đắt". Ở Đài Loan, điều này đúng với sinh viên bản địa, nhưng <strong>không hẳn đúng với sinh viên quốc tế</strong>. Bài này giải thích lý do và đưa số liệu học phí thật của năm học 2026–2027 (năm học 115 theo lịch Đài Loan).</p>
+
+<h2 id="hoc-phi-dai-loan-gom-nhung">Học phí Đài Loan gồm những gì?</h2>
+
+<p>Hóa đơn học phí ở Đài Loan thường chia thành:</p>
+
+<ul>
+<li><strong>Học phí (學費)</strong>: tiền dạy học.</li>
+<li><strong>Tạp phí (雜費)</strong>: chi phí cơ sở vật chất, hoạt động.</li>
+<li>Hai khoản cộng lại gọi là <strong>học tạp phí (學雜費)</strong>, đóng mỗi học kỳ. Một năm có 2 học kỳ.</li>
+<li><strong>Phí theo tín chỉ (學分費)</strong>: áp dụng cho một số hệ (thường là sau đại học, hoặc khi học kéo dài).</li>
+<li>Các khoản khác: bảo hiểm, phí Internet, phí khám sức khỏe tân sinh viên…</li>
+</ul>
+
+<p>Khi so sánh trường, hãy so <strong>tổng học tạp phí mỗi học kỳ</strong>, không chỉ so dòng "học phí".</p>
+
+<h2 id="vi-sao-truong-cong-khong-re">Vì sao trường công không rẻ hơn nhiều với sinh viên quốc tế?</h2>
+
+<p>Điều 21 của Quy định về sinh viên nước ngoài sang Đài Loan học (外國學生來臺就學辦法) chia sinh viên nước ngoài thành 3 nhóm khi thu phí:</p>
+
+<ol>
+<li>Sinh viên nhập học như học sinh Đài Loan, <strong>người nhận học bổng Đài Loan của Bộ Ngoại giao</strong> do cơ quan đại diện giới thiệu, và người có <strong>thường trú</strong> tại Đài Loan: đóng theo <strong>mức của sinh viên Đài Loan</strong>.</li>
+<li>Sinh viên vào học theo <strong>thỏa thuận hợp tác giáo dục</strong>: đóng theo thỏa thuận.</li>
+<li><strong>Các sinh viên nước ngoài còn lại</strong> (phần lớn du học sinh Việt Nam): đóng theo <strong>biểu phí dành cho sinh viên nước ngoài</strong> của trường, và <strong>không được thấp hơn mức thu của trường tư thục cùng cấp</strong>.</li>
+</ol>
+
+<p>Vì vậy, trường công lập thường thu sinh viên quốc tế mức cao gần gấp đôi sinh viên bản địa, đưa học phí lên ngang trường tư.</p>
+
+<h2 id="vi-du-1-dai-hoc-quoc">Ví dụ 1: Đại học Quốc lập Đài Loan (NTU) – công lập</h2>
+
+<p>Theo bảng phí năm học 2026–2027 của NTU (thông qua ngày 26/5/2026), mức học tạp phí mỗi học kỳ cho <strong>sinh viên quốc tế hệ cử nhân nhập học từ năm học 2011 trở đi</strong> như sau (đơn vị Đài tệ):</p>
+
+<table>
+<thead><tr><th>Nhóm ngành</th><th>Sinh viên quốc tế</th><th>Sinh viên Đài Loan (để so sánh)</th></tr></thead>
+<tbody>
+<tr><td>Văn, Khoa học xã hội, Luật</td><td>50.460</td><td>25.230</td></tr><tr><td>Khoa học tự nhiên, Sinh học – Nông nghiệp</td><td>58.520</td><td>29.260</td></tr><tr><td>Kỹ thuật, Điện – CNTT, Thiết kế sáng tạo, Y tế công cộng</td><td>58.940</td><td>29.470</td></tr><tr><td>Y khoa (khoa Y – chuyên ngành bác sĩ đa khoa)</td><td>79.120</td><td>39.560</td></tr>
+</tbody>
+</table>
+
+<p>Có thể thấy, sinh viên quốc tế đóng <strong>khoảng gấp đôi</strong> sinh viên Đài Loan. Riêng người nhận <strong>học bổng Đài Loan của Bộ Ngoại giao</strong> và người có thường trú được đóng theo mức của sinh viên Đài Loan.</p>
+
+<h2 id="vi-du-2-dai-hoc-yuan">Ví dụ 2: Đại học Yuan Ze – tư thục</h2>
+
+<p>Theo bảng học tạp phí năm học 2026–2027 dành cho <strong>sinh viên nước ngoài</strong> của Đại học Yuan Ze (Đào Viên), mỗi học kỳ (đã gồm 199 Đài tệ bảo hiểm):</p>
+
+<table>
+<thead><tr><th>Khoa</th><th>Năm nhất</th><th>Năm 2–4</th></tr></thead>
+<tbody>
+<tr><td>Kỹ thuật, CNTT, Điện – Viễn thông</td><td>56.239</td><td>55.729</td></tr><tr><td>Quản trị</td><td>49.109</td><td>48.599</td></tr><tr><td>Văn</td><td>48.389</td><td>47.879</td></tr><tr><td>Y tế – Điều dưỡng</td><td>56.239</td><td>55.729</td></tr>
+</tbody>
+</table>
+
+<h2 id="so-sanh-nhanh-cong-lap-va">So sánh nhanh: công lập và tư thục</h2>
+
+<table>
+<thead><tr><th>Ngành</th><th>NTU (công lập)</th><th>Yuan Ze (tư thục)</th></tr></thead>
+<tbody>
+<tr><td>Kỹ thuật / CNTT</td><td>58.940</td><td>56.239 (năm nhất)</td></tr><tr><td>Văn / Xã hội</td><td>50.460</td><td>48.389 (năm nhất)</td></tr>
+</tbody>
+</table>
+
+<p><strong>Kết luận:</strong> chênh lệch giữa trường công top đầu và trường tư trong ví dụ này chỉ khoảng <strong>2.000–3.000 Đài tệ mỗi học kỳ</strong>. Đừng chọn trường chỉ vì "công lập chắc rẻ hơn". Hãy so <strong>chất lượng ngành học, học bổng và chi phí sinh hoạt</strong> của thành phố.</p>
+
+<p><em>Lưu ý: đây chỉ là hai trường ví dụ. Mức phí của các trường khác có thể cao hoặc thấp hơn. Luôn tra biểu phí chính thức của trường bạn chọn cho đúng năm nhập học.</em></p>
+
+<h2 id="hoc-phi-ca-khoa-cu-nhan">Học phí cả khóa cử nhân là bao nhiêu?</h2>
+
+<p>Ví dụ ngành Kỹ thuật ở NTU với mức năm học 2026–2027:</p>
+
+<ul>
+<li>1 học kỳ: 58.940 Đài tệ</li>
+<li>1 năm (2 học kỳ): <strong>117.880 Đài tệ</strong></li>
+<li>4 năm: khoảng <strong>471.520 Đài tệ</strong>, chưa tính việc trường có thể điều chỉnh phí qua các năm.</li>
+</ul>
+
+<p>Ngoài học phí, bạn còn cần tính <strong>ký túc xá, ăn uống, bảo hiểm y tế, sách vở, đi lại</strong>. Xem bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a> và dùng <a href="../tinh-chi-phi.html">công cụ tính chi phí</a> để ước tính tổng ngân sách.</p>
+
+<h2 id="cach-giam-hoc-phi">Cách giảm học phí</h2>
+
+<ul>
+<li><strong>Học bổng của trường.</strong> Nhiều trường miễn học phí cho sinh viên quốc tế giỏi. Ví dụ, NTNU có học bổng sinh viên quốc tế miễn học tạp phí năm đầu cho hệ cử nhân; NTNU yêu cầu nộp đơn học bổng <strong>cùng lúc với hồ sơ nhập học</strong>.</li>
+<li><strong>Học bổng Bộ Giáo dục Đài Loan (MOE).</strong> Theo trang học bổng của NTNU, học bổng MOE gồm <strong>sinh hoạt phí hàng tháng</strong> (15.000 Đài tệ cho cử nhân, 20.000 cho thạc sĩ, tiến sĩ) và <strong>miễn một phần học phí</strong> mỗi học kỳ.</li>
+<li><strong>Chọn ngành phù hợp ngân sách.</strong> Cùng một trường, ngành xã hội rẻ hơn ngành kỹ thuật, y khoa.</li>
+</ul>
+
+<p>Xem bài <a href="hoc-bong-du-hoc-dai-loan.html">Học bổng du học Đài Loan</a> và <a href="hoc-bong-cua-truong-dai-hoc-dai-loan.html">Học bổng của trường đại học Đài Loan</a> để biết thêm.</p>
+
+<h2 id="nhung-diem-de-nham">Những điểm dễ nhầm</h2>
+
+<ul>
+<li><strong>Đọc nhầm dòng phí.</strong> Bảng phí của trường Đài Loan thường có nhiều dòng: sinh viên bản địa, Hoa kiều, sinh viên quốc tế, sinh viên vào trước một năm nào đó. Hãy tìm đúng dòng <strong>國際學位生 / 外籍生 (sinh viên quốc tế)</strong>.</li>
+<li><strong>Nhầm học kỳ với năm học.</strong> Số trong bảng là <strong>mỗi học kỳ</strong>. Nhân 2 để ra mỗi năm.</li>
+<li><strong>Quên phí phát sinh.</strong> Phí tín chỉ, bảo hiểm, phí mạng… không lớn nhưng cộng lại đáng kể.</li>
+<li><strong>Quy đổi sai tỷ giá.</strong> Học phí thu bằng Đài tệ. Hãy dùng tỷ giá ngân hàng tại thời điểm nộp tiền.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Bộ Giáo dục Đài Loan – Quy định về sinh viên nước ngoài sang Đài Loan học (外國學生來臺就學辦法), Điều 21 (edu.law.moe.gov.tw); Đại học Quốc lập Đài Loan (NTU) – Bảng phí năm học 115 (2026–2027), hệ cử nhân (ntuinfo.ntu.edu.tw); Đại học Yuan Ze – Học tạp phí năm học 115 (sinh viên nước ngoài và Đại lục) (yzu.edu.tw); Đại học Sư phạm Quốc lập Đài Loan (NTNU) – Trang học bổng cho sinh viên quốc tế (bds.oia.ntnu.edu.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Sinh viên Việt Nam có được đóng học phí như sinh viên Đài Loan không?", "Có, nếu thuộc nhóm được Điều 21 cho phép: ví dụ người nhận học bổng Đài Loan của Bộ Ngoại giao do cơ quan đại diện giới thiệu, hoặc người có thường trú. Đa số du học sinh tự túc đóng theo biểu phí sinh viên nước ngoài."),
+  ("Học phí có tăng mỗi năm không?", "Biểu phí do trường công bố theo từng năm học. Bảng phí bài này dẫn là của năm học 2026–2027. Khi lập kế hoạch 4 năm, nên dự phòng thêm một khoản cho khả năng điều chỉnh."),
+  ("Học phí đóng khi nào?", "Thường đóng trước hoặc khi đăng ký nhập học mỗi học kỳ. Trường gửi hóa đơn qua hệ thống của trường. Hãy hỏi phòng quốc tế về cách đóng từ nước ngoài cho học kỳ đầu."),
+],
 },
+# Bài mới (2026-12-30) – hoc-thac-si-tai-dai-loan
+{
+"slug": "hoc-thac-si-tai-dai-loan",
+"title": "Học thạc sĩ tại Đài Loan kỳ tháng 9/2027: hồ sơ, lịch nộp và học bổng",
+"seo_title": "Học thạc sĩ Đài Loan kỳ 9/2027: hồ sơ, lịch nộp, học bổng",
+"description": "Hướng dẫn học thạc sĩ tại Đài Loan kỳ tháng 9/2027: lịch nhận hồ sơ của NCKU, NCCU, Taipei Tech; giấy tờ cần có; yêu cầu ngoại ngữ cho visa và học bổng nộp kèm.",
+"category": "Chương trình",
+"cat": "chuong-trinh",
+"date": "2026-12-30",
+"image": "ncku-campus",
+"image_alt": "Bãi cỏ và hàng cây cổ thụ trong khuôn viên Đại học Thành Công, Đài Nam",
+"takeaways": [
+  "Sinh viên quốc tế nộp hồ sơ thẳng vào từng trường, không qua kỳ thi chung. Mỗi trường có cổng nộp online và hạn riêng.",
+  "Kỳ tháng 9/2027, nhiều trường đã mở cổng: NCKU 11/12/2026 – 3/3/2027; Taipei Tech 1/12/2026 – 10/3/2027; NCCU 19/1/2027 – 4/3/2027.",
+  "Hồ sơ thạc sĩ thường gồm: bằng đại học, bảng điểm, kế hoạch học tập, CV/tự giới thiệu, thư giới thiệu, chứng minh tài chính, chứng chỉ ngoại ngữ.",
+  "Visa du học yêu cầu TOCFL cấp 2 (chương trình tiếng Trung) hoặc chứng chỉ tiếng Anh tối thiểu (chương trình tiếng Anh), theo hướng dẫn của Văn phòng Đài Bắc tại Hà Nội.",
+],
+"body": """
+<p class="lead">Thạc sĩ là bậc học được nhiều người Việt chọn khi sang Đài Loan: thời gian ngắn (học bổng thạc sĩ của NCKU, ví dụ, tính tối đa 2 năm), có chương trình dạy bằng tiếng Anh, và có cơ chế ở lại làm việc sau tốt nghiệp. Bài này giúp bạn chuẩn bị hồ sơ cho <strong>kỳ nhập học tháng 9/2027</strong> dựa trên thông báo chính thức của các trường.</p>
+
+<h2 id="ai-duoc-nop-ho-so-dien">Ai được nộp hồ sơ diện sinh viên quốc tế?</h2>
+
+<p>Theo Quy định về sinh viên nước ngoài sang Đài Loan học của Bộ Giáo dục Đài Loan, người <strong>có quốc tịch nước ngoài và chưa từng có quốc tịch Trung Hoa Dân Quốc</strong> được nộp hồ sơ theo diện sinh viên quốc tế, trực tiếp vào trường.</p>
+
+<p>Một số điểm cần biết:</p>
+
+<ul>
+<li>Mỗi người chỉ được nộp theo diện này <strong>một lần</strong> để vào Đài Loan học. Nhưng nếu đã <strong>hoàn thành bậc học</strong> ở trường đó, bạn được nộp tiếp <strong>thạc sĩ trở lên</strong> theo quy định của từng trường.</li>
+<li>Đã tốt nghiệp đại học <strong>tại Đài Loan</strong>: dùng bằng và bảng điểm của trường Đài Loan để nộp thạc sĩ.</li>
+<li>Sinh viên nước ngoài <strong>không được học</strong> các lớp chỉ dạy buổi tối, cuối tuần, hoặc lớp thạc sĩ dành cho người đi làm, trừ khi đã có cư trú hợp pháp tại Đài Loan hoặc lớp được Bộ Giáo dục duyệt riêng.</li>
+</ul>
+
+<h2 id="lich-nop-ho-so-ky-thang">Lịch nộp hồ sơ kỳ tháng 9/2027 ở một số trường</h2>
+
+<table>
+<thead><tr><th>Trường</th><th>Nhận hồ sơ</th><th>Công bố kết quả</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td>Đại học Quốc lập Thành Công (NCKU)</td><td>11/12/2026 – 3/3/2027</td><td>25/5/2027 (kết quả nhập học và học bổng)</td><td>Giấy báo nhập học gửi cuối tháng 6/2027</td></tr><tr><td>Đại học Khoa học Kỹ thuật Quốc lập Đài Bắc (Taipei Tech)</td><td>1/12/2026 – 10/3/2027</td><td>Cuối tháng 4/2027</td><td>Khai giảng đầu tháng 9/2027</td></tr><tr><td>Đại học Quốc lập Chính trị (NCCU)</td><td>19/1/2027 – 4/3/2027 (17:00 giờ Đài Loan)</td><td>—</td><td>Hồ sơ thiếu sau 23/3/2027 bị coi là không hợp lệ</td></tr>
+</tbody>
+</table>
+
+<p>Các trường khác thường có lịch tương tự (tháng 12 đến tháng 3). Hãy vào trang tuyển sinh sinh viên quốc tế (International Admission) của trường bạn chọn để xem chính xác.</p>
+
+<p><strong>Lưu ý:</strong> Ở NCKU, mỗi người chỉ được tạo <strong>một tài khoản</strong> và chọn <strong>tối đa 3 khoa</strong>. Ở Taipei Tech, mỗi người được chọn <strong>tối đa 2 chương trình</strong>. Taipei Tech nhấn mạnh: <strong>đóng phí xong chưa phải là nộp xong</strong>, phải bấm nộp chính thức trước hạn.</p>
+
+<h2 id="ho-so-thac-si-gom-nhung">Hồ sơ thạc sĩ gồm những gì?</h2>
+
+<p>Danh sách dưới đây tổng hợp từ trang tuyển sinh của NCKU và Taipei Tech. Mỗi khoa có thể yêu cầu thêm.</p>
+
+<table>
+<thead><tr><th>Giấy tờ</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td>Đơn đăng ký online</td><td>Điền trên cổng tuyển sinh của trường</td></tr><tr><td>Bằng đại học</td><td>Bản dịch tiếng Anh/Trung; có thể cần hợp pháp hóa</td></tr><tr><td>Bảng điểm chính thức</td><td>Toàn khóa đại học</td></tr><tr><td>Kế hoạch học tập (Study Plan)</td><td>Taipei Tech yêu cầu cho thạc sĩ</td></tr><tr><td>CV / tự giới thiệu (Autobiography)</td><td>Nêu quá trình học, kinh nghiệm, lý do chọn ngành</td></tr><tr><td>Thư giới thiệu</td><td>NCKU: <strong>ít nhất 2 thư</strong>; Taipei Tech: <strong>1 thư</strong></td></tr><tr><td>Chứng minh tài chính</td><td>Taipei Tech: tối thiểu <strong>150.000 Đài tệ</strong></td></tr><tr><td>Chứng chỉ ngoại ngữ</td><td>Theo yêu cầu của từng khoa</td></tr><tr><td>Video tự giới thiệu</td><td>Taipei Tech yêu cầu</td></tr><tr><td>Bản cam kết (Declaration)</td><td>NCKU có mẫu riêng</td></tr>
+</tbody>
+</table>
+
+<p><strong>Thư giới thiệu ở NCKU</strong> có thể nộp theo 3 cách: tự tải lên hệ thống; người giới thiệu tải lên qua đường link trong email thông báo; hoặc người giới thiệu gửi thẳng cho trường.</p>
+
+<p><strong>Mẹo:</strong> Taipei Tech khuyên chuẩn bị xong giấy tờ <strong>ít nhất 2 tuần trước hạn</strong>, vì giấy tờ công chứng có thể mất vài tuần. Với người Việt, thời gian dịch thuật và hợp pháp hóa bằng cấp cũng cần tính vào.</p>
+
+<h2 id="yeu-cau-ngoai-ngu-khi-xin">Yêu cầu ngoại ngữ khi xin visa</h2>
+
+<p>Ngoài yêu cầu của trường, khi xin visa du học, Văn phòng Kinh tế và Văn hóa Đài Bắc tại Hà Nội yêu cầu:</p>
+
+<table>
+<thead><tr><th>Chương trình</th><th>Yêu cầu tối thiểu cho visa</th></tr></thead>
+<tbody>
+<tr><td>Dạy bằng tiếng Trung</td><td>TOCFL <strong>từ cấp 2</strong></td></tr><tr><td>Dạy bằng tiếng Anh</td><td>TOEFL iBT 26 / pBT 385, hoặc TOEIC 375, hoặc IELTS 3.0</td></tr>
+</tbody>
+</table>
+
+<p>Đây là mức tối thiểu để xin visa. <strong>Yêu cầu của khoa thường cao hơn nhiều.</strong> Hãy xem kỹ yêu cầu trong thông báo tuyển sinh của khoa.</p>
+
+<h2 id="hoc-bong-nop-kem-ho-so">Học bổng nộp kèm hồ sơ nhập học</h2>
+
+<p>Một điểm khác biệt quan trọng: nhiều học bổng của trường <strong>xét cùng lúc với hồ sơ nhập học</strong>, không có đợt nộp riêng.</p>
+
+<ul>
+<li><strong>NCKU</strong> – Học bổng Sinh viên quốc tế xuất sắc (áp dụng cho tân sinh viên từ năm học 2026–2027): thạc sĩ được <strong>miễn học tạp phí</strong> (gồm phí tín chỉ cơ bản), <strong>sinh hoạt phí hàng tháng do từng khoa quyết định</strong>. Không cần đơn riêng; ứng viên thạc sĩ phải <strong>phỏng vấn</strong> với khoa (trực tiếp hoặc online). Người hoãn nhập học sẽ <strong>mất học bổng</strong>.</li>
+<li><strong>NCKU</strong> lưu ý: về nguyên tắc <strong>không được nhận cùng lúc</strong> học bổng của các cơ quan chính phủ Đài Loan và học bổng của NCKU.</li>
+<li><strong>Taipei Tech</strong>: có một số học bổng yêu cầu <strong>nộp cùng lúc với hồ sơ nhập học</strong>.</li>
+<li><strong>Học bổng Bộ Giáo dục Đài Loan (MOE)</strong>: nộp qua Văn phòng Đài Bắc tại Việt Nam. Năm 2026, TECO TP.HCM nhận hồ sơ từ 1/2 đến 31/3/2026; lịch năm 2027 cần chờ thông báo mới. Xem bài <a href="hoc-bong-du-hoc-dai-loan.html">Học bổng du học Đài Loan</a> và <a href="hoc-bong-cua-truong-dai-hoc-dai-loan.html">Học bổng của trường đại học Đài Loan</a>.</li>
+</ul>
+
+<h2 id="lo-trinh-goi-y-cho-ky">Lộ trình gợi ý cho kỳ tháng 9/2027</h2>
+
+<table>
+<thead><tr><th>Thời điểm</th><th>Việc cần làm</th></tr></thead>
+<tbody>
+<tr><td>Tháng 12/2026 – 1/2027</td><td>Chọn 3–5 trường, đọc thông báo tuyển sinh; liên hệ người viết thư giới thiệu</td></tr><tr><td>Tháng 1 – 2/2027</td><td>Hoàn thiện kế hoạch học tập, CV; dịch và hợp pháp hóa bằng, bảng điểm</td></tr><tr><td>Trước hạn mỗi trường (tháng 3/2027)</td><td>Nộp hồ sơ online, đóng phí, bấm nộp chính thức</td></tr><tr><td>Tháng 4 – 5/2027</td><td>Phỏng vấn (nếu có), nhận kết quả</td></tr><tr><td>Tháng 6 – 7/2027</td><td>Nhận giấy báo, khám sức khỏe, xin visa</td></tr><tr><td>Tháng 8 – 9/2027</td><td>Sang Đài Loan, nhập học, xin thẻ cư trú ARC trong 30 ngày</td></tr>
+</tbody>
+</table>
+
+<p>Xem thêm bài <a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">Lộ trình du học Đài Loan kỳ tháng 9/2027</a> để có lịch chi tiết.</p>
+
+<h2 id="co-nen-lien-he-giao-su">Có nên liên hệ giáo sư trước không?</h2>
+
+<p>Học thạc sĩ theo hướng nghiên cứu cần <strong>giáo sư hướng dẫn</strong> luận văn. Ở NCKU, học bổng tiến sĩ cho khóa nhập học 2024–2026 từng có phần sinh hoạt phí do <strong>giáo sư hướng dẫn đóng góp</strong>, cho thấy vai trò của giáo sư khá lớn. Theo kinh nghiệm của tác giả, gửi email ngắn gọn giới thiệu bản thân và hướng nghiên cứu cho giáo sư phù hợp là việc nên làm, đặc biệt với ngành kỹ thuật, khoa học. Đây không phải điều kiện bắt buộc trong các nguồn chính thức bài này tham khảo.</p>
+
+<p>Khi viết email: nêu rõ bạn đã đọc bài báo nào của giáo sư, vì sao quan tâm, đính kèm CV. Đừng gửi hàng loạt một nội dung cho nhiều giáo sư.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> NCKU – Lịch tuyển sinh sinh viên quốc tế kỳ Fall 2027 / Spring 2028 (oia.ncku.edu.tw); NCKU – Trang nộp hồ sơ (cách nộp, thư giới thiệu, mẫu biểu) (oia.ncku.edu.tw); NCKU – Học bổng cho sinh viên quốc tế (cập nhật 16/12/2026) (oia.ncku.edu.tw); NCCU – Quy trình nộp hồ sơ sinh viên quốc tế 2027 (nccuadmission.nccu.edu.tw); Taipei Tech – Trang tuyển sinh sinh viên quốc tế (lịch, giấy tờ) (oia.ntut.edu.tw); Bộ Giáo dục Đài Loan – Quy định về sinh viên nước ngoài sang Đài Loan học, Điều 2, 4, 8, 10 (edu.law.moe.gov.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam – Hướng dẫn thủ tục xin visa du học chính quy (roc-taiwan.org); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin học bổng Đài Loan (MOE) năm 2026 (roc-taiwan.org); Sở Di dân Đài Loan – Hướng dẫn nộp hồ sơ cư trú online cho sinh viên nước ngoài (hạn 30 ngày sau nhập cảnh) (immigration.gov.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Có cần thi đầu vào không?", "Với diện sinh viên quốc tế, các trường chủ yếu xét hồ sơ. Một số khoa có thêm phỏng vấn (như phỏng vấn học bổng ở NCKU). Thông báo tuyển sinh của khoa sẽ ghi rõ."),
+  ("Tốt nghiệp đại học loại trung bình có nộp được không?", "Các trường không công bố một ngưỡng điểm chung trong nguồn bài này tham khảo. Hồ sơ được đánh giá tổng thể: điểm, kế hoạch học tập, thư giới thiệu, kinh nghiệm. Điểm thấp thì nên bù bằng kế hoạch học tập thuyết phục và kinh nghiệm liên quan."),
+  ("Học xong thạc sĩ có được ở lại làm việc không?", "Có cơ chế cho sinh viên quốc tế tốt nghiệp ở lại tìm việc và làm việc. Xem bài Ở lại Đài Loan làm việc sau tốt nghiệp."),
+],
+},
+# Bài mới (2026-12-30) – hoc-bong-cua-truong-dai-hoc-dai-loan
+{
+"slug": "hoc-bong-cua-truong-dai-hoc-dai-loan",
+"title": "Học bổng của trường đại học Đài Loan cho sinh viên quốc tế: loại nào, xin thế nào?",
+"seo_title": "Học bổng trường đại học Đài Loan: cách xin cho người Việt",
+"description": "Học bổng do chính trường đại học Đài Loan cấp: miễn học phí, sinh hoạt phí. Ví dụ NCKU, NTNU năm 2026–2027, cách xét cùng hồ sơ và điều kiện giữ.",
+"category": "Học bổng",
+"cat": "hoc-bong",
+"date": "2026-12-30",
+"image": "ntnu-campus",
+"image_alt": "Các tòa nhà chính trong khuôn viên Đại học Sư phạm Quốc gia Đài Loan (NTNU), Đài Bắc",
+"takeaways": [
+  "Ngoài học bổng của Bộ Giáo dục (MOE) và Bộ Ngoại giao, các trường đại học Đài Loan tự cấp học bổng cho sinh viên quốc tế. Quy định của Bộ Giáo dục cho phép trường tự trích kinh phí lập học bổng.",
+  "Hình thức phổ biến: miễn học phí/học tạp phí và sinh hoạt phí hàng tháng.",
+  "Nhiều học bổng trường xét cùng lúc với hồ sơ nhập học, không có đơn riêng. Nộp hồ sơ nhập học muộn là mất luôn cơ hội học bổng.",
+  "Thường không được nhận cùng lúc học bổng chính phủ Đài Loan và học bổng trường (ví dụ quy định của NCKU).",
+],
+"body": """
+<p class="lead">Khi nói "học bổng du học Đài Loan", nhiều người chỉ nghĩ tới học bổng MOE hoặc ICDF. Thực tế, số suất học bổng <strong>do chính các trường cấp</strong> rất đáng kể, và cách xin cũng khác. Bài này giải thích cơ chế chung và đưa ví dụ cụ thể từ trang chính thức của một số trường.</p>
+
+<h2 id="co-so-phap-ly">Cơ sở pháp lý</h2>
+
+<p>Điều 15 của Quy định về sinh viên nước ngoài sang Đài Loan học ghi:</p>
+
+<ul>
+<li>Bộ Giáo dục có thể <strong>lập hoặc hỗ trợ trường lập</strong> học bổng cho sinh viên nước ngoài giỏi.</li>
+<li>Các trường đại học <strong>được tự trích kinh phí</strong> để lập học bổng, trợ cấp cho sinh viên nước ngoài.</li>
+</ul>
+
+<p>Vì vậy, mỗi trường có quy chế học bổng riêng, mức tiền và điều kiện khác nhau.</p>
+
+<h2 id="vi-du-1-dai-hoc-quoc">Ví dụ 1: Đại học Quốc lập Thành Công (NCKU)</h2>
+
+<p>Theo trang học bổng cho sinh viên quốc tế của NCKU (cập nhật 16/12/2026):</p>
+
+<h3>Học bổng Sinh viên quốc tế xuất sắc (áp dụng cho tân sinh viên từ năm học 2026–2027)</h3>
+
+<table>
+<thead><tr><th>Bậc học</th><th>Quyền lợi</th></tr></thead>
+<tbody>
+<tr><td>Cử nhân</td><td><strong>Miễn học phí</strong>; sinh hoạt phí hàng tháng do từng học viện quyết định</td></tr><tr><td>Thạc sĩ, tiến sĩ</td><td><strong>Miễn học tạp phí</strong> (gồm phí tín chỉ cơ bản); sinh hoạt phí do từng học viện quyết định</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li><strong>Không có đơn riêng.</strong> Hội đồng tuyển sinh xét hồ sơ nhập học để quyết định học bổng năm đầu.</li>
+<li>Ứng viên <strong>thạc sĩ, tiến sĩ</strong> phải <strong>phỏng vấn</strong> với khoa (trực tiếp hoặc online).</li>
+<li>Từ năm thứ hai, có thể <strong>xin gia hạn</strong> theo điều kiện của học viện.</li>
+<li>Người <strong>hoãn nhập học</strong> sẽ mất học bổng. Người có ARC diện <strong>lao động</strong> không được nhận.</li>
+</ul>
+
+<h3>Học bổng Tiến sĩ ưu tú (Elite Doctoral, áp dụng từ năm học 2026–2027)</h3>
+
+<ul>
+<li>Dành cho nghiên cứu sinh toàn thời gian năm 1–4.</li>
+<li><strong>Miễn toàn bộ học tạp phí</strong> (gồm phí tín chỉ cơ bản) và <strong>sinh hoạt phí tối đa 25.000 Đài tệ/tháng</strong>.</li>
+</ul>
+
+<p><strong>Lịch xét:</strong> Với kỳ tháng 9/2027, NCKU nhận hồ sơ từ <strong>11/12/2026 đến 3/3/2027</strong> và công bố <strong>kết quả nhập học và học bổng ngày 25/5/2027</strong>.</p>
+
+<p><strong>Lưu ý của NCKU:</strong> Về nguyên tắc, <strong>không được nhận cùng lúc</strong> học bổng của cơ quan chính phủ Đài Loan và học bổng NCKU. Người nhận học bổng Sinh viên quốc tế xuất sắc vẫn có thể nhận thêm học bổng của khoa. Được học bổng <strong>không đồng nghĩa</strong> được nhập học; vẫn phải qua xét tuyển.</p>
+
+<h2 id="vi-du-2-dai-hoc-su">Ví dụ 2: Đại học Sư phạm Quốc lập Đài Loan (NTNU)</h2>
+
+<p>Theo trang học bổng của Phòng Hợp tác Quốc tế NTNU:</p>
+
+<h3>Học bổng Sinh viên quốc tế NTNU</h3>
+
+<ul>
+<li><strong>Đối tượng:</strong> tân sinh viên năm nhất các hệ có bằng, <strong>chưa nhận học bổng</strong> của cơ quan chính phủ Đài Loan.</li>
+<li><strong>Quyền lợi:</strong><ul><li>Cử nhân: <strong>miễn học tạp phí</strong> mỗi học kỳ trong <strong>một năm học</strong>.</li><li>Thạc sĩ: miễn học phí cơ bản và phí tín chỉ cơ bản trong một năm học.</li><li>Tiến sĩ: miễn trong năm thứ nhất; năm thứ hai, thứ ba có thể tiếp tục nếu khoa đề cử.</li></ul></li>
+<li><strong>Cách nộp:</strong> nộp <strong>cùng lúc với hồ sơ nhập học</strong> qua kênh tuyển sinh sinh viên quốc tế. <strong>Hạn nộp học bổng trùng với hạn nộp hồ sơ.</strong></li>
+<li><strong>Cách xét:</strong> từng khoa quyết định người nhận.</li>
+<li><strong>Lưu ý:</strong> học bổng bị hủy nếu không đăng ký nhập học, hoãn nhập học, bảo lưu, bị đuổi học hoặc chuyển trường. Nếu dừng giữa chừng, phải <strong>hoàn lại</strong> phần học phí được miễn theo tỷ lệ thời gian học thực tế.</li>
+</ul>
+
+<h2 id="vi-du-3-dai-hoc-khoa">Ví dụ 3: Đại học Khoa học Kỹ thuật Quốc lập Đài Bắc (Taipei Tech)</h2>
+
+<p>Trang tuyển sinh của Taipei Tech cho biết trường có <strong>nhiều học bổng</strong> cho sinh viên quốc tế, trong đó <strong>một số học bổng yêu cầu nộp cùng lúc với hồ sơ nhập học</strong>. Kỳ tháng 9/2027 nhận hồ sơ từ <strong>1/12/2026 đến 10/3/2027</strong>.</p>
+
+<h2 id="so-sanh-nhanh-cac-loai-hoc">So sánh nhanh các loại học bổng</h2>
+
+<table>
+<thead><tr><th>Tiêu chí</th><th>Học bổng của trường</th><th>Học bổng MOE (Bộ Giáo dục)</th></tr></thead>
+<tbody>
+<tr><td>Nộp ở đâu</td><td>Cổng tuyển sinh của trường</td><td>Văn phòng Đài Bắc tại Việt Nam</td></tr><tr><td>Thời điểm</td><td>Cùng hồ sơ nhập học</td><td>Đợt riêng (năm 2026: 1/2 – 31/3)</td></tr><tr><td>Quyền lợi phổ biến</td><td>Miễn học phí, có thể có sinh hoạt phí</td><td>Sinh hoạt phí hàng tháng + hỗ trợ học phí một phần</td></tr><tr><td>Thời hạn</td><td>Thường 1 năm, xét gia hạn</td><td>Theo bậc học (ví dụ cử nhân tối đa 4 năm)</td></tr><tr><td>Nhận cùng lúc</td><td>Thường không được nhận cùng học bổng chính phủ</td><td>—</td></tr>
+</tbody>
+</table>
+
+<p><em>Thông tin học bổng MOE theo trang học bổng của NTNU (cử nhân 15.000 Đài tệ/tháng, thạc sĩ và tiến sĩ 20.000 Đài tệ/tháng, kèm miễn một phần học phí). Xem bài <a href="hoc-bong-du-hoc-dai-loan.html">Học bổng du học Đài Loan</a> để biết chi tiết.</em></p>
+
+<h2 id="lam-sao-tang-co-hoi-nhan">Làm sao tăng cơ hội nhận học bổng trường?</h2>
+
+<ol>
+<li><strong>Nộp sớm, nộp đủ.</strong> Vì học bổng xét cùng hồ sơ nhập học, hồ sơ thiếu giấy là mất cả hai.</li>
+<li><strong>Đọc kỹ quy chế học bổng</strong> của trường, đặc biệt phần "không được nhận cùng lúc".</li>
+<li><strong>Kế hoạch học tập rõ ràng.</strong> Khoa quyết định học bổng, nên hồ sơ cần cho thấy bạn hợp với khoa.</li>
+<li><strong>Chuẩn bị phỏng vấn</strong> (với bậc sau đại học): giới thiệu hướng nghiên cứu, lý do chọn khoa.</li>
+<li><strong>Thành tích nổi bật:</strong> điểm học tập, chứng chỉ ngoại ngữ, giải thưởng, nghiên cứu.</li>
+<li><strong>Giữ điều kiện gia hạn.</strong> Nhiều học bổng chỉ cấp năm đầu, gia hạn theo kết quả học tập.</li>
+</ol>
+
+<h2 id="nhung-hieu-lam-hay-gap">Những hiểu lầm hay gặp</h2>
+
+<ul>
+<li><strong>"Có học bổng là chắc chắn đỗ."</strong> Sai. NCKU ghi rõ: được học bổng không bảo đảm nhập học.</li>
+<li><strong>"Nhận nhiều học bổng cùng lúc càng tốt."</strong> Có thể vi phạm quy định, bị thu hồi và phải hoàn tiền.</li>
+<li><strong>"Hoãn nhập học một năm vẫn giữ học bổng."</strong> Cả NCKU và NTNU đều ghi: hoãn nhập học thì mất học bổng.</li>
+</ul>
+
+<p>Xem thêm bài <a href="hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc.html">Học phí đại học Đài Loan</a> để biết một suất miễn học phí đáng giá bao nhiêu.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> NCKU – Học bổng cho sinh viên quốc tế (cập nhật 16/12/2026) (oia.ncku.edu.tw); NCKU – Lịch tuyển sinh sinh viên quốc tế kỳ Fall 2027 (oia.ncku.edu.tw); NTNU – Trang học bổng cho sinh viên quốc tế (bds.oia.ntnu.edu.tw); Taipei Tech – Trang tuyển sinh sinh viên quốc tế (oia.ntut.edu.tw); Bộ Giáo dục Đài Loan – Quy định về sinh viên nước ngoài sang Đài Loan học, Điều 15 (edu.law.moe.gov.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin học bổng Đài Loan (MOE) năm 2026 (roc-taiwan.org). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Học bổng trường có cần nộp đơn riêng không?", "Tùy trường. NCKU xét học bổng dựa trên hồ sơ nhập học, không cần đơn riêng. NTNU yêu cầu nộp học bổng cùng lúc qua kênh tuyển sinh. Hãy đọc mục \"Scholarship\" trong thông báo tuyển sinh của từng trường."),
+  ("Học bổng miễn học phí có gồm tiền ký túc xá không?", "Các quyền lợi trong nguồn bài này tham khảo chỉ nêu miễn học phí/học tạp phí và sinh hoạt phí. Các khoản khác như ký túc xá, bảo hiểm không được nhắc tới trong quyền lợi, nên hãy dự trù tự chi trả và hỏi lại trường."),
+  ("Đang nhận học bổng MOE có xin thêm học bổng trường được không?", "Với NCKU, về nguyên tắc là không. NTNU cũng chỉ xét học bổng sinh viên quốc tế cho người chưa nhận học bổng của cơ quan chính phủ Đài Loan."),
+],
+},
+# Bài mới (2026-12-30) – cau-truc-de-thi-tocfl-nghe-doc
+{
+"slug": "cau-truc-de-thi-tocfl-nghe-doc",
+"title": "Cấu trúc đề thi TOCFL nghe – đọc: mỗi band thi gì, chọn cấp nào cho đúng mục tiêu du học?",
+"seo_title": "Cấu trúc đề thi TOCFL nghe đọc: Band A, B, C và cách chọn cấp",
+"description": "Đề thi TOCFL nghe và đọc gồm những phần nào, bao nhiêu câu, thi bao lâu? Cách tính điểm thang 80, số giờ học gợi ý và cấp TOCFL cần có cho visa du học Đài Loan.",
+"category": "Tiếng Trung",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "lantern",
+"image_alt": "Hàng trăm chiếc đèn trời bay lên tại lễ hội đèn trời Bình Khê",
+"takeaways": [
+  "Đề TOCFL nghe – đọc chia theo band: Band A (cấp 1–2), Band B (cấp 3–4), Band C (cấp 5–6). Ngoài ra có band Chuẩn bị (Novice) cho người mới học.",
+  "Mỗi bài thi nghe và đọc đều có 50 câu, làm trong khoảng 60 phút.",
+  "Điểm tính theo thang điểm quy đổi, tối đa 80. Bạn thi một band, kết quả sẽ cho biết bạn đạt cấp thấp hay cấp cao của band đó.",
+  "Để xin visa du học hệ đại học trở lên dạy bằng tiếng Trung, Văn phòng Đài Bắc tại TP.HCM yêu cầu TOCFL cấp 2 trở lên.",
+],
+"body": """
+<p class="lead">Bài tổng quan <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">TOCFL là gì?</a> đã giới thiệu các cấp độ và nơi thi. Bài này đi sâu hơn: <strong>đề thi trông như thế nào</strong>, <strong>mỗi phần có bao nhiêu câu</strong>, và <strong>nên đăng ký band nào</strong> để không phí tiền, phí công. Thông tin lấy từ tài liệu giới thiệu chính thức của <strong>Ủy ban Thúc đẩy Kỳ thi Hoa ngữ Quốc gia (SC-TOP)</strong> và <strong>Bộ Giáo dục Đài Loan</strong>.</p>
+
+<h2 id="khung-cap-do-tocfl-va-cefr">Khung cấp độ TOCFL và CEFR</h2>
+
+<p>Theo bảng của Bộ Giáo dục Đài Loan, TOCFL có 4 nhóm (band), tổng cộng 8 cấp:</p>
+
+<table>
+<thead><tr><th>Band</th><th>Cấp</th><th>Tương đương CEFR</th></tr></thead>
+<tbody>
+<tr><td>Chuẩn bị (Novice)</td><td>Chuẩn bị 1, Chuẩn bị 2</td><td>Pre-A1</td></tr><tr><td>Band A</td><td>Cấp 1 (Nhập môn)</td><td>A1</td></tr><tr><td>Band A</td><td>Cấp 2 (Cơ sở)</td><td>A2</td></tr><tr><td>Band B</td><td>Cấp 3 (Tiến bộ)</td><td>B1</td></tr><tr><td>Band B</td><td>Cấp 4 (Cao cấp)</td><td>B2</td></tr><tr><td>Band C</td><td>Cấp 5 (Lưu loát)</td><td>C1</td></tr><tr><td>Band C</td><td>Cấp 6 (Tinh thông)</td><td>C2</td></tr>
+</tbody>
+</table>
+
+<p><strong>Điểm cần hiểu:</strong> bạn <strong>không đăng ký thi "cấp 2"</strong>. Bạn đăng ký <strong>Band A</strong>. Nếu điểm đủ ngưỡng cao, bạn được công nhận cấp 2; nếu chỉ đủ ngưỡng thấp, bạn được cấp 1. Vì vậy chọn đúng band là rất quan trọng.</p>
+
+<h2 id="bai-thi-nghe-tocfl-listening">Bài thi Nghe (TOCFL Listening)</h2>
+
+<p><strong>Band A – 4 phần, 50 câu, khoảng 60 phút:</strong></p>
+
+<ol>
+<li><strong>Nhìn tranh trả lời</strong> – nghe một câu, chọn tranh phù hợp.</li>
+<li><strong>Hỏi – đáp ngắn</strong> (đáp án bằng tranh).</li>
+<li><strong>Hội thoại nhiều lượt</strong> (đáp án bằng tranh).</li>
+<li><strong>Hội thoại</strong> (đáp án bằng chữ).</li>
+</ol>
+
+<p>Ba phần đầu là câu hỏi 3 lựa chọn. Phần 4 là câu hỏi 4 lựa chọn.</p>
+
+<p><strong>Band B và Band C – 2 phần, 50 câu, khoảng 60 phút:</strong></p>
+
+<ol>
+<li><strong>Hội thoại</strong> (đáp án bằng chữ).</li>
+<li><strong>Đoạn độc thoại</strong> (bài nói, bài giảng ngắn; đáp án bằng chữ).</li>
+</ol>
+
+<p>Tất cả là câu hỏi 4 lựa chọn.</p>
+
+<h2 id="bai-thi-doc-tocfl-reading">Bài thi Đọc (TOCFL Reading)</h2>
+
+<p><strong>Band A – 5 phần, 60 phút:</strong></p>
+
+<ol>
+<li>Hiểu câu đơn.</li>
+<li>Nhìn tranh hiểu nghĩa.</li>
+<li>Chọn từ điền chỗ trống.</li>
+<li>Hoàn thành đoạn văn.</li>
+<li>Đọc hiểu.</li>
+</ol>
+
+<p>Gồm <strong>40 câu 3 lựa chọn</strong>, <strong>5 câu 4 lựa chọn</strong> và <strong>5 câu ghép nối</strong>.</p>
+
+<p><strong>Band B và Band C – 2 phần, 50 câu 4 lựa chọn, 60 phút:</strong></p>
+
+<ol>
+<li>Chọn từ điền chỗ trống.</li>
+<li>Đọc hiểu.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nhận xét của chuyên gia:</strong> Band A dùng nhiều <strong>tranh</strong>, phù hợp người mới. Từ Band B, mọi thứ là <strong>chữ</strong> và đoạn văn dài hơn. Nhiều bạn đạt cấp 2 khá dễ nhưng "vấp" khi lên Band B vì tốc độ đọc. Hãy luyện đọc văn bản dài sớm.</p></div>
+
+<h2 id="cach-tinh-diem">Cách tính điểm</h2>
+
+<ul>
+<li>TOCFL dùng <strong>điểm quy đổi</strong> (scale score), <strong>tối đa 80 điểm</strong> cho mỗi kỹ năng.</li>
+<li>Điểm quy đổi được tính theo mô hình thống kê (mô hình Rasch), dựa trên <strong>độ khó của câu hỏi</strong> và <strong>số câu bạn làm đúng</strong>. Vì vậy, đề khó hay dễ hơn một chút cũng không làm điểm bị lệch nhiều.</li>
+<li>Mỗi cấp có <strong>ngưỡng điểm đạt</strong> riêng cho nghe và đọc. Bảng ngưỡng điểm được công bố trên tài liệu của SC-TOP. Hãy xem bảng mới nhất trên trang chính thức trước khi thi.</li>
+</ul>
+
+<h2 id="can-hoc-bao-nhieu-gio-cho">Cần học bao nhiêu giờ cho mỗi cấp?</h2>
+
+<p>Tài liệu của SC-TOP đưa ra số giờ học <strong>tham khảo</strong>, khác nhau tùy bạn học <strong>tại vùng nói tiếng Trung</strong> (như Đài Loan) hay <strong>ngoài vùng</strong> (như Việt Nam):</p>
+
+<table>
+<thead><tr><th>Cấp</th><th>Học tại vùng nói tiếng Trung</th><th>Học ngoài vùng nói tiếng Trung</th></tr></thead>
+<tbody>
+<tr><td>Cấp 1 (A1)</td><td>120–240 giờ</td><td>240–480 giờ</td></tr><tr><td>Cấp 2 (A2)</td><td>240–360 giờ</td><td>480–720 giờ</td></tr><tr><td>Cấp 3 (B1)</td><td>360–480 giờ</td><td>720–960 giờ</td></tr><tr><td>Cấp 4 (B2)</td><td>480–960 giờ</td><td>960–1.920 giờ</td></tr><tr><td>Cấp 5 (C1)</td><td>960–1.920 giờ</td><td>1.920–3.840 giờ</td></tr><tr><td>Cấp 6 (C2)</td><td>Trên 1.920 giờ</td><td>Trên 3.840 giờ</td></tr>
+</tbody>
+</table>
+
+<p>Ví dụ: học ở Việt Nam, mỗi tuần 6 giờ, thì để đạt cấp 2 (480–720 giờ) bạn cần khoảng <strong>1,5–2,3 năm</strong>. Học ở trung tâm Hoa ngữ tại Đài Loan với cường độ cao hơn sẽ nhanh hơn đáng kể. Kế hoạch học theo tuần có trong bài <a href="tocfl-cap-2-bao-lau-thi-dat.html">Bao lâu thì đạt TOCFL cấp 2?</a></p>
+
+<h2 id="chon-band-nao-cho-dung-muc">Chọn band nào cho đúng mục tiêu?</h2>
+
+<p><strong>1. Xin visa du học hệ chính quy dạy bằng tiếng Trung</strong> Theo hướng dẫn xin visa du học chính quy của Văn phòng Đài Bắc tại TP.HCM:</p>
+
+<ul>
+<li>Học lấy bằng <strong>đại học trở lên</strong>: cần <strong>TOCFL cấp 2 trở lên</strong> → đăng ký <strong>Band A</strong> và nhắm điểm cấp 2.</li>
+<li>Học <strong>hệ đại học chuyên ban có năm đầu học tiếng Hoa</strong>: cần <strong>cấp 1 hoặc cấp 2 trở lên</strong> tùy yêu cầu của Bộ Giáo dục.</li>
+</ul>
+
+<p><strong>2. Học ngành khối xã hội – nhân văn hoặc ngành tiếng Trung</strong> Tài liệu SC-TOP dẫn kết quả nghiên cứu: muốn học <strong>ngành tiếng Trung/văn học Trung Quốc</strong> nên đạt <strong>cấp 5</strong>; các ngành khác của <strong>khối nhân văn</strong> nên đạt <strong>cấp 4</strong>. Các ngành ngoài khối nhân văn do từng khoa tự đặt ngưỡng, và SC-TOP khuyến nghị tối thiểu <strong>cấp 2</strong> để giao tiếp hằng ngày.</p>
+
+<p><strong>3. Học chương trình dạy bằng tiếng Anh</strong> Visa có thể yêu cầu chứng chỉ tiếng Anh thay vì TOCFL. Tuy vậy, có cấp TOCFL vẫn giúp hồ sơ học bổng và cuộc sống dễ hơn.</p>
+
+<p><strong>Quy tắc chọn band:</strong></p>
+
+<ul>
+<li>Nếu bài thi thử của bạn ở mức cấp 2 "chắc chắn": thi <strong>Band A</strong>.</li>
+<li>Nếu bạn đã vượt cấp 2 rõ ràng và cần cấp 3–4: thi <strong>Band B</strong>. Đừng thi Band A vì tối đa chỉ được cấp 2.</li>
+<li>Nếu chưa chắc: tìm <strong>đề mẫu</strong> trên trang chính thức của SC-TOP (tocfl.edu.tw) và tự làm thử trước khi đăng ký.</li>
+</ul>
+
+<h2 id="meo-on-thi-theo-tung-phan">Mẹo ôn thi theo từng phần</h2>
+
+<ul>
+<li><strong>Nghe Band A:</strong> luyện nghe số, thời gian, giá tiền, phương hướng. Tranh thường "bẫy" ở chi tiết nhỏ.</li>
+<li><strong>Đọc Band A:</strong> học chắc <strong>từ vựng theo chủ đề</strong> và mẫu câu cơ bản. Phần ghép nối cần đọc nhanh.</li>
+<li><strong>Band B:</strong> luyện đọc báo, thông báo, email ngắn. Luyện nghe bài nói 1–2 phút, ghi chú ý chính.</li>
+<li><strong>Chung:</strong> Đài Loan dùng chữ <strong>phồn thể</strong> trong đời sống và học tập. Nếu bạn học giản thể, hãy làm quen mặt chữ phồn thể sớm để không bỡ ngỡ khi sang học.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> SC-TOP – Tài liệu giới thiệu Test of Chinese as a Foreign Language (TOCFL Listening &amp; Reading) (tocfl.edu.tw); Bộ Giáo dục Đài Loan – Bảng cấp độ TOCFL và tương quan CEFR (ws.moe.edu.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin visa du học chính quy (roc-taiwan.org). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Tôi thi Band A nhưng chỉ đạt cấp 1, có phải thi lại không?", "Nếu mục tiêu là cấp 2 (ví dụ để xin visa hệ đại học), bạn cần thi lại và đạt ngưỡng cấp 2."),
+  ("Vì sao bài này chỉ nói về nghe – đọc?", "Tài liệu giới thiệu chính thức của SC-TOP mô tả bài thi TOCFL nghe và đọc, và chứng chỉ nghe – đọc là loại thường được yêu cầu khi xin visa và nhập học. Nếu trường yêu cầu kỹ năng khác, hãy đọc kỹ thông báo tuyển sinh."),
+  ("Thi TOCFL ở Việt Nam ở đâu, phí bao nhiêu?", "Lịch, địa điểm và lệ phí tại Việt Nam do các Văn phòng Đài Bắc thông báo theo từng năm. Xem bài TOCFL là gì? và thông báo mới nhất của Văn phòng."),
+],
+},
+# Bài mới (2026-12-30) – kham-suc-khoe-xin-visa-du-hoc-dai-loan
+{
+"slug": "kham-suc-khoe-xin-visa-du-hoc-dai-loan",
+"title": "Khám sức khỏe xin visa du học Đài Loan: khám ở đâu, hiệu lực bao lâu, cần lưu ý gì?",
+"seo_title": "Khám sức khỏe xin visa du học Đài Loan: bệnh viện chỉ định",
+"description": "Giấy khám sức khỏe xin visa du học Đài Loan phải theo mẫu Bộ Y tế Đài Loan, khám tại bệnh viện chỉ định, hiệu lực 3 tháng. Danh sách bệnh viện và lưu ý.",
+"category": "Visa & Hồ sơ",
+"cat": "visa",
+"date": "2026-12-30",
+"image": "taichung",
+"image_alt": "Toàn cảnh khu trung tâm thành phố Đài Trung",
+"takeaways": [
+  "Hồ sơ xin visa du học chính quy tại Văn phòng Đài Bắc TP.HCM yêu cầu giấy khám sức khỏe theo mẫu của Bộ Y tế và Phúc lợi Đài Loan, khám tại bệnh viện chỉ định, còn hiệu lực 3 tháng.",
+  "Văn phòng TP.HCM liệt kê 4 bệnh viện: Thống Nhất, Đà Nẵng, Đa khoa tỉnh Khánh Hòa, Đa khoa Trung ương Cần Thơ.",
+  "Văn phòng Hà Nội công bố danh sách 17 bệnh viện/phòng khám được chỉ định khám cho người Việt Nam xin visa sang Đài Loan.",
+  "Khám quá sớm thì giấy hết hạn trước khi nộp; khám quá muộn thì có thể lỡ lịch. Hãy canh thời điểm.",
+],
+"body": """
+<p class="lead">Giấy khám sức khỏe là một trong những giấy tờ dễ bị <strong>làm lại</strong> nhất trong hồ sơ visa du học. Lý do thường gặp: khám sai bệnh viện, khám sai mẫu, hoặc giấy đã quá hạn khi nộp. Bài viết này giúp bạn làm đúng ngay từ lần đầu, dựa trên hướng dẫn chính thức của <strong>Văn phòng Kinh tế và Văn hóa Đài Bắc (TECO)</strong> tại Việt Nam.</p>
+
+<h2 id="yeu-cau-chinh-thuc-ve-giay">Yêu cầu chính thức về giấy khám sức khỏe</h2>
+
+<p>Theo <strong>Hướng dẫn xin visa du học chính quy</strong> của Văn phòng Đài Bắc tại TP.HCM, giấy khám sức khỏe phải đáp ứng <strong>đủ 3 điều kiện</strong>:</p>
+
+<ol>
+<li><strong>Theo mẫu quy định của Bộ Y tế Đài Loan.</strong> Không dùng mẫu khám sức khỏe thông thường của Việt Nam.</li>
+<li><strong>Khám tại bệnh viện chỉ định.</strong></li>
+<li><strong>Còn hiệu lực trong 3 tháng.</strong></li>
+</ol>
+
+<p>Thiếu một trong ba điều kiện, hồ sơ có thể bị yêu cầu bổ sung hoặc làm lại.</p>
+
+<h2 id="danh-sach-benh-vien-chi-dinh">Danh sách bệnh viện chỉ định</h2>
+
+<h3>Văn phòng Đài Bắc tại TP.HCM (trong hướng dẫn visa du học)</h3>
+
+<table>
+<thead><tr><th>STT</th><th>Bệnh viện</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Bệnh viện Thống Nhất</td></tr><tr><td>2</td><td>Bệnh viện Đà Nẵng</td></tr><tr><td>3</td><td>Bệnh viện Đa khoa tỉnh Khánh Hòa</td></tr><tr><td>4</td><td>Bệnh viện Đa khoa Trung ương Cần Thơ</td></tr>
+</tbody>
+</table>
+
+<h3>Văn phòng Đài Bắc tại Hà Nội (danh sách chỉ định khám cho người Việt Nam xin visa sang Đài Loan)</h3>
+
+<table>
+<thead><tr><th>STT</th><th>Bệnh viện / phòng khám</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Bệnh viện Bạch Mai</td></tr><tr><td>2</td><td>Bệnh viện Trung ương Huế</td></tr><tr><td>3</td><td>Bệnh viện Chợ Rẫy</td></tr><tr><td>4</td><td>Bệnh viện Saint Paul</td></tr><tr><td>5</td><td>Bệnh viện Giao thông Vận tải Trung ương</td></tr><tr><td>6</td><td>Bệnh viện Thống Nhất</td></tr><tr><td>7</td><td>Bệnh viện đa khoa tư nhân Tràng An</td></tr><tr><td>8</td><td>Bệnh viện đa khoa tư nhân Hồng Ngọc</td></tr><tr><td>9</td><td>Bệnh viện E</td></tr><tr><td>10</td><td>Bệnh viện Đại học Y Hải Phòng</td></tr><tr><td>11</td><td>Bệnh viện Đà Nẵng</td></tr><tr><td>12</td><td>Bệnh viện đa khoa Khánh Hòa</td></tr><tr><td>13</td><td>Bệnh viện đa khoa Trung ương Cần Thơ</td></tr><tr><td>14</td><td>Phòng khám đa khoa 182 Lương Thế Vinh, Đại học Quốc gia Hà Nội</td></tr><tr><td>15</td><td>Bệnh viện đa khoa Minh An</td></tr><tr><td>16</td><td>Bệnh viện đa khoa Thăng Long</td></tr><tr><td>17</td><td>Bệnh viện đa khoa Chữ Thập Xanh</td></tr>
+</tbody>
+</table>
+
+<p><strong>Quan trọng:</strong> hai danh sách <strong>không giống nhau</strong>. Bạn nộp hồ sơ visa ở Văn phòng nào thì <strong>ưu tiên khám tại bệnh viện trong danh sách của Văn phòng đó</strong>. Danh sách có thể thay đổi, nên hãy kiểm tra lại trên trang của Văn phòng ngay trước khi đi khám.</p>
+
+<p>Nộp ở đâu? Theo thông báo của Văn phòng Đài Bắc tại Hà Nội, người có hộ khẩu <strong>từ Huế trở ra Bắc</strong> thuộc Văn phòng Hà Nội, người có hộ khẩu <strong>từ Đà Nẵng trở vào Nam</strong> thuộc Văn phòng TP.HCM. Xem chi tiết trong bài <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Hồ sơ xin visa du học Đài Loan</a>.</p>
+
+<h2 id="khi-nao-nen-di-kham">Khi nào nên đi khám?</h2>
+
+<p>Giấy khám <strong>chỉ có hiệu lực 3 tháng</strong>. Vì vậy, đừng khám quá sớm.</p>
+
+<p>Một mốc gợi ý (tham khảo):</p>
+
+<ol>
+<li>Chờ có <strong>giấy báo nhập học</strong> (hoặc chắc chắn sắp có).</li>
+<li>Chuẩn bị xong các giấy tờ khác: bằng tốt nghiệp, học bạ dịch và hợp pháp hóa, chứng minh tài chính, kế hoạch học tập.</li>
+<li><strong>Đi khám</strong> – kết quả thường cần vài ngày mới có.</li>
+<li>Nộp hồ sơ visa <strong>khi giấy khám còn nhiều thời gian hiệu lực</strong>, phòng trường hợp bị yêu cầu bổ sung.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Kinh nghiệm thực tế:</strong> Hãy gọi trước cho bệnh viện, nói rõ bạn khám <strong>"theo mẫu đi du học Đài Loan"</strong>, hỏi thời gian trả kết quả và giấy tờ cần mang (thường là hộ chiếu, ảnh thẻ). Thời gian trả kết quả và chi phí khám do từng bệnh viện quy định.</p></div>
+
+<h2 id="giay-kham-suc-khoe-con-dung">Giấy khám sức khỏe còn dùng ở đâu nữa?</h2>
+
+<p>Ngoài hồ sơ visa, giấy khám sức khỏe còn liên quan tới <strong>thẻ cư trú (ARC)</strong> tại Đài Loan. Theo hướng dẫn của Sở Di dân Đài Loan dành cho du học sinh (xem thêm bài <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">Thẻ cư trú ARC</a>):</p>
+
+<ul>
+<li>Nếu bạn nhập cảnh bằng <strong>visa lưu trú ngắn hạn</strong> (visitor visa) có mục đích du học, khi xin ARC phải nộp <strong>giấy khám sức khỏe cấp trong vòng 3 tháng</strong>.</li>
+<li>Giấy khám phải theo <strong>danh mục khám do Bộ Y tế và Phúc lợi Đài Loan công bố</strong>.</li>
+<li>Nếu khám ở nước ngoài, giấy phải được <strong>cơ quan đại diện của Đài Loan xác nhận</strong>.</li>
+<li>Nếu <strong>thiếu mục khám</strong>, bạn phải khám bổ sung tại bệnh viện chỉ định ở Đài Loan.</li>
+</ul>
+
+<p>Vì vậy, hãy <strong>giữ bản sao</strong> giấy khám sức khỏe sau khi nộp visa. Có thể bạn sẽ cần lại.</p>
+
+<h2 id="nhung-loi-thuong-gap">Những lỗi thường gặp</h2>
+
+<ol>
+<li><strong>Khám ở bệnh viện không có trong danh sách</strong> – phải khám lại.</li>
+<li><strong>Dùng sai mẫu</strong> (mẫu khám sức khỏe đi làm, mẫu khám trong nước).</li>
+<li><strong>Giấy quá 3 tháng</strong> khi nộp – thường do chờ giấy báo nhập học quá lâu.</li>
+<li><strong>Thông tin cá nhân không khớp hộ chiếu</strong> (sai chính tả tên, sai ngày sinh). Kiểm tra kỹ trước khi rời bệnh viện.</li>
+<li><strong>Không giữ bản sao</strong>, đến khi làm ARC cần lại thì không có.</li>
+</ol>
+
+<h2 id="checklist-truoc-khi-di-kham">Checklist trước khi đi khám</h2>
+
+<ul>
+<li>Đã xác định Văn phòng Đài Bắc sẽ nộp hồ sơ (Hà Nội hay TP.HCM).</li>
+<li>Đã kiểm tra danh sách bệnh viện mới nhất trên trang của Văn phòng đó.</li>
+<li>Đã gọi bệnh viện hỏi lịch khám mẫu du học Đài Loan.</li>
+<li>Mang hộ chiếu (và giấy tờ bệnh viện yêu cầu).</li>
+<li>Tính ngày: giấy khám sẽ còn hiệu lực khi nộp visa.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin visa du học chính quy (roc-taiwan.org); Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam (Hà Nội) – Danh sách các bệnh viện được Văn phòng Đài Bắc chỉ định khám cho người Việt Nam xin visa sang Đài Loan (roc-taiwan.org); Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam (Hà Nội) – Thông báo học bổng ICDF 2026 (phân chia khu vực tiếp nhận hồ sơ Hà Nội/TP.HCM) (roc-taiwan.org); Sở Di dân Đài Loan – Hướng dẫn xin cư trú online cho sinh viên quốc tế (immigration.gov.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Tôi ở Hà Nội nhưng có thể khám ở Bệnh viện Chợ Rẫy không?", "Bệnh viện Chợ Rẫy nằm trong danh sách của Văn phòng Hà Nội. Điều quan trọng là bệnh viện nằm trong danh sách của Văn phòng bạn nộp hồ sơ, và giấy còn hiệu lực khi nộp."),
+  ("Giấy khám sức khỏe có hiệu lực bao lâu?", "Theo hướng dẫn visa du học của Văn phòng TP.HCM: 3 tháng."),
+  ("Khám sức khỏe đi du học Đài Loan hết bao nhiêu tiền?", "Chi phí do từng bệnh viện quy định và có thể thay đổi. Hãy hỏi trực tiếp bệnh viện khi đặt lịch."),
+],
+},
+# Bài mới (2026-12-30) – kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so
+{
+"slug": "kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so",
+"title": "Cách kiểm tra một trường đại học Đài Loan trước khi nộp hồ sơ: 7 bước tránh rủi ro",
+"seo_title": "Kiểm tra trường đại học Đài Loan trước khi nộp hồ sơ: 7 bước",
+"description": "7 bước tự kiểm tra trường đại học Đài Loan trước khi nộp hồ sơ: quy chế tuyển sinh viên quốc tế, điều kiện hồ sơ, yêu cầu visa và các dấu hiệu cảnh báo.",
+"category": "Trường học",
+"cat": "truong",
+"date": "2026-12-30",
+"image": "tunghai-chapel",
+"image_alt": "Nhà thờ Luce trong khuôn viên Đại học Đông Hải, Đài Trung",
+"takeaways": [
+  "Theo Bộ Giáo dục Đài Loan, năm học 114 (2025–2026) cả nước có 139 trường đại học, cao đẳng. Không phải trường nào cũng phù hợp với bạn.",
+  "Theo quy chế của Bộ Giáo dục, trường muốn tuyển sinh viên quốc tế phải có quy định tuyển sinh được Bộ phê duyệt và tự ban hành thông báo tuyển sinh công khai (ngành, thời gian học, chỉ tiêu, điều kiện, cách xét tuyển).",
+  "Sinh viên quốc tế nộp hồ sơ trực tiếp cho trường trong thời gian trường quy định; đạt yêu cầu thì trường cấp giấy báo nhập học.",
+  "Đừng chỉ nghe giới thiệu. Hãy tự đối chiếu thông báo tuyển sinh chính thức, yêu cầu visa của Văn phòng Đài Bắc và điều kiện hồ sơ của bạn.",
+],
+"body": """
+<p class="lead">Mỗi năm, nhiều gia đình Việt Nam chọn trường Đài Loan chỉ dựa vào lời giới thiệu, một buổi hội thảo hoặc một tờ rơi. Đa số trường hợp không có vấn đề. Nhưng cũng có không ít trường hợp <strong>chọn sai chương trình</strong>, <strong>hiểu sai quyền lợi</strong>, hoặc <strong>không đủ điều kiện visa</strong> sau khi đã đóng tiền. Bài viết này đưa ra 7 bước kiểm tra mà phụ huynh và học sinh <strong>tự làm được</strong>, dựa trên quy chế chính thức của Bộ Giáo dục Đài Loan và yêu cầu visa của Văn phòng Kinh tế và Văn hóa Đài Bắc.</p>
+
+<h2 id="boi-canh-he-thong-truong-cua">Bối cảnh: hệ thống trường của Đài Loan</h2>
+
+<p>Theo thống kê tổng quan năm học 114 của Bộ Giáo dục Đài Loan:</p>
+
+<table>
+<thead><tr><th>Loại</th><th>Số trường (năm học 114)</th></tr></thead>
+<tbody>
+<tr><td>Đại học (大學)</td><td>121</td></tr><tr><td>Học viện độc lập (獨立學院)</td><td>6</td></tr><tr><td>Trường chuyên khoa/cao đẳng (專科學校)</td><td>12</td></tr><tr><td><strong>Tổng</strong></td><td><strong>139</strong></td></tr>
+</tbody>
+</table>
+
+<p>Số trường đã <strong>giảm 13 trường</strong> so với năm học 109. Bộ Giáo dục cũng ghi nhận số sinh viên đại học, cao đẳng giảm khoảng <strong>14,7 vạn người</strong> trong 5 năm, chủ yếu ở bậc cử nhân do tỷ lệ sinh thấp.</p>
+
+<p>Điều này có hai mặt. Một mặt, nhiều trường tích cực tuyển sinh viên quốc tế, cơ hội cho bạn rộng hơn. Mặt khác, bạn cần <strong>tìm hiểu kỹ</strong> trường và chương trình trước khi quyết định.</p>
+
+<h2 id="buoc-1-xac-nhan-ban-du">Bước 1: Xác nhận bạn đủ tư cách "sinh viên quốc tế"</h2>
+
+<p>Quy chế <strong>"外國學生來臺就學辦法"</strong> (Quy chế sinh viên nước ngoài đến Đài Loan học tập) của Bộ Giáo dục quy định người được nộp hồ sơ theo diện sinh viên quốc tế là người <strong>có quốc tịch nước ngoài và chưa từng có quốc tịch Trung Hoa Dân Quốc</strong>, đồng thời <strong>chưa từng học tại Đài Loan theo diện Hoa kiều</strong>.</p>
+
+<p>Quy chế cũng nêu: sinh viên quốc tế <strong>chỉ được xin vào học theo diện này một lần</strong>. Muốn học tiếp sau đó, cách nhập học giống sinh viên Đài Loan, trừ một số ngoại lệ (ví dụ học xong rồi xin lên thạc sĩ trở lên thì làm theo quy định của từng trường). Người <strong>bị đuổi học</strong> vì hạnh kiểm, học lực không đạt hoặc vi phạm nghiêm trọng <strong>không được</strong> xin lại theo diện này.</p>
+
+<p>→ <strong>Ý nghĩa thực tế:</strong> chọn trường lần đầu rất quan trọng. Đừng nghĩ "cứ sang đã, không hợp thì đổi trường sau".</p>
+
+<h2 id="buoc-2-tim-thong-bao-tuyen">Bước 2: Tìm thông báo tuyển sinh chính thức của trường</h2>
+
+<p>Theo quy chế, trường tuyển sinh viên quốc tế phải xây dựng <strong>quy định tuyển sinh công khai</strong>, trình <strong>Bộ Giáo dục phê duyệt</strong>, rồi tự ban hành <strong>thông báo tuyển sinh</strong> ghi rõ:</p>
+
+<ul>
+<li>Ngành tuyển sinh.</li>
+<li>Thời gian học.</li>
+<li>Chỉ tiêu.</li>
+<li>Điều kiện nộp hồ sơ.</li>
+<li>Cách xét tuyển.</li>
+</ul>
+
+<p><strong>Cách kiểm tra:</strong> vào <strong>website chính thức</strong> của trường (thường có đuôi <code>.edu.tw</code>), tìm mục tuyển sinh quốc tế (International Admission / 外國學生招生). Tải thông báo tuyển sinh (簡章) của năm bạn định nhập học. Nếu người giới thiệu không chỉ ra được thông báo này, đó là dấu hiệu cần cảnh giác.</p>
+
+<h2 id="buoc-3-nop-ho-so-truc">Bước 3: Nộp hồ sơ trực tiếp cho trường – hiểu đúng quy trình</h2>
+
+<p>Theo quy chế của Bộ Giáo dục, sinh viên quốc tế <strong>nộp hồ sơ trực tiếp cho trường</strong> trong thời gian trường chỉ định. Hồ sơ cơ bản gồm <strong>đơn xin nhập học</strong> và <strong>giấy tờ chứng minh học lực</strong> (bằng cấp nước ngoài phải được công nhận theo quy định), cùng các giấy tờ khác theo yêu cầu. Đạt yêu cầu xét tuyển, trường cấp <strong>giấy báo nhập học</strong>.</p>
+
+<p>→ Bạn có thể nhờ đơn vị tư vấn hỗ trợ chuẩn bị hồ sơ. Nhưng hãy <strong>đảm bảo bạn biết</strong> hồ sơ đã nộp vào <strong>trường nào, ngành nào, hệ nào</strong>, và <strong>giữ bản sao</strong>. Xem thêm bài <a href="cach-chon-cong-ty-tu-van-du-hoc-dai-loan.html">Cách chọn công ty tư vấn du học Đài Loan</a>.</p>
+
+<h2 id="buoc-4-doi-chieu-yeu-cau">Bước 4: Đối chiếu yêu cầu visa ngay từ đầu</h2>
+
+<p>Có giấy báo nhập học <strong>chưa chắc</strong> đã có visa. Theo <strong>Hướng dẫn xin visa du học chính quy</strong> của Văn phòng Đài Bắc tại TP.HCM:</p>
+
+<ul>
+<li>Người tốt nghiệp <strong>THPT hoặc cao đẳng</strong> phải có <strong>điểm trung bình các môn mỗi năm từ 6.0 trở lên</strong>.</li>
+<li>Chương trình dạy bằng <strong>tiếng Trung</strong>: cần <strong>TOCFL cấp 2 trở lên</strong> với hệ lấy bằng đại học trở lên.</li>
+<li>Chương trình dạy bằng <strong>tiếng Anh</strong>: cần TOEFL/TOEIC/IELTS theo mức quy định (ví dụ IELTS 3.0 trở lên).</li>
+<li>Cần <strong>chứng minh tài chính</strong>, <strong>kế hoạch học tập</strong>, <strong>giấy khám sức khỏe</strong> tại bệnh viện chỉ định.</li>
+</ul>
+
+<p>Ngoài ra, theo thông báo của Văn phòng Đài Bắc tại TP.HCM, <strong>từ năm học 2026</strong>, Văn phòng tại TP.HCM và Hà Nội <strong>chỉ nhận hồ sơ visa du học của người đã có bằng tốt nghiệp THPT chính thức</strong> (không nhận giấy chứng nhận tốt nghiệp tạm thời).</p>
+
+<p>→ <strong>Kiểm tra trước:</strong> học bạ của bạn có năm nào dưới 6.0 không? Bạn có kịp có bằng tốt nghiệp chính thức trước hạn xin visa không? Nếu không, hãy tính lại kế hoạch <strong>trước khi</strong> đóng bất kỳ khoản phí nào.</p>
+
+<h2 id="buoc-5-hieu-ro-chuong-trinh">Bước 5: Hiểu rõ chương trình bạn đăng ký</h2>
+
+<p>Cùng một trường có thể có nhiều loại chương trình: hệ chính quy dạy bằng tiếng Trung, chương trình tiếng Anh, chương trình có năm đầu học tiếng Hoa, chương trình hợp tác doanh nghiệp… Mỗi loại có <strong>yêu cầu ngôn ngữ, học phí, lịch học và quyền lợi khác nhau</strong>.</p>
+
+<p>Hãy hỏi và yêu cầu tài liệu xác nhận:</p>
+
+<ul>
+<li>Chương trình có cấp <strong>bằng chính quy</strong> (cử nhân/thạc sĩ/tiến sĩ) không?</li>
+<li>Ngôn ngữ giảng dạy là gì?</li>
+<li>Thời gian học bao lâu?</li>
+<li>Học phí, tạp phí, ký túc xá mỗi học kỳ bao nhiêu?</li>
+<li>Có thực tập không? Thực tập ở đâu, có lương không, ai sắp xếp?</li>
+</ul>
+
+<h2 id="buoc-6-kiem-tra-dieu-kien">Bước 6: Kiểm tra điều kiện sau khi sang</h2>
+
+<p>Một trường tốt là trường giúp bạn <strong>ổn định cuộc sống hợp pháp</strong>. Hỏi trường:</p>
+
+<ul>
+<li>Có <strong>phòng quốc tế</strong> hỗ trợ làm <strong>thẻ cư trú ARC</strong> không? Theo Sở Di dân Đài Loan, du học sinh phải nộp hồ sơ cư trú <strong>trong 30 ngày</strong> sau nhập cảnh.</li>
+<li>Ký túc xá có đủ chỗ cho tân sinh viên quốc tế không?</li>
+<li>Trường có hướng dẫn xin <strong>giấy phép làm thêm</strong> hợp pháp không?</li>
+</ul>
+
+<p>Sở Di dân Đài Loan chỉ cấp cư trú diện du học cho sinh viên được nhận bởi <strong>trường được cơ quan chủ quản cho phép tuyển sinh viên quốc tế</strong>. Đây cũng là lý do bước 2 quan trọng.</p>
+
+<h2 id="buoc-7-nhan-dien-dau-hieu">Bước 7: Nhận diện dấu hiệu cảnh báo</h2>
+
+<p>Hãy dừng lại và kiểm tra kỹ nếu gặp các tình huống sau:</p>
+
+<ul>
+<li><strong>Không có thông báo tuyển sinh chính thức</strong> trên website của trường cho chương trình được giới thiệu.</li>
+<li>Được hứa <strong>"chắc chắn đậu visa"</strong> dù học bạ có năm dưới 6.0 hoặc chưa có chứng chỉ ngôn ngữ theo yêu cầu.</li>
+<li>Bị yêu cầu <strong>đóng khoản tiền lớn</strong> trước khi có giấy báo nhập học, mà không có hợp đồng rõ ràng.</li>
+<li>Được hứa <strong>"vừa học vừa làm, thu nhập cao"</strong> mà không giải thích quy định giấy phép làm thêm và giới hạn giờ làm.</li>
+<li>Không được cung cấp <strong>bản sao hồ sơ</strong> đã nộp.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Bộ Giáo dục Đài Loan – 外國學生來臺就學辦法 (Quy chế sinh viên nước ngoài đến Đài Loan học tập, bản công bố 22/1/2021) (edu.law.moe.gov.tw); Bộ Giáo dục Đài Loan – Thống kê tổng quan các cấp học năm học 114 (stats.moe.gov.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin visa du học chính quy (roc-taiwan.org); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Thông báo chỉ nhận hồ sơ visa du học có bằng tốt nghiệp THPT chính thức (roc-taiwan.org); Sở Di dân Đài Loan – Hướng dẫn xin cư trú online cho sinh viên quốc tế (immigration.gov.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Trường tư thục ở Đài Loan có kém hơn trường quốc lập không?", "Không thể kết luận chung. Có trường tư thục rất mạnh về một số ngành. Hãy đánh giá theo ngành cụ thể, chương trình, điều kiện hỗ trợ sinh viên quốc tế."),
+  ("Tôi đã có giấy báo nhập học, có chắc được visa không?", "Không. Văn phòng Đài Bắc xét hồ sơ visa theo danh mục riêng và có quyền phỏng vấn hoặc yêu cầu bổ sung giấy tờ."),
+  ("Tôi có thể tự nộp hồ sơ vào trường mà không qua công ty tư vấn không?", "Có. Theo quy chế, sinh viên quốc tế nộp hồ sơ trực tiếp cho trường. Dịch vụ tư vấn là lựa chọn hỗ trợ, không bắt buộc."),
+],
+},
+# Bài mới (2026-12-30) – trung-tam-hoa-ngu-dai-loan-chon-the-nao
+{
+"slug": "trung-tam-hoa-ngu-dai-loan-chon-the-nao",
+"title": "Chọn trung tâm Hoa ngữ ở Đài Loan: 7 tiêu chí kiểm tra trước khi đóng tiền",
+"seo_title": "Chọn trung tâm Hoa ngữ Đài Loan: 7 tiêu chí cần kiểm tra",
+"description": "Cách chọn trung tâm Hoa ngữ ở Đài Loan: kiểm tra danh sách Bộ Giáo dục, khóa 15 giờ/tuần, quy định điểm danh, chỗ ở và giấy tờ hỗ trợ visa, ARC.",
+"category": "Tiếng Trung",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "fju-campus",
+"image_alt": "Khuôn viên Đại học Phụ Nhân, Tân Bắc",
+"takeaways": [
+  "Chỉ nên chọn trung tâm có tên trong danh sách trung tâm Hoa ngữ thuộc trường đại học được phép tuyển học viên nước ngoài của Bộ Giáo dục Đài Loan (bản mới nhất tác giả tìm được: ngày 4/2/2025).",
+  "Để đủ điều kiện xin thẻ cư trú ARC sau 4 tháng, khóa học phải có ít nhất 15 giờ/tuần từ thứ Hai đến thứ Sáu, và bạn không được nghỉ quá 1/4 số giờ.",
+  "Học tại Đài Loan, số giờ cần để đạt mỗi cấp TOCFL chỉ khoảng một nửa so với học ở Việt Nam (theo khung của SC-TOP).",
+  "Trước khi đóng tiền, hỏi rõ: lịch khai giảng, số học viên/lớp, chỗ ở, chính sách hoàn phí, giấy tờ hỗ trợ visa và ARC.",
+],
+"body": """
+<p class="lead">Sang Đài Loan học tiếng là bước đệm phổ biến trước khi vào đại học. Nhưng chọn sai trung tâm có thể khiến bạn <strong>không xin được thẻ cư trú</strong>, mất thời gian, thậm chí phải về nước. Bài này đưa ra 7 tiêu chí cụ thể, dựa trên quy định của Bộ Giáo dục và Sở Di dân Đài Loan.</p>
+
+<h2 id="tieu-chi-1-co-trong-danh">Tiêu chí 1: Có trong danh sách của Bộ Giáo dục không?</h2>
+
+<p>Bộ Giáo dục Đài Loan công bố <strong>"Danh sách trung tâm Hoa ngữ thuộc các trường đại học được tuyển sinh từ nước ngoài"</strong> (我國各大學校院附設華語文教學中心可境外招生一覽表). Bản tác giả tìm được đề ngày <strong>4/2/2025</strong>, liệt kê tên trung tâm, website, địa chỉ và liên lạc, chia theo khu vực.</p>
+
+<p>Một số trung tâm trong danh sách (ví dụ, khu vực phía Bắc):</p>
+
+<ul>
+<li>Trung tâm Ngôn ngữ – Đại học Quốc lập Trung ương (NCU)</li>
+<li>Trung tâm Hoa văn – Đại học Giáo dục Quốc lập Đài Bắc (NTUE)</li>
+<li>Trung tâm Ngôn ngữ (Tổ Hoa văn) và Viện Nghiên cứu Hoa ngữ Quốc tế (ICLP) – Đại học Quốc lập Đài Loan (NTU)</li>
+<li>Trung tâm Giảng dạy Quốc ngữ (MTC) – Đại học Sư phạm Quốc lập Đài Loan (NTNU)</li>
+<li>Trung tâm Ngôn ngữ (Tổ Hoa ngữ) – Đại học Quốc lập Dương Minh Giao Thông (NYCU)</li>
+<li>Trung tâm Giảng dạy Hoa ngữ – Đại học Quốc lập Chính trị (NCCU)</li>
+</ul>
+
+<p><strong>Vì sao quan trọng?</strong> Sở Di dân chỉ cho học viên xin ARC theo diện học tiếng nếu học tại <strong>trung tâm Hoa ngữ thuộc trường đại học được Bộ Giáo dục công nhận</strong>. Học ở nơi không thuộc danh sách, bạn có thể không xin được cư trú dài hạn.</p>
+
+<p>Danh sách có thể thay đổi. Trước khi đăng ký, hãy tra bản mới nhất trên website Bộ Giáo dục hoặc hỏi Văn phòng Đài Bắc tại Việt Nam.</p>
+
+<h2 id="tieu-chi-2-khoa-hoc-co">Tiêu chí 2: Khóa học có đủ 15 giờ/tuần không?</h2>
+
+<p>Theo hướng dẫn của Sở Di dân (bản 6/5/2026), để xin ARC sau khi học đủ 4 tháng, giấy xác nhận của trung tâm phải chứng minh bạn học <strong>mỗi tuần từ thứ Hai đến thứ Sáu ít nhất 15 giờ</strong>.</p>
+
+<p>Nhiều trung tâm có cả khóa thường (đủ giờ) lẫn khóa ngắn, khóa buổi tối, khóa 1 kèm 1 (có thể ít giờ hơn). Nếu bạn định ở lâu và xin ARC, hãy chọn <strong>khóa thường đủ 15 giờ/tuần</strong>.</p>
+
+<h2 id="tieu-chi-3-quy-dinh-diem">Tiêu chí 3: Quy định điểm danh ra sao?</h2>
+
+<p>Bộ Giáo dục Đài Loan yêu cầu trung tâm Hoa ngữ <strong>báo cáo</strong> học viên <strong>nghỉ quá 1/4 tổng số giờ</strong> của khóa. Sở Di dân cũng yêu cầu <strong>bảng điểm danh</strong> khi xin và gia hạn ARC: nghỉ (<strong>kể cả có phép</strong>) không quá 1/4.</p>
+
+<p>Hỏi trung tâm:</p>
+
+<ul>
+<li>Đi muộn bao nhiêu phút bị tính là nghỉ?</li>
+<li>Nghỉ ốm có giấy bác sĩ có được trừ không?</li>
+<li>Trung tâm cảnh báo học viên thế nào khi sắp chạm ngưỡng?</li>
+</ul>
+
+<h2 id="tieu-chi-4-lich-khai-giang">Tiêu chí 4: Lịch khai giảng và thời lượng mỗi kỳ</h2>
+
+<p>Các trung tâm thường chia thành kỳ học (theo quý hoặc theo học kỳ). Lịch khai giảng ảnh hưởng tới:</p>
+
+<ul>
+<li>Thời điểm bạn xin visa và mua vé máy bay.</li>
+<li>Mốc <strong>4 tháng</strong> để xin ARC.</li>
+<li>Thời gian bạn kịp thi TOCFL và nộp hồ sơ đại học.</li>
+</ul>
+
+<p>Theo hướng dẫn của Sở Di dân, mỗi lần gia hạn ARC diện học tiếng có hiệu lực <strong>tối đa 6 tháng</strong>, và tổng thời gian lưu trú – cư trú để học tiếng <strong>về nguyên tắc không quá 2 năm</strong>. Hãy lập kế hoạch học trong khung này.</p>
+
+<h2 id="tieu-chi-5-hoc-phi-cho">Tiêu chí 5: Học phí, chỗ ở và chính sách hoàn phí</h2>
+
+<p>Học phí mỗi trung tâm khác nhau và thay đổi theo năm. Bài này không liệt kê mức phí vì cần tra trực tiếp trên website từng trung tâm cho đúng kỳ học.</p>
+
+<p>Khi so sánh, hãy tính <strong>tổng chi phí</strong> cho cả thời gian học, gồm:</p>
+
+<ul>
+<li>Học phí mỗi kỳ, phí đăng ký, phí tài liệu.</li>
+<li><strong>Chỗ ở</strong>: trung tâm có ký túc xá hay phải tự thuê? Nếu thuê, giá thuê khu vực đó?</li>
+<li><strong>Bảo hiểm</strong>: theo Điều 22 và 26 của quy định về sinh viên nước ngoài, học viên mới khi đăng ký phải có bảo hiểm y tế và tai nạn hiệu lực ít nhất 6 tháng kể từ ngày nhập cảnh.</li>
+<li><strong>Chính sách hoàn phí</strong> nếu visa bị từ chối hoặc phải dừng học.</li>
+</ul>
+
+<p>So sánh chi phí sinh hoạt giữa các thành phố: xem bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a>.</p>
+
+<h2 id="tieu-chi-6-ho-tro-giay">Tiêu chí 6: Hỗ trợ giấy tờ visa và ARC</h2>
+
+<p>Trung tâm cần cung cấp:</p>
+
+<ul>
+<li><strong>Giấy báo nhập học</strong> để xin visa học tiếng.</li>
+<li><strong>Giấy xác nhận đang học, giấy đăng ký học, bảng điểm danh</strong> để xin và gia hạn ARC.</li>
+</ul>
+
+<p>Hồ sơ visa du học tiếng Hoa của TECO TP.HCM yêu cầu chứng chỉ ngoại ngữ: <strong>TOCFL từ cấp 1</strong>, hoặc tiếng Anh (TOEFL iBT 18, TOEIC 300, IELTS 2.5), hoặc đang học chuyên ngành tiếng Hoa/Anh ở Việt Nam với điều kiện về điểm. Hỏi trung tâm xem họ có kinh nghiệm hỗ trợ học viên Việt Nam không.</p>
+
+<h2 id="tieu-chi-7-phu-hop-muc">Tiêu chí 7: Phù hợp mục tiêu của bạn</h2>
+
+<table>
+<thead><tr><th>Mục tiêu</th><th>Nên ưu tiên</th></tr></thead>
+<tbody>
+<tr><td>Lên đại học ở chính trường đó</td><td>Trung tâm thuộc trường bạn muốn học</td></tr><tr><td>Đạt TOCFL nhanh</td><td>Khóa thường đủ giờ, lớp nhỏ, có luyện đề</td></tr><tr><td>Học bổng Hoa ngữ (HES)</td><td>Đọc điều kiện về trung tâm trong thông báo học bổng HES năm bạn nộp</td></tr><tr><td>Tiết kiệm chi phí</td><td>Trung tâm ở thành phố có chi phí sinh hoạt thấp hơn</td></tr><tr><td>Trải nghiệm thành phố lớn</td><td>Đài Bắc, Tân Bắc</td></tr>
+</tbody>
+</table>
+
+<h2 id="hoc-o-dai-loan-nhanh-hon">Học ở Đài Loan nhanh hơn bao nhiêu?</h2>
+
+<p>Chi tiết số giờ và kế hoạch học có trong bài <a href="tocfl-cap-2-bao-lau-thi-dat.html">Bao lâu thì đạt TOCFL cấp 2?</a></p>
+
+<p>Theo khung giờ học của SC-TOP, để đạt <strong>TOCFL cấp 2</strong>:</p>
+
+<ul>
+<li>Học tại nơi nói tiếng Trung: <strong>240–360 giờ</strong>.</li>
+<li>Học tại nơi không nói tiếng Trung: <strong>480–720 giờ</strong>.</li>
+</ul>
+
+<p>Với khóa 15 giờ/tuần, 240–360 giờ tương đương khoảng <strong>16–24 tuần</strong> học. Đây là tính toán dựa trên khung của SC-TOP, không phải cam kết của trung tâm nào.</p>
+
+<h2 id="cau-hoi-nen-gui-email-cho">Câu hỏi nên gửi email cho trung tâm</h2>
+
+<ol>
+<li>Trung tâm có trong danh sách được tuyển sinh từ nước ngoài của Bộ Giáo dục không?</li>
+<li>Khóa thường có bao nhiêu giờ/tuần? Bao nhiêu học viên/lớp?</li>
+<li>Lịch khai giảng 12 tháng tới?</li>
+<li>Học phí, phí đăng ký, chính sách hoàn phí?</li>
+<li>Có ký túc xá hoặc hỗ trợ tìm nhà không?</li>
+<li>Quy định điểm danh và cách tính nghỉ?</li>
+<li>Có hỗ trợ học viên chuyển lên hệ đại học của trường không?</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Bộ Giáo dục Đài Loan – Danh sách trung tâm Hoa ngữ thuộc các trường đại học được tuyển sinh từ nước ngoài (bản 4/2/2025) (ws.moe.edu.tw); Sở Di dân Đài Loan – Hướng dẫn nộp hồ sơ cư trú online cho sinh viên nước ngoài (bản 6/5/2026) (immigration.gov.tw); Bộ Giáo dục Đài Loan – Quy định về sinh viên nước ngoài sang Đài Loan học, Điều 22, 26 (edu.law.moe.gov.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin visa du học tiếng Hoa (roc-taiwan.org); SC-TOP – Tài liệu giới thiệu TOCFL (số giờ học theo cấp) (tocfl.edu.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Học ở trung tâm tư nhân bên ngoài có được không?", "Bạn vẫn có thể học, nhưng để xin visa du học tiếng và ARC theo diện học tiếng, Sở Di dân yêu cầu trung tâm thuộc trường đại học được Bộ Giáo dục công nhận. Kiểm tra kỹ trước khi đăng ký."),
+  ("Học viên trung tâm Hoa ngữ có được làm thêm không?", "Học viên chỉ được làm thêm khi có giấy phép lao động, với điều kiện riêng cho học viên Hoa ngữ. Hãy hỏi trung tâm về quy định hiện hành trước khi nhận bất kỳ công việc nào."),
+  ("Có nên đi qua công ty tư vấn để đăng ký trung tâm không?", "Bạn có thể tự đăng ký trực tiếp với trung tâm. Nếu dùng dịch vụ tư vấn, hãy xem bài Cách chọn công ty tư vấn du học Đài Loan."),
+],
+},
+# Bài mới (2026-12-30) – dai-hoc-quoc-lap-dai-loan-va-ky-thuat-khac-gi
+{
+"slug": "dai-hoc-quoc-lap-dai-loan-va-ky-thuat-khac-gi",
+"title": "Đại học và đại học khoa học kỹ thuật ở Đài Loan khác nhau thế nào? Chọn loại nào?",
+"seo_title": "Đại học và đại học khoa học kỹ thuật Đài Loan khác gì?",
+"description": "Đài Loan có đại học phổ thông (học thuật) và đại học khoa học kỹ thuật (ứng dụng, gắn doanh nghiệp). So sánh mục tiêu, giảng viên, thực tập, cách chọn.",
+"category": "Trường học",
+"cat": "truong",
+"date": "2026-12-30",
+"image": "nycu-aerial",
+"image_alt": "Khuôn viên Đại học Dương Minh Giao Thông và Đại học Thanh Hoa nhìn từ trên cao, Tân Trúc",
+"takeaways": [
+  "Giáo dục đại học Đài Loan có hai nhánh chính: đại học phổ thông (一般大學) và hệ kỹ thuật – nghề nghiệp gồm đại học khoa học kỹ thuật (科技大學), học viện kỹ thuật (技術學院) và trường chuyên khoa (專科學校).",
+  "Theo Bộ Giáo dục Đài Loan: hệ kỹ thuật dạy khoa học ứng dụng và kỹ thuật, đào tạo nhân lực thực hành; đại học phổ thông nghiên cứu học thuật chuyên sâu, đào tạo nhân tài chuyên môn.",
+  "Năm học 2025–2026, Đài Loan có 139 trường đại học, cao đẳng (bậc đại học và chuyên khoa).",
+  "Bằng cử nhân của hai loại trường đều là bằng đại học. Chọn loại nào nên dựa vào mục tiêu nghề nghiệp, ngành học và cách bạn thích học, không dựa vào tên gọi.",
+],
+"body": """
+<p class="lead">Khi xem danh sách trường Đài Loan, học sinh Việt Nam hay thắc mắc: "Đại học Khoa học Kỹ thuật" có "kém" hơn "Đại học" không? Câu trả lời là <strong>không phải kém hơn, mà khác định hướng</strong>. Bài này giải thích sự khác nhau dựa trên luật và số liệu của Bộ Giáo dục Đài Loan.</p>
+
+<h2 id="he-thong-dai-hoc-dai-loan">Hệ thống đại học Đài Loan gồm những gì?</h2>
+
+<p>Theo phần giải thích thuật ngữ trong báo cáo thống kê năm học 2025–2026 (năm học 114) của Bộ Giáo dục Đài Loan, giáo dục bậc cao (大專校院) gồm:</p>
+
+<table>
+<thead><tr><th>Loại trường</th><th>Tên tiếng Trung</th><th>Định hướng theo Bộ Giáo dục</th></tr></thead>
+<tbody>
+<tr><td>Đại học (phổ thông)</td><td>一般大學</td><td>Nghiên cứu học thuật chuyên sâu, đào tạo nhân tài chuyên môn</td></tr><tr><td>Học viện độc lập</td><td>獨立學院</td><td>Như trên</td></tr><tr><td>Đại học khoa học kỹ thuật</td><td>科技大學</td><td>Dạy khoa học ứng dụng và kỹ thuật, đào tạo nhân lực thực hành</td></tr><tr><td>Học viện kỹ thuật</td><td>技術學院</td><td>Như trên</td></tr><tr><td>Trường chuyên khoa</td><td>專科學校</td><td>Như trên</td></tr>
+</tbody>
+</table>
+
+<p>Cùng báo cáo đó cho biết năm học 2025–2026 có tổng cộng <strong>139 trường</strong> bậc này, giảm 1 trường so với năm trước và giảm 13 trường so với năm học 2020–2021.</p>
+
+<h2 id="luat-giao-duc-ky-thuat-va">Luật Giáo dục Kỹ thuật và Nghề nghiệp nói gì?</h2>
+
+<p>Luật Giáo dục Kỹ thuật và Nghề nghiệp (技術及職業教育法) định nghĩa <strong>"trường kỹ thuật bậc cao" (技專校院)</strong> gồm <strong>trường chuyên khoa, học viện kỹ thuật và đại học khoa học kỹ thuật</strong>. Một số quy định cho thấy rõ định hướng thực hành:</p>
+
+<ul>
+<li><strong>Chương trình gắn với doanh nghiệp.</strong> Trường được cùng doanh nghiệp thiết kế môn chuyên ngành. Trường kỹ thuật bậc cao phải <strong>rà soát nội dung môn học hằng năm</strong> theo tiêu chuẩn năng lực nghề do các bộ ngành công bố (Điều 11).</li>
+<li><strong>Thực tập.</strong> Trường được mở môn thực tập theo tính chất ngành, kể cả thực tập ngoài trường (Điều 12).</li>
+<li><strong>Giảng viên có kinh nghiệm doanh nghiệp.</strong> Giảng viên môn chuyên ngành, môn kỹ thuật phải có <strong>ít nhất 1 năm kinh nghiệm làm việc thực tế</strong> liên quan (Điều 25, có ngoại lệ cho người đã giảng dạy trước khi luật có hiệu lực).</li>
+<li><strong>Giảng viên định kỳ về doanh nghiệp.</strong> Cứ <strong>6 năm</strong> giảng dạy, giảng viên chuyên ngành phải đi nghiên cứu, tập huấn tại doanh nghiệp liên quan; với trường kỹ thuật bậc cao, <strong>ít nhất nửa năm</strong> (Điều 26).</li>
+</ul>
+
+<p>Nói ngắn gọn: hệ kỹ thuật được thiết kế để <strong>gần doanh nghiệp hơn</strong>.</p>
+
+<h2 id="so-sanh-hai-loai-truong">So sánh hai loại trường</h2>
+
+<table>
+<thead><tr><th>Tiêu chí</th><th>Đại học phổ thông</th><th>Đại học khoa học kỹ thuật</th></tr></thead>
+<tbody>
+<tr><td>Mục tiêu đào tạo</td><td>Học thuật, nghiên cứu</td><td>Ứng dụng, thực hành</td></tr><tr><td>Chương trình</td><td>Nặng lý thuyết, nền tảng rộng</td><td>Gắn tiêu chuẩn năng lực nghề, rà soát hằng năm</td></tr><tr><td>Giảng viên</td><td>Chủ yếu giảng viên nghiên cứu</td><td>Giảng viên chuyên ngành có kinh nghiệm doanh nghiệp theo luật</td></tr><tr><td>Thực tập</td><td>Tùy ngành</td><td>Được luật khuyến khích, phổ biến</td></tr><tr><td>Phù hợp với</td><td>Người muốn học lên thạc sĩ, tiến sĩ, làm nghiên cứu</td><td>Người muốn đi làm sớm, thích học qua thực hành</td></tr><tr><td>Bằng cấp</td><td>Cử nhân, thạc sĩ, tiến sĩ</td><td>Có trường đào tạo đủ cử nhân, thạc sĩ, tiến sĩ (ví dụ Taipei Tech tuyển cả ba bậc)</td></tr>
+</tbody>
+</table>
+
+<p><em>Phần "phù hợp với" là nhận định của tác giả dựa trên định hướng đào tạo, không phải quy định.</em></p>
+
+<h2 id="hieu-lam-khoa-hoc-ky-thuat">Hiểu lầm: "khoa học kỹ thuật" = trường yếu?</h2>
+
+<p>Không đúng. Trong hệ kỹ thuật có nhiều trường mạnh, ví dụ <strong>Đại học Khoa học Kỹ thuật Quốc lập Đài Loan (NTUST)</strong> hay <strong>Đại học Khoa học Kỹ thuật Quốc lập Đài Bắc (Taipei Tech)</strong>. Ngược lại, chất lượng các trường đại học phổ thông cũng không đồng đều.</p>
+
+<p>Khi đánh giá trường, hãy xem:</p>
+
+<ul>
+<li><strong>Trường công lập hay tư thục</strong>, được Bộ Giáo dục công nhận không.</li>
+<li><strong>Chất lượng ngành cụ thể</strong> bạn định học, không chỉ tên trường.</li>
+<li><strong>Liên kết doanh nghiệp, tỷ lệ việc làm</strong> (hỏi trường số liệu).</li>
+<li><strong>Học bổng và chi phí.</strong> Ví dụ trang tuyển sinh của Taipei Tech nêu chứng minh tài chính tối thiểu 150.000 Đài tệ và có nhiều học bổng cho sinh viên quốc tế.</li>
+</ul>
+
+<p>Xem thêm bài <a href="top-truong-dai-hoc-dai-loan.html">Top trường đại học Đài Loan</a> và <a href="danh-sach-truong-dai-hoc-vien-nghien-cuu-dai-loan.html">Danh sách trường đại học, viện nghiên cứu</a>.</p>
+
+<h2 id="nguong-tieng-trung-co-khac-khong">Ngưỡng tiếng Trung có khác không?</h2>
+
+<p>Theo SC-TOP, Bộ Giáo dục Đài Loan quy định các khoa dạy bằng tiếng Trung phải đặt ngưỡng tối thiểu <strong>TOCFL cấp 2 (A2)</strong>, <strong>trừ</strong> một số lớp có quy định riêng như <strong>lớp dự bị quốc tế (國際專修部)</strong> và <strong>lớp hợp tác học – làm theo chính sách Hướng Nam mới</strong> (新南向國際產學合作專班).</p>
+
+<p>Khi xin visa, Văn phòng Đài Bắc tại Hà Nội yêu cầu:</p>
+
+<ul>
+<li>Hệ đại học trở lên (dạy bằng tiếng Trung): TOCFL <strong>từ cấp 2</strong>.</li>
+<li>Các <strong>lớp chuyên ban</strong> (năm đầu học tiếng Hoa): TOCFL <strong>từ cấp 1</strong>.</li>
+</ul>
+
+<p>Các lớp có năm đầu học tiếng Hoa thường do trường mở theo dự án riêng. Trước khi đăng ký, hãy kiểm tra kỹ: lớp có được Bộ Giáo dục duyệt không, năm đầu học gì, có cho làm thêm không, điều kiện tốt nghiệp ra sao. Xem bài <a href="cac-he-du-hoc-dai-loan.html">Các hệ du học Đài Loan</a> để biết thêm.</p>
+
+<h2 id="nen-chon-loai-truong-nao">Nên chọn loại trường nào?</h2>
+
+<p>Tự hỏi 4 câu:</p>
+
+<ol>
+<li><strong>Sau tốt nghiệp muốn làm gì?</strong> Đi làm ngay trong ngành kỹ thuật, sản xuất, dịch vụ → hệ kỹ thuật là lựa chọn tốt. Muốn làm nghiên cứu, giảng dạy → đại học phổ thông có lợi thế.</li>
+<li><strong>Thích học kiểu nào?</strong> Thích làm dự án, thực hành, thực tập → hệ kỹ thuật. Thích lý thuyết, đọc nhiều → đại học phổ thông.</li>
+<li><strong>Ngành nào?</strong> Theo quan sát của tác giả, các ngành nặng học thuật như y khoa, luật, khoa học cơ bản thường nằm ở đại học phổ thông; kỹ thuật, quản trị, thiết kế có ở cả hai loại trường. Hãy tra danh sách ngành của từng trường.</li>
+<li><strong>Ngân sách?</strong> So học phí và học bổng của từng trường cụ thể. Với sinh viên quốc tế, trường công không phải lúc nào cũng rẻ hơn nhiều. Ví dụ, năm học 2026–2027 NTU thu sinh viên quốc tế hệ cử nhân ngành kỹ thuật <strong>58.940 Đài tệ/học kỳ</strong> (xem bài <a href="hoc-phi-dai-hoc-dai-loan-cong-lap-tu-thuc.html">Học phí đại học Đài Loan</a>).</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Luật Giáo dục Kỹ thuật và Nghề nghiệp (技術及職業教育法), Điều 3, 11, 12, 25, 26 – Cơ sở dữ liệu pháp luật quốc gia Đài Loan (law.moj.gov.tw); Bộ Giáo dục Đài Loan – Phân tích tóm tắt thống kê cơ bản các cấp học năm học 114 (2025–2026) (stats.moe.gov.tw); SC-TOP – Công dụng chứng chỉ TOCFL khi du học Đài Loan (tocfl.edu.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam – Hướng dẫn thủ tục xin visa du học chính quy (roc-taiwan.org); Taipei Tech – Trang tuyển sinh sinh viên quốc tế (oia.ntut.edu.tw); Đại học Quốc lập Đài Loan – Bảng phí năm học 115 (2026–2027) (ntuinfo.ntu.edu.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Bằng của đại học khoa học kỹ thuật có được công nhận như đại học thường không?", "Cả hai đều cấp bằng cử nhân, thạc sĩ, tiến sĩ trong hệ thống giáo dục bậc cao của Đài Loan. Khi về Việt Nam công nhận văn bằng, thủ tục theo quy định của Việt Nam áp dụng cho cả hai."),
+  ("Học đại học khoa học kỹ thuật rồi có học thạc sĩ ở đại học phổ thông được không?", "Được. Sinh viên quốc tế đã tốt nghiệp đại học tại Đài Loan có thể dùng bằng và bảng điểm của trường Đài Loan để nộp thạc sĩ theo quy định của Bộ Giáo dục và của trường nhận hồ sơ."),
+  ("Trường chuyên khoa (專科) có phù hợp với học sinh Việt Nam không?", "Trường chuyên khoa đào tạo bậc thấp hơn đại học. Hãy cân nhắc kỹ bằng cấp nhận được và điều kiện học tiếp. Bài này tập trung vào bậc đại học."),
+],
+},
+
 ]
 
 # ---------------------------------------------------------------------------
