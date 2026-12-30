@@ -1117,4 +1117,239 @@ ARTICLES = [
   ("免工作許可期間可以同時做好幾份工作嗎？", "勞動力發展署說明工作類別無限制，但仍須遵守勞動法令及執業資格規定。"),
 ],
 },
+{
+"slug": "tocfl-cap-2-bao-lau-thi-dat",
+"title": "多久才能考到 TOCFL 第二級？標準學習時數與每週學習計畫",
+"seo_title": "TOCFL 第二級要學多久？學習時數與每週學習計畫",
+"description": "依華測會官方資料，在非華語地區學習約需 480–720 小時才能達到 TOCFL 第二級（A2）。教你自行估算時間、安排每週學習計畫。",
+"category": "中文",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "nccu-library",
+"image_alt": "國立政治大學圖書館內的閱讀空間",
+"takeaways": [
+  "TOCFL 第二級相當於 CEFR A2，依教育部規定，是臺灣以華語授課之大學系所的最低入學門檻。",
+  "依華測會資料，在非華語地區（如越南）約需 480–720 小時華語課程；在華語地區則約需 240–360 小時。",
+  "每週穩定學習 10 小時約需 11–17 個月；每週 20 小時約可縮短為 6–8 個月。",
+  "第二級的參考詞彙量約為 1,000 詞。",
+],
+"body": """
+<p class="lead">「我要學多久才能考過 TOCFL 第二級？」是家長和學生開始準備來臺留學時最常問的問題。簡單的答案是：<strong>取決於你實際投入的學習時數</strong>，而不是月數。本文以 TOCFL 主辦單位公布的官方學習時數，幫助你自行估算。</p>
+
+<p>如果還不清楚 TOCFL 是什麼、分幾級，請先閱讀〈<a href="tieng-trung-tocfl-du-hoc-dai-loan.html">TOCFL 是什麼？為臺灣留學規劃的中文學習路線</a>〉。</p>
+
+<h2 id="vi-sao-quan-trong">為什麼 TOCFL 第二級對留學生很重要？</h2>
+<p><strong>國家華語測驗推動工作委員會（華測會，SC-TOP）</strong>官方網站明載：依教育部規定，凡以華語授課之學校系所，應訂定華語文入學語言能力門檻，並以 <strong>TOCFL 基礎級（第二級，相當於 CEFR A2）</strong>以上為最低標準。例外包括國際專修部、新南向國際產學合作專班及招生法令另有規定之班別。</p>
+<p>簽證方面，駐越南臺北經濟文化辦事處（河內）的學位生簽證說明要求：</p>
+<ul>
+<li>申請就讀<strong>大學以上</strong>華語授課課程者：須提供 TOCFL <strong>第二級以上</strong>證書。</li>
+<li>就讀<strong>專班</strong>（第一年專修華語）者：須提供 TOCFL <strong>第一級以上</strong>證書。</li>
+</ul>
+<p>換句話說，第二級是多數華語授課學位課程的「入場券」。許多學校與系所的要求更高，請仔細查看你要申請之系所的規定。完整簽證文件請參考〈<a href="ho-so-xin-visa-du-hoc-dai-loan.html">臺灣留學簽證申請文件</a>〉。</p>
+
+<h2 id="so-gio-hoc">華測會公布的標準學習時數</h2>
+<p>華測會的 TOCFL 英文簡介列出各級參考學習時數：</p>
+<table>
+<thead><tr><th>TOCFL 等級</th><th>CEFR</th><th>在華語地區學習</th><th>在非華語地區學習</th></tr></thead>
+<tbody>
+<tr><td>第一級</td><td>A1</td><td>120–240 小時</td><td>240–480 小時</td></tr>
+<tr><td><strong>第二級</strong></td><td><strong>A2</strong></td><td><strong>240–360 小時</strong></td><td><strong>480–720 小時</strong></td></tr>
+<tr><td>第三級</td><td>B1</td><td>360–480 小時</td><td>720–960 小時</td></tr>
+<tr><td>第四級</td><td>B2</td><td>480–960 小時</td><td>960–1,920 小時</td></tr>
+<tr><td>第五級</td><td>C1</td><td>960–1,920 小時</td><td>1,920–3,840 小時</td></tr>
+<tr><td>第六級</td><td>C2</td><td>1,920 小時以上</td><td>3,840 小時以上</td></tr>
+</tbody>
+</table>
+<p>同一份資料列出參考詞彙量：第一級約 <strong>500 詞</strong>、第二級 <strong>1,000 詞</strong>、第三級 <strong>2,500 詞</strong>、第四級 <strong>5,000 詞</strong>、第五至六級 <strong>8,000 詞</strong>。</p>
+<p><strong>怎麼看這張表？</strong>這裡的時數指的是<strong>華語課程</strong>的時數。在越南學習，就屬於「非華語地區」那一欄。時數加倍，是因為課堂外很少有機會聽、說華語。</p>
+
+<h2 id="tu-tinh">自己算算：需要幾個月？</h2>
+<p>公式很簡單：<strong>所需時數 ÷ 每週學習時數 = 週數</strong>。以 <strong>480–720 小時</strong>計算（在越南從零開始）：</p>
+<table>
+<thead><tr><th>學習強度</th><th>週數</th><th>約合月數</th></tr></thead>
+<tbody>
+<tr><td>每週 6 小時（3 次 × 2 小時）</td><td>80–120 週</td><td>18–28 個月</td></tr>
+<tr><td>每週 10 小時</td><td>48–72 週</td><td>11–17 個月</td></tr>
+<tr><td>每週 15 小時</td><td>32–48 週</td><td>7–11 個月</td></tr>
+<tr><td>每週 20 小時（密集）</td><td>24–36 週</td><td>6–8 個月</td></tr>
+</tbody>
+</table>
+<p><em>以上是依華測會時數區間推算，並非保證。已有華語基礎或熟悉漢越詞的學習者可能進步更快。</em></p>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>實例：</strong>一位高三學生想在 2027 年 9 月入學，從 2027 年 1 月開始每週學習 10 小時。大約要 48 週，也就是到 2027 年底，才能達到 480 小時的最低時數。因此<strong>趕不上</strong>以 TOCFL 第二級為門檻的 2027 年 9 月入學申請。這位學生應考慮第一年專修華語的課程（簽證只需第一級）或英語授課課程。另請參考〈<a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">2027 年 9 月入學留學時程規劃</a>〉。</p></div>
+
+<h2 id="ke-hoach">每週 10 小時、邁向第二級的學習計畫</h2>
+<p>以下是給在越南從零開始的學習者、目標約 12–15 個月的建議架構。此為作者依華測會詞彙量里程碑提出的建議，請依你的課程調整。</p>
+<table>
+<thead><tr><th>階段</th><th>目標</th><th>每週任務</th></tr></thead>
+<tbody>
+<tr><td>第 1–2 個月</td><td>發音、聲調、基礎正體字</td><td>上課 6 小時＋聽力與寫字練習 4 小時</td></tr>
+<tr><td>第 3–6 個月</td><td>約 500 詞（第一級基礎）</td><td>每天學新詞並反覆複習；聽短對話</td></tr>
+<tr><td>第 6–7 個月</td><td>試做第一級題目</td><td>做 TOCFL 網站的模擬試題，找出弱點</td></tr>
+<tr><td>第 7–12 個月</td><td>約 1,000 詞（第二級基礎）</td><td>閱讀短文、聽慢速新聞、依題型練習</td></tr>
+<tr><td>第 12–15 個月</td><td>練習考題、報名考試</td><td>每週計時做 1 份聽力＋1 份閱讀</td></tr>
+</tbody>
+</table>
+[[fig:ntnu-campus|位於臺北的臺灣師範大學校本部建築|在臺灣的華語中心學習，依華測會資料，達到第二級所需時數約只有在越南學習的一半。]]
+<p><strong>避免「一直學卻沒進步」的訣竅：</strong></p>
+<ul>
+<li><strong>一開始就學正體字。</strong>臺灣使用正體字；先學簡體再轉換會多花時間。</li>
+<li><strong>記錄實際學習時數。</strong>每週記下時數，3 個月後就知道自己離 480 小時還有多遠。</li>
+<li><strong>每天練聽力。</strong>在越南學習缺乏語言環境，聽力通常比閱讀弱。</li>
+<li><strong>使用官方資源。</strong>TOCFL 網站有模擬試題與參考詞表。</li>
+</ul>
+
+<h2 id="hoc-o-dau">在越南學，還是來臺灣學華語？</h2>
+<p>依華測會的表格，在華語地區學習只需<strong>約一半</strong>的時數。這也是許多學生先到臺灣的華語中心學習、再進入大學的原因。</p>
+<table>
+<thead><tr><th>在越南學習</th><th>在臺灣的華語中心學習</th></tr></thead>
+<tbody>
+<tr><td>費用較低</td><td>費用較高（學費、食宿）</td></tr>
+<tr><td>第二級需 480–720 小時</td><td>第二級需 240–360 小時</td></tr>
+<tr><td>不需簽證</td><td>需辦理華語研習簽證與居留</td></tr>
+<tr><td>靠自律維持進度</td><td>課表密集，環境逼你開口</td></tr>
+</tbody>
+</table>
+<p>許多家庭選擇結合兩者：<strong>在越南學到第一級</strong>，再來臺灣學華語提升到第二、三級。另請參考〈<a href="cac-he-du-hoc-dai-loan.html">臺灣留學的學制</a>〉。</p>
+
+<h2 id="hieu-lam">常見誤解</h2>
+<ul>
+<li><strong>「會日常對話就能考過第二級。」</strong>不一定。聽力與閱讀測驗使用正體字，只會說不會讀的人仍可能在閱讀部分失分。</li>
+<li><strong>「有第二級就能順利念大學。」</strong>第二級只是最低門檻。大學課程有大量專業用語，許多系所要求第三級以上。考到第二級後仍應繼續學習。</li>
+<li><strong>「學 6 個月一定能過。」</strong>只有每週認真學約 20 小時，6 個月才足夠。請以時數而非月數計算。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong>華測會 Test of Chinese as a Foreign Language（TOCFL）英文簡介（tocfl.edu.tw，各級學習時數與詞彙量）；華測會「留學臺灣」頁面（第二級／A2 最低門檻）；駐越南臺北經濟文化辦事處（河內）學位生簽證說明（roc-taiwan.org）。規定可能變動，申請前請再次確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("TOCFL 第二級相當於 HSK 幾級？", "本文參考的華測會官方資料僅將 TOCFL 對應 CEFR（第二級＝A2），並未提供 HSK 換算表。比較時請以 CEFR 為準，並提交學校要求的證書。"),
+  ("已經考到第一級，還要多少時數才能到第二級？", "在越南學習時，第一級為 240–480 小時、第二級為 480–720 小時，相差約 240 小時。實際時數視個人基礎而定。"),
+  ("就讀英語授課的學位課程需要 TOCFL 嗎？", "依駐河內臺北辦事處的簽證說明，英語授課課程要求英語證書（TOEFL iBT 26 分以上、TOEIC 375 分以上或 IELTS 3.0 以上），不需 TOCFL。各校可能設定更高標準。"),
+  ("什麼時候該做模擬測驗？", "完成約三分之二目標時數時就可以做模擬試題，結果能告訴你聽力或閱讀哪一部分需要加強。"),
+],
+},
+{
+"slug": "ky-tuc-xa-dai-hoc-dai-loan",
+"title": "臺灣大學宿舍：115 學年度收費、申請方式與額外費用",
+"seo_title": "臺灣大學宿舍：115 學年度（2026–2027）收費與申請方式",
+"description": "依臺大、臺師大、中山大學官方收費標準，整理 115 學年度（2026–2027）宿舍費、保證金、水電費與申請宿舍的流程。",
+"category": "生活",
+"cat": "cuoc-song",
+"date": "2026-12-30",
+"image": "ntu-fu-bell",
+"image_alt": "國立臺灣大學校園內的傅鐘與噴水池",
+"takeaways": [
+  "學校宿舍通常是第一年最省錢的選擇。115 學年度臺大每學期約新臺幣 7,900–13,460 元，臺師大每學期 6,850–26,710 元，依房型而定。",
+  "住宿費之外還有保證金（臺大 3,600 元；中山大學每學年 1,000 元）、網路費，許多宿舍另依用量收取電費、熱水與瓦斯費。",
+  "常見房型為 4 人或 6 人房；2 人房、套房明顯較貴。",
+  "床位分配結果的確認期限通常很短——臺大只給 3 天，逾期未選擇視同放棄。",
+],
+"body": """
+<p class="lead">孩子收到錄取通知後，許多家長的第一個問題是：「住哪裡？要花多少錢？」本文整理三所主要大學 115 學年度（2026–2027）的<strong>官方宿舍收費標準</strong>、申請方式，以及容易忽略的額外費用。</p>
+
+<h2 id="truong-ho-tro">學校保證外國學生有宿舍嗎？</h2>
+<p>教育部《外國學生來臺就學辦法》第 16 條規定，大專校院應指定<strong>專責單位或人員</strong>負責辦理外國學生就學申請、輔導、聯繫等事項，並加強安排住宿家庭。此規定<strong>並未</strong>要求學校保證每位學生都有宿舍床位。各校政策不同，請詳讀所申請學校招生簡章中的「住宿（Accommodation）」說明。</p>
+
+<h2 id="ntu">國立臺灣大學（臺大）——臺北</h2>
+<p>摘自 115 學年度收費標準（2026 年 5 月 26 日通過），單位：新臺幣元：</p>
+<table>
+<thead><tr><th>宿舍</th><th>每學期</th><th>暑假</th><th>保證金</th></tr></thead>
+<tbody>
+<tr><td>女四舍</td><td>7,900</td><td>3,160</td><td>3,600</td></tr>
+<tr><td>男三舍／女六舍</td><td>8,000</td><td>3,140／3,200</td><td>3,600</td></tr>
+<tr><td>男一舍、女一舍、女二舍</td><td>10,000</td><td>3,940</td><td>3,600</td></tr>
+<tr><td>大一女舍</td><td>11,900</td><td>4,700</td><td>3,600</td></tr>
+<tr><td>研三舍（男）</td><td>12,900</td><td>5,100</td><td>3,600</td></tr>
+<tr><td>女五舍</td><td>13,460</td><td>5,980</td><td>3,600</td></tr>
+</tbody>
+</table>
+<p>臺大 115 學年度宿舍分配結果公告指出，應繳金額包括<strong>學期住宿費、住宿保證金及宿網費</strong>。除校內宿舍外，臺大另有以 BOT 方式營運的<strong>太子學舍</strong>，分配結果與繳費流程另行通知。</p>
+
+<h2 id="ntnu">國立臺灣師範大學（臺師大）——臺北</h2>
+<p>自 115 學年度起適用之收費標準（2025 年 9 月 26 日通過），單位：新臺幣元：</p>
+<table>
+<thead><tr><th>宿舍</th><th>房型</th><th>每學期</th></tr></thead>
+<tbody>
+<tr><td>第一宿舍</td><td>6 人房，有冷氣</td><td>6,850</td></tr>
+<tr><td>女一舍分部</td><td>4 人房，有冷氣</td><td>10,270</td></tr>
+<tr><td>第七宿舍</td><td>4 人套房</td><td>13,430</td></tr>
+<tr><td>第二宿舍</td><td>4 人房，有冷氣</td><td>15,760</td></tr>
+<tr><td>第二宿舍（男）</td><td>3 人房</td><td>21,020</td></tr>
+<tr><td>第二宿舍</td><td>2 人套房</td><td>26,710</td></tr>
+</tbody>
+</table>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>不含水電：</strong>臺師大載明住宿生須另付<strong>寢室電費、熱水費與瓦斯費</strong>；第七、第二宿舍另有熱泵電費、熱泵水費及每人每月 <strong>50 元</strong>的熱泵維護費，均依實際帳單計算。自 118 學年度（2029）起，住宿費將每三年依消費者物價指數調整一次。</p></div>
+
+<h2 id="nsysu">國立中山大學——高雄</h2>
+[[fig:kaohsiung|高雄市中心的愛河|國立中山大學所在的高雄——宿舍費依上、下學期與暑假分別收取。]]
+<p>雅房（共用衛浴）收費標準，2026 年 4 月 27 日通過，單位：新臺幣元／床：</p>
+<table>
+<thead><tr><th>宿舍</th><th>上學期</th><th>下學期</th><th>暑假</th></tr></thead>
+<tbody>
+<tr><td>A、B、E、F 棟；武嶺一、二、四村</td><td>10,800</td><td>9,700</td><td>4,300</td></tr>
+<tr><td>C 棟</td><td>11,900</td><td>10,600</td><td>4,800</td></tr>
+<tr><td>H、L 棟</td><td>14,700</td><td>12,300</td><td>5,800</td></tr>
+<tr><td>D、G 棟</td><td>15,500</td><td>13,950</td><td>6,300</td></tr>
+<tr><td>武嶺三村</td><td>16,900</td><td>15,200</td><td>7,000</td></tr>
+<tr><td>國際學舍</td><td>20,400</td><td>18,200</td><td>8,600</td></tr>
+</tbody>
+</table>
+<p>中山大學附註：上學期費用<strong>含寒假住宿</strong>；每學期費用含弱電（網路）費 200 元；保證金<strong>每學年 1,000 元</strong>，與住宿費一併繳交。除 H、L 棟外，各棟<strong>皆無電梯</strong>。</p>
+
+<h2 id="mot-nam-bao-nhieu">住宿舍一年要花多少？</h2>
+<p>以臺大每學期 10,000 元的房間為例：</p>
+<table>
+<thead><tr><th>項目</th><th>金額（新臺幣元）</th></tr></thead>
+<tbody>
+<tr><td>兩學期住宿費</td><td>20,000</td></tr>
+<tr><td>暑假住宿（如需要）</td><td>3,940</td></tr>
+<tr><td>保證金</td><td>3,600</td></tr>
+<tr><td>宿網費</td><td>依學校公告</td></tr>
+</tbody>
+</table>
+<p>因此一年住宿費約 <strong>20,000–24,000 元</strong>，不含保證金與網路費。決定前請與學校附近的實際房租比較。第一年的其他開銷請參考〈<a href="chi-phi-du-hoc-dai-loan.html">臺灣留學費用</a>〉。</p>
+
+<h2 id="dang-ky">如何申請宿舍</h2>
+<p>各校流程不同，以下以臺大 115 學年度新生為例：</p>
+<ol>
+<li><strong>錄取後</strong>在學校系統<strong>申請住宿</strong>。</li>
+<li><strong>查詢分配結果。</strong>臺大於 <strong>2026 年 8 月 26 日</strong>公告結果。</li>
+<li><strong>確認入住。</strong>須於 <strong>2026 年 8 月 29 日（星期六）中午 12 點前</strong>點選「確認入住」或「放棄」，逾期未選擇<strong>視同放棄</strong>。</li>
+<li>入住前<strong>下載繳費單並完成繳費</strong>。</li>
+<li><strong>錯過申請期限？</strong>臺大可透過線上表單並上傳證明文件登記<strong>候補</strong>。</li>
+</ol>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>提醒：</strong>通知通常寄到學校信箱或報名時填寫的信箱。7、8 月請每天查看電子郵件；許多學生只因沒及時讀信就失去床位。</p></div>
+
+<h2 id="can-biet">住宿舍要注意什麼？</h2>
+<ul>
+<li><strong>多人同住。</strong>4–6 人房很常見，要有心理準備與室友共享空間與作息。</li>
+<li><strong>宿舍規範。</strong>各宿舍對烹飪、訪客、作息、用電都有規定，入住時請詳讀。</li>
+<li><strong>暑假另計。</strong>暑假要續住須另行申請並繳交暑宿費。</li>
+<li><strong>居留地址。</strong>宿舍證明可作為申請居留證的住址證明；搬家後須在期限內辦理地址變更。請參考〈<a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">外國留學生居留證（ARC）</a>〉。</li>
+</ul>
+
+<h2 id="ktx-hay-thue-nha">住宿舍還是在外租屋？</h2>
+<table>
+<thead><tr><th>比較項目</th><th>宿舍</th><th>校外租屋</th></tr></thead>
+<tbody>
+<tr><td>費用</td><td>較低，價格公開</td><td>通常較高，另依租約付押金</td></tr>
+<tr><td>手續</td><td>簡單，透過學校辦理</td><td>需簽租約，條款要看清楚</td></tr>
+<tr><td>自由度</td><td>較低（宿舍規範）</td><td>較高</td></tr>
+<tr><td>安全與支援</td><td>有管理、離學校近</td><td>視房東而定</td></tr>
+</tbody>
+</table>
+<p>建議：<strong>第一年先住宿舍</strong>，適應環境也省錢；第二年熟悉周邊後，再考慮在外租屋。延伸閱讀〈<a href="cuoc-song-du-hoc-sinh-dai-loan.html">在臺留學生活</a>〉。</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong>國立臺灣大學 115 學年度學生宿舍收費標準（aca.ntu.edu.tw）及 115 學年度新生宿舍分配結果公告（osa_dorm.ntu.edu.tw）；國立臺灣師範大學 Student Accommodation Fee（2026）（dorm.sa.ntnu.edu.tw）；國立中山大學雅房收費標準（nsysu.edu.tw）；教育部《外國學生來臺就學辦法》（edu.law.moe.gov.tw）。收費可能逐年調整，請至學校網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("外國學生住宿舍有優先權嗎？", "依各校政策而定，教育部規定並未訂定統一的優先順序。收到錄取通知後請盡快詢問學校國際事務處。"),
+  ("表列價格含水電嗎？", "不一定。例如臺師大的電費、熱水與瓦斯費依帳單另計。請詳讀學校收費表下方的附註。"),
+  ("保證金可以退還嗎？", "退還條件依各校宿舍規定。入住時請問清楚並保留收據。"),
+  ("華語中心學員可以住宿舍嗎？", "視學校而定。報名前請直接詢問華語中心，並預先準備在外租屋的方案。"),
+],
+},
 ]

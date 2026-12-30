@@ -1117,4 +1117,239 @@ ARTICLES = [
   ("Can I hold several jobs at once during the exemption?", "The WDA says there is no restriction on the type of work. You must still follow labour law and any professional licensing rules."),
 ],
 },
+{
+"slug": "tocfl-cap-2-bao-lau-thi-dat",
+"title": "How long does it take to reach TOCFL Level 2? Standard study hours and a weekly plan",
+"seo_title": "How Long to Reach TOCFL Level 2? Study Hours and a Weekly Plan",
+"description": "TOCFL Level 2 (A2) takes 480–720 study hours if you learn outside a Chinese-speaking country, according to SC-TOP's official guide. Work out your timeline and build a weekly plan.",
+"category": "Chinese",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "nccu-library",
+"image_alt": "Study space inside the National Chengchi University library, Taiwan",
+"takeaways": [
+  "TOCFL Level 2 equals CEFR A2 – the minimum for Chinese-taught university departments in Taiwan under Ministry of Education rules.",
+  "According to SC-TOP, it takes about 480–720 hours of Chinese courses in a non-Chinese-speaking country (such as Vietnam), or 240–360 hours in a Chinese-speaking country.",
+  "At 10 hours a week that is about 11–17 months; at 20 hours a week, about 6–8 months.",
+  "The reference vocabulary base for Level 2 is about 1,000 words.",
+],
+"body": """
+<p class="lead">“How long until I can pass TOCFL Level 2?” is the question parents and students ask most when they start preparing to study in Taiwan. The short answer: <strong>it depends on how many hours you actually study</strong>, not how many months. This article uses the official study-hour framework from the organisation that runs TOCFL to help you work it out.</p>
+
+<p>If you are not yet sure what TOCFL is or how many levels it has, start with <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">Chinese and TOCFL for studying in Taiwan</a>.</p>
+
+<h2 id="vi-sao-quan-trong">Why does TOCFL Level 2 matter for international students?</h2>
+<p>The official website of the <strong>Steering Committee for the Test of Proficiency – Huayu (SC-TOP)</strong> states that, under Ministry of Education rules, departments that teach in Chinese must set a Chinese-language entry threshold, and the minimum is <strong>TOCFL Level 2 (A2)</strong>. Exceptions include international foundation programs (國際專修部), New Southbound industry–academia cooperation programs and classes with their own admission rules.</p>
+<p>For the visa, the degree-study visa guide of the Taipei Economic and Cultural Office in Hanoi requires:</p>
+<ul>
+<li>For <strong>bachelor's level and above</strong> in Chinese-taught programs: TOCFL <strong>Level 2 or higher</strong>.</li>
+<li>For <strong>specialised classes</strong> (first year devoted to Chinese): TOCFL <strong>Level 1 or higher</strong>.</li>
+</ul>
+<p>In other words, Level 2 is the “entry ticket” to most Chinese-taught degree programs. Many universities and departments ask for more, so check the requirements of the department you plan to apply to. The full visa document list is in <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Taiwan student visa documents</a>.</p>
+
+<h2 id="so-gio-hoc">Standard study hours according to SC-TOP</h2>
+<p>SC-TOP's English introduction to the TOCFL gives reference study hours for each level:</p>
+<table>
+<thead><tr><th>TOCFL level</th><th>CEFR</th><th>In a Chinese-speaking country</th><th>In a non-Chinese-speaking country</th></tr></thead>
+<tbody>
+<tr><td>Level 1</td><td>A1</td><td>120–240 hours</td><td>240–480 hours</td></tr>
+<tr><td><strong>Level 2</strong></td><td><strong>A2</strong></td><td><strong>240–360 hours</strong></td><td><strong>480–720 hours</strong></td></tr>
+<tr><td>Level 3</td><td>B1</td><td>360–480 hours</td><td>720–960 hours</td></tr>
+<tr><td>Level 4</td><td>B2</td><td>480–960 hours</td><td>960–1,920 hours</td></tr>
+<tr><td>Level 5</td><td>C1</td><td>960–1,920 hours</td><td>1,920–3,840 hours</td></tr>
+<tr><td>Level 6</td><td>C2</td><td>More than 1,920 hours</td><td>More than 3,840 hours</td></tr>
+</tbody>
+</table>
+<p>The same document gives a reference vocabulary base of about <strong>500 words</strong> for Level 1, <strong>1,000</strong> for Level 2, <strong>2,500</strong> for Level 3, <strong>5,000</strong> for Level 4 and <strong>8,000</strong> for Levels 5–6.</p>
+<p><strong>How to read the table:</strong> the hours are hours of <strong>Chinese courses</strong>. If you study in Vietnam, you are in the “non-Chinese-speaking country” column. The hours double because you rarely hear or speak Chinese outside class.</p>
+
+<h2 id="tu-tinh">Work it out: how many months do you need?</h2>
+<p>A simple formula: <strong>hours needed ÷ hours per week = number of weeks</strong>. Using the <strong>480–720 hour</strong> range (studying in Vietnam, starting from zero):</p>
+<table>
+<thead><tr><th>Study intensity</th><th>Weeks</th><th>Approx. months</th></tr></thead>
+<tbody>
+<tr><td>6 hours/week (3 sessions × 2 hours)</td><td>80–120 weeks</td><td>18–28 months</td></tr>
+<tr><td>10 hours/week</td><td>48–72 weeks</td><td>11–17 months</td></tr>
+<tr><td>15 hours/week</td><td>32–48 weeks</td><td>7–11 months</td></tr>
+<tr><td>20 hours/week (intensive)</td><td>24–36 weeks</td><td>6–8 months</td></tr>
+</tbody>
+</table>
+<p><em>This is a calculation based on SC-TOP's hour ranges, not a guarantee. Learners who have studied Chinese before, or who know many Sino-Vietnamese words, may progress faster.</em></p>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>A real example:</strong> a Grade 12 student wants to enrol in September 2027 and starts studying in January 2027 at 10 hours a week. It takes about 48 weeks – until the end of 2027 – just to reach the 480-hour minimum. That is <strong>too late</strong> to apply for September 2027 with a TOCFL Level 2 requirement. This student should consider a program with a first year of Chinese (the visa needs only Level 1) or an English-taught program. See also <a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">Roadmap for the September 2027 intake</a>.</p></div>
+
+<h2 id="ke-hoach">A 10-hour-a-week plan to reach Level 2</h2>
+<p>A suggested framework for a beginner studying in Vietnam, aiming for about 12–15 months. This is the author's suggestion based on SC-TOP's vocabulary milestones – adjust it to your own class.</p>
+<table>
+<thead><tr><th>Stage</th><th>Goal</th><th>Weekly tasks</th></tr></thead>
+<tbody>
+<tr><td>Months 1–2</td><td>Pronunciation, tones, basic traditional characters</td><td>6 hours of class + 4 hours of listening and handwriting practice</td></tr>
+<tr><td>Months 3–6</td><td>About 500 words (Level 1 base)</td><td>New words every day with spaced review; short dialogues</td></tr>
+<tr><td>Months 6–7</td><td>Try Level 1 papers</td><td>Do sample tests on the TOCFL website and find weak spots</td></tr>
+<tr><td>Months 7–12</td><td>About 1,000 words (Level 2 base)</td><td>Short reading passages, slow news listening, practice by question type</td></tr>
+<tr><td>Months 12–15</td><td>Test practice and registration</td><td>One timed listening and one timed reading paper each week</td></tr>
+</tbody>
+</table>
+[[fig:ntnu-campus|Main campus buildings of National Taiwan Normal University in Taipei|Studying at a Mandarin center in Taiwan, SC-TOP's framework puts the hours needed for Level 2 at only about half of those needed in Vietnam.]]
+<p><strong>Tips to avoid “studying forever without progress”:</strong></p>
+<ul>
+<li><strong>Learn traditional characters from day one.</strong> Taiwan uses traditional characters; learning simplified first and converting later costs extra time.</li>
+<li><strong>Count your real study hours.</strong> Log your hours each week. After 3 months you will know where you stand against the 480-hour mark.</li>
+<li><strong>Listen every day.</strong> Studying in Vietnam means little exposure, so listening usually lags behind reading.</li>
+<li><strong>Use official materials.</strong> The TOCFL website has sample tests (模擬試題) and reference vocabulary lists (參考詞表).</li>
+</ul>
+
+<h2 id="hoc-o-dau">Study in Vietnam or go to Taiwan for language study?</h2>
+<p>According to SC-TOP's table, studying in a Chinese-speaking country takes <strong>about half</strong> the hours. That is why many students first go to a Mandarin center in Taiwan before entering university.</p>
+<table>
+<thead><tr><th>Studying in Vietnam</th><th>Mandarin center in Taiwan</th></tr></thead>
+<tbody>
+<tr><td>Lower cost</td><td>Higher cost (tuition, food and housing)</td></tr>
+<tr><td>480–720 hours for Level 2</td><td>240–360 hours for Level 2</td></tr>
+<tr><td>No visa needed</td><td>Visa and residence permit for language study required</td></tr>
+<tr><td>You must keep yourself disciplined</td><td>Dense schedule; you are forced to speak</td></tr>
+</tbody>
+</table>
+<p>Many families combine both: <strong>study in Vietnam up to Level 1</strong>, then go to Taiwan for language study to reach Levels 2–3. See also <a href="cac-he-du-hoc-dai-loan.html">Study programs in Taiwan</a>.</p>
+
+<h2 id="hieu-lam">Common misconceptions</h2>
+<ul>
+<li><strong>“If I can hold a conversation, I can pass Level 2.”</strong> Not necessarily. The listening and reading test uses traditional characters; people who speak but cannot read may still fail the reading section.</li>
+<li><strong>“Level 2 is enough for a smooth university life.”</strong> Level 2 is only the minimum. Lectures use a lot of specialised vocabulary and many departments ask for Level 3 or higher. Keep studying after Level 2.</li>
+<li><strong>“Six months guarantees a pass.”</strong> Six months is only enough at about 20 serious hours a week. Count hours, not months.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> SC-TOP's introduction to the Test of Chinese as a Foreign Language (TOCFL) (tocfl.edu.tw – study hours and vocabulary by level); SC-TOP's “留學臺灣” page (Level 2/A2 minimum); the degree-study visa guide of the Taipei Economic and Cultural Office in Hanoi (roc-taiwan.org). Rules may change – check again before applying.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Which HSK level is TOCFL Level 2 equivalent to?", "SC-TOP's official material only maps TOCFL to the CEFR (Level 2 = A2) and gives no HSK conversion table. Compare using CEFR levels and submit the certificate your university asks for."),
+  ("I have Level 1. How many more hours do I need for Level 2?", "Studying in Vietnam, the framework is 240–480 hours for Level 1 and 480–720 hours for Level 2 – a gap of about 240 hours. Your actual hours depend on your foundation."),
+  ("Do English-taught degree programs require TOCFL?", "According to the Taipei office in Hanoi's visa guide, English-taught programs require an English certificate (TOEFL iBT 26+, TOEIC 375+ or IELTS 3.0+) instead of TOCFL. Universities may set higher requirements."),
+  ("When should I take a practice test?", "Try sample papers once you have completed about two-thirds of your target hours. The result shows whether listening or reading needs more work."),
+],
+},
+{
+"slug": "ky-tuc-xa-dai-hoc-dai-loan",
+"title": "University dorms in Taiwan: 2026–2027 prices, how to apply and extra costs",
+"seo_title": "Taiwan University Dorms: 2026–2027 Prices and How to Apply",
+"description": "Taiwan university dorm fees for 2026–2027 from the official fee tables of NTU, NTNU and NSYSU, plus deposits, utilities and how to secure a place.",
+"category": "Student life",
+"cat": "cuoc-song",
+"date": "2026-12-30",
+"image": "ntu-fu-bell",
+"image_alt": "The Fu Bell and fountain on the National Taiwan University campus",
+"takeaways": [
+  "University dorms are usually the cheapest option in your first year. For 2026–2027, NTU charges about NT$7,900–13,460 per semester and NTNU NT$6,850–26,710 per semester, depending on room type.",
+  "On top of rent there is a deposit (NTU NT$3,600; NSYSU NT$1,000 per year), an internet fee and, in many dorms, electricity, hot water and gas charged by use.",
+  "Rooms for 4 or 6 people are common. Double rooms and en-suite rooms cost noticeably more.",
+  "Room offers come with very short confirmation windows – NTU gave only 3 days. Missing the deadline counts as declining.",
+],
+"body": """
+<p class="lead">The first question many parents ask when their child is admitted: “Where will they live, and how much will it cost?” This article gathers the <strong>official dorm fee tables</strong> of three major universities for the 2026–2027 academic year (academic year 115 in Taiwan's calendar), how to apply, and the extra costs that are easy to overlook.</p>
+
+<h2 id="truong-ho-tro">Are international students guaranteed housing?</h2>
+<p>Taiwan's Ministry of Education Regulations Regarding International Students Undertaking Studies in Taiwan (Article 16) require universities to designate a <strong>dedicated unit or staff</strong> for international students' admission, support and communication, and to strengthen host-family arrangements. The rule does <strong>not</strong> require universities to guarantee every student a dorm bed. Each university has its own policy, so read the “Accommodation” section of your university's admission guide carefully.</p>
+
+<h2 id="ntu">National Taiwan University (NTU) – Taipei</h2>
+<p>Extract from the 2026/27 fee table (approved on 26 May 2026), in NT$:</p>
+<table>
+<thead><tr><th>Dorm</th><th>Per semester</th><th>Summer</th><th>Deposit</th></tr></thead>
+<tbody>
+<tr><td>4th Women's</td><td>7,900</td><td>3,160</td><td>3,600</td></tr>
+<tr><td>3rd Men's / 6th Women's</td><td>8,000</td><td>3,140 / 3,200</td><td>3,600</td></tr>
+<tr><td>1st Men's, 1st Women's, 2nd Women's</td><td>10,000</td><td>3,940</td><td>3,600</td></tr>
+<tr><td>Freshman Women's</td><td>11,900</td><td>4,700</td><td>3,600</td></tr>
+<tr><td>3rd Men's Graduate</td><td>12,900</td><td>5,100</td><td>3,600</td></tr>
+<tr><td>5th Women's</td><td>13,460</td><td>5,980</td><td>3,600</td></tr>
+</tbody>
+</table>
+<p>NTU's notice of 2026–2027 dorm results says the amount due includes the <strong>semester dorm fee, the deposit and the dorm internet fee</strong>. Besides its own dorms, NTU also has <strong>Prince House</strong> (run under a BOT model) with separate results and payment procedures.</p>
+
+<h2 id="ntnu">National Taiwan Normal University (NTNU) – Taipei</h2>
+<p>Fee table effective from academic year 115 (2026), approved on 26 September 2025, in NT$:</p>
+<table>
+<thead><tr><th>Dorm</th><th>Room type</th><th>Per semester</th></tr></thead>
+<tbody>
+<tr><td>Dormitory No. 1</td><td>6 beds, air-conditioned</td><td>6,850</td></tr>
+<tr><td>Female Dormitory No. 1 Branch</td><td>4 beds, air-conditioned</td><td>10,270</td></tr>
+<tr><td>Dormitory No. 7</td><td>4 beds, en-suite</td><td>13,430</td></tr>
+<tr><td>Dormitory No. 2</td><td>4 beds, air-conditioned</td><td>15,760</td></tr>
+<tr><td>Dormitory No. 2 (male)</td><td>3 beds</td><td>21,020</td></tr>
+<tr><td>Dormitory No. 2</td><td>2 beds, en-suite</td><td>26,710</td></tr>
+</tbody>
+</table>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Utilities not included:</strong> NTNU states that residents also pay <strong>room electricity, hot water and gas</strong>; Dormitories No. 7 and No. 2 add heat-pump electricity and water plus a maintenance fee of <strong>NT$50 per person per month</strong>, all based on actual bills. From academic year 118 (2029), fees will be adjusted every three years in line with the consumer price index.</p></div>
+
+<h2 id="nsysu">National Sun Yat-sen University (NSYSU) – Kaohsiung</h2>
+[[fig:kaohsiung|The Love River in central Kaohsiung|Kaohsiung, home of National Sun Yat-sen University – dorm fees are set separately for each semester and the summer.]]
+<p>Fee table for shared-bathroom rooms, approved on 27 April 2026, in NT$ per bed:</p>
+<table>
+<thead><tr><th>Building</th><th>1st semester</th><th>2nd semester</th><th>Summer</th></tr></thead>
+<tbody>
+<tr><td>Dorms A, B, E, F; Wuling Village I, II, IV</td><td>10,800</td><td>9,700</td><td>4,300</td></tr>
+<tr><td>Dorm C</td><td>11,900</td><td>10,600</td><td>4,800</td></tr>
+<tr><td>Dorms H, L</td><td>14,700</td><td>12,300</td><td>5,800</td></tr>
+<tr><td>Dorms D, G</td><td>15,500</td><td>13,950</td><td>6,300</td></tr>
+<tr><td>Wuling Village III</td><td>16,900</td><td>15,200</td><td>7,000</td></tr>
+<tr><td>International Dorm</td><td>20,400</td><td>18,200</td><td>8,600</td></tr>
+</tbody>
+</table>
+<p>NSYSU notes: the 1st-semester fee <strong>includes the winter break</strong>; each semester fee includes NT$200 for low-voltage (network) electricity; the deposit is <strong>NT$1,000 per academic year</strong>, paid with the dorm fee. Buildings have <strong>no elevators</strong> except Dorms H and L.</p>
+
+<h2 id="mot-nam-bao-nhieu">How much does a year in a dorm cost?</h2>
+<p>A quick example for a student in a NT$10,000-per-semester room at NTU:</p>
+<table>
+<thead><tr><th>Item</th><th>Amount (NT$)</th></tr></thead>
+<tbody>
+<tr><td>Two semesters</td><td>20,000</td></tr>
+<tr><td>Summer stay (if needed)</td><td>3,940</td></tr>
+<tr><td>Deposit</td><td>3,600</td></tr>
+<tr><td>Dorm internet fee</td><td>As announced by the university</td></tr>
+</tbody>
+</table>
+<p>So a year's rent is about <strong>NT$20,000–24,000</strong>, excluding the deposit and internet. Compare this with real rents around campus before deciding. For the other first-year costs, see <a href="chi-phi-du-hoc-dai-loan.html">Cost of studying in Taiwan</a>.</p>
+
+<h2 id="dang-ky">How to apply for a dorm</h2>
+<p>Procedures vary by university. Taking NTU's 2026–2027 freshman process as an example:</p>
+<ol>
+<li><strong>Apply for a dorm place</strong> in the university's system after admission.</li>
+<li><strong>Check your result.</strong> NTU released results on <strong>26 August 2026</strong>.</li>
+<li><strong>Confirm your place.</strong> Click “Confirm Check-in” or “Decline” by <strong>12:00 noon on Saturday 29 August 2026</strong>. No choice by the deadline <strong>counts as declining</strong>.</li>
+<li><strong>Download the bill and pay</strong> before checking in.</li>
+<li><strong>Missed the deadline?</strong> NTU lets you register for the <strong>waiting list</strong> with an online form and supporting documents.</li>
+</ol>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Tip:</strong> notices usually go to your university or registered email. Check your email every day in July and August; many students lose their place simply because they did not read an email in time.</p></div>
+
+<h2 id="can-biet">What to know about dorm life</h2>
+<ul>
+<li><strong>Shared rooms.</strong> Rooms for 4–6 people are common; be ready to share space and schedules.</li>
+<li><strong>House rules.</strong> Each dorm has rules on cooking, visitors, hours and electricity use. Read them when you move in.</li>
+<li><strong>Summer is separate.</strong> To stay over the summer you must apply and pay the summer fee.</li>
+<li><strong>Your residential address.</strong> Dorm confirmation serves as proof of address for your residence permit; if you move, you must register the change of address in time. See <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">ARC residence permits for international students</a>.</li>
+</ul>
+
+<h2 id="ktx-hay-thue-nha">Dorm or private rental?</h2>
+<table>
+<thead><tr><th>Criterion</th><th>Dorm</th><th>Private rental</th></tr></thead>
+<tbody>
+<tr><td>Cost</td><td>Low, published prices</td><td>Usually higher, plus a contractual deposit</td></tr>
+<tr><td>Paperwork</td><td>Simple, through the university</td><td>A lease – read the terms carefully</td></tr>
+<tr><td>Freedom</td><td>Less (house rules)</td><td>More</td></tr>
+<tr><td>Safety and support</td><td>Managed, close to campus</td><td>Depends on the landlord</td></tr>
+</tbody>
+</table>
+<p>Advice: <strong>live in a dorm in your first year</strong> to settle in and save money. From the second year, once you know the area, you can consider renting. Read more in <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Student life in Taiwan</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> National Taiwan University's 2026/27 dorm fee table (aca.ntu.edu.tw) and 2026–2027 freshman dorm results notice (osa_dorm.ntu.edu.tw); National Taiwan Normal University's Student Accommodation Fee (2026) (dorm.sa.ntnu.edu.tw); National Sun Yat-sen University's shared-room fee table (nsysu.edu.tw); the Ministry of Education's Regulations Regarding International Students Undertaking Studies in Taiwan (edu.law.moe.gov.tw). Fees may change each year – check your university's website.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Do international students get dorm priority?", "It depends on each university; the Ministry of Education rules set no general priority. Ask your university's international office as soon as you receive your admission letter."),
+  ("Do the listed prices include utilities?", "Not always. NTNU, for example, charges electricity, hot water and gas separately based on bills. Read the notes under your university's fee table."),
+  ("Is the deposit refundable?", "Refund conditions are set by each university's dorm rules. Ask when you move in and keep your receipt."),
+  ("Can Mandarin center students live in dorms?", "It depends on the university. Ask the Mandarin center directly before enrolling and have a rental plan ready in case there is no space."),
+],
+},
 ]

@@ -1158,6 +1158,248 @@ ARTICLES = [
   ("Trong thời gian miễn giấy phép, tôi có được làm nhiều việc cùng lúc không?", "WDA ghi không giới hạn loại công việc. Bạn vẫn phải tuân thủ luật lao động và quy định về chứng chỉ hành nghề."),
 ],
 },
+# ---------------------------------------------------------------------------
+# Bài 14 – TOCFL cấp 2 bao lâu thì đạt (30/12/2026). Nguồn: SC-TOP – TOCFL_En_DM.pdf (giờ học, từ vựng),
+# SC-TOP – trang 留學臺灣 (ngưỡng A2), TECO Hà Nội – visa du học chính quy (post 4928).
+{
+"slug": "tocfl-cap-2-bao-lau-thi-dat",
+"title": "Bao lâu thì đạt TOCFL cấp 2? Số giờ học chuẩn và kế hoạch học theo tuần",
+"seo_title": "TOCFL cấp 2 mất bao lâu? Số giờ học và lộ trình theo tuần",
+"description": "TOCFL cấp 2 (A2) cần 480–720 giờ học nếu học tại Việt Nam, theo khung chính thức của SC-TOP. Cách tự tính thời gian và lập kế hoạch học theo tuần.",
+"category": "Tiếng Trung",
+"cat": "tieng-trung",
+"date": "2026-12-30",
+"image": "nccu-library",
+"image_alt": "Không gian học tập trong thư viện Đại học Chính trị Quốc gia Đài Loan",
+"takeaways": [
+  "TOCFL cấp 2 tương đương CEFR A2 – mức tối thiểu để vào các khoa đại học dạy bằng tiếng Trung tại Đài Loan theo quy định của Bộ Giáo dục Đài Loan.",
+  "Theo SC-TOP, cần khoảng 480–720 giờ học nếu học ở nơi không nói tiếng Trung (như Việt Nam), hoặc 240–360 giờ nếu học tại nơi nói tiếng Trung.",
+  "Học đều 10 giờ/tuần mất khoảng 11–17 tháng; học 20 giờ/tuần rút xuống khoảng 6–8 tháng.",
+  "Lượng từ vựng nền tham khảo cho cấp 2 là khoảng 1.000 từ.",
+],
+"body": """
+<p class="lead">“Em học bao lâu thì thi được TOCFL cấp 2?” là câu hỏi phụ huynh và học sinh hỏi nhiều nhất khi bắt đầu chuẩn bị du học Đài Loan. Câu trả lời ngắn gọn: <strong>tùy số giờ bạn thực sự ngồi học</strong>, không tùy số tháng. Bài này dùng khung giờ học chính thức của đơn vị ra đề thi TOCFL để giúp bạn tự tính.</p>
+
+<p>Nếu chưa nắm TOCFL là gì, có mấy cấp, hãy đọc trước bài <a href="tieng-trung-tocfl-du-hoc-dai-loan.html">Tiếng Trung và TOCFL cho du học Đài Loan</a>.</p>
+
+<h2 id="vi-sao-quan-trong">Vì sao TOCFL cấp 2 quan trọng với du học sinh?</h2>
+<p>Trang chính thức của <strong>Ủy ban Thúc đẩy Kỳ thi Năng lực Hoa ngữ Quốc gia (SC-TOP)</strong> ghi rõ: theo quy định của Bộ Giáo dục Đài Loan, các khoa dạy bằng tiếng Trung phải đặt ngưỡng tiếng Trung đầu vào, thấp nhất là <strong>TOCFL cấp 2 (A2)</strong>. Ngoại lệ gồm các lớp dự bị quốc tế (國際專修部), lớp hợp tác học – làm theo chính sách Hướng Nam mới và các lớp có quy định tuyển sinh riêng.</p>
+<p>Về phía visa, hướng dẫn xin visa du học chính quy của Văn phòng Kinh tế và Văn hóa Đài Bắc tại Hà Nội yêu cầu:</p>
+<ul>
+<li>Học <strong>đại học trở lên</strong> theo chương trình dạy bằng tiếng Trung: nộp TOCFL <strong>từ cấp 2</strong>.</li>
+<li>Học các <strong>lớp chuyên ban</strong> (năm đầu chuyên học tiếng Hoa): nộp TOCFL <strong>từ cấp 1</strong>.</li>
+</ul>
+<p>Nói cách khác, cấp 2 là “vé vào cửa” của phần lớn chương trình đại học dạy bằng tiếng Trung. Nhiều trường và khoa còn đặt yêu cầu cao hơn, hãy xem kỹ yêu cầu của khoa bạn định nộp. Danh sách giấy tờ visa đầy đủ có trong bài <a href="ho-so-xin-visa-du-hoc-dai-loan.html">Hồ sơ xin visa du học Đài Loan</a>.</p>
+
+<h2 id="so-gio-hoc">Số giờ học chuẩn theo SC-TOP</h2>
+<p>Tài liệu giới thiệu kỳ thi TOCFL (bản tiếng Anh) của SC-TOP đưa ra số giờ học tham khảo cho từng cấp:</p>
+<table>
+<thead><tr><th>Cấp TOCFL</th><th>CEFR</th><th>Học tại nơi nói tiếng Trung</th><th>Học tại nơi không nói tiếng Trung</th></tr></thead>
+<tbody>
+<tr><td>Cấp 1</td><td>A1</td><td>120–240 giờ</td><td>240–480 giờ</td></tr>
+<tr><td><strong>Cấp 2</strong></td><td><strong>A2</strong></td><td><strong>240–360 giờ</strong></td><td><strong>480–720 giờ</strong></td></tr>
+<tr><td>Cấp 3</td><td>B1</td><td>360–480 giờ</td><td>720–960 giờ</td></tr>
+<tr><td>Cấp 4</td><td>B2</td><td>480–960 giờ</td><td>960–1.920 giờ</td></tr>
+<tr><td>Cấp 5</td><td>C1</td><td>960–1.920 giờ</td><td>1.920–3.840 giờ</td></tr>
+<tr><td>Cấp 6</td><td>C2</td><td>Trên 1.920 giờ</td><td>Trên 3.840 giờ</td></tr>
+</tbody>
+</table>
+<p>Cùng tài liệu đó ghi lượng từ vựng nền tham khảo: khoảng <strong>500 từ</strong> cho cấp 1, <strong>1.000 từ</strong> cho cấp 2, <strong>2.500 từ</strong> cho cấp 3, <strong>5.000 từ</strong> cho cấp 4 và <strong>8.000 từ</strong> cho cấp 5–6.</p>
+<p><strong>Đọc bảng này thế nào?</strong> Số giờ là giờ <strong>học trong khóa học tiếng Trung</strong>. Học ở Việt Nam, bạn thuộc cột “nơi không nói tiếng Trung”. Số giờ gấp đôi vì bạn ít được nghe, nói tiếng Trung ngoài lớp học.</p>
+
+<h2 id="tu-tinh">Tự tính: bạn cần bao nhiêu tháng?</h2>
+<p>Công thức đơn giản: <strong>số giờ cần học ÷ số giờ học mỗi tuần = số tuần</strong>. Lấy mốc <strong>480–720 giờ</strong> (học tại Việt Nam, bắt đầu từ con số 0):</p>
+<table>
+<thead><tr><th>Cường độ học</th><th>Số tuần</th><th>Quy ra tháng (khoảng)</th></tr></thead>
+<tbody>
+<tr><td>6 giờ/tuần (3 buổi × 2 giờ)</td><td>80–120 tuần</td><td>18–28 tháng</td></tr>
+<tr><td>10 giờ/tuần</td><td>48–72 tuần</td><td>11–17 tháng</td></tr>
+<tr><td>15 giờ/tuần</td><td>32–48 tuần</td><td>7–11 tháng</td></tr>
+<tr><td>20 giờ/tuần (học tập trung)</td><td>24–36 tuần</td><td>6–8 tháng</td></tr>
+</tbody>
+</table>
+<p><em>Đây là phép tính dựa trên khung giờ của SC-TOP, không phải cam kết. Người đã học tiếng Trung trước đó, hoặc biết nhiều từ Hán Việt, có thể nhanh hơn.</em></p>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Ví dụ thực tế:</strong> một học sinh lớp 12 muốn nhập học tháng 9/2027 và bắt đầu học từ tháng 1/2027, 10 giờ/tuần. Phải khoảng 48 tuần, tức đến cuối năm 2027, mới chạm mốc tối thiểu 480 giờ. Như vậy <strong>không kịp</strong> nộp hồ sơ kỳ tháng 9/2027 với yêu cầu TOCFL cấp 2. Học sinh này nên cân nhắc hệ có năm đầu học tiếng (visa chỉ cần cấp 1) hoặc chương trình dạy bằng tiếng Anh. Xem thêm <a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">Lộ trình du học Đài Loan kỳ tháng 9/2027</a>.</p></div>
+
+<h2 id="ke-hoach">Kế hoạch học 10 giờ/tuần để lên cấp 2</h2>
+<p>Khung gợi ý cho người bắt đầu từ con số 0, học tại Việt Nam, mục tiêu khoảng 12–15 tháng. Đây là gợi ý của tác giả dựa trên mốc từ vựng của SC-TOP, bạn điều chỉnh theo lớp mình học.</p>
+<table>
+<thead><tr><th>Giai đoạn</th><th>Mục tiêu</th><th>Việc mỗi tuần</th></tr></thead>
+<tbody>
+<tr><td>Tháng 1–2</td><td>Phát âm, thanh điệu, chữ phồn thể cơ bản</td><td>6 giờ học lớp + 4 giờ luyện nghe, tập viết chữ</td></tr>
+<tr><td>Tháng 3–6</td><td>Khoảng 500 từ (nền cấp 1)</td><td>Học từ mới mỗi ngày, ôn lặp lại; nghe hội thoại ngắn</td></tr>
+<tr><td>Tháng 6–7</td><td>Thử sức với đề cấp 1</td><td>Làm đề mẫu trên website TOCFL, tìm phần yếu</td></tr>
+<tr><td>Tháng 7–12</td><td>Khoảng 1.000 từ (nền cấp 2)</td><td>Đọc đoạn văn ngắn, nghe tin tức chậm, luyện đề theo dạng câu</td></tr>
+<tr><td>Tháng 12–15</td><td>Luyện đề, đăng ký thi</td><td>Mỗi tuần 1 đề nghe + 1 đề đọc có bấm giờ</td></tr>
+</tbody>
+</table>
+[[fig:ntnu-campus|Khuôn viên chính Đại học Sư phạm Quốc gia Đài Loan ở Đài Bắc|Học tại trung tâm Hoa ngữ ở Đài Loan, số giờ cần để lên cấp 2 theo SC-TOP chỉ khoảng một nửa so với học ở Việt Nam.]]
+<p><strong>Mẹo để không “học mãi không lên”:</strong></p>
+<ul>
+<li><strong>Học chữ phồn thể ngay từ đầu.</strong> Đài Loan dùng chữ phồn thể; học giản thể rồi chuyển đổi sẽ tốn thêm thời gian.</li>
+<li><strong>Đếm giờ học thật.</strong> Ghi lại số giờ mỗi tuần. Sau 3 tháng, bạn biết mình đang ở đâu so với mốc 480 giờ.</li>
+<li><strong>Luyện nghe mỗi ngày.</strong> Học ở Việt Nam thiếu môi trường nghe, nên phần nghe thường yếu hơn phần đọc.</li>
+<li><strong>Dùng tài liệu chính thức.</strong> Website TOCFL có mục đề thi mẫu (模擬試題) và danh sách từ vựng tham khảo (參考詞表).</li>
+</ul>
+
+<h2 id="hoc-o-dau">Nên học ở Việt Nam hay sang Đài Loan học tiếng?</h2>
+<p>Theo bảng của SC-TOP, học tại nơi nói tiếng Trung chỉ cần <strong>khoảng một nửa</strong> số giờ. Đó là lý do nhiều bạn sang Đài Loan học tiếng ở trung tâm Hoa ngữ trước, rồi mới vào đại học.</p>
+<table>
+<thead><tr><th>Học ở Việt Nam</th><th>Học tại trung tâm Hoa ngữ ở Đài Loan</th></tr></thead>
+<tbody>
+<tr><td>Chi phí thấp hơn</td><td>Chi phí cao hơn (học phí, ăn ở)</td></tr>
+<tr><td>Cần 480–720 giờ cho cấp 2</td><td>Cần 240–360 giờ cho cấp 2</td></tr>
+<tr><td>Không cần visa</td><td>Phải xin visa và thẻ cư trú theo diện học tiếng</td></tr>
+<tr><td>Tự giữ kỷ luật học</td><td>Lịch học dày, môi trường buộc phải nói</td></tr>
+</tbody>
+</table>
+<p>Nhiều gia đình chọn cách kết hợp: <strong>học ở Việt Nam đến cấp 1</strong>, rồi sang Đài Loan học tiếng để lên cấp 2–3. Xem thêm bài <a href="cac-he-du-hoc-dai-loan.html">Các hệ du học Đài Loan</a>.</p>
+
+<h2 id="hieu-lam">Những hiểu lầm hay gặp</h2>
+<ul>
+<li><strong>“Biết giao tiếp là thi được cấp 2.”</strong> Không hẳn. Bài thi nghe – đọc dùng chữ phồn thể; người chỉ nói được mà không đọc được chữ vẫn có thể trượt phần đọc.</li>
+<li><strong>“Cấp 2 là đủ để học đại học suôn sẻ.”</strong> Cấp 2 chỉ là mức tối thiểu. Bài giảng đại học dùng nhiều thuật ngữ chuyên ngành, nhiều khoa yêu cầu cấp 3 trở lên. Đạt cấp 2 rồi vẫn nên học tiếp.</li>
+<li><strong>“Học 6 tháng là chắc chắn đạt.”</strong> Sáu tháng chỉ đủ nếu học khoảng 20 giờ/tuần một cách nghiêm túc. Hãy tính theo giờ, đừng tính theo tháng.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> tài liệu giới thiệu Test of Chinese as a Foreign Language (TOCFL) của SC-TOP (tocfl.edu.tw – bảng giờ học và từ vựng theo cấp); trang “留學臺灣” của SC-TOP (ngưỡng tối thiểu cấp 2/A2); hướng dẫn thủ tục xin visa du học chính quy của Văn phòng Kinh tế và Văn hóa Đài Bắc tại Hà Nội (roc-taiwan.org). Quy định có thể thay đổi – hãy kiểm tra lại trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("TOCFL cấp 2 tương đương HSK mấy?", "Tài liệu chính thức của SC-TOP chỉ đối chiếu TOCFL với khung CEFR (cấp 2 = A2), không đưa ra bảng quy đổi sang HSK. Hãy dùng mốc CEFR khi so sánh và nộp đúng chứng chỉ trường yêu cầu."),
+  ("Đã đạt cấp 1, cần thêm bao nhiêu giờ để lên cấp 2?", "Học tại Việt Nam, khung của cấp 1 là 240–480 giờ, cấp 2 là 480–720 giờ – chênh nhau khoảng 240 giờ. Số giờ thực tế tùy nền tảng của bạn."),
+  ("Học chương trình đại học dạy bằng tiếng Anh có cần TOCFL không?", "Theo hướng dẫn visa của Văn phòng Đài Bắc tại Hà Nội, chương trình dạy bằng tiếng Anh yêu cầu chứng chỉ tiếng Anh (TOEFL iBT từ 26, TOEIC từ 375 hoặc IELTS từ 3.0) thay cho TOCFL. Trường có thể đặt yêu cầu cao hơn."),
+  ("Khi nào nên thi thử?", "Nên làm đề mẫu khi đã học khoảng hai phần ba số giờ mục tiêu. Kết quả cho biết bạn còn yếu phần nghe hay phần đọc để điều chỉnh."),
+],
+},
+# ---------------------------------------------------------------------------
+# Bài 15 – Ký túc xá đại học Đài Loan (30/12/2026). Nguồn: bảng phí ký túc xá NTU 2026/27 (26/5/2026),
+# NTU OSA thông báo kết quả ký túc xá tân sinh viên 2026–2027, NTNU Accommodation Fee (2026),
+# NSYSU bảng phí phòng chung (27/4/2026), Bộ Giáo dục – Quy định sinh viên nước ngoài, Điều 16.
+{
+"slug": "ky-tuc-xa-dai-hoc-dai-loan",
+"title": "Ký túc xá đại học Đài Loan: giá năm học 2026–2027, cách đăng ký và chi phí phát sinh",
+"seo_title": "Ký túc xá Đài Loan: giá năm 2026–2027 và cách đăng ký",
+"description": "Giá ký túc xá đại học Đài Loan năm học 2026–2027 theo bảng phí chính thức của NTU, NTNU, NSYSU, kèm tiền cọc, điện nước và cách đăng ký giữ chỗ.",
+"category": "Cuộc sống",
+"cat": "cuoc-song",
+"date": "2026-12-30",
+"image": "ntu-fu-bell",
+"image_alt": "Chuông Phó Chung và đài phun nước trong khuôn viên Đại học Quốc gia Đài Loan",
+"takeaways": [
+  "Ký túc xá trường thường là lựa chọn rẻ nhất cho năm đầu. Năm học 2026–2027, phí ở NTU khoảng 7.900–13.460 Đài tệ/học kỳ, ở NTNU 6.850–26.710 Đài tệ/học kỳ tùy loại phòng.",
+  "Ngoài tiền phòng còn có tiền cọc (NTU 3.600 Đài tệ; NSYSU 1.000 Đài tệ/năm), phí Internet, và ở nhiều ký túc xá còn tiền điện, nước nóng, gas theo mức dùng.",
+  "Phòng phổ biến là 4 hoặc 6 người. Phòng 2 người, phòng khép kín đắt hơn rõ rệt.",
+  "Kết quả xếp phòng thường có hạn xác nhận rất ngắn – NTU chỉ cho 3 ngày. Không xác nhận trong hạn coi như từ chối.",
+],
+"body": """
+<p class="lead">Câu hỏi đầu tiên của nhiều phụ huynh khi con nhận giấy báo nhập học: “Con ở đâu, bao nhiêu tiền?”. Bài này tổng hợp <strong>bảng phí ký túc xá chính thức</strong> của ba trường lớn cho năm học 2026–2027 (năm học 115 theo lịch Đài Loan), cách đăng ký và các khoản phát sinh hay bị bỏ sót.</p>
+
+<h2 id="truong-ho-tro">Trường có bảo đảm chỗ ở cho sinh viên quốc tế không?</h2>
+<p>Quy định về sinh viên nước ngoài sang Đài Loan học của Bộ Giáo dục Đài Loan (Điều 16) yêu cầu các trường đại học chỉ định <strong>đơn vị hoặc người chuyên trách</strong> lo việc tuyển sinh, hỗ trợ và liên lạc với sinh viên nước ngoài, đồng thời tăng cường sắp xếp gia đình bản xứ (host family). Quy định này <strong>không</strong> bắt buộc trường phải bảo đảm chỗ trong ký túc xá cho mọi sinh viên. Mỗi trường có chính sách riêng, hãy đọc kỹ phần “Accommodation” trong thông báo tuyển sinh của trường bạn chọn.</p>
+
+<h2 id="ntu">Đại học Quốc gia Đài Loan (NTU) – Đài Bắc</h2>
+<p>Trích bảng phí năm học 2026/27 (thông qua ngày 26/5/2026), đơn vị Đài tệ:</p>
+<table>
+<thead><tr><th>Ký túc xá</th><th>Phí/học kỳ</th><th>Phí hè</th><th>Tiền cọc</th></tr></thead>
+<tbody>
+<tr><td>Nữ số 4</td><td>7.900</td><td>3.160</td><td>3.600</td></tr>
+<tr><td>Nam số 3 / Nữ số 6</td><td>8.000</td><td>3.140 / 3.200</td><td>3.600</td></tr>
+<tr><td>Nam số 1, Nữ số 1, Nữ số 2</td><td>10.000</td><td>3.940</td><td>3.600</td></tr>
+<tr><td>Ký túc xá nữ tân sinh viên</td><td>11.900</td><td>4.700</td><td>3.600</td></tr>
+<tr><td>Sau đại học nam số 3</td><td>12.900</td><td>5.100</td><td>3.600</td></tr>
+<tr><td>Nữ số 5</td><td>13.460</td><td>5.980</td><td>3.600</td></tr>
+</tbody>
+</table>
+<p>Thông báo kết quả xếp ký túc xá năm học 2026–2027 của NTU cho biết số tiền phải đóng gồm <strong>phí ký túc xá học kỳ, tiền cọc và phí Internet ký túc xá</strong>. Ngoài ký túc xá của trường, NTU còn có khu <strong>Prince House</strong> (vận hành theo mô hình BOT) với kết quả xét và thủ tục đóng tiền riêng.</p>
+
+<h2 id="ntnu">Đại học Sư phạm Quốc gia Đài Loan (NTNU) – Đài Bắc</h2>
+<p>Bảng phí áp dụng từ năm học 115 (2026), thông qua ngày 26/9/2025, đơn vị Đài tệ:</p>
+<table>
+<thead><tr><th>Ký túc xá</th><th>Loại phòng</th><th>Phí/học kỳ</th></tr></thead>
+<tbody>
+<tr><td>Ký túc xá số 1</td><td>6 người, có điều hòa</td><td>6.850</td></tr>
+<tr><td>Ký túc xá nữ số 1 (khu nhánh)</td><td>4 người, có điều hòa</td><td>10.270</td></tr>
+<tr><td>Ký túc xá số 7</td><td>4 người, khép kín</td><td>13.430</td></tr>
+<tr><td>Ký túc xá số 2</td><td>4 người, có điều hòa</td><td>15.760</td></tr>
+<tr><td>Ký túc xá số 2 (nam)</td><td>3 người</td><td>21.020</td></tr>
+<tr><td>Ký túc xá số 2</td><td>2 người, khép kín</td><td>26.710</td></tr>
+</tbody>
+</table>
+<div class="callout callout--warn"><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><p><strong>Chưa gồm điện nước:</strong> NTNU ghi rõ người ở phải trả thêm <strong>tiền điện phòng, nước nóng, gas</strong>; ở ký túc xá số 7 và số 2 còn có điện – nước của hệ thống bơm nhiệt và phí bảo trì <strong>50 Đài tệ/người/tháng</strong>, tính theo hóa đơn thực tế. Từ năm học 118 (2029), phí sẽ điều chỉnh 3 năm một lần theo chỉ số giá tiêu dùng.</p></div>
+
+<h2 id="nsysu">Đại học Quốc gia Trung Sơn (NSYSU) – Cao Hùng</h2>
+[[fig:kaohsiung|Sông Ái Hà ở trung tâm thành phố Cao Hùng|Cao Hùng, nơi có Đại học Quốc gia Trung Sơn – giá ký túc xá chia theo từng học kỳ và kỳ hè.]]
+<p>Bảng phí phòng ở chung (phòng tắm dùng chung) thông qua ngày 27/4/2026, đơn vị Đài tệ/giường:</p>
+<table>
+<thead><tr><th>Khu</th><th>Học kỳ 1</th><th>Học kỳ 2</th><th>Hè</th></tr></thead>
+<tbody>
+<tr><td>Tòa A, B, E, F; làng Wuling I, II, IV</td><td>10.800</td><td>9.700</td><td>4.300</td></tr>
+<tr><td>Tòa C</td><td>11.900</td><td>10.600</td><td>4.800</td></tr>
+<tr><td>Tòa H, L</td><td>14.700</td><td>12.300</td><td>5.800</td></tr>
+<tr><td>Tòa D, G</td><td>15.500</td><td>13.950</td><td>6.300</td></tr>
+<tr><td>Làng Wuling III</td><td>16.900</td><td>15.200</td><td>7.000</td></tr>
+<tr><td>Ký túc xá quốc tế</td><td>20.400</td><td>18.200</td><td>8.600</td></tr>
+</tbody>
+</table>
+<p>NSYSU ghi chú: phí học kỳ 1 <strong>đã gồm ở lại kỳ nghỉ đông</strong>; phí mỗi học kỳ đã gồm 200 Đài tệ phí điện nhẹ (mạng); tiền cọc <strong>1.000 Đài tệ/năm học</strong>, đóng cùng phí ký túc xá. Các tòa <strong>không có thang máy</strong>, trừ tòa H và L.</p>
+
+<h2 id="mot-nam-bao-nhieu">Một năm ở ký túc xá tốn bao nhiêu?</h2>
+<p>Ví dụ tính nhanh cho một sinh viên ở phòng 10.000 Đài tệ/học kỳ tại NTU:</p>
+<table>
+<thead><tr><th>Khoản</th><th>Số tiền (Đài tệ)</th></tr></thead>
+<tbody>
+<tr><td>Phí 2 học kỳ</td><td>20.000</td></tr>
+<tr><td>Ở lại hè (nếu cần)</td><td>3.940</td></tr>
+<tr><td>Tiền cọc</td><td>3.600</td></tr>
+<tr><td>Phí Internet ký túc xá</td><td>Theo thông báo của trường</td></tr>
+</tbody>
+</table>
+<p>Như vậy tiền phòng cả năm khoảng <strong>20.000–24.000 Đài tệ</strong>, chưa kể tiền cọc và phí Internet. Hãy so với giá thuê phòng thực tế quanh trường trước khi quyết định. Các khoản chi khác của năm đầu xem trong bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a>.</p>
+
+<h2 id="dang-ky">Cách đăng ký ký túc xá</h2>
+<p>Quy trình mỗi trường khác nhau. Lấy ví dụ NTU với tân sinh viên năm học 2026–2027:</p>
+<ol>
+<li><strong>Đăng ký nguyện vọng ở ký túc xá</strong> trên hệ thống của trường sau khi trúng tuyển.</li>
+<li><strong>Xem kết quả xếp phòng.</strong> NTU công bố kết quả ngày <strong>26/8/2026</strong>.</li>
+<li><strong>Xác nhận nhận phòng.</strong> Bấm “Xác nhận nhận phòng” hoặc “Từ chối” trước <strong>12 giờ trưa thứ Bảy 29/8/2026</strong>. Không chọn trong hạn <strong>coi như từ chối</strong>.</li>
+<li><strong>Tải hóa đơn và đóng tiền</strong> trước khi nhận phòng.</li>
+<li><strong>Lỡ hạn đăng ký?</strong> NTU cho đăng ký <strong>danh sách chờ</strong> bằng biểu mẫu trực tuyến kèm giấy tờ.</li>
+</ol>
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Mẹo:</strong> thông báo thường gửi qua email trường hoặc email đăng ký. Hãy kiểm tra email mỗi ngày trong tháng 7–8; nhiều bạn mất chỗ chỉ vì không đọc email kịp.</p></div>
+
+<h2 id="can-biet">Ở ký túc xá cần biết gì?</h2>
+<ul>
+<li><strong>Phòng chung nhiều người.</strong> Phòng 4–6 người là phổ biến; chuẩn bị tinh thần chia sẻ không gian và giờ giấc.</li>
+<li><strong>Nội quy riêng.</strong> Mỗi ký túc xá có quy định về nấu ăn, khách thăm, giờ giấc, dùng điện. Đọc kỹ khi nhận phòng.</li>
+<li><strong>Kỳ hè tính riêng.</strong> Muốn ở lại hè phải đăng ký và đóng phí hè.</li>
+<li><strong>Địa chỉ cư trú.</strong> Xác nhận ký túc xá dùng làm giấy tờ chứng minh chỗ ở khi xin thẻ cư trú; chuyển chỗ ở thì phải đăng ký đổi địa chỉ trong hạn. Xem bài <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">Thẻ cư trú ARC cho du học sinh</a>.</li>
+</ul>
+
+<h2 id="ktx-hay-thue-nha">Nên ở ký túc xá hay thuê nhà?</h2>
+<table>
+<thead><tr><th>Tiêu chí</th><th>Ký túc xá</th><th>Thuê nhà ngoài</th></tr></thead>
+<tbody>
+<tr><td>Chi phí</td><td>Thấp, giá công khai</td><td>Thường cao hơn, thêm tiền cọc theo hợp đồng</td></tr>
+<tr><td>Thủ tục</td><td>Đơn giản, qua trường</td><td>Hợp đồng, cần đọc kỹ điều khoản</td></tr>
+<tr><td>Tự do</td><td>Ít hơn (nội quy)</td><td>Nhiều hơn</td></tr>
+<tr><td>An toàn, hỗ trợ</td><td>Có quản lý, gần trường</td><td>Tùy chủ nhà</td></tr>
+</tbody>
+</table>
+<p>Lời khuyên: <strong>năm đầu nên ở ký túc xá</strong> để quen môi trường và tiết kiệm. Từ năm hai, khi đã hiểu khu vực, có thể cân nhắc thuê ngoài. Đọc thêm <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Cuộc sống du học sinh tại Đài Loan</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> bảng phí ký túc xá năm học 2026/27 của Đại học Quốc gia Đài Loan (aca.ntu.edu.tw) và thông báo kết quả ký túc xá tân sinh viên 2026–2027 (osa_dorm.ntu.edu.tw); Student Accommodation Fee (2026) của Đại học Sư phạm Quốc gia Đài Loan (dorm.sa.ntnu.edu.tw); bảng phí phòng ở chung của Đại học Quốc gia Trung Sơn (nsysu.edu.tw); Quy định về sinh viên nước ngoài sang Đài Loan học của Bộ Giáo dục (edu.law.moe.gov.tw). Phí có thể thay đổi theo năm học – hãy kiểm tra lại trên trang của trường.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Sinh viên quốc tế có được ưu tiên ký túc xá không?", "Tùy chính sách từng trường; quy định của Bộ Giáo dục không đặt mức ưu tiên chung. Hãy hỏi phòng quốc tế của trường ngay khi nhận giấy báo nhập học."),
+  ("Giá trong bảng đã gồm điện nước chưa?", "Không phải lúc nào cũng gồm. Ví dụ NTNU tính riêng tiền điện, nước nóng, gas theo hóa đơn. Hãy đọc phần ghi chú dưới bảng phí của trường bạn."),
+  ("Tiền cọc có được trả lại không?", "Điều kiện hoàn cọc do quy định ký túc xá của từng trường đặt ra. Hãy hỏi rõ khi nhận phòng và giữ biên lai."),
+  ("Học viên trung tâm Hoa ngữ có được ở ký túc xá không?", "Tùy từng trường. Hãy hỏi trực tiếp trung tâm Hoa ngữ trước khi đăng ký học và chuẩn bị phương án thuê nhà nếu trung tâm không có chỗ."),
+],
+},
 ]
 
 # ---------------------------------------------------------------------------
