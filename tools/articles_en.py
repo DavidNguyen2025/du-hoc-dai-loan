@@ -2332,5 +2332,299 @@ ARTICLES = [
   ("Are junior colleges (專科) suitable for Vietnamese students?", "Junior colleges train below bachelor's level. Consider carefully the qualification you will receive and the conditions for further study. This article focuses on bachelor's level."),
 ],
 },
+# Bài mới (2026-12-31) – dang-ky-thi-tocfl-tai-viet-nam
+{
+"slug": "dang-ky-thi-tocfl-tai-viet-nam",
+"title": "Taking the TOCFL in Vietnam in 2027: test centers, dates, fees and how to register",
+"seo_title": "TOCFL in Vietnam 2027: Test Dates, Centers and Fees",
+"description": "TOCFL test schedule in Vietnam for 2027: 7 organizers in Hanoi, Ho Chi Minh City, Can Tho, Thai Nguyen, Hai Duong, Vinh and Ha Tinh; fee VND 700,000; how to register.",
+"category": "Chinese",
+"cat": "tieng-trung",
+"date": "2026-12-31",
+"image": "nccu-library",
+"image_alt": "Students studying in the main library of National Chengchi University, Taiwan",
+"takeaways": [
+  "According to the schedule on the official website of the Steering Committee for the Test Of Proficiency-Huayu (SC-TOP), checked on 31 December 2026, there are 96 TOCFL test sessions in Vietnam in 2027, run by 7 organizers in Hanoi, Ho Chi Minh City, Can Tho, Thai Nguyen, Hai Duong, Vinh and Ha Tinh.",
+  "Every session in Vietnam is a computer-based Listening + Reading test, with a listed fee of VND 700,000 per sitting, in traditional or simplified characters.",
+  "Registration usually closes 1–2 months before the test date. For example, the 19 February 2027 session in Hanoi takes registrations from 10 December 2026 to 10 January 2027.",
+  "From 2026, TOCFL issues only electronic score reports and certificates, with no paper copies. Certificates have no expiry date, but schools or agencies receiving your application may set their own rules.",
+],
+"body": """
+<p class="lead">To study a Chinese-taught bachelor's program in Taiwan, you need a <strong>TOCFL</strong> certificate. According to the Taipei Economic and Cultural Office in Hanoi, student visa applicants for bachelor's study or above must submit <strong>TOCFL Level 2 or above</strong>; students in a preparatory class (first year studying Chinese) need <strong>Level 1 or above</strong>.</p>
+
+<p>The next question is always: <strong>where, when and how much?</strong> This article is compiled directly from SC-TOP's global test registration system (SC-TOP is the body under Taiwan's Ministry of Education that runs the TOCFL).</p>
+
+<h2 id="cac-don-vi-to-chuc-thi">TOCFL organizers in Vietnam</h2>
+
+<p>SC-TOP's "Global tests" page explains that overseas tests are usually <strong>entrusted to the Education Division of Taiwan's representative office</strong>, and that <strong>registration and fees are set by each local organizer</strong>. In Vietnam the list is:</p>
+
+<table>
+<thead><tr><th>Area</th><th>Organizer (per SC-TOP)</th><th>Sessions in 2027</th></tr></thead>
+<tbody>
+<tr><td>Hanoi</td><td>Education Division – Taipei Economic and Cultural Office in Hanoi</td><td>20</td></tr><tr><td>Ho Chi Minh City</td><td>Taipei Economic and Cultural Office in Ho Chi Minh City (venue: Taiwanese school in Ho Chi Minh City – 越南胡志明市臺灣學校)</td><td>20</td></tr><tr><td>Can Tho</td><td>Taipei Economic and Cultural Office in Ho Chi Minh City (venue: Can Tho University)</td><td>5</td></tr><tr><td>Thai Nguyen</td><td>Thai Nguyen University</td><td>11</td></tr><tr><td>Hai Duong</td><td>Thanh Dong University</td><td>11</td></tr><tr><td>Nghe An</td><td>Vinh University</td><td>17</td></tr><tr><td>Ha Tinh</td><td>Ha Tinh University</td><td>12</td></tr>
+</tbody>
+</table>
+
+<p><em>Session counts are taken from the session list (測驗場次) on the SC-TOP website on 31 December 2026. The schedule may be extended or changed.</em></p>
+
+<p><strong>Official contacts (per SC-TOP):</strong></p>
+
+<ul>
+<li><strong>Hanoi:</strong> Education Division, Taipei Economic and Cultural Office in Vietnam – Room 305, HITC Building, 239 Xuan Thuy, Cau Giay, Hanoi. Email: tweduvn@gmail.com.</li>
+<li><strong>Ho Chi Minh City:</strong> Taipei Economic and Cultural Office in Ho Chi Minh City – Room 220, 336 Nguyen Tri Phuong, District 10 (old address). Email: tocflhcmc@mail.moe.gov.tw or tocflhcmc@gmail.com.</li>
+<li>Thai Nguyen, Thanh Dong, Vinh and Ha Tinh universities: see the contact section on the SC-TOP page or the university's website.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Note:</strong> The addresses above are as published by SC-TOP. After Vietnam's 2025 administrative reorganization, many ward and district names changed. Confirm the venue in your test confirmation email.</p></div>
+
+<h2 id="lich-thi-quy-i-2027-va">Test dates in Q1 2027 and registration deadlines</h2>
+
+<p>Selected sessions in early 2027 (from the SC-TOP list):</p>
+
+<table>
+<thead><tr><th>Test date</th><th>Organizer</th><th>Registration period</th></tr></thead>
+<tbody>
+<tr><td>10 Jan 2027</td><td>Thai Nguyen University</td><td>18 Nov – 10 Dec 2026</td></tr><tr><td>23 Jan 2027</td><td>Ho Chi Minh City (Taiwanese school in HCMC)</td><td>23 Nov – 7 Dec 2026</td></tr><tr><td>30 Jan 2027</td><td>Ha Tinh University</td><td>11 Dec – 21 Dec 2026</td></tr><tr><td>19 Feb 2027</td><td>Hanoi (Education Division)</td><td>10 Dec 2026 – 10 Jan 2027</td></tr><tr><td>21 Feb 2027</td><td>Ho Chi Minh City</td><td>10 Dec 2026 – 4 Jan 2027</td></tr><tr><td>26 Feb 2027</td><td>Hanoi</td><td>17 Dec 2026 – 17 Jan 2027</td></tr><tr><td>28 Feb 2027</td><td>Vinh University</td><td>8 Dec 2026 – 19 Jan 2027</td></tr><tr><td>7 Mar 2027</td><td>Thanh Dong University</td><td>28 Nov 2026 – 15 Jan 2027</td></tr><tr><td>12 Mar 2027</td><td>Hanoi</td><td>31 Dec 2026 – 31 Jan 2027</td></tr><tr><td>21 Mar 2027</td><td>Can Tho (Can Tho University)</td><td>10 Dec 2026 – 25 Jan 2027</td></tr><tr><td>26 Mar 2027</td><td>Hanoi</td><td>14 Jan – 14 Feb 2027</td></tr><tr><td>27 Mar 2027</td><td>Ho Chi Minh City</td><td>11 Jan – 25 Jan 2027</td></tr>
+</tbody>
+</table>
+
+<p><em>At the time of publication (31 December 2026), registration for the January 2027 sessions in this table has already closed. Look at sessions from February 2027 onward.</em></p>
+
+<p><strong>Observations:</strong></p>
+
+<ul>
+<li>Hanoi and Ho Chi Minh City hold sessions <strong>almost every month</strong>. From February to August 2027, Hanoi usually has 2 sessions a month.</li>
+<li><strong>Registration closes early</strong>; some Ho Chi Minh City sessions are open for only about 2 weeks. Do not wait until close to the test date to register.</li>
+<li>The schedule runs to December 2027, so if you miss one session there is always another.</li>
+</ul>
+
+<h2 id="hinh-thuc-thi-va-le-phi">Test format and fees</h2>
+
+<p>All <strong>96 sessions</strong> in Vietnam in 2027 are:</p>
+
+<ul>
+<li><strong>Formal TOCFL Listening Reading (Computer-based)</strong> – the official test of <strong>Listening and Reading</strong>, taken <strong>on a computer</strong>.</li>
+<li>Listed fee: <strong>VND 700,000</strong> (the same for traditional and simplified characters).</li>
+</ul>
+
+<p>According to SC-TOP's FAQ, tests <strong>in Taiwan</strong> use traditional characters only, while tests <strong>overseas</strong> let you choose traditional or simplified. If you plan to study in Taiwan, learn and test in <strong>traditional characters</strong> so you are used to the script you will see every day.</p>
+
+<p>When registering you choose a <strong>band</strong> (A, B or C), not a level. For example, to reach Level 2 you take <strong>Band A</strong> and need to reach the Level 2 cut score. For details of the test structure, see <a href="cau-truc-de-thi-tocfl-nghe-doc.html">TOCFL listening and reading test format</a>.</p>
+
+<h2 id="cach-dang-ky-cac-buoc-chung">How to register (general steps)</h2>
+
+<p>According to SC-TOP, <strong>registration and payment are set by each local organizer</strong>. The process usually is:</p>
+
+<ol>
+<li><strong>Pick a session</strong> on SC-TOP's "Global tests – session list" page (filter by Vietnam) and check the test date, registration deadline and organizer.</li>
+<li><strong>Click register</strong> or go to the organizer's website through the link on the SC-TOP page.</li>
+<li><strong>Enter your details</strong> exactly as on your passport/ID card (name without diacritics, date of birth). These details are printed on the certificate.</li>
+<li><strong>Pay the fee</strong> as instructed by the organizer (bank transfer or in person).</li>
+<li><strong>Receive the confirmation email</strong> and admission notice; read the reporting time and required documents carefully.</li>
+</ol>
+
+<p>For questions about <strong>score release and certificates</strong> for overseas tests, SC-TOP tells candidates to <strong>contact the organizer directly</strong>.</p>
+
+<h2 id="chung-chi-dien-tu-va-thoi">Electronic certificates and the "validity" of TOCFL</h2>
+
+<p>According to SC-TOP's FAQ:</p>
+
+<ul>
+<li>From 2026, TOCFL has moved to <strong>electronic score reports and certificates</strong>. Tests held from <strong>1 January 2026</strong> no longer get printed and mailed paper copies. The electronic version is <strong>as valid as paper</strong> and is an official electronic document of Taiwan's Ministry of Education. You can print it yourself if needed.</li>
+<li>Score reports and certificates <strong>have no "validity period"</strong>. However, universities or employers may have their own rules. Check the requirements of whoever receives your application.</li>
+<li>Requests for additional or replacement reports/certificates must be made within <strong>2 years</strong> of the test date.</li>
+</ul>
+
+<h2 id="khong-co-ca-phu-hop-thi">No suitable session? The home test</h2>
+
+<p>SC-TOP offers an <strong>online home test</strong> with a remote proctor:</p>
+
+<ul>
+<li>It is open to areas <strong>without a test center</strong>, or areas with a center that has <strong>no official test within 2 months before and after</strong> the time you apply.</li>
+<li>It covers <strong>Listening and Reading</strong> only, in <strong>adaptive</strong> form (the computer adjusts the difficulty), with results covering Bands A, B and C. The test takes about 2 hours, or about 2.5 hours including checks.</li>
+<li>The fee is <strong>NT$3,000</strong>, paid by <strong>credit card</strong>, and is <strong>non-refundable</strong>.</li>
+<li>Requirements include a Windows 10/macOS 12 or later computer, an internet connection of at least 5 Mbps, wired headphones, a webcam, Chrome, TeamViewer and a closed room with only you in it.</li>
+<li>Home test candidates <strong>may not retake a test at the same level within 1 year</strong>.</li>
+</ul>
+
+<p>Since Vietnam has test sessions almost every month, most students <strong>should test at a test center</strong>: it is cheaper and carries less technical risk.</p>
+
+<h2 id="nen-thi-vao-thoi-diem-nao">When should you take the test?</h2>
+
+<p>For <strong>September 2027</strong> entry, many universities accept applications from late 2026 to around March 2027. For example, National Cheng Kung University (NCKU) accepts international applications for Fall 2027 from <strong>11 December 2026 to 3 March 2027</strong>. If a school requires TOCFL with the application, you need <strong>your result before the deadline</strong>. A suggested plan:</p>
+
+<ul>
+<li><strong>Already at Level 2:</strong> register now for the February–March 2027 sessions.</li>
+<li><strong>Not there yet:</strong> choose an April–June 2027 session so you are in time for your visa application (the visa requires TOCFL Level 2 or above for Chinese-taught bachelor's programs). At the same time, ask the school whether it accepts the certificate later.</li>
+<li><strong>Applying for the MOE Taiwan Scholarship:</strong> check the Chinese requirement in the 2027 scholarship announcement from the Taipei office.</li>
+</ul>
+
+<p>For a detailed timeline see <a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">Study in Taiwan roadmap for September 2027</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> SC-TOP – Global tests: introduction and list of organizers (tocfl.edu.tw); SC-TOP – Global tests: session list (Vietnam, 2027) (tocfl.edu.tw); SC-TOP – Home test application guide (tocfl.edu.tw); SC-TOP – FAQ (electronic certificates, validity, character sets) (tocfl.edu.tw); Taipei Economic and Cultural Office in Vietnam (Hanoi) – Student visa guide for degree study (roc-taiwan.org); NCKU – International student application page, Fall 2027 (oia.ncku.edu.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Does the TOCFL in Vietnam include Speaking and Writing?", "According to the 2027 schedule on the SC-TOP website, all sessions in Vietnam are computer-based Listening and Reading tests. Student visas and most schools only require Listening and Reading results."),
+  ("How much does the TOCFL cost in Vietnam?", "SC-TOP's session list shows VND 700,000 per session in Vietnam. Confirm with the organizer when you pay."),
+  ("How long until results come out?", "SC-TOP does not publish one standard turnaround for overseas tests and tells candidates to ask the organizer. If you need the certificate urgently for an application, ask before registering."),
+  ("Can I still use a TOCFL certificate from 2025?", "The certificate has no expiry date. However, schools and agencies may only accept results within a certain period. Read the admission guidelines carefully."),
+],
+},
+# Bài mới (2026-12-31) – chuong-trinh-day-bang-tieng-anh-dai-loan
+{
+"slug": "chuong-trinh-day-bang-tieng-anh-dai-loan",
+"title": "Studying in Taiwan in English: how many programs, which fields, what IELTS score?",
+"seo_title": "English-Taught Programs in Taiwan: Numbers and Requirements",
+"description": "Study in Taiwan lists 358 programs taught over 90% in English at 42 universities. Popular fields, IELTS/TOEFL requirements for the visa and for schools, and how to check.",
+"category": "Programs",
+"cat": "chuong-trinh",
+"date": "2026-12-31",
+"image": "academia-sinica",
+"image_alt": "Aerial view of the Academia Sinica campus in Taipei",
+"takeaways": [
+  "The Study in Taiwan portal (Taiwan's Ministry of Education) has 2,992 program entries. Of these, 358 are labeled taught over 90% in English, at 42 universities (checked on 31 December 2026).",
+  "Fully English-taught programs are concentrated at master's and doctoral level. Only 111 entries in that group include a bachelor's level, at 29 universities.",
+  "The largest fields: engineering and manufacturing, natural sciences, business, administration and law, health, and ICT.",
+  "Student visa: both Taipei offices in Vietnam require a minimum of IELTS 3.0 / TOEFL iBT 26 / TOEIC 375. But universities usually ask for more; for example, NCKU requires CEFR B1 or above.",
+  "An \"English\" label on the portal does not replace confirmation from the university. Always check the department's admissions page.",
+],
+"body": """
+<p class="lead">"Can I study in Taiwan without knowing Chinese?" The answer is <strong>yes</strong>, if you choose the right program. But there are <strong>far fewer options</strong> than for Chinese-taught programs, especially at bachelor's level. This article uses data straight from the Study in Taiwan portal and official regulations to give you a realistic picture.</p>
+
+<h2 id="co-bao-nhieu-chuong-trinh-day">How many English-taught programs are there?</h2>
+
+<p>The <strong>Study in Taiwan</strong> portal (studyintaiwan.org) has a "Find a Program" tool that can filter by the share of teaching in English. We downloaded the data for each filter on 31 December 2026:</p>
+
+<table>
+<thead><tr><th>Share taught in English (portal label)</th><th>Program entries</th><th>Universities</th></tr></thead>
+<tbody>
+<tr><td>Over 90% in English</td><td>358</td><td>42</td></tr><tr><td>About 70% in English</td><td>146</td><td>14</td></tr><tr><td>About 50% in English</td><td>76</td><td>14</td></tr><tr><td>Under 50% in English</td><td>113</td><td>16</td></tr><tr><td>Taught in Chinese</td><td>898</td><td>54</td></tr>
+</tbody>
+</table>
+
+<p><strong>Notes on reading the data:</strong></p>
+
+<ul>
+<li>The portal has 2,992 entries in total, but only about 1,590 carry a language label. The rest <strong>do not state the language of instruction</strong>, so the real numbers may differ.</li>
+<li>One "entry" may cover several levels (for example "Bachelor, Master, Ph.D." of the same department). The English label may apply to only one of those levels.</li>
+</ul>
+
+<p>Taiwan's Ministry of Education also publishes a separate <strong>"Checklist of degree programs fully taught in English"</strong> for Taiwan Scholarship applicants, updated on <strong>8 May 2026</strong> for the 2026 academic year. The list states that the information is provided by the universities and that <strong>each university's admission guidelines are final</strong>.</p>
+
+<h2 id="bac-nao-co-nhieu-chuong-trinh">Which levels have the most English-taught programs?</h2>
+
+<p>Among the 358 entries taught over 90% in English:</p>
+
+<table>
+<thead><tr><th>Level (portal label)</th><th>Entries</th></tr></thead>
+<tbody>
+<tr><td>Master's only</td><td>107</td></tr><tr><td>Master's + doctoral</td><td>85</td></tr><tr><td>Doctoral only</td><td>55</td></tr><tr><td>Bachelor's only</td><td>58</td></tr><tr><td>Bachelor's + master's (+ doctoral)</td><td>52</td></tr><tr><td>Other (includes associate)</td><td>1</td></tr>
+</tbody>
+</table>
+
+<p><strong>What this means in practice:</strong></p>
+
+<ul>
+<li>For <strong>master's and doctoral</strong> study, English-taught options are <strong>fairly broad</strong>. See also <a href="hoc-thac-si-tai-dai-loan.html">Master's degrees in Taiwan</a>.</li>
+<li>If you have just <strong>finished high school</strong>, the choice is much narrower: about <strong>111 entries at 29 universities</strong>. Many students study Chinese first and then enter a Chinese-taught program to get a wider choice of majors. See <a href="cac-he-du-hoc-dai-loan.html">Study options in Taiwan</a>.</li>
+</ul>
+
+<h2 id="nganh-nao-co-nhieu-chuong-trinh">Which fields have the most English-taught programs?</h2>
+
+<p>By field (the over-90%-English group):</p>
+
+<table>
+<thead><tr><th>Field</th><th>Entries</th></tr></thead>
+<tbody>
+<tr><td>Engineering, manufacturing and construction</td><td>79</td></tr><tr><td>Natural sciences, mathematics and statistics</td><td>69</td></tr><tr><td>Business, administration and law</td><td>67</td></tr><tr><td>Health and welfare</td><td>43</td></tr><tr><td>Information and communication technologies</td><td>29</td></tr><tr><td>Arts and humanities</td><td>28</td></tr><tr><td>Social sciences, journalism</td><td>16</td></tr><tr><td>Education</td><td>10</td></tr><tr><td>Services</td><td>7</td></tr><tr><td>Agriculture, forestry, fisheries and veterinary</td><td>6</td></tr>
+</tbody>
+</table>
+
+<p>By region: <strong>north 165</strong>, <strong>south 81</strong>, <strong>central 76</strong>, <strong>east 36</strong> entries.</p>
+
+<h3>Universities with many entries taught over 90% in English</h3>
+
+<p>National Central University (NCU, 40 entries), National Taiwan University (NTU, 35), China Medical University (27), National Taiwan University of Science and Technology (Taiwan Tech, 26), National Dong Hwa University (25), National Sun Yat-sen University (NSYSU, 17), Tunghai University (16), Ming Chuan University (14), National Cheng Kung University (NCKU, 12).</p>
+
+<h3>Examples of bachelor's programs labeled "over 90% in English"</h3>
+
+<ul>
+<li>NTU: Global Undergraduate Program in Semiconductors.</li>
+<li>Taipei Tech: International Bachelor Program of Semiconductor Manufacturing and Equipment.</li>
+<li>NCU: Division of International Advanced Semiconductor (Department of Mechanical Engineering).</li>
+<li>Feng Chia: 2+2 programs with Australian and US partner universities (IT, business, electrical).</li>
+<li>Ming Chuan: International Business, Information Technology and Management, Tourism, Journalism…</li>
+<li>Tunghai: Global Elite Program (Business Administration, Finance, International Business).</li>
+<li>National Dong Hwa (NDHU): Data Science, Computer Science (international), Accounting and Information Management.</li>
+</ul>
+
+<p>The full list, with website links and contact emails, is on the Study in Taiwan portal (with an Excel download button).</p>
+
+[[fig:ntu-library|National Taiwan University (NTU) main library with its red-brick architecture|NTU is one of the universities with many entries labeled taught over 90% in English (35 entries, per Study in Taiwan on 31 December 2026).]]
+
+<h2 id="yeu-cau-tieng-anh-visa-va">English requirements: visa vs. university</h2>
+
+<h3>Minimum requirement for the visa</h3>
+
+<p>The degree-study visa guides of the <strong>Taipei office in Hanoi</strong> and <strong>in Ho Chi Minh City</strong> both say that for <strong>bachelor's, master's or doctoral programs taught in English</strong>, you must submit an international certificate – <strong>TOEFL, TOEIC or IELTS</strong> – at the following minimum:</p>
+
+<table>
+<thead><tr><th>Certificate</th><th>Minimum for the visa</th></tr></thead>
+<tbody>
+<tr><td>IELTS</td><td>3.0</td></tr><tr><td>TOEFL iBT</td><td>26</td></tr><tr><td>TOEFL PBT</td><td>385</td></tr><tr><td>TOEIC</td><td>375</td></tr>
+</tbody>
+</table>
+
+<h3>University requirements are usually higher</h3>
+
+<p>The visa level is a <strong>minimum threshold</strong>. The university decides whether you are admitted:</p>
+
+<ul>
+<li><strong>NCKU</strong> (Fall 2027): English-taught programs require proof of English at <strong>CEFR B1 or above</strong>. Programs taught in both Chinese and English require <strong>TOCFL A2 and CEFR B1</strong>. NCKU states these are general requirements and individual departments may set their own.</li>
+<li><strong>Taipei Tech</strong>: English-taught programs require IELTS or TOEFL; some departments have extra requirements, so check the admission prospectus.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Expert note:</strong> Do not prepare for IELTS 3.0 and assume it is enough. Check the specific requirement of the department you are targeting. Completing a whole degree in English with specialist textbooks requires genuinely solid English.</p></div>
+
+<h3>If you apply for the Taiwan Scholarship (MOE)</h3>
+
+<p>Under the <strong>Operation Directions Governing the MOE Taiwan Scholarships</strong> (amended 10 February 2026):</p>
+
+<ul>
+<li>Applicants for programs <strong>fully taught in English</strong> must submit TOEFL scores or a certificate of an intermediate-level English exam recognized by their government.</li>
+<li>The program must be on the Ministry's <strong>checklist of degree programs fully taught in English</strong>. If it is not, the applicant needs <strong>formal documentation from the university</strong> (not from a department) confirming that the program is fully taught in English.</li>
+<li>For programs <strong>not fully taught in English</strong>, <strong>TOCFL Band B</strong> is required (unless the representative office allows a substitute).</li>
+</ul>
+
+<p>See also <a href="hoc-bong-du-hoc-dai-loan.html">Overview of scholarships for studying in Taiwan</a>.</p>
+
+<h2 id="hoc-bang-tieng-anh-co-can">Do you need Chinese if you study in English?</h2>
+
+<p>For <strong>your studies</strong>: not required for fully English-taught programs, according to the admission requirements above.</p>
+
+<p>For <strong>daily life</strong>: it helps a lot. Shopping, seeing a doctor, renting a room and part-time work are all much easier with basic Chinese. If you later want to <strong>stay and work in Taiwan</strong>, Chinese is a big advantage in job hunting. Before enrolling, ask the university whether it offers Chinese classes for international students and what they cost.</p>
+
+<h2 id="cach-kiem-tra-mot-chuong-trinh">How to check whether a program is really taught in English</h2>
+
+<ol>
+<li><strong>Search Study in Taiwan</strong>, filter "Taught in English", and note the department name and link.</li>
+<li><strong>Open the department's website</strong>: check the course list, the language of each course and the graduation requirements.</li>
+<li><strong>Read the university's 2027 admission prospectus</strong>: language requirements, documents, deadlines.</li>
+<li><strong>Email the department or international office</strong> and ask clearly: "Are all required courses taught in English? Can the thesis be written in English?"</li>
+<li><strong>Check the university</strong> following our <a href="kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so.html">guide to checking a Taiwanese university before you apply</a>.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Study in Taiwan (Ministry of Education) – Find a Program, data filtered by share of English teaching, downloaded 31/12/2026 (studyintaiwan.org); Taiwan Scholarship Program – Scholarship Guidelines (checklist of English-taught programs updated 8/5/2026) (taiwanscholarship.moe.gov.tw); Ministry of Education – Operation Directions Governing the MOE Taiwan Scholarships (amended 10/2/2026) (edu.law.moe.gov.tw); NCKU – International student application page, Fall 2027 (language requirements) (oia.ncku.edu.tw); Taipei Economic and Cultural Office in Vietnam (Hanoi) – Student visa guide for degree study (roc-taiwan.org); Taipei Economic and Cultural Office in Ho Chi Minh City – Student visa guide for degree study (PDF) (roc-taiwan.org); Taipei Tech – International student admissions (oia.ntut.edu.tw). Details may change – always check the official page before you apply.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Can I do a bachelor's degree in Taiwan in English straight after high school?", "Yes, but the options are limited. According to Study in Taiwan data (31 December 2026), about 111 program entries that include a bachelor's level are labeled taught over 90% in English, at 29 universities."),
+  ("What IELTS score do I need for a Taiwan student visa?", "The minimum in the guides of the Taipei offices in Hanoi and Ho Chi Minh City is IELTS 3.0 (or TOEFL iBT 26, TOEIC 375). However, universities usually ask for more; for example, NCKU requires CEFR B1."),
+  ("Can I apply for the Taiwan Scholarship (MOE) for an English-taught program?", "Yes, if the program is on the Ministry's checklist of programs fully taught in English or has formal confirmation from the university, and you submit the required English certificate."),
+],
+},
 
 ]

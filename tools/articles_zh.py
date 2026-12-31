@@ -2332,5 +2332,299 @@ ARTICLES = [
   ("專科學校適合越南學生嗎？", "專科學校的學制低於大學。請仔細考量取得的學歷與升學條件。本文以大學階段為主。"),
 ],
 },
+# Bài mới (2026-12-31) – dang-ky-thi-tocfl-tai-viet-nam
+{
+"slug": "dang-ky-thi-tocfl-tai-viet-nam",
+"title": "2027年在越南考華語文能力測驗（TOCFL）：考場、考試日期、費用與報名方式",
+"seo_title": "2027越南TOCFL考試：場次、考場與費用",
+"description": "2027年越南TOCFL考試場次：河內、胡志明市、芹苴、太原、海陽、榮市、河靜共7個承辦單位；報名費70萬越南盾；報名方式說明。",
+"category": "中文",
+"cat": "tieng-trung",
+"date": "2026-12-31",
+"image": "nccu-library",
+"image_alt": "學生在國立政治大學總圖書館自習",
+"takeaways": [
+  "依國家華語測驗推動工作委員會（華測會，SC-TOP）官網場次表（2026年12月31日查詢），2027年越南共有96個TOCFL考試場次，由7個單位承辦，地點包括河內、胡志明市、芹苴、太原、海陽、榮市及河靜。",
+  "越南所有場次都是電腦化聽力＋閱讀測驗，牌價為每場70萬越南盾，可選正體字或簡體字。",
+  "報名通常在考試日前1至2個月截止。例如2027年2月19日河內場次的報名期間為2026年12月10日至2027年1月10日。",
+  "自2026年起，TOCFL只核發數位成績單與證書，不再印製紙本。證書沒有有效期限，但收件的學校或機關可能有自己的規定。",
+],
+"body": """
+<p class="lead">想到臺灣就讀以華語授課的大學，需要<strong>TOCFL</strong>證書。依駐越南台北經濟文化辦事處（河內）說明，申請大學以上學位之留學簽證須提供<strong>TOCFL第2級以上</strong>；就讀先修班（第一年專修華語）者須<strong>第1級以上</strong>。</p>
+
+<p>接下來的問題總是：<strong>在哪裡考、什麼時候考、要多少錢？</strong>本文直接整理自華測會的全球測驗報名系統（華測會是教育部所屬、負責TOCFL的單位）。</p>
+
+<h2 id="cac-don-vi-to-chuc-thi">越南的TOCFL承辦單位</h2>
+
+<p>華測會「全球測驗」頁面說明：海外測驗通常<strong>委託我國駐外館處教育組</strong>辦理，<strong>報名方式與費用由各地承辦單位自訂</strong>。越南的承辦單位如下：</p>
+
+<table>
+<thead><tr><th>地區</th><th>承辦單位（依華測會）</th><th>2027年場次數</th></tr></thead>
+<tbody>
+<tr><td>河內</td><td>駐越南台北經濟文化辦事處教育組</td><td>20</td></tr><tr><td>胡志明市</td><td>駐胡志明市台北經濟文化辦事處（考場：越南胡志明市臺灣學校）</td><td>20</td></tr><tr><td>芹苴</td><td>駐胡志明市台北經濟文化辦事處（考場：芹苴大學）</td><td>5</td></tr><tr><td>太原</td><td>太原大學</td><td>11</td></tr><tr><td>海陽</td><td>城東大學</td><td>11</td></tr><tr><td>乂安</td><td>榮市大學</td><td>17</td></tr><tr><td>河靜</td><td>河靜大學</td><td>12</td></tr>
+</tbody>
+</table>
+
+<p><em>場次數依2026年12月31日華測會官網「測驗場次」表計算，日後可能增加或異動。</em></p>
+
+<p><strong>官方聯絡方式（依華測會）：</strong></p>
+
+<ul>
+<li><strong>河內：</strong>駐越南台北經濟文化辦事處教育組－河內市紙橋郡春水路239號HITC大樓305室。Email：tweduvn@gmail.com。</li>
+<li><strong>胡志明市：</strong>駐胡志明市台北經濟文化辦事處－第10郡阮知方路336號220室（舊地址）。Email：tocflhcmc@mail.moe.gov.tw 或 tocflhcmc@gmail.com。</li>
+<li>太原大學、城東大學、榮市大學、河靜大學：請參考華測會頁面的聯絡資訊或各校網站。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>提醒：</strong>以上地址為華測會公布的資料。越南在2025年調整行政區劃後，許多坊、郡名稱已改變，請以考試確認信上的考場資訊為準。</p></div>
+
+<h2 id="lich-thi-quy-i-2027-va">2027年第一季考試日期與報名期限</h2>
+
+<p>2027年初部分場次（摘自華測會場次表）：</p>
+
+<table>
+<thead><tr><th>考試日期</th><th>承辦單位</th><th>報名期間</th></tr></thead>
+<tbody>
+<tr><td>2027/1/10</td><td>太原大學</td><td>2026/11/18－12/10</td></tr><tr><td>2027/1/23</td><td>胡志明市（越南胡志明市臺灣學校）</td><td>2026/11/23－12/7</td></tr><tr><td>2027/1/30</td><td>河靜大學</td><td>2026/12/11－12/21</td></tr><tr><td>2027/2/19</td><td>河內（教育組）</td><td>2026/12/10－2027/1/10</td></tr><tr><td>2027/2/21</td><td>胡志明市</td><td>2026/12/10－2027/1/4</td></tr><tr><td>2027/2/26</td><td>河內</td><td>2026/12/17－2027/1/17</td></tr><tr><td>2027/2/28</td><td>榮市大學</td><td>2026/12/8－2027/1/19</td></tr><tr><td>2027/3/7</td><td>城東大學</td><td>2026/11/28－2027/1/15</td></tr><tr><td>2027/3/12</td><td>河內</td><td>2026/12/31－2027/1/31</td></tr><tr><td>2027/3/21</td><td>芹苴（芹苴大學）</td><td>2026/12/10－2027/1/25</td></tr><tr><td>2027/3/26</td><td>河內</td><td>2027/1/14－2/14</td></tr><tr><td>2027/3/27</td><td>胡志明市</td><td>2027/1/11－1/25</td></tr>
+</tbody>
+</table>
+
+<p><em>本文刊出時（2026年12月31日），表中2027年1月場次的報名已截止，請參考2027年2月以後的場次。</em></p>
+
+<p><strong>觀察：</strong></p>
+
+<ul>
+<li>河內與胡志明市<strong>幾乎每個月</strong>都有場次。2027年2月至8月，河內通常每月2場。</li>
+<li><strong>報名截止得早</strong>，胡志明市有些場次只開放約2週報名。不要等到接近考試日才報名。</li>
+<li>場次排到2027年12月，錯過一場還有下一場。</li>
+</ul>
+
+<h2 id="hinh-thuc-thi-va-le-phi">測驗形式與費用</h2>
+
+<p>2027年越南全部<strong>96個場次</strong>都是：</p>
+
+<ul>
+<li><strong>Formal TOCFL Listening Reading (Computer-based)</strong>－正式測驗，考<strong>聽力與閱讀</strong>，<strong>電腦作答</strong>。</li>
+<li>牌價：<strong>70萬越南盾</strong>（正體字與簡體字相同）。</li>
+</ul>
+
+<p>依華測會常見問題，<strong>臺灣考區</strong>只提供正體字，<strong>海外考區</strong>則可選正體字或簡體字。如果你打算到臺灣留學，建議學習並應考<strong>正體字</strong>，以便習慣當地日常使用的文字。</p>
+
+<p>報名時選擇的是<strong>等級（Band）</strong>（A、B或C），不是級別。例如想取得第2級，就報考<strong>基礎級（Band A）</strong>並達到第2級的分數門檻。試題結構詳見〈<a href="cau-truc-de-thi-tocfl-nghe-doc.html">TOCFL聽力與閱讀測驗題型</a>〉。</p>
+
+<h2 id="cach-dang-ky-cac-buoc-chung">報名方式（一般步驟）</h2>
+
+<p>依華測會說明，<strong>報名與繳費方式由各地承辦單位自訂</strong>。一般流程如下：</p>
+
+<ol>
+<li>在華測會「全球測驗－測驗場次」頁面<strong>選擇場次</strong>（篩選Vietnam），確認考試日期、報名期限與承辦單位。</li>
+<li><strong>點選報名</strong>，或依華測會頁面連結進入承辦單位網站。</li>
+<li><strong>填寫個人資料</strong>，須與護照或身分證一致（不含聲調符號的姓名、出生日期），這些資料會印在證書上。</li>
+<li>依承辦單位指示<strong>繳費</strong>（匯款或臨櫃繳交）。</li>
+<li><strong>收到確認信</strong>與准考通知；仔細確認報到時間與應攜帶的證件。</li>
+</ol>
+
+<p>海外考區的<strong>成績公布與證書領取</strong>問題，華測會請考生<strong>直接聯絡承辦單位</strong>。</p>
+
+<h2 id="chung-chi-dien-tu-va-thoi">數位證書與TOCFL的「有效期限」</h2>
+
+<p>依華測會常見問題：</p>
+
+<ul>
+<li>自2026年起，TOCFL改為<strong>數位成績單與證書</strong>。<strong>2026年1月1日</strong>起舉辦的考試不再印製與寄送紙本。數位版<strong>與紙本具同等效力</strong>，是教育部正式的電子文件，需要時可自行列印。</li>
+<li>成績單與證書<strong>沒有「有效期限」</strong>，但大學或徵才單位可能有自己的規定，請確認收件單位的要求。</li>
+<li>申請加發或補發成績單、證書，須在考試日起<strong>2年內</strong>辦理。</li>
+</ul>
+
+<h2 id="khong-co-ca-phu-hop-thi">沒有合適場次？居家考試</h2>
+
+<p>華測會提供有線上監考的<strong>居家考試</strong>：</p>
+
+<ul>
+<li>開放給<strong>尚未設立考點</strong>的地區，或雖有考點但在申請時<strong>前後二個月內未辦正式考試</strong>的地區。</li>
+<li>只考<strong>聽力與閱讀</strong>，採<strong>適性測驗</strong>（電腦依作答調整難度），成績涵蓋A、B、C三個等級。考試約2小時，含檢查約2.5小時。</li>
+<li>費用<strong>新臺幣3,000元</strong>，以<strong>信用卡</strong>繳費，繳費後<strong>不退費</strong>。</li>
+<li>設備要求包括：Windows 10／macOS 12以上電腦、5 Mbps以上網路、有線耳機、網路攝影機、Chrome瀏覽器、TeamViewer，以及只有考生一人的密閉空間。</li>
+<li>申請居家考試者，<strong>一年內不得重複報考同等級測驗</strong>。</li>
+</ul>
+
+<p>越南幾乎每月都有場次，多數考生<strong>建議到考場應試</strong>，費用較低，技術風險也較小。</p>
+
+<h2 id="nen-thi-vao-thoi-diem-nao">什麼時候考比較好？</h2>
+
+<p>以<strong>2027年9月</strong>入學來說，許多學校受理申請的時間從2026年底到2027年3月左右。例如國立成功大學（NCKU）2027年秋季國際學位生申請期間為<strong>2026年12月11日至2027年3月3日</strong>。如果學校要求申請時附TOCFL，你必須<strong>在截止前拿到成績</strong>。建議時程：</p>
+
+<ul>
+<li><strong>已有第2級實力：</strong>現在就報名2027年2至3月的場次。</li>
+<li><strong>程度還不夠：</strong>選擇2027年4至6月的場次，以趕上簽證申請（就讀華語授課的大學學位，簽證要求TOCFL第2級以上）。同時詢問學校是否接受日後補交證書。</li>
+<li><strong>申請教育部臺灣獎學金：</strong>請詳閱台北經濟文化辦事處2027年獎學金公告中的華語要求。</li>
+</ul>
+
+<p>詳細時程請見〈<a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">2027年9月入學的臺灣留學時程</a>〉。</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 華測會－全球測驗：簡介與承辦單位 (tocfl.edu.tw)；華測會－全球測驗：測驗場次（越南，2027年） (tocfl.edu.tw)；華測會－居家考試申請須知 (tocfl.edu.tw)；華測會－常見問題（數位證書、有效期限、正簡體字） (tocfl.edu.tw)；駐越南台北經濟文化辦事處（河內）－學位生留學簽證須知 (roc-taiwan.org)；國立成功大學－2027秋季國際學位生申請頁面 (oia.ncku.edu.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("在越南考TOCFL有口說和寫作嗎？", "依華測會官網2027年場次表，越南所有場次都是電腦化聽力與閱讀測驗。留學簽證與多數學校只要求聽讀成績。"),
+  ("在越南考TOCFL要多少錢？", "華測會場次表列出越南每場70萬越南盾，繳費時請再向承辦單位確認。"),
+  ("多久可以拿到成績？", "華測會沒有公布海外考區的統一時程，而是請考生詢問承辦單位。如果急需證書申請學校，請在報名前問清楚。"),
+  ("2025年考的TOCFL證書還能用嗎？", "證書沒有有效期限，但學校與機關可能只接受一定期間內的成績，請詳閱招生簡章。"),
+],
+},
+# Bài mới (2026-12-31) – chuong-trinh-day-bang-tieng-anh-dai-loan
+{
+"slug": "chuong-trinh-day-bang-tieng-anh-dai-loan",
+"title": "用英語到臺灣留學：有多少學程、哪些領域、需要多少雅思？",
+"seo_title": "臺灣英語授課學程：數量與語言要求",
+"description": "Study in Taiwan列出42所大學共358個90%以上英語授課的學程。熱門領域、簽證與學校的雅思／托福要求，以及確認方法。",
+"category": "學制",
+"cat": "chuong-trinh",
+"date": "2026-12-31",
+"image": "academia-sinica",
+"image_alt": "從高處俯瞰臺北中央研究院院區",
+"takeaways": [
+  "教育部Study in Taiwan入口網站共有2,992筆學程資料，其中358筆標示為90%以上英語授課，分屬42所大學（2026年12月31日查詢）。",
+  "全英語學程集中在碩士、博士班。這一群中含學士班的只有111筆，分屬29所大學。",
+  "最多的領域：工程與製造、自然科學、商業、管理及法律、醫藥衛生、資訊通訊科技。",
+  "留學簽證：駐越南的兩個台北經濟文化辦事處都要求英語證書至少IELTS 3.0／TOEFL iBT 26／TOEIC 375。但學校的要求通常更高，例如成大要求CEFR B1以上。",
+  "入口網站上的「英語」標示不能取代學校的確認，請務必查看系所招生頁面。",
+],
+"body": """
+<p class="lead">「不會中文可以到臺灣留學嗎？」答案是<strong>可以</strong>，只要選對學程。但選擇比華語授課學程<strong>少很多</strong>，尤其是學士班。本文直接使用Study in Taiwan入口網站的資料與官方規定，讓你掌握實際情況。</p>
+
+<h2 id="co-bao-nhieu-chuong-trinh-day">英語授課學程有多少？</h2>
+
+<p><strong>Study in Taiwan</strong>入口網站（studyintaiwan.org）的「Find a Program」工具可依英語授課比例篩選。我們在2026年12月31日下載各篩選條件的資料：</p>
+
+<table>
+<thead><tr><th>英語授課比例（網站標示）</th><th>學程筆數</th><th>學校數</th></tr></thead>
+<tbody>
+<tr><td>90%以上英語授課</td><td>358</td><td>42</td></tr><tr><td>約70%英語授課</td><td>146</td><td>14</td></tr><tr><td>約50%英語授課</td><td>76</td><td>14</td></tr><tr><td>50%以下英語授課</td><td>113</td><td>16</td></tr><tr><td>華語授課</td><td>898</td><td>54</td></tr>
+</tbody>
+</table>
+
+<p><strong>閱讀數據時請注意：</strong></p>
+
+<ul>
+<li>網站共有2,992筆資料，但只有約1,590筆標示授課語言，其餘<strong>未註明授課語言</strong>，實際數字可能不同。</li>
+<li>一筆「資料」可能包含多個學制（例如同一系所的「學士、碩士、博士」），英語標示可能只適用其中一個學制。</li>
+</ul>
+
+<p>教育部也另外公布供臺灣獎學金申請者參考的<strong>「全英語授課學位學程一覽表」</strong>，2026學年度版本更新於<strong>2026年5月8日</strong>。該表註明資料由各校提供，<strong>最終以各校招生簡章為準</strong>。</p>
+
+<h2 id="bac-nao-co-nhieu-chuong-trinh">哪個學制的英語授課學程最多？</h2>
+
+<p>在358筆90%以上英語授課的資料中：</p>
+
+<table>
+<thead><tr><th>學制（網站標示）</th><th>筆數</th></tr></thead>
+<tbody>
+<tr><td>僅碩士</td><td>107</td></tr><tr><td>碩士＋博士</td><td>85</td></tr><tr><td>僅博士</td><td>55</td></tr><tr><td>僅學士</td><td>58</td></tr><tr><td>學士＋碩士（＋博士）</td><td>52</td></tr><tr><td>其他（含專科）</td><td>1</td></tr>
+</tbody>
+</table>
+
+<p><strong>實際結論：</strong></p>
+
+<ul>
+<li>若你要念<strong>碩士、博士</strong>，英語授課的選擇<strong>相當多</strong>。另見〈<a href="hoc-thac-si-tai-dai-loan.html">在臺灣念碩士</a>〉。</li>
+<li>若你剛<strong>高中畢業</strong>，選擇就少得多：約<strong>111筆、29所大學</strong>。許多學生會先學華語，再進入華語授課學程，以便有更多科系可選。請見〈<a href="cac-he-du-hoc-dai-loan.html">臺灣留學管道</a>〉。</li>
+</ul>
+
+<h2 id="nganh-nao-co-nhieu-chuong-trinh">哪些領域的英語授課學程最多？</h2>
+
+<p>依領域分類（90%以上英語授課群組）：</p>
+
+<table>
+<thead><tr><th>領域</th><th>筆數</th></tr></thead>
+<tbody>
+<tr><td>工程、製造及營建</td><td>79</td></tr><tr><td>自然科學、數學及統計</td><td>69</td></tr><tr><td>商業、管理及法律</td><td>67</td></tr><tr><td>醫藥衛生及社會福利</td><td>43</td></tr><tr><td>資訊通訊科技</td><td>29</td></tr><tr><td>藝術及人文</td><td>28</td></tr><tr><td>社會科學、新聞學</td><td>16</td></tr><tr><td>教育</td><td>10</td></tr><tr><td>服務</td><td>7</td></tr><tr><td>農林漁牧及獸醫</td><td>6</td></tr>
+</tbody>
+</table>
+
+<p>依地區：<strong>北部165</strong>、<strong>南部81</strong>、<strong>中部76</strong>、<strong>東部36</strong>筆。</p>
+
+<h3>90%以上英語授課學程較多的學校</h3>
+
+<p>國立中央大學（40筆）、國立臺灣大學（35）、中國醫藥大學（27）、國立臺灣科技大學（26）、國立東華大學（25）、國立中山大學（17）、東海大學（16）、銘傳大學（14）、國立成功大學（12）。</p>
+
+<h3>標示「90%以上英語授課」的學士班範例</h3>
+
+<ul>
+<li>臺大：Global Undergraduate Program in Semiconductors（全球半導體學士學程）。</li>
+<li>北科大：International Bachelor Program of Semiconductor Manufacturing and Equipment。</li>
+<li>中央大學：Division of International Advanced Semiconductor（機械工程學系）。</li>
+<li>逢甲：與澳洲、美國夥伴大學合作的2+2學程（資訊、商管、電機）。</li>
+<li>銘傳：國際企業、資訊科技與管理、觀光、新聞等。</li>
+<li>東海：Global Elite Program（企業管理、財務金融、國際經營與貿易）。</li>
+<li>東華（NDHU）：資料科學、資訊工程（國際）、會計與資訊管理。</li>
+</ul>
+
+<p>完整清單、網站連結與聯絡信箱都在Study in Taiwan入口網站（可下載Excel檔）。</p>
+
+[[fig:ntu-library|國立臺灣大學紅磚建築的總圖書館|臺大是標示90%以上英語授課學程較多的學校之一（35筆，依2026年12月31日Study in Taiwan資料）。]]
+
+<h2 id="yeu-cau-tieng-anh-visa-va">英語要求：簽證與學校不同</h2>
+
+<h3>簽證的最低要求</h3>
+
+<p><strong>駐越南台北經濟文化辦事處（河內）</strong>與<strong>駐胡志明市辦事處</strong>的學位生簽證須知都寫明：就讀<strong>以英語授課的學士、碩士、博士學程</strong>，須提供<strong>TOEFL、TOEIC或IELTS</strong>其中一種國際證書，最低標準如下：</p>
+
+<table>
+<thead><tr><th>證書</th><th>簽證最低標準</th></tr></thead>
+<tbody>
+<tr><td>IELTS</td><td>3.0</td></tr><tr><td>TOEFL iBT</td><td>26</td></tr><tr><td>TOEFL PBT</td><td>385</td></tr><tr><td>TOEIC</td><td>375</td></tr>
+</tbody>
+</table>
+
+<h3>學校的要求通常更高</h3>
+
+<p>簽證標準只是<strong>最低門檻</strong>，能否錄取由學校決定：</p>
+
+<ul>
+<li><strong>成大</strong>（2027秋季）：英語授課學程須提供<strong>CEFR B1以上</strong>英語能力證明；華英語雙語授課學程須<strong>TOCFL A2及CEFR B1</strong>。成大註明這是一般要求，各系所可能另有規定。</li>
+<li><strong>北科大</strong>：英語授課學程要求IELTS或TOEFL；部分系所另有要求，須查看招生簡章。</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>專家提醒：</strong>別只準備IELTS 3.0就以為足夠。請查看目標系所的具體要求。以英語讀完整個學位、使用專業教科書，需要真正紮實的英語能力。</p></div>
+
+<h3>申請教育部臺灣獎學金</h3>
+
+<p>依<strong>教育部臺灣獎學金作業要點</strong>（2026年2月10日修正）：</p>
+
+<ul>
+<li>申請<strong>全英語授課</strong>學程者，須提供TOEFL成績，或該國政府認可的中級英語能力檢定證明。</li>
+<li>該學程須列於教育部<strong>全英語授課學位學程一覽表</strong>；若未列入，須取得<strong>學校（非系所）正式出具的文件</strong>，證明該學程全程以英語授課。</li>
+<li>申請<strong>非全英語授課</strong>學程者，須<strong>TOCFL進階級（Band B）</strong>以上（駐外館處同意以其他方式替代者除外）。</li>
+</ul>
+
+<p>另見〈<a href="hoc-bong-du-hoc-dai-loan.html">臺灣留學獎學金總覽</a>〉。</p>
+
+<h2 id="hoc-bang-tieng-anh-co-can">以英語就讀需要會中文嗎？</h2>
+
+<p><strong>課業方面</strong>：依上述招生要求，全英語授課學程不強制要求中文。</p>
+
+<p><strong>生活方面</strong>：最好會。買東西、看醫生、租屋、打工，會基本中文都方便很多。若日後想<strong>留在臺灣工作</strong>，中文是求職的一大優勢。入學前可詢問學校是否開設國際生華語課程、費用多少。</p>
+
+<h2 id="cach-kiem-tra-mot-chuong-trinh">如何確認學程是否真的以英語授課</h2>
+
+<ol>
+<li><strong>在Study in Taiwan搜尋</strong>，篩選「Taught in English」，記下系所名稱與連結。</li>
+<li><strong>打開系所網站</strong>：查看課程清單、各科授課語言與畢業條件。</li>
+<li><strong>閱讀學校2027年國際生招生簡章</strong>：語言要求、應備文件、申請期限。</li>
+<li><strong>寫信給系所或國際處</strong>清楚詢問：「所有必修課都以英語授課嗎？論文可以用英文撰寫嗎？」</li>
+<li>依〈<a href="kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so.html">申請前如何查核臺灣的大學</a>〉<strong>查核學校</strong>。</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>官方資料來源：</strong> 教育部Study in Taiwan－Find a Program，依英語授課比例篩選之資料（2026/12/31下載） (studyintaiwan.org)；臺灣獎學金－Scholarship Guidelines（全英語授課學程一覽表，2026/5/8更新） (taiwanscholarship.moe.gov.tw)；教育部－臺灣獎學金作業要點（2026/2/10修正） (edu.law.moe.gov.tw)；國立成功大學－2027秋季國際學位生申請頁面（語言要求） (oia.ncku.edu.tw)；駐越南台北經濟文化辦事處（河內）－學位生留學簽證須知 (roc-taiwan.org)；駐胡志明市台北經濟文化辦事處－學位生留學簽證須知（PDF） (roc-taiwan.org)；國立臺北科技大學－國際學生招生 (oia.ntut.edu.tw)。 相關資訊可能變動，申請前請再至官方網站確認。</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("高中畢業後可以直接用英語念臺灣的學士班嗎？", "可以，但選擇有限。依Study in Taiwan資料（2026年12月31日），含學士班且標示90%以上英語授課的學程約111筆，分屬29所大學。"),
+  ("申請臺灣留學簽證需要雅思幾分？", "駐河內與駐胡志明市台北經濟文化辦事處的最低標準為IELTS 3.0（或TOEFL iBT 26、TOEIC 375）。但學校通常要求更高，例如成大要求CEFR B1。"),
+  ("念英語授課學程可以申請教育部臺灣獎學金嗎？", "可以，只要學程列於教育部全英語授課學位學程一覽表，或有學校正式出具的證明，並提供規定的英語證書。"),
+],
+},
 
 ]

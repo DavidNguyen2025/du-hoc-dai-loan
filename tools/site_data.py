@@ -2380,6 +2380,300 @@ ARTICLES = [
   ("Trường chuyên khoa (專科) có phù hợp với học sinh Việt Nam không?", "Trường chuyên khoa đào tạo bậc thấp hơn đại học. Hãy cân nhắc kỹ bằng cấp nhận được và điều kiện học tiếp. Bài này tập trung vào bậc đại học."),
 ],
 },
+# Bài mới (2026-12-31) – dang-ky-thi-tocfl-tai-viet-nam
+{
+"slug": "dang-ky-thi-tocfl-tai-viet-nam",
+"title": "Thi TOCFL tại Việt Nam năm 2027: địa điểm, lịch thi, lệ phí và cách đăng ký",
+"seo_title": "Thi TOCFL tại Việt Nam 2027: lịch thi, địa điểm, lệ phí",
+"description": "Lịch thi TOCFL tại Việt Nam năm 2027: 7 đơn vị tổ chức ở Hà Nội, TP.HCM, Cần Thơ, Thái Nguyên, Hải Dương, Vinh, Hà Tĩnh; lệ phí 700.000 đồng; cách đăng ký.",
+"category": "Tiếng Trung",
+"cat": "tieng-trung",
+"date": "2026-12-31",
+"image": "nccu-library",
+"image_alt": "Sinh viên tự học trong thư viện chính Đại học Chính trị Quốc gia Đài Loan",
+"takeaways": [
+  "Theo lịch trên website chính thức của Ủy ban TOCFL (SC-TOP, tra cứu ngày 31/12/2026), năm 2027 có 96 ca thi TOCFL tại Việt Nam do 7 đơn vị tổ chức: Hà Nội, TP.HCM, Cần Thơ, Thái Nguyên, Hải Dương, Vinh và Hà Tĩnh.",
+  "Tất cả các ca ở Việt Nam là thi Nghe + Đọc trên máy tính, lệ phí niêm yết 700.000 đồng/lần, có chọn chữ phồn thể hoặc giản thể.",
+  "Hạn đăng ký thường đóng trước ngày thi 1–2 tháng. Ví dụ ca 19/2/2027 ở Hà Nội nhận đăng ký từ 10/12/2026 đến 10/1/2027.",
+  "Từ năm 2026, TOCFL chỉ cấp bảng điểm và chứng chỉ điện tử, không in bản giấy. Chứng chỉ không ghi thời hạn, nhưng trường hoặc cơ quan nhận hồ sơ có thể tự đặt yêu cầu.",
+],
+"body": """
+<p class="lead">Muốn du học Đài Loan hệ đại học dạy bằng tiếng Trung, bạn cần chứng chỉ <strong>TOCFL</strong>. Theo Văn phòng Kinh tế và Văn hóa Đài Bắc tại Hà Nội, người xin visa du học đại học trở lên phải nộp <strong>TOCFL cấp 2 trở lên</strong>; người học lớp dự bị (năm đầu học tiếng Hoa) cần <strong>cấp 1 trở lên</strong>.</p>
+
+<p>Câu hỏi tiếp theo luôn là: <strong>thi ở đâu, khi nào, bao nhiêu tiền?</strong> Bài này tổng hợp trực tiếp từ hệ thống đăng ký thi toàn cầu của SC-TOP (đơn vị thuộc Bộ Giáo dục Đài Loan quản lý kỳ thi TOCFL).</p>
+
+<h2 id="cac-don-vi-to-chuc-thi">Các đơn vị tổ chức thi TOCFL tại Việt Nam</h2>
+
+<p>Trang giới thiệu "Thi toàn cầu" của SC-TOP cho biết: ở nước ngoài, việc tổ chức thi thường <strong>ủy thác cho Phòng Giáo dục của cơ quan đại diện Đài Loan</strong>, và <strong>cách đăng ký, lệ phí do từng nơi quy định</strong>. Tại Việt Nam, danh sách gồm:</p>
+
+<table>
+<thead><tr><th>Khu vực</th><th>Đơn vị tổ chức (theo SC-TOP)</th><th>Số ca năm 2027</th></tr></thead>
+<tbody>
+<tr><td>Hà Nội</td><td>Phòng Giáo dục – Văn phòng Kinh tế và Văn hóa Đài Bắc tại Hà Nội</td><td>20</td></tr><tr><td>TP.HCM</td><td>Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM (địa điểm: Trường Đài Loan tại TP.HCM – 越南胡志明市臺灣學校)</td><td>20</td></tr><tr><td>Cần Thơ</td><td>Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM (địa điểm: Đại học Cần Thơ)</td><td>5</td></tr><tr><td>Thái Nguyên</td><td>Đại học Thái Nguyên</td><td>11</td></tr><tr><td>Hải Dương</td><td>Đại học Thành Đông</td><td>11</td></tr><tr><td>Nghệ An</td><td>Đại học Vinh</td><td>17</td></tr><tr><td>Hà Tĩnh</td><td>Đại học Hà Tĩnh</td><td>12</td></tr>
+</tbody>
+</table>
+
+<p><em>Số ca được đếm từ bảng "測驗場次" (danh sách ca thi) trên website SC-TOP ngày 31/12/2026. Lịch có thể được bổ sung hoặc thay đổi.</em></p>
+
+<p><strong>Liên hệ chính thức (theo SC-TOP):</strong></p>
+
+<ul>
+<li><strong>Hà Nội:</strong> Phòng Giáo dục, Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam – Phòng 305, tòa HITC, 239 Xuân Thủy, Cầu Giấy, Hà Nội. Email: tweduvn@gmail.com.</li>
+<li><strong>TP.HCM:</strong> Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Phòng 220, 336 Nguyễn Tri Phương, Quận 10 (địa chỉ cũ). Email: tocflhcmc@mail.moe.gov.tw hoặc tocflhcmc@gmail.com.</li>
+<li>Các trường đại học Thái Nguyên, Thành Đông, Vinh, Hà Tĩnh: xem mục liên hệ trên trang SC-TOP hoặc website của trường.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Lưu ý:</strong> Địa chỉ trên là thông tin SC-TOP đăng. Sau sắp xếp đơn vị hành chính năm 2025, tên phường/quận ở Việt Nam đã thay đổi. Hãy xác nhận lại địa điểm trong email xác nhận dự thi.</p></div>
+
+<h2 id="lich-thi-quy-i-2027-va">Lịch thi quý I/2027 và hạn đăng ký</h2>
+
+<p>Một số ca tiêu biểu đầu năm 2027 (trích từ bảng SC-TOP):</p>
+
+<table>
+<thead><tr><th>Ngày thi</th><th>Đơn vị</th><th>Thời gian nhận đăng ký</th></tr></thead>
+<tbody>
+<tr><td>10/1/2027</td><td>Đại học Thái Nguyên</td><td>18/11 – 10/12/2026</td></tr><tr><td>23/1/2027</td><td>TP.HCM (Trường Đài Loan tại TP.HCM)</td><td>23/11 – 7/12/2026</td></tr><tr><td>30/1/2027</td><td>Đại học Hà Tĩnh</td><td>11/12 – 21/12/2026</td></tr><tr><td>19/2/2027</td><td>Hà Nội (Phòng Giáo dục)</td><td>10/12/2026 – 10/1/2027</td></tr><tr><td>21/2/2027</td><td>TP.HCM</td><td>10/12/2026 – 4/1/2027</td></tr><tr><td>26/2/2027</td><td>Hà Nội</td><td>17/12/2026 – 17/1/2027</td></tr><tr><td>28/2/2027</td><td>Đại học Vinh</td><td>8/12/2026 – 19/1/2027</td></tr><tr><td>7/3/2027</td><td>Đại học Thành Đông</td><td>28/11/2026 – 15/1/2027</td></tr><tr><td>12/3/2027</td><td>Hà Nội</td><td>31/12/2026 – 31/1/2027</td></tr><tr><td>21/3/2027</td><td>Cần Thơ (Đại học Cần Thơ)</td><td>10/12/2026 – 25/1/2027</td></tr><tr><td>26/3/2027</td><td>Hà Nội</td><td>14/1 – 14/2/2027</td></tr><tr><td>27/3/2027</td><td>TP.HCM</td><td>11/1 – 25/1/2027</td></tr>
+</tbody>
+</table>
+
+<p><em>Tại thời điểm đăng bài (31/12/2026), hạn đăng ký của các ca tháng 1/2027 trong bảng đã đóng. Hãy xem các ca từ tháng 2/2027 trở đi.</em></p>
+
+<p><strong>Nhận xét:</strong></p>
+
+<ul>
+<li>Hà Nội và TP.HCM có ca thi <strong>gần như mỗi tháng</strong>. Từ tháng 2 đến tháng 8/2027, Hà Nội thường có 2 ca/tháng.</li>
+<li><strong>Hạn đăng ký đóng sớm</strong>, có ca ở TP.HCM chỉ mở đăng ký khoảng 2 tuần. Đừng đợi gần ngày thi mới đăng ký.</li>
+<li>Lịch kéo dài tới tháng 12/2027, nên nếu lỡ một ca, bạn vẫn có ca tiếp theo.</li>
+</ul>
+
+<h2 id="hinh-thuc-thi-va-le-phi">Hình thức thi và lệ phí</h2>
+
+<p>Tất cả <strong>96 ca</strong> ở Việt Nam năm 2027 đều là:</p>
+
+<ul>
+<li><strong>Formal TOCFL Listening Reading (Computer-based)</strong> – thi chính thức, kỹ năng <strong>Nghe và Đọc</strong>, làm bài <strong>trên máy tính</strong>.</li>
+<li>Lệ phí niêm yết: <strong>700.000 đồng</strong> (giống nhau cho chữ phồn thể và giản thể).</li>
+</ul>
+
+<p>Theo phần hỏi đáp của SC-TOP, kỳ thi ở <strong>Đài Loan</strong> chỉ dùng chữ phồn thể, còn kỳ thi <strong>ở nước ngoài</strong> cho chọn phồn thể hoặc giản thể. Nếu bạn định du học Đài Loan, nên học và thi <strong>phồn thể</strong> để quen với chữ dùng hằng ngày ở đó.</p>
+
+<p>Khi đăng ký, bạn chọn <strong>band</strong> (A, B hoặc C), không chọn cấp. Ví dụ muốn đạt cấp 2, bạn thi <strong>Band A</strong> và cần đạt ngưỡng điểm cấp 2. Chi tiết cấu trúc đề xem bài <a href="cau-truc-de-thi-tocfl-nghe-doc.html">Cấu trúc đề thi TOCFL nghe – đọc</a>.</p>
+
+<h2 id="cach-dang-ky-cac-buoc-chung">Cách đăng ký (các bước chung)</h2>
+
+<p>Theo SC-TOP, <strong>cách đăng ký và thanh toán do từng đơn vị ở nước sở tại quy định</strong>. Quy trình thường gồm:</p>
+
+<ol>
+<li><strong>Chọn ca thi</strong> trên trang "Thi toàn cầu – Danh sách ca thi" của SC-TOP (lọc quốc gia Vietnam), xem ngày thi, hạn đăng ký và đơn vị tổ chức.</li>
+<li><strong>Bấm đăng ký</strong> hoặc vào website của đơn vị tổ chức theo đường dẫn trên trang SC-TOP.</li>
+<li><strong>Điền thông tin</strong> đúng như hộ chiếu/CCCD (họ tên không dấu, ngày sinh). Thông tin này in lên chứng chỉ.</li>
+<li><strong>Nộp lệ phí</strong> theo hướng dẫn của đơn vị (chuyển khoản hoặc nộp trực tiếp).</li>
+<li><strong>Nhận email xác nhận</strong> và giấy báo dự thi; đọc kỹ giờ có mặt và giấy tờ phải mang.</li>
+</ol>
+
+<p>Mọi câu hỏi về <strong>công bố điểm và nhận chứng chỉ</strong> khi thi ở nước ngoài, SC-TOP hướng dẫn <strong>liên hệ trực tiếp đơn vị tổ chức</strong>.</p>
+
+<h2 id="chung-chi-dien-tu-va-thoi">Chứng chỉ điện tử và "thời hạn" của TOCFL</h2>
+
+<p>Theo phần hỏi đáp của SC-TOP:</p>
+
+<ul>
+<li>Từ năm 2026, TOCFL chuyển sang <strong>bảng điểm và chứng chỉ điện tử</strong>. Các kỳ thi từ <strong>1/1/2026</strong> không còn in và gửi bản giấy. Bản điện tử có <strong>giá trị như bản giấy</strong> và là văn bản điện tử chính thức của Bộ Giáo dục Đài Loan. Nếu cần, bạn tự in ra.</li>
+<li>Bảng điểm và chứng chỉ <strong>không có "thời hạn hiệu lực"</strong>. Tuy vậy, trường đại học hoặc cơ quan tuyển dụng có thể có quy định riêng. Hãy kiểm tra yêu cầu của nơi nhận hồ sơ.</li>
+<li>Việc xin cấp thêm bảng điểm/chứng chỉ phải làm trong <strong>2 năm</strong> kể từ ngày thi.</li>
+</ul>
+
+<h2 id="khong-co-ca-phu-hop-thi">Không có ca phù hợp? Thi tại nhà (Home test)</h2>
+
+<p>SC-TOP có hình thức <strong>thi tại nhà qua mạng</strong>, có giám thị trực tuyến:</p>
+
+<ul>
+<li>Mở cho khu vực <strong>chưa có điểm thi</strong>, hoặc nơi có điểm thi nhưng <strong>không có kỳ thi chính thức trong khoảng 2 tháng trước và sau</strong> thời điểm bạn xin thi.</li>
+<li>Chỉ thi <strong>Nghe – Đọc</strong> dạng <strong>thích ứng</strong> (máy tính tự điều chỉnh độ khó), kết quả bao trùm Band A, B, C. Thời gian thi khoảng 2 giờ, tính cả khâu kiểm tra khoảng 2,5 giờ.</li>
+<li>Lệ phí <strong>3.000 Đài tệ</strong>, thanh toán bằng <strong>thẻ tín dụng</strong>, đã nộp thì <strong>không hoàn</strong>.</li>
+<li>Yêu cầu máy tính Windows 10/macOS 12 trở lên, mạng từ 5 Mbps, tai nghe có dây, webcam, trình duyệt Chrome, phần mềm TeamViewer, phòng kín chỉ có một mình.</li>
+<li>Người thi tại nhà <strong>không được thi lại cùng cấp độ trong vòng 1 năm</strong>.</li>
+</ul>
+
+<p>Vì Việt Nam có ca thi gần như hằng tháng, đa số các bạn <strong>nên thi tại điểm thi</strong>, vừa rẻ hơn vừa ít rủi ro kỹ thuật.</p>
+
+<h2 id="nen-thi-vao-thoi-diem-nao">Nên thi vào thời điểm nào?</h2>
+
+<p>Với kỳ nhập học <strong>tháng 9/2027</strong>, nhiều trường nhận hồ sơ từ cuối năm 2026 đến khoảng tháng 3/2027. Ví dụ, Đại học Quốc lập Thành Công (NCKU) nhận hồ sơ sinh viên quốc tế kỳ Fall 2027 từ <strong>11/12/2026 đến 3/3/2027</strong>. Nếu trường yêu cầu nộp TOCFL cùng hồ sơ, bạn cần <strong>có kết quả trước hạn nộp</strong>. Lịch gợi ý:</p>
+
+<ul>
+<li><strong>Đã sẵn sàng cấp 2:</strong> đăng ký ngay các ca tháng 2–3/2027.</li>
+<li><strong>Chưa đủ trình độ:</strong> chọn ca tháng 4–6/2027 để kịp làm hồ sơ visa (visa cần chứng chỉ TOCFL cấp 2 trở lên với hệ đại học dạy bằng tiếng Trung). Đồng thời hỏi trường có chấp nhận bổ sung chứng chỉ sau không.</li>
+<li><strong>Xin học bổng Bộ Giáo dục (MOE):</strong> xem kỹ yêu cầu tiếng Trung trong thông báo học bổng năm 2027 của Văn phòng Đài Bắc.</li>
+</ul>
+
+<p>Lộ trình chi tiết xem <a href="lo-trinh-du-hoc-dai-loan-ky-thang-9-2027.html">Lộ trình du học Đài Loan kỳ tháng 9/2027</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> SC-TOP – Thi toàn cầu: giới thiệu và danh sách đơn vị tổ chức (tocfl.edu.tw); SC-TOP – Thi toàn cầu: danh sách ca thi (lọc Vietnam, năm 2027) (tocfl.edu.tw); SC-TOP – Hướng dẫn thi tại nhà (居家考試申請須知) (tocfl.edu.tw); SC-TOP – Câu hỏi thường gặp (chứng chỉ điện tử, thời hạn, chữ phồn/giản thể) (tocfl.edu.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam (Hà Nội) – Hướng dẫn thủ tục xin visa du học chính quy (roc-taiwan.org); NCKU – Trang nộp hồ sơ sinh viên quốc tế kỳ Fall 2027 (oia.ncku.edu.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Thi TOCFL ở Việt Nam có kỹ năng Nói và Viết không?", "Theo lịch năm 2027 trên website SC-TOP, các ca ở Việt Nam đều là thi Nghe – Đọc trên máy tính. Visa du học và đa số trường chỉ yêu cầu kết quả Nghe – Đọc."),
+  ("Lệ phí thi TOCFL ở Việt Nam là bao nhiêu?", "Bảng ca thi của SC-TOP niêm yết 700.000 đồng cho mỗi ca ở Việt Nam. Hãy xác nhận lại với đơn vị tổ chức khi đóng tiền."),
+  ("Bao lâu thì có kết quả?", "SC-TOP không công bố một thời gian chung cho kỳ thi ở nước ngoài, mà hướng dẫn hỏi trực tiếp đơn vị tổ chức. Nếu cần chứng chỉ gấp để nộp hồ sơ, hãy hỏi rõ trước khi đăng ký."),
+  ("Chứng chỉ TOCFL thi năm 2025 còn dùng được không?", "Chứng chỉ không ghi thời hạn. Tuy nhiên trường và cơ quan nhận hồ sơ có thể quy định chỉ nhận kết quả trong một khoảng thời gian nhất định. Hãy đọc kỹ hướng dẫn tuyển sinh."),
+],
+},
+# Bài mới (2026-12-31) – chuong-trinh-day-bang-tieng-anh-dai-loan
+{
+"slug": "chuong-trinh-day-bang-tieng-anh-dai-loan",
+"title": "Du học Đài Loan bằng tiếng Anh: có bao nhiêu chương trình, ngành nào, cần IELTS bao nhiêu?",
+"seo_title": "Du học Đài Loan bằng tiếng Anh: chương trình và yêu cầu",
+"description": "Study in Taiwan liệt kê 358 chương trình dạy trên 90% bằng tiếng Anh tại 42 trường. Ngành phổ biến, yêu cầu IELTS/TOEFL của visa và của trường, cách kiểm tra.",
+"category": "Chương trình",
+"cat": "chuong-trinh",
+"date": "2026-12-31",
+"image": "academia-sinica",
+"image_alt": "Khuôn viên Viện Nghiên cứu Trung ương (Academia Sinica) ở Đài Bắc nhìn từ trên cao",
+"takeaways": [
+  "Cổng Study in Taiwan (Bộ Giáo dục Đài Loan) có 2.992 mục chương trình. Trong đó 358 mục được gắn nhãn dạy trên 90% bằng tiếng Anh, thuộc 42 trường (tra cứu ngày 31/12/2026).",
+  "Chương trình toàn tiếng Anh tập trung ở bậc thạc sĩ, tiến sĩ. Chỉ 111 mục trong nhóm trên có bậc cử nhân, thuộc 29 trường.",
+  "Ngành nhiều nhất: kỹ thuật – sản xuất, khoa học tự nhiên, kinh doanh – quản trị – luật, sức khỏe, CNTT.",
+  "Visa du học: hai Văn phòng Đài Bắc tại Việt Nam yêu cầu chứng chỉ tiếng Anh tối thiểu IELTS 3.0 / TOEFL iBT 26 / TOEIC 375. Nhưng trường thường đòi cao hơn, ví dụ NCKU yêu cầu CEFR B1 trở lên.",
+  "Nhãn \"tiếng Anh\" trên cổng thông tin không thay thế xác nhận của trường. Luôn kiểm tra trang tuyển sinh của khoa.",
+],
+"body": """
+<p class="lead">"Không biết tiếng Trung có du học Đài Loan được không?" Câu trả lời là <strong>có</strong>, nếu bạn chọn đúng chương trình. Nhưng số lựa chọn <strong>ít hơn nhiều</strong> so với chương trình dạy bằng tiếng Trung, nhất là ở bậc đại học. Bài viết này dùng dữ liệu trực tiếp từ cổng Study in Taiwan và quy định chính thức để bạn có bức tranh thực tế.</p>
+
+<h2 id="co-bao-nhieu-chuong-trinh-day">Có bao nhiêu chương trình dạy bằng tiếng Anh?</h2>
+
+<p>Cổng <strong>Study in Taiwan</strong> (studyintaiwan.org) có công cụ "Find a Program", cho phép lọc theo tỷ lệ giảng dạy bằng tiếng Anh. Chúng tôi tải dữ liệu của từng bộ lọc ngày 31/12/2026:</p>
+
+<table>
+<thead><tr><th>Mức độ dạy bằng tiếng Anh (nhãn trên cổng)</th><th>Số mục chương trình</th><th>Số trường</th></tr></thead>
+<tbody>
+<tr><td>Trên 90% bằng tiếng Anh</td><td>358</td><td>42</td></tr><tr><td>Khoảng 70% bằng tiếng Anh</td><td>146</td><td>14</td></tr><tr><td>Khoảng 50% bằng tiếng Anh</td><td>76</td><td>14</td></tr><tr><td>Dưới 50% bằng tiếng Anh</td><td>113</td><td>16</td></tr><tr><td>Dạy bằng tiếng Trung</td><td>898</td><td>54</td></tr>
+</tbody>
+</table>
+
+<p><strong>Lưu ý khi đọc số liệu:</strong></p>
+
+<ul>
+<li>Tổng số mục trên cổng là 2.992, nhưng chỉ khoảng 1.590 mục có gắn nhãn ngôn ngữ. Phần còn lại <strong>không ghi ngôn ngữ giảng dạy</strong>, nên con số thật có thể khác.</li>
+<li>Một "mục" có thể gồm nhiều bậc (ví dụ "Bachelor, Master, Ph.D." của cùng một khoa). Nhãn tiếng Anh có thể chỉ đúng với một bậc trong đó.</li>
+</ul>
+
+<p>Bộ Giáo dục Đài Loan cũng công bố riêng <strong>"Danh sách trường có chương trình dạy toàn bằng tiếng Anh"</strong> dùng cho người xin Học bổng Đài Loan, cập nhật ngày <strong>8/5/2026</strong> cho năm học 2026. Danh sách này ghi rõ: thông tin do các trường cung cấp, <strong>quyết định cuối cùng theo hướng dẫn tuyển sinh của từng trường</strong>.</p>
+
+<h2 id="bac-nao-co-nhieu-chuong-trinh">Bậc nào có nhiều chương trình tiếng Anh nhất?</h2>
+
+<p>Trong 358 mục dạy trên 90% bằng tiếng Anh:</p>
+
+<table>
+<thead><tr><th>Bậc học (theo nhãn trên cổng)</th><th>Số mục</th></tr></thead>
+<tbody>
+<tr><td>Chỉ thạc sĩ</td><td>107</td></tr><tr><td>Thạc sĩ + tiến sĩ</td><td>85</td></tr><tr><td>Chỉ tiến sĩ</td><td>55</td></tr><tr><td>Chỉ cử nhân</td><td>58</td></tr><tr><td>Cử nhân + thạc sĩ (+ tiến sĩ)</td><td>52</td></tr><tr><td>Khác (có cao đẳng)</td><td>1</td></tr>
+</tbody>
+</table>
+
+<p><strong>Kết luận thực tế:</strong></p>
+
+<ul>
+<li>Nếu bạn học <strong>thạc sĩ, tiến sĩ</strong>, lựa chọn bằng tiếng Anh <strong>khá rộng</strong>. Xem thêm bài <a href="hoc-thac-si-tai-dai-loan.html">Học thạc sĩ tại Đài Loan</a>.</li>
+<li>Nếu bạn vừa <strong>tốt nghiệp THPT</strong>, lựa chọn hẹp hơn nhiều: khoảng <strong>111 mục, 29 trường</strong>. Nhiều bạn chọn học tiếng Trung trước, rồi vào chương trình tiếng Trung để có nhiều ngành hơn. Xem <a href="cac-he-du-hoc-dai-loan.html">Các hệ du học Đài Loan</a>.</li>
+</ul>
+
+<h2 id="nganh-nao-co-nhieu-chuong-trinh">Ngành nào có nhiều chương trình tiếng Anh?</h2>
+
+<p>Phân theo lĩnh vực (nhóm trên 90% tiếng Anh):</p>
+
+<table>
+<thead><tr><th>Lĩnh vực</th><th>Số mục</th></tr></thead>
+<tbody>
+<tr><td>Kỹ thuật, sản xuất, xây dựng</td><td>79</td></tr><tr><td>Khoa học tự nhiên, toán, thống kê</td><td>69</td></tr><tr><td>Kinh doanh, quản trị, luật</td><td>67</td></tr><tr><td>Sức khỏe và phúc lợi xã hội</td><td>43</td></tr><tr><td>Công nghệ thông tin – truyền thông</td><td>29</td></tr><tr><td>Nghệ thuật và nhân văn</td><td>28</td></tr><tr><td>Khoa học xã hội, báo chí</td><td>16</td></tr><tr><td>Giáo dục</td><td>10</td></tr><tr><td>Dịch vụ</td><td>7</td></tr><tr><td>Nông – lâm – ngư nghiệp, thú y</td><td>6</td></tr>
+</tbody>
+</table>
+
+<p>Theo vùng: <strong>miền Bắc 165</strong>, <strong>miền Nam 81</strong>, <strong>miền Trung 76</strong>, <strong>miền Đông 36</strong> mục.</p>
+
+<h3>Một số trường có nhiều mục dạy trên 90% tiếng Anh</h3>
+
+<p>Đại học Quốc lập Trung ương (NCU, 40 mục), Đại học Quốc lập Đài Loan (NTU, 35), Đại học Y Trung Quốc (China Medical University, 27), Đại học Khoa học Kỹ thuật Quốc lập Đài Loan (Taiwan Tech, 26), Đại học Quốc lập Đông Hoa (25), Đại học Quốc lập Trung Sơn (NSYSU, 17), Đại học Đông Hải (16), Đại học Minh Truyền (14), Đại học Quốc lập Thành Công (NCKU, 12).</p>
+
+<h3>Ví dụ chương trình bậc cử nhân có nhãn "trên 90% tiếng Anh"</h3>
+
+<ul>
+<li>NTU: Global Undergraduate Program in Semiconductors.</li>
+<li>Taipei Tech: International Bachelor Program of Semiconductor Manufacturing and Equipment.</li>
+<li>NCU: Division of International Advanced Semiconductor (Khoa Cơ khí).</li>
+<li>Feng Chia: các chương trình 2+2 liên kết với trường Úc, Mỹ (CNTT, kinh doanh, điện).</li>
+<li>Minh Truyền (Ming Chuan): Kinh doanh quốc tế, CNTT và quản lý, Du lịch, Báo chí…</li>
+<li>Đông Hải (Tunghai): Global Elite Program (Quản trị kinh doanh, Tài chính, Kinh doanh quốc tế).</li>
+<li>Đông Hoa (NDHU): Khoa học dữ liệu, CNTT (quốc tế), Kế toán và quản lý thông tin.</li>
+</ul>
+
+<p>Danh sách đầy đủ, link website và email liên hệ có trên cổng Study in Taiwan (có nút tải về file Excel).</p>
+
+[[fig:ntu-library|Thư viện chính Đại học Quốc gia Đài Loan (NTU) với kiến trúc gạch đỏ|NTU là một trong những trường có nhiều mục chương trình được gắn nhãn dạy trên 90% bằng tiếng Anh (35 mục, theo Study in Taiwan ngày 31/12/2026).]]
+
+<h2 id="yeu-cau-tieng-anh-visa-va">Yêu cầu tiếng Anh: visa và trường khác nhau</h2>
+
+<h3>Yêu cầu tối thiểu để xin visa</h3>
+
+<p>Hướng dẫn xin visa du học chính quy của <strong>Văn phòng Đài Bắc tại Hà Nội</strong> và <strong>tại TP.HCM</strong> đều ghi: nếu học chương trình <strong>đại học, thạc sĩ, tiến sĩ dạy bằng tiếng Anh</strong>, phải nộp một chứng chỉ quốc tế <strong>TOEFL, TOEIC hoặc IELTS</strong>, với mức tối thiểu:</p>
+
+<table>
+<thead><tr><th>Chứng chỉ</th><th>Mức tối thiểu cho visa</th></tr></thead>
+<tbody>
+<tr><td>IELTS</td><td>3.0</td></tr><tr><td>TOEFL iBT</td><td>26</td></tr><tr><td>TOEFL PBT</td><td>385</td></tr><tr><td>TOEIC</td><td>375</td></tr>
+</tbody>
+</table>
+
+<h3>Yêu cầu của trường thường cao hơn</h3>
+
+<p>Mức của visa là <strong>ngưỡng tối thiểu</strong>. Trường mới là nơi quyết định bạn có được nhận không:</p>
+
+<ul>
+<li><strong>NCKU</strong> (kỳ Fall 2027): chương trình dạy bằng tiếng Anh yêu cầu chứng chỉ tiếng Anh <strong>CEFR B1 trở lên</strong>. Chương trình dạy cả tiếng Trung và tiếng Anh yêu cầu <strong>TOCFL A2 và CEFR B1</strong>. Trường ghi rõ đây là yêu cầu chung, từng khoa có thể quy định riêng.</li>
+<li><strong>Taipei Tech</strong>: chương trình tiếng Anh yêu cầu IELTS hoặc TOEFL; một số khoa có yêu cầu bổ sung, phải xem cẩm nang tuyển sinh.</li>
+</ul>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nhận xét của chuyên gia:</strong> Đừng chuẩn bị IELTS 3.0 rồi nghĩ là đủ. Hãy xem yêu cầu cụ thể của khoa bạn nhắm tới. Học trọn chương trình bằng tiếng Anh với giáo trình chuyên ngành cần trình độ thực sự vững.</p></div>
+
+<h3>Nếu xin Học bổng Đài Loan (MOE)</h3>
+
+<p>Theo <strong>Quy định hướng dẫn Học bổng Đài Loan của Bộ Giáo dục</strong> (bản sửa đổi 10/2/2026):</p>
+
+<ul>
+<li>Người xin học chương trình <strong>dạy toàn bằng tiếng Anh</strong> phải nộp điểm TOEFL hoặc chứng chỉ tiếng Anh trình độ trung cấp được chính phủ nước sở tại công nhận.</li>
+<li>Chương trình đó phải nằm trong <strong>danh sách chương trình toàn tiếng Anh</strong> của Bộ Giáo dục. Nếu không có trong danh sách, phải có <strong>văn bản chính thức của trường</strong> (không phải của khoa) xác nhận chương trình dạy hoàn toàn bằng tiếng Anh.</li>
+<li>Học chương trình <strong>không hoàn toàn bằng tiếng Anh</strong> thì yêu cầu <strong>TOCFL Band B</strong> (trừ khi Văn phòng đại diện cho phép thay thế).</li>
+</ul>
+
+<p>Xem thêm <a href="hoc-bong-du-hoc-dai-loan.html">Tổng quan học bổng du học Đài Loan</a>.</p>
+
+<h2 id="hoc-bang-tieng-anh-co-can">Học bằng tiếng Anh có cần biết tiếng Trung không?</h2>
+
+<p>Về <strong>học tập</strong>: không bắt buộc với chương trình dạy toàn bằng tiếng Anh, theo các yêu cầu tuyển sinh nêu trên.</p>
+
+<p>Về <strong>cuộc sống</strong>: nên có. Đi chợ, khám bệnh, thuê nhà, làm thêm đều dễ hơn nhiều khi bạn nói được tiếng Trung cơ bản. Nếu sau này muốn <strong>ở lại Đài Loan làm việc</strong>, tiếng Trung là lợi thế lớn khi xin việc. Trước khi nhập học, hãy hỏi trường xem có lớp tiếng Trung dành cho sinh viên quốc tế không, học phí ra sao.</p>
+
+<h2 id="cach-kiem-tra-mot-chuong-trinh">Cách kiểm tra một chương trình có thật sự dạy bằng tiếng Anh</h2>
+
+<ol>
+<li><strong>Tra trên Study in Taiwan</strong>, lọc "Taught in English", ghi lại tên khoa và link.</li>
+<li><strong>Mở website của khoa</strong>: xem danh sách môn học, ngôn ngữ giảng dạy từng môn, điều kiện tốt nghiệp.</li>
+<li><strong>Đọc cẩm nang tuyển sinh</strong> (admission prospectus) năm 2027 của trường: yêu cầu ngoại ngữ, giấy tờ, hạn nộp.</li>
+<li><strong>Email khoa hoặc phòng quốc tế</strong> hỏi rõ: "Tất cả môn bắt buộc có dạy bằng tiếng Anh không? Luận văn có viết bằng tiếng Anh được không?"</li>
+<li><strong>Kiểm tra trường</strong> theo <a href="kiem-tra-truong-dai-hoc-dai-loan-truoc-khi-nop-ho-so.html">hướng dẫn kiểm tra trường trước khi nộp hồ sơ</a>.</li>
+</ol>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Study in Taiwan (Bộ Giáo dục Đài Loan) – Find a Program, dữ liệu lọc theo mức dạy bằng tiếng Anh, tải về ngày 31/12/2026 (studyintaiwan.org); Taiwan Scholarship Program – Scholarship Guidelines (danh sách chương trình toàn tiếng Anh cập nhật 8/5/2026) (taiwanscholarship.moe.gov.tw); Bộ Giáo dục Đài Loan – Operation Directions Governing the MOE Taiwan Scholarships (sửa đổi 10/2/2026) (edu.law.moe.gov.tw); NCKU – Trang nộp hồ sơ sinh viên quốc tế kỳ Fall 2027 (yêu cầu ngôn ngữ) (oia.ncku.edu.tw); Văn phòng Kinh tế và Văn hóa Đài Bắc tại Việt Nam (Hà Nội) – Hướng dẫn thủ tục xin visa du học chính quy (roc-taiwan.org); Văn phòng Kinh tế và Văn hóa Đài Bắc tại TP.HCM – Hướng dẫn xin visa du học chính quy (PDF) (roc-taiwan.org); Taipei Tech – Hướng dẫn tuyển sinh sinh viên quốc tế (oia.ntut.edu.tw). Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi nộp hồ sơ.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Có thể du học đại học Đài Loan bằng tiếng Anh ngay sau THPT không?", "Có, nhưng ít lựa chọn. Theo dữ liệu Study in Taiwan (31/12/2026), có khoảng 111 mục chương trình có bậc cử nhân được gắn nhãn dạy trên 90% bằng tiếng Anh, thuộc 29 trường."),
+  ("IELTS bao nhiêu thì xin được visa du học Đài Loan?", "Mức tối thiểu trong hướng dẫn của Văn phòng Đài Bắc tại Hà Nội và TP.HCM là IELTS 3.0 (hoặc TOEFL iBT 26, TOEIC 375). Tuy nhiên, trường thường yêu cầu cao hơn, ví dụ NCKU yêu cầu CEFR B1."),
+  ("Học bằng tiếng Anh có được xin Học bổng Đài Loan (MOE) không?", "Được, nếu chương trình nằm trong danh sách chương trình toàn tiếng Anh của Bộ Giáo dục hoặc có xác nhận chính thức của trường, và bạn nộp chứng chỉ tiếng Anh theo yêu cầu."),
+],
+},
 
 ]
 
