@@ -2675,6 +2675,323 @@ ARTICLES = [
 ],
 },
 
+# Bài mới (2027-01-02) – chuan-bi-hanh-ly-du-hoc-dai-loan
+{
+"slug": "chuan-bi-hanh-ly-du-hoc-dai-loan",
+"title": "Chuẩn bị hành lý du học Đài Loan: mang gì, không được mang gì, khai báo hải quan thế nào",
+"seo_title": "Hành lý du học Đài Loan: đồ cấm mang, mức miễn thuế",
+"description": "Hành lý du học Đài Loan: thịt heo, trái cây tươi, thuốc lá điện tử bị cấm; mức miễn thuế rượu, thuốc lá, tiền mặt cần khai báo và checklist đồ nên mang.",
+"category": "Kinh nghiệm",
+"cat": "kinh-nghiem",
+"date": "2027-01-02",
+"image": "airport",
+"image_alt": "Khu vực khởi hành nhà ga 2 sân bay quốc tế Đào Viên, cửa ngõ đầu tiên của nhiều du học sinh",
+"takeaways": [
+  "Không mang trái cây tươi, thịt heo và sản phẩm từ thịt heo (chả lụa, lạp xưởng, xúc xích, ruốc…), đất, cây có đất, côn trùng sống. Không khai báo kiểm dịch có thể bị phạt 10.000 – 1.000.000 Đài tệ.",
+  "Thuốc lá điện tử và các sản phẩm \"giống thuốc lá\" bị cấm nhập khẩu và cấm sử dụng tại Đài Loan; người sử dụng có thể bị phạt 2.000 – 10.000 Đài tệ.",
+  "Miễn thuế (quy định sửa đổi ngày 30/1/2026): 1,5 lít rượu (từ đủ 18 tuổi) và 200 điếu thuốc lá (từ đủ 20 tuổi).",
+  "Phải đi lối đỏ và khai báo nếu mang trên 100.000 Đài tệ tiền mặt, ngoại tệ trên 10.000 USD, bất kỳ thủy sản, sản phẩm động – thực vật nào, hoặc có hành lý gửi sau.",
+  "Nên mang: giấy tờ gốc (bản cứng + bản scan), thuốc cá nhân kèm đơn, ổ cắm chuyển đổi, quần áo cho cả mùa nóng ẩm lẫn mùa đông lạnh.",
+],
+"body": """
+<p class="lead">Mỗi năm, câu hỏi "mang gì sang Đài Loan" luôn nằm trong nhóm được hỏi nhiều nhất. Phần lớn rắc rối ở sân bay không phải vì quá cân. Rắc rối đến từ <strong>một gói lạp xưởng mẹ gửi theo</strong> hoặc <strong>một chiếc thuốc lá điện tử</strong> trong ba lô.</p>
+
+<p>Bài này dựa trên văn bản pháp luật chính thức của Đài Loan: quy định về hành lý của hành khách nhập cảnh (Bộ Tài chính), luật phòng chống dịch bệnh động vật, luật phòng chống tác hại thuốc lá và hướng dẫn của Cục Kiểm dịch Động thực vật (APHIA). Quy định về số cân hành lý thì do <strong>hãng bay</strong> quyết định, bạn kiểm tra trên vé của mình.</p>
+
+<h2 id="nhung-thu-khong-duoc-mang">1. Những thứ tuyệt đối không mang</h2>
+
+<p>Theo Cục Kiểm dịch Động thực vật Đài Loan (APHIA), hành khách (kể cả hành lý ký gửi) <strong>không được mang</strong>:</p>
+
+<table>
+<thead><tr><th>Nhóm</th><th>Ví dụ thường gặp với người Việt</th></tr></thead>
+<tbody>
+<tr><td>Trái cây tươi, quả tươi</td><td>Xoài, nhãn, vải, chôm chôm, cau tươi</td></tr>
+<tr><td>Đất, cây có dính đất</td><td>Chậu cây, củ giống còn đất</td></tr>
+<tr><td>Sinh vật gây hại, côn trùng sống</td><td>Bọ, sâu, mẫu vật sống</td></tr>
+<tr><td>Thực vật thuộc diện cấm từ vùng dịch</td><td>Một số loại cây giống, cành ghép</td></tr>
+<tr><td>Động vật, sản phẩm động vật bị cấm nhập</td><td><strong>Thịt heo và sản phẩm từ thịt heo</strong> từ nước có dịch tả heo châu Phi trong 3 năm gần nhất</td></tr>
+</tbody>
+</table>
+
+<p>Với người Việt, nhóm nguy hiểm nhất là <strong>thực phẩm từ thịt heo</strong>: chả lụa, giò, lạp xưởng, xúc xích, thịt kho đóng hộp, ruốc (chà bông), pate, mì gói có gói gia vị thịt. Cách an toàn nhất: <strong>coi mọi sản phẩm có thịt heo mang từ Việt Nam là hàng cấm</strong>.</p>
+
+<p><strong>Mức phạt:</strong> Điều 45-1 Luật phòng chống dịch bệnh động vật quy định hành khách không khai báo kiểm dịch theo quy định bị phạt <strong>từ 10.000 đến 1.000.000 Đài tệ</strong>. Mức cụ thể do cơ quan có thẩm quyền quyết định theo từng vụ.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Lời khuyên của chuyên gia:</strong> Đừng "liều" vì nghĩ chỉ một gói nhỏ. Hành lý được soi chiếu ở cửa khẩu. Một khoản phạt có thể bằng nhiều tháng sinh hoạt phí. Nếu gia đình muốn gửi đồ ăn, chọn đồ khô <strong>không có thịt</strong> và vẫn khai báo khi không chắc.</p></div>
+
+<h2 id="thuoc-la-dien-tu">2. Thuốc lá điện tử: cấm cả mang vào lẫn sử dụng</h2>
+
+<p>Luật phòng chống tác hại thuốc lá của Đài Loan (bản sửa đổi ngày 15/2/2023) có khái niệm "sản phẩm giống thuốc lá" (類菸品), bao gồm thiết bị điện tử mô phỏng hút thuốc. Điều 15 quy định:</p>
+
+<ul>
+<li><strong>Không ai được</strong> sản xuất, <strong>nhập khẩu</strong>, bán, cung cấp, trưng bày, quảng cáo sản phẩm giống thuốc lá và linh kiện của chúng.</li>
+<li><strong>Không ai được sử dụng</strong> sản phẩm giống thuốc lá.</li>
+</ul>
+
+<p>Người sử dụng có thể bị phạt <strong>2.000 – 10.000 Đài tệ</strong>. Vì vậy, <strong>để thuốc lá điện tử, vape, pod ở nhà</strong>.</p>
+
+<p>Thuốc lá thông thường vẫn được mang trong mức miễn thuế (xem mục 3), nhưng bạn phải từ đủ 20 tuổi.</p>
+
+<h2 id="muc-mien-thue-khi-nhap-canh">3. Mức miễn thuế khi nhập cảnh</h2>
+
+<p>Theo Điều 11 Quy định kiểm tra, miễn thuế hành lý của hành khách nhập cảnh (Bộ Tài chính, sửa đổi ngày 30/1/2026):</p>
+
+<table>
+<thead><tr><th>Hàng hóa</th><th>Mức miễn thuế</th><th>Điều kiện</th></tr></thead>
+<tbody>
+<tr><td>Rượu</td><td><strong>1,5 lít</strong> (không giới hạn số chai)</td><td>Từ đủ 18 tuổi</td></tr>
+<tr><td>Thuốc lá</td><td><strong>200 điếu</strong>, hoặc 25 điếu xì gà, hoặc 1 pound thuốc sợi (hoặc 200 điếu sản phẩm thuốc lá chỉ định đã được Bộ Y tế duyệt)</td><td>Từ đủ 20 tuổi</td></tr>
+<tr><td>Đồ dùng cá nhân đã qua sử dụng</td><td>Mỗi món/bộ có trị giá tính thuế <strong>≤ 10.000 Đài tệ</strong></td><td>Là đồ của bạn, đã dùng, số lượng hợp lý</td></tr>
+<tr><td>Hàng hóa cá nhân khác (ngoài rượu, thuốc lá, hàng cấm)</td><td>Tổng trị giá <strong>≤ 35.000 Đài tệ</strong></td><td>Không có dấu hiệu buôn bán</td></tr>
+</tbody>
+</table>
+
+<p>Đồ của sinh viên thường là quần áo, sách vở, laptop, điện thoại đang dùng. Những thứ này thường nằm trong diện miễn thuế vì là đồ cá nhân đã qua sử dụng.</p>
+
+<p>Điều 15 của quy định này còn cho phép <strong>người sang Đài Loan cư trú từ 1 năm trở lên</strong> được hải quan xem xét <strong>nới mức số lượng, giá trị</strong> khi xuất trình giấy tờ liên quan, tối đa thêm một nửa. Du học sinh hệ đại học, thạc sĩ có thể thuộc nhóm này. Nếu bạn mang nhiều đồ mới (ví dụ máy tính mới mua), hãy mang theo giấy báo nhập học và hỏi nhân viên hải quan ở lối đỏ.</p>
+
+<h2 id="khi-nao-phai-di-loi-do">4. Khi nào phải đi lối đỏ và khai báo?</h2>
+
+<p>Sân bay Đài Loan có <strong>lối xanh</strong> (không có gì phải khai) và <strong>lối đỏ</strong> (phải khai báo). Theo Điều 7 của quy định trên, bạn <strong>phải điền tờ khai hải quan và đi lối đỏ</strong> nếu có một trong các trường hợp:</p>
+
+<ol>
+<li>Rượu, thuốc lá hoặc hàng hóa <strong>vượt mức miễn thuế</strong>.</li>
+<li>Ngoại tệ tiền mặt (kể cả tiền Hồng Kông, Macao) <strong>trên 10.000 USD</strong> hoặc tương đương.</li>
+<li>Séc du lịch, séc, hối phiếu, giấy tờ có giá vô danh <strong>trên 10.000 USD</strong>.</li>
+<li>Tiền Đài tệ <strong>trên 100.000 Đài tệ</strong>.</li>
+<li>Vàng trị giá <strong>trên 20.000 USD</strong>.</li>
+<li>Nhân dân tệ <strong>trên 20.000 tệ</strong> (phần vượt phải gửi lại hải quan, khi xuất cảnh được mang ra).</li>
+<li><strong>Bất kỳ thủy sản, sản phẩm động vật, thực vật nào.</strong></li>
+<li>Có <strong>hành lý gửi sau</strong> (không đi cùng chuyến bay).</li>
+<li>Kim cương, đá quý, bạch kim vượt mục đích cá nhân, tổng trị giá trên 500.000 Đài tệ.</li>
+</ol>
+
+<p>Điểm 7 rất quan trọng: chỉ cần mang <strong>một túi trà, hạt khô, cá khô</strong> mà không chắc có được phép không, hãy đi lối đỏ để hỏi. Quy định ghi rõ: nếu phân vân có được đi lối xanh không, <strong>hãy đi lối đỏ</strong>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Mang tiền thế nào cho an toàn?</strong> Đa số chi phí năm đầu (học phí, ký túc xá) nên chuyển khoản hoặc nộp theo hướng dẫn của trường. Chỉ mang tiền mặt đủ cho 1–2 tháng đầu. Nếu vượt ngưỡng ở trên, cứ khai báo; khai báo không có nghĩa là bị đánh thuế. Ước tính chi phí năm đầu trong bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a>.</p></div>
+
+<h2 id="hanh-ly-gui-sau">5. Hành lý gửi sau (không đi cùng chuyến bay)</h2>
+
+<p>Nếu gửi đồ sang sau, Điều 8 của quy định cho phép hành lý không đi cùng chuyến bay được nhập <strong>trước khi bạn nhập cảnh hoặc trong vòng 6 tháng</strong> kể từ ngày nhập cảnh. Bạn phải:</p>
+
+<ul>
+<li><strong>Ghi rõ số kiện và món chính</strong> trên tờ khai hải quan <strong>ngay khi nhập cảnh</strong>.</li>
+<li>Làm thủ tục khai báo trong <strong>15 ngày</strong> kể từ ngày sau khi phương tiện chở hàng đến.</li>
+</ul>
+
+<p>Nếu không ghi trên tờ khai lúc nhập cảnh, kiện hàng có thể bị xử lý như <strong>hàng nhập khẩu thông thường</strong>, không được hưởng miễn thuế.</p>
+
+<h2 id="thuoc-ca-nhan">6. Thuốc cá nhân</h2>
+
+<p>Quy định có bảng phụ lục giới hạn số lượng <strong>thuốc tự dùng</strong> hành khách được mang. Lời khuyên thực tế:</p>
+
+<ul>
+<li>Chỉ mang lượng thuốc <strong>đủ dùng</strong> cho bản thân, để trong <strong>hộp gốc</strong> có nhãn.</li>
+<li>Thuốc kê đơn (bệnh mãn tính, dị ứng…): mang <strong>đơn thuốc hoặc giấy của bác sĩ</strong>, tốt nhất có bản tiếng Anh.</li>
+<li>Không mang thuốc không rõ nguồn gốc, thuốc đông y có thành phần động vật.</li>
+</ul>
+
+<p>Sau khi có <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">thẻ cư trú ARC</a> và bảo hiểm y tế, bạn khám và mua thuốc ở Đài Loan khá thuận tiện, không cần mang quá nhiều.</p>
+
+<h2 id="checklist-do-nen-mang">7. Checklist đồ nên mang</h2>
+
+<p><strong>Giấy tờ (để trong hành lý xách tay):</strong></p>
+
+<ul>
+<li>Hộ chiếu (còn hạn dài), visa.</li>
+<li>Giấy báo nhập học, giấy tờ học bổng (nếu có).</li>
+<li>Bằng tốt nghiệp, học bạ/bảng điểm đã hợp pháp hóa (bản gốc + bản sao).</li>
+<li>Giấy khám sức khỏe đã dùng khi xin visa (xem <a href="ho-so-xin-visa-du-hoc-dai-loan.html">hồ sơ xin visa du học</a>).</li>
+<li>Ảnh thẻ nền trắng (dùng làm thẻ cư trú, thẻ sinh viên…).</li>
+<li>Bản scan tất cả giấy tờ lưu trên điện thoại và email.</li>
+</ul>
+
+<p><strong>Đồ dùng:</strong></p>
+
+<ul>
+<li>Laptop, sạc, <strong>ổ cắm chuyển đổi</strong>. Kiểm tra trước điện áp và loại ổ cắm ở Đài Loan, xem cục sạc có ghi dải điện áp rộng (ví dụ 100–240V) không.</li>
+<li>Quần áo cho mùa hè nóng ẩm và <strong>áo ấm cho mùa đông</strong> (miền Bắc Đài Loan mùa đông ẩm lạnh).</li>
+<li>Áo mưa, ô gấp nhỏ.</li>
+<li>Một ít đồ ăn khô <strong>không có thịt</strong> cho tuần đầu (nhớ khai báo nếu là sản phẩm thực vật).</li>
+</ul>
+
+<p><strong>Không cần mang nhiều:</strong> chăn gối, nồi niêu, đồ dùng nhà tắm. Ở Đài Loan mua dễ. Nên đọc trước nội quy <a href="ky-tuc-xa-dai-hoc-dai-loan.html">ký túc xá</a> xem được dùng thiết bị điện nào trong phòng rồi mới mua. Những việc cần làm sau khi đến nơi có trong bài <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Cuộc sống du học sinh tại Đài Loan</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Bộ Tài chính Đài Loan – Quy định kiểm tra, miễn thuế hành lý của hành khách nhập cảnh (入境旅客攜帶行李物品報驗稅放辦法), sửa đổi 30/1/2026, Điều 7, 8, 11, 15 (law.moj.gov.tw); Luật phòng chống dịch bệnh động vật (動物傳染病防治條例), Điều 45-1 (law.moj.gov.tw); Luật phòng chống tác hại thuốc lá (菸害防制法), sửa đổi 15/2/2023, Điều 15 và điều khoản xử phạt (law.moj.gov.tw); Cục Kiểm dịch Động thực vật (APHIA), Bộ Nông nghiệp – Chuyên mục hành khách nhập cảnh (aphia.gov.tw). Đối chiếu ngày 2/1/2027. Thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức trước khi bay.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Mang mì gói Việt Nam sang Đài Loan được không?", "Mì chay (gói gia vị không có thịt) thường không thuộc nhóm bị cấm, vì quy định cấm nhắm vào sản phẩm từ thịt heo. Nhưng nhiều loại mì có gói thịt sấy hoặc gia vị chiết xuất từ thịt. Đọc kỹ thành phần; nếu có thịt heo thì để lại. Nếu không chắc, đi lối đỏ và hỏi."),
+  ("Bị phát hiện mang lạp xưởng mà chưa khai thì sao?", "Hàng sẽ bị xử lý và bạn có thể bị phạt theo Điều 45-1 Luật phòng chống dịch bệnh động vật, khung từ 10.000 đến 1.000.000 Đài tệ. Mức cụ thể do cơ quan có thẩm quyền quyết định."),
+  ("Mang bao nhiêu tiền mặt thì phải khai báo?", "Trên 100.000 Đài tệ, hoặc ngoại tệ (kể cả USD, VND quy đổi) trên 10.000 USD. Khai báo là bắt buộc, không có nghĩa là bị đánh thuế."),
+  ("Dưới 18 tuổi có được mang rượu làm quà không?", "Không được hưởng miễn thuế rượu. Mức miễn thuế 1,5 lít chỉ áp dụng cho hành khách từ đủ 18 tuổi."),
+],
+},
+# Bài mới (2027-01-02) – thue-nha-o-dai-loan-cho-du-hoc-sinh
+{
+"slug": "thue-nha-o-dai-loan-cho-du-hoc-sinh",
+"title": "Thuê nhà ở Đài Loan cho du học sinh: tiền cọc, hợp đồng, quyền lợi theo luật và những bẫy cần tránh",
+"seo_title": "Thuê nhà ở Đài Loan cho du học sinh: cọc, hợp đồng, lưu ý",
+"description": "Thuê nhà ở Đài Loan: luật giới hạn tiền cọc tối đa 2 tháng tiền thuê, trách nhiệm sửa chữa, cho thuê lại, chấm dứt hợp đồng sớm, báo đổi địa chỉ trong 30 ngày.",
+"category": "Cuộc sống",
+"cat": "cuoc-song",
+"date": "2027-01-02",
+"image": "taipei-city",
+"image_alt": "Toàn cảnh các khu dân cư ở Đài Bắc, nơi nhiều du học sinh thuê phòng ngoài ký túc xá",
+"takeaways": [
+  "Luật Phát triển và quản lý thị trường nhà ở cho thuê của Đài Loan quy định tiền cọc không được vượt quá tổng tiền thuê 2 tháng.",
+  "Chủ nhà phải giao nhà ở được và giữ nhà ở được trong suốt thời gian thuê; trước khi ký phải nói rõ hạng mục nào do chủ nhà sửa và cách liên lạc khi cần sửa.",
+  "Cho thuê lại (sang phòng cho người khác) chỉ hợp pháp khi có đồng ý bằng văn bản của chủ nhà.",
+  "Đổi chỗ ở phải đăng ký thay đổi với Sở Di dân trong 30 ngày; không làm có thể bị phạt 2.000 – 10.000 Đài tệ.",
+  "Luật này không áp dụng cho hợp đồng thuê dưới 30 ngày hay chỗ ở du lịch, nghỉ dưỡng.",
+],
+"body": """
+<p class="lead">Năm đầu, nhiều du học sinh ở <a href="ky-tuc-xa-dai-hoc-dai-loan.html">ký túc xá</a>. Từ năm hai, hoặc khi trường không đủ chỗ, bạn sẽ phải ra ngoài thuê. Đây là lúc dễ gặp rắc rối nhất: mất cọc, chủ nhà không sửa đồ hỏng, bị "đuổi" giữa chừng, hoặc thuê lại phòng của người khác mà không biết là trái phép.</p>
+
+<p>Bài này dựa trên <strong>Luật Phát triển và quản lý thị trường nhà ở cho thuê</strong> (租賃住宅市場發展及管理條例, bản sửa đổi ngày 8/2/2023) và <strong>hướng dẫn cư trú của Sở Di dân</strong> dành cho sinh viên quốc tế (bản ngày 6/5/2026). Đây là hai văn bản chính thức áp dụng trực tiếp cho bạn.</p>
+
+<h2 id="luat-ap-dung-khi-nao">Luật áp dụng khi nào?</h2>
+
+<p>Điều 4 của luật nêu các trường hợp <strong>không áp dụng</strong>:</p>
+
+<ol>
+<li>Nhà cho thuê với mục đích <strong>nghỉ dưỡng, du lịch</strong>.</li>
+<li>Nhà do <strong>chính quyền</strong> hoặc pháp nhân, cơ quan chuyên trách do chính quyền lập ra quản lý.</li>
+<li>Nhà do <strong>hợp tác xã</strong> quản lý.</li>
+<li>Thời gian thuê <strong>dưới 30 ngày</strong>.</li>
+</ol>
+
+<p>Như vậy, khi bạn thuê phòng trọ, căn hộ từ chủ nhà tư nhân <strong>từ 30 ngày trở lên</strong>, luật này bảo vệ bạn. Ngoài ra, Điều 5 coi quan hệ giữa chủ nhà và người thuê là <strong>quan hệ tiêu dùng</strong>, áp dụng các quy định liên quan của Luật Bảo vệ người tiêu dùng.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Lời khuyên:</strong> Thuê homestay hay căn hộ qua ứng dụng du lịch vài tuần lúc mới sang thì được. Nhưng ở lâu dài, hãy ký <strong>hợp đồng thuê nhà ở</strong> đàng hoàng, thời hạn từ 30 ngày trở lên.</p></div>
+
+<h2 id="tien-coc-toi-da-2-thang">Tiền cọc: tối đa 2 tháng tiền thuê</h2>
+
+<p>Điều 7 quy định rất rõ:</p>
+
+<ul>
+<li><strong>Tiền cọc không được vượt quá tổng tiền thuê 2 tháng.</strong></li>
+<li>Khi hợp đồng kết thúc, bạn <strong>trả nhà</strong> và <strong>thanh toán các khoản nợ phát sinh từ hợp đồng</strong> (tiền thuê còn thiếu, tiền điện nước…), chủ nhà phải <strong>hoàn cọc</strong>, hoặc hoàn phần còn lại sau khi trừ nợ.</li>
+</ul>
+
+<p>Ví dụ: tiền thuê 8.000 Đài tệ/tháng thì tiền cọc <strong>tối đa 16.000 Đài tệ</strong>. Nếu chủ nhà đòi cọc 3 tháng, yêu cầu đó vượt quy định của luật.</p>
+
+<p>Điều 6 cho phép <strong>tiền thuê do hai bên tự thỏa thuận</strong>; luật không đặt giá trần tiền thuê. Muốn ước tính ngân sách sống, hãy dùng <a href="../tinh-chi-phi.html">công cụ tính chi phí</a> và đọc bài <a href="chi-phi-du-hoc-dai-loan.html">Chi phí du học Đài Loan</a>.</p>
+
+<h2 id="sua-chua-ai-chiu-trach-nhiem">Sửa chữa: ai chịu trách nhiệm?</h2>
+
+<p>Theo Điều 8:</p>
+
+<ul>
+<li>Chủ nhà phải <strong>giao nhà phù hợp để ở</strong> theo thỏa thuận và <strong>giữ cho nhà phù hợp để ở</strong> trong suốt thời gian thuê.</li>
+<li><strong>Trước khi ký hợp đồng</strong>, chủ nhà phải <strong>giải thích các hạng mục, phạm vi do chủ nhà sửa chữa</strong> và <strong>cách liên lạc</strong> khi cần sửa.</li>
+<li>Nếu hạng mục thuộc trách nhiệm chủ nhà, bạn đã đặt một thời hạn hợp lý mà chủ nhà <strong>không sửa</strong>, bạn được <strong>tự sửa rồi yêu cầu chủ nhà hoàn tiền</strong>, hoặc <strong>trừ vào tiền thuê</strong>.</li>
+<li>Chủ nhà vào làm những việc cần thiết để sửa nhà, bạn <strong>không được từ chối</strong>.</li>
+</ul>
+
+<p><strong>Việc nên làm:</strong> Ghi rõ trong hợp đồng hạng mục nào chủ nhà sửa (máy lạnh, bình nóng lạnh, máy giặt, ống nước…). Khi báo hỏng, hãy nhắn tin hoặc email để có bằng chứng, kèm ảnh và thời hạn đề nghị sửa.</p>
+
+<h2 id="cho-thue-lai">Cho thuê lại: bẫy phổ biến với sinh viên</h2>
+
+<p>Sinh viên hay "sang lại" phòng cho nhau khi về nước hoặc tốt nghiệp. Điều 9 quy định:</p>
+
+<ul>
+<li>Người thuê muốn <strong>cho thuê lại một phần hay toàn bộ</strong> phải có <strong>đồng ý bằng văn bản</strong> của chủ nhà.</li>
+<li>Khi ký hợp đồng thuê lại, người cho thuê lại phải <strong>đưa cho bạn văn bản đồng ý đó</strong>, và ghi rõ trong hợp đồng phạm vi, thời hạn thuê của họ với chủ nhà, cùng các lý do có thể chấm dứt hợp đồng.</li>
+<li>Người cho thuê lại phải <strong>báo chủ nhà bằng văn bản trong 30 ngày</strong> sau khi ký hợp đồng thuê lại.</li>
+</ul>
+
+<p>Điều 10 còn cho phép chủ nhà <strong>chấm dứt hợp đồng sớm mà không phải bồi thường</strong> nếu người thuê cho thuê lại khi chưa có đồng ý bằng văn bản. Nói cách khác: nếu bạn thuê lại "chui", <strong>chính bạn</strong> có nguy cơ phải dọn đi.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Chuyên gia khuyên:</strong> Khi thuê lại phòng của bạn bè, hãy <strong>xin xem văn bản đồng ý của chủ nhà</strong>. Không có văn bản này, đừng đặt cọc.</p></div>
+
+<h2 id="cham-dut-hop-dong-som">Chấm dứt hợp đồng sớm</h2>
+
+<h3>Chủ nhà được chấm dứt sớm, người thuê không được đòi bồi thường (Điều 10) khi:</h3>
+
+<ol>
+<li>Người thuê <strong>làm hư hỏng nhà hoặc thiết bị</strong> mà không sửa hoặc bồi thường tương xứng.</li>
+<li>Người thuê <strong>chậm trả tiền thuê, phí đủ 2 tháng</strong>, đã bị nhắc trong thời hạn hợp lý mà vẫn không trả.</li>
+<li>Người thuê <strong>cho thuê lại</strong> khi chưa có đồng ý bằng văn bản.</li>
+<li>Chủ nhà cần lấy lại nhà để <strong>xây dựng lại</strong>.</li>
+<li>Các trường hợp khác theo luật.</li>
+</ol>
+
+<p>Chủ nhà phải <strong>báo bằng văn bản kèm bằng chứng</strong>: trước <strong>30 ngày</strong> (trường hợp 1–3 và 5), hoặc trước <strong>3 tháng</strong> (trường hợp xây lại).</p>
+
+<h3>Người thuê được chấm dứt sớm, chủ nhà không được đòi bồi thường (Điều 11) khi:</h3>
+
+<ol>
+<li>Bạn <strong>bệnh tật, tai nạn</strong>, cần điều trị, nghỉ dưỡng dài ngày.</li>
+<li>Nhà <strong>không ở được</strong>, cần sửa, bạn đã nhắc trong thời hạn hợp lý mà chủ nhà không sửa.</li>
+<li>Một phần nhà bị hư hỏng không do lỗi của bạn, phần còn lại khó ở tiếp.</li>
+<li>Bên thứ ba tranh chấp quyền đối với căn nhà khiến bạn không thể ở.</li>
+</ol>
+
+<p>Bạn phải <strong>báo bằng văn bản kèm bằng chứng trước 30 ngày</strong>.</p>
+
+<p>Ngoài các trường hợp trên, việc trả nhà trước hạn (ví dụ bạn chuyển trường, về nước sớm) sẽ theo <strong>điều khoản trong hợp đồng</strong>. Hãy đọc kỹ điều khoản "chấm dứt trước hạn" và mức phạt trước khi ký.</p>
+
+<h2 id="tra-nha-va-lay-lai-coc">Trả nhà và lấy lại cọc</h2>
+
+<p>Điều 12 quy định khi kết thúc hợp đồng, <strong>hai bên cùng kiểm tra, bàn giao</strong> hiện trạng nhà và thiết bị. Nếu một bên không đến, bên kia đã nhắc trong thời hạn hợp lý mà vẫn không đến, thì <strong>coi như đã bàn giao xong</strong>.</p>
+
+<p>Đồ bạn để lại sau bàn giao, nếu chủ nhà đã nhắc trong thời hạn hợp lý mà bạn không lấy, sẽ <strong>bị coi là bỏ</strong> (trừ khi hai bên có thỏa thuận khác). Chi phí xử lý có thể <strong>bị trừ vào cọc</strong>, thiếu thì chủ nhà được yêu cầu bạn trả thêm.</p>
+
+<p><strong>Mẹo để lấy đủ cọc:</strong></p>
+
+<ul>
+<li>Ngày nhận nhà: <strong>chụp ảnh, quay video</strong> toàn bộ phòng, ghi lại vết hỏng có sẵn, gửi cho chủ nhà qua tin nhắn.</li>
+<li>Giữ <strong>biên lai</strong> hoặc lịch sử chuyển khoản tiền thuê, tiền điện nước.</li>
+<li>Ngày trả nhà: hẹn chủ nhà <strong>cùng kiểm tra</strong>, chụp ảnh lại, dọn sạch, mang hết đồ đi.</li>
+</ul>
+
+<h2 id="doi-dia-chi-voi-so-di-dan">Đừng quên: đổi địa chỉ với Sở Di dân trong 30 ngày</h2>
+
+<p>Đây là điểm nhiều du học sinh bỏ sót. Theo hướng dẫn của Sở Di dân Đài Loan (bản 6/5/2026) cho sinh viên quốc tế:</p>
+
+<ul>
+<li>Khi <strong>thay đổi địa chỉ cư trú</strong>, bạn phải chuẩn bị giấy tờ và <strong>đăng ký thay đổi trong 30 ngày</strong> kể từ ngày hôm sau ngày chuyển.</li>
+<li>Không đăng ký thay đổi theo quy định có thể bị <strong>phạt 2.000 – 10.000 Đài tệ</strong>.</li>
+<li>Khi xin hoặc gia hạn cư trú, hồ sơ cũng cần <strong>giấy tờ chứng minh địa chỉ cư trú</strong> tại Đài Loan.</li>
+</ul>
+
+<p>Vì vậy, <strong>hợp đồng thuê nhà có tên bạn</strong> rất quan trọng: đó là giấy tờ chứng minh địa chỉ. Thuê "miệng" không hợp đồng, bạn sẽ gặp khó khi làm thủ tục <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">thẻ cư trú ARC</a>.</p>
+
+[[fig:kaohsiung|Sông Ái Hà (Love River) ở trung tâm thành phố Cao Hùng|Ngoài Đài Bắc, nhiều du học sinh thuê nhà ở Cao Hùng, Đài Trung, Đài Nam. Dù ở đâu, luật nhà ở cho thuê và nghĩa vụ báo đổi địa chỉ đều giống nhau.]]
+
+<h2 id="checklist-truoc-khi-ky">Checklist trước khi ký hợp đồng</h2>
+
+<table>
+<thead><tr><th>Hạng mục</th><th>Cần kiểm tra</th></tr></thead>
+<tbody>
+<tr><td>Người cho thuê</td><td>Là chủ nhà thật? Nếu là người thuê trước, có văn bản đồng ý cho thuê lại không?</td></tr>
+<tr><td>Thời hạn</td><td>Từ 30 ngày trở lên; ngày bắt đầu, kết thúc rõ ràng</td></tr>
+<tr><td>Tiền thuê</td><td>Gồm những gì (phí quản lý, internet, nước…)? Trả ngày nào, bằng cách nào?</td></tr>
+<tr><td>Tiền cọc</td><td>Không quá 2 tháng tiền thuê; điều kiện hoàn cọc</td></tr>
+<tr><td>Điện</td><td>Tính theo đồng hồ riêng hay giá chủ nhà tự đặt?</td></tr>
+<tr><td>Sửa chữa</td><td>Danh sách hạng mục chủ nhà chịu trách nhiệm, số liên lạc</td></tr>
+<tr><td>Chấm dứt sớm</td><td>Mức phạt nếu bạn trả nhà trước hạn</td></tr>
+<tr><td>Địa chỉ</td><td>Dùng được để đăng ký cư trú với Sở Di dân không?</td></tr>
+<tr><td>Nội quy</td><td>Được nấu ăn, nuôi thú, có khách ở lại không?</td></tr>
+</tbody>
+</table>
+
+<p>Nếu tiếng Trung chưa tốt, hãy nhờ <strong>phòng hợp tác quốc tế của trường</strong> hoặc bạn bè người Đài Loan đọc giúp hợp đồng trước khi ký. Hỏi trường xem có kênh hỗ trợ tìm nhà cho sinh viên không trước khi tìm trên mạng. Các mẹo sinh hoạt khác có trong bài <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Cuộc sống du học sinh tại Đài Loan</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Nguồn chính thức:</strong> Bộ Tư pháp Đài Loan – Cơ sở dữ liệu pháp luật: Luật Phát triển và quản lý thị trường nhà ở cho thuê (租賃住宅市場發展及管理條例), sửa đổi 8/2/2023, Điều 4–12 (law.moj.gov.tw); Sở Di dân Đài Loan – Hướng dẫn nộp hồ sơ online xin cư trú, gia hạn cư trú và đăng ký thay đổi cho sinh viên quốc tế, sinh viên Hoa kiều (bản 6/5/2026) (immigration.gov.tw). Đối chiếu ngày 2/1/2027. Bài viết mang tính thông tin, không thay thế tư vấn pháp lý; thông tin có thể thay đổi – hãy kiểm tra lại trên trang chính thức.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Chủ nhà đòi cọc 3 tháng có đúng luật không?", "Không. Điều 7 Luật nhà ở cho thuê giới hạn tiền cọc tối đa bằng tổng tiền thuê 2 tháng (áp dụng với hợp đồng thuê nhà ở từ 30 ngày trở lên, không phải chỗ ở du lịch)."),
+  ("Máy lạnh hỏng mà chủ nhà không sửa thì làm gì?", "Nếu hạng mục này do chủ nhà chịu trách nhiệm, hãy báo bằng văn bản và đặt một thời hạn hợp lý. Quá hạn mà chủ nhà không sửa, Điều 8 cho phép bạn tự sửa rồi yêu cầu hoàn tiền hoặc trừ vào tiền thuê. Giữ hóa đơn sửa chữa."),
+  ("Chuyển nhà có phải báo Sở Di dân không?", "Có. Phải đăng ký thay đổi địa chỉ trong 30 ngày kể từ ngày hôm sau ngày chuyển; không làm có thể bị phạt 2.000 – 10.000 Đài tệ."),
+  ("Thuê lại phòng của bạn cùng lớp có sao không?", "Chỉ hợp pháp khi chủ nhà đồng ý bằng văn bản. Nếu không, chủ nhà có quyền chấm dứt hợp đồng sớm và bạn có thể phải dọn đi."),
+],
+},
+
 ]
 
 # ---------------------------------------------------------------------------

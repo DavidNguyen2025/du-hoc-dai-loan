@@ -2627,4 +2627,319 @@ ARTICLES = [
 ],
 },
 
+{
+"slug": "chuan-bi-hanh-ly-du-hoc-dai-loan",
+"title": "Packing for study in Taiwan: what to bring, what is banned and how customs declaration works",
+"seo_title": "Packing for Taiwan as a student: banned items & duty-free limits",
+"description": "Packing for study in Taiwan: pork products, fresh fruit and e-cigarettes are banned; duty-free limits for alcohol and tobacco, cash you must declare, and a checklist.",
+"category": "Tips",
+"cat": "kinh-nghiem",
+"date": "2027-01-02",
+"image": "airport",
+"image_alt": "Departure area of Terminal 2 at Taoyuan International Airport, the first gateway for many international students",
+"takeaways": [
+  "Do not bring fresh fruit, pork or pork products (pork rolls, Chinese-style sausage, ham, meat floss…), soil, plants with soil or live insects. Failing to declare for quarantine can be fined NT$10,000 – 1,000,000.",
+  "E-cigarettes and other \"imitation tobacco products\" are banned from import and from use in Taiwan; users can be fined NT$2,000 – 10,000.",
+  "Duty-free allowance (rules amended 30 January 2026): 1.5 litres of alcohol (aged 18 and over) and 200 cigarettes (aged 20 and over).",
+  "You must use the red channel and declare if you carry more than NT$100,000 in cash, foreign currency over US$10,000, any aquatic, animal or plant products, or have unaccompanied baggage.",
+  "Do bring: original documents (paper + scans), personal medicine with a prescription, a plug adapter, and clothes for both the hot humid summer and the cold winter.",
+],
+"body": """
+<p class="lead">"What should I pack for Taiwan?" is one of the most common questions every year. Most trouble at the airport is not about excess weight. It comes from <strong>a pack of sausage your mother slipped in</strong> or <strong>an e-cigarette</strong> in your backpack.</p>
+
+<p>This article is based on Taiwan's official legal texts: the rules on baggage of inbound passengers (Ministry of Finance), the Statute for Prevention and Control of Infectious Animal Diseases, the Tobacco Hazards Prevention Act, and guidance from the Animal and Plant Health Inspection Agency (APHIA). Baggage weight limits are set by your <strong>airline</strong>, so check your ticket.</p>
+
+<h2 id="nhung-thu-khong-duoc-mang">1. Things you must never bring</h2>
+
+<p>According to Taiwan's Animal and Plant Health Inspection Agency (APHIA), passengers (including checked baggage) <strong>may not bring</strong>:</p>
+
+<table>
+<thead><tr><th>Group</th><th>Common examples for Vietnamese students</th></tr></thead>
+<tbody>
+<tr><td>Fresh fruit</td><td>Mango, longan, lychee, rambutan, fresh betel nut</td></tr>
+<tr><td>Soil, plants with soil attached</td><td>Potted plants, bulbs or tubers with soil</td></tr>
+<tr><td>Pests, live insects</td><td>Beetles, worms, live specimens</td></tr>
+<tr><td>Prohibited host plants from quarantine areas</td><td>Some seedlings, grafting cuttings</td></tr>
+<tr><td>Prohibited animals and animal products</td><td><strong>Pork and pork products</strong> from countries with African swine fever in the past 3 years</td></tr>
+</tbody>
+</table>
+
+<p>For Vietnamese travellers, the riskiest group is <strong>pork-based food</strong>: pork rolls, ham, Chinese-style sausage, hot dogs, canned braised pork, meat floss, pate, and instant noodles with meat seasoning packets. The safest approach: <strong>treat every pork product from Vietnam as prohibited</strong>.</p>
+
+<p><strong>Penalty:</strong> Article 45-1 of the Statute for Prevention and Control of Infectious Animal Diseases states that passengers who fail to apply for quarantine as required are fined <strong>NT$10,000 to 1,000,000</strong>. The actual amount is decided case by case by the competent authority.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Expert advice:</strong> Don't take the risk thinking it's just one small pack. Baggage is screened at the border. One fine can equal several months of living costs. If your family wants to send food, choose dry food <strong>without meat</strong> and still declare it when in doubt.</p></div>
+
+<h2 id="thuoc-la-dien-tu">2. E-cigarettes: banned to bring in and to use</h2>
+
+<p>Taiwan's Tobacco Hazards Prevention Act (amended 15 February 2023) defines "imitation tobacco products" (類菸品), which include electronic devices that simulate smoking. Article 15 states:</p>
+
+<ul>
+<li><strong>No one may</strong> manufacture, <strong>import</strong>, sell, supply, display or advertise imitation tobacco products or their components.</li>
+<li><strong>No one may use</strong> imitation tobacco products.</li>
+</ul>
+
+<p>Users can be fined <strong>NT$2,000 – 10,000</strong>. So <strong>leave e-cigarettes, vapes and pods at home</strong>.</p>
+
+<p>Regular cigarettes are still allowed within the duty-free limit (see section 3), but you must be at least 20.</p>
+
+<h2 id="muc-mien-thue-khi-nhap-canh">3. Duty-free allowances on arrival</h2>
+
+<p>Under Article 11 of the Regulations Governing Inspection and Taxation of Baggage of Inbound Passengers (Ministry of Finance, amended 30 January 2026):</p>
+
+<table>
+<thead><tr><th>Item</th><th>Duty-free allowance</th><th>Condition</th></tr></thead>
+<tbody>
+<tr><td>Alcohol</td><td><strong>1.5 litres</strong> (any number of bottles)</td><td>Aged 18 or over</td></tr>
+<tr><td>Tobacco</td><td><strong>200 cigarettes</strong>, or 25 cigars, or 1 pound of tobacco (or 200 sticks of designated tobacco products approved by the Ministry of Health)</td><td>Aged 20 or over</td></tr>
+<tr><td>Used personal belongings</td><td>Each item/set with a dutiable value of <strong>≤ NT$10,000</strong></td><td>Yours, already used, reasonable quantity</td></tr>
+<tr><td>Other personal goods (excluding alcohol, tobacco, controlled items)</td><td>Total value <strong>≤ NT$35,000</strong></td><td>No sign of trading for profit</td></tr>
+</tbody>
+</table>
+
+<p>Students usually carry clothes, books, and the laptop and phone they already use. These normally fall under the duty-free rule for used personal belongings.</p>
+
+<p>Article 15 of the same rules also lets customs <strong>relax the quantity and value limits</strong> (by up to one half) for <strong>passengers coming to reside in Taiwan for 1 year or more</strong>, on presentation of supporting documents. Degree students may qualify. If you carry many new items (for example a newly bought computer), bring your admission letter and ask the customs officer at the red channel.</p>
+
+<h2 id="khi-nao-phai-di-loi-do">4. When must you use the red channel and declare?</h2>
+
+<p>Taiwan's airports have a <strong>green channel</strong> (nothing to declare) and a <strong>red channel</strong> (goods to declare). Under Article 7 of the rules above, you <strong>must fill in a customs declaration and use the red channel</strong> if any of the following applies:</p>
+
+<ol>
+<li>Alcohol, tobacco or other goods <strong>above the duty-free allowance</strong>.</li>
+<li>Foreign currency in cash (including Hong Kong and Macao currency) <strong>over US$10,000</strong> or equivalent.</li>
+<li>Bearer traveller's cheques, cheques, promissory notes, drafts or other bearer securities <strong>over US$10,000</strong>.</li>
+<li>New Taiwan dollars <strong>over NT$100,000</strong>.</li>
+<li>Gold worth <strong>over US$20,000</strong>.</li>
+<li>Chinese renminbi <strong>over RMB 20,000</strong> (the excess must be left sealed with customs and can be taken out on departure).</li>
+<li><strong>Any aquatic, animal or plant products.</strong></li>
+<li><strong>Unaccompanied baggage</strong> (not on the same flight).</li>
+<li>Diamonds, precious stones or platinum beyond personal use, with a total value over NT$500,000.</li>
+</ol>
+
+<p>Point 7 matters a lot: even <strong>a bag of tea, dried nuts or dried fish</strong> that you are unsure about is a reason to use the red channel and ask. The rules say clearly: if you are unsure whether you may use the green channel, <strong>use the red channel</strong>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>How to carry money safely?</strong> Most first-year costs (tuition, dorm) should be paid by bank transfer or as your university instructs. Carry only enough cash for the first 1–2 months. If you exceed the thresholds above, just declare it; declaring does not mean you will be taxed. Estimate your first-year budget in <a href="chi-phi-du-hoc-dai-loan.html">The cost of studying in Taiwan</a>.</p></div>
+
+<h2 id="hanh-ly-gui-sau">5. Unaccompanied baggage (sent separately)</h2>
+
+<p>If you ship belongings later, Article 8 of the rules allows unaccompanied baggage to be imported <strong>before you arrive or within 6 months</strong> of your arrival. You must:</p>
+
+<ul>
+<li><strong>List the number of packages and main items</strong> on your customs declaration <strong>when you arrive</strong>.</li>
+<li>File the customs declaration within <strong>15 days</strong> from the day after the carrier arrives.</li>
+</ul>
+
+<p>If you did not list it on your declaration on arrival, the shipment may be treated as an <strong>ordinary import</strong>, without duty-free treatment.</p>
+
+<h2 id="thuoc-ca-nhan">6. Personal medicine</h2>
+
+<p>The rules include an annex limiting the quantity of <strong>medicine for personal use</strong> passengers may carry. Practical tips:</p>
+
+<ul>
+<li>Bring only <strong>enough</strong> for yourself, in the <strong>original labelled packaging</strong>.</li>
+<li>Prescription medicine (chronic conditions, allergies…): bring the <strong>prescription or a doctor's letter</strong>, ideally in English.</li>
+<li>Do not bring medicine of unknown origin or traditional remedies containing animal ingredients.</li>
+</ul>
+
+<p>Once you have your <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">ARC residence card</a> and health insurance, seeing a doctor and buying medicine in Taiwan is easy, so you don't need to bring a lot.</p>
+
+<h2 id="checklist-do-nen-mang">7. Packing checklist</h2>
+
+<p><strong>Documents (in your carry-on):</strong></p>
+
+<ul>
+<li>Passport (with plenty of validity) and visa.</li>
+<li>Admission letter, scholarship documents (if any).</li>
+<li>Diploma, transcripts that have been legalized (originals + copies).</li>
+<li>The health certificate used for your visa application (see <a href="ho-so-xin-visa-du-hoc-dai-loan.html">student visa documents</a>).</li>
+<li>Passport photos with a white background (for the residence card, student card…).</li>
+<li>Scans of all documents saved on your phone and email.</li>
+</ul>
+
+<p><strong>Belongings:</strong></p>
+
+<ul>
+<li>Laptop, charger, <strong>plug adapter</strong>. Check Taiwan's voltage and socket type in advance, and whether your charger lists a wide voltage range (for example 100–240V).</li>
+<li>Clothes for the hot, humid summer and <strong>warm clothes for winter</strong> (northern Taiwan is damp and cold in winter).</li>
+<li>A raincoat and a small folding umbrella.</li>
+<li>Some dry food <strong>without meat</strong> for the first week (remember to declare plant products).</li>
+</ul>
+
+<p><strong>No need to bring much of:</strong> bedding, pots and pans, toiletries. They are easy to buy in Taiwan. Read your <a href="ky-tuc-xa-dai-hoc-dai-loan.html">dormitory</a> rules first to see which electrical appliances are allowed before buying. What to do after you arrive is covered in <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Student life in Taiwan</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Ministry of Finance – Regulations Governing Inspection and Taxation of Baggage of Inbound Passengers (入境旅客攜帶行李物品報驗稅放辦法), amended 30/1/2026, Articles 7, 8, 11, 15 (law.moj.gov.tw); Statute for Prevention and Control of Infectious Animal Diseases (動物傳染病防治條例), Article 45-1 (law.moj.gov.tw); Tobacco Hazards Prevention Act (菸害防制法), amended 15/2/2023, Article 15 and penalty provisions (law.moj.gov.tw); Animal and Plant Health Inspection Agency (APHIA), Ministry of Agriculture – Inbound passengers section (aphia.gov.tw). Checked 2/1/2027. Details may change – always check the official pages before you fly.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Can I bring Vietnamese instant noodles to Taiwan?", "Vegetarian noodles (seasoning without meat) are usually not in the banned group, since the ban targets pork products. But many noodles include dried meat packets or meat-extract seasoning. Read the ingredients; if there is pork, leave them behind. If unsure, use the red channel and ask."),
+  ("What happens if I'm caught with undeclared sausage?", "The goods will be dealt with by the authorities and you may be fined under Article 45-1 of the Statute for Prevention and Control of Infectious Animal Diseases, from NT$10,000 to 1,000,000. The exact amount is decided by the competent authority."),
+  ("How much cash must I declare?", "More than NT$100,000, or foreign currency (including US dollars or Vietnamese dong converted) over US$10,000. Declaration is mandatory but does not mean you will be taxed."),
+  ("Can someone under 18 bring alcohol as a gift?", "They do not get the alcohol duty-free allowance. The 1.5-litre allowance applies only to passengers aged 18 or over."),
+],
+},
+{
+"slug": "thue-nha-o-dai-loan-cho-du-hoc-sinh",
+"title": "Renting in Taiwan as an international student: deposits, contracts, your legal rights and traps to avoid",
+"seo_title": "Renting in Taiwan as a student: deposit, contract, tips",
+"description": "Renting in Taiwan: the law caps deposits at 2 months' rent, sets repair duties, sublet and early termination rules, and you must report an address change within 30 days.",
+"category": "Student life",
+"cat": "cuoc-song",
+"date": "2027-01-02",
+"image": "taipei-city",
+"image_alt": "Panoramic view of residential districts in Taipei, where many students rent rooms outside the dorms",
+"takeaways": [
+  "Taiwan's Rental Housing Market Development and Regulation Act says the deposit may not exceed two months' total rent.",
+  "The landlord must hand over a home fit to live in and keep it that way during the lease; before signing, the landlord must explain which repairs they are responsible for and how to contact them.",
+  "Subletting is legal only with the landlord's written consent.",
+  "If you move, you must register the change with the National Immigration Agency within 30 days; failing to do so can be fined NT$2,000 – 10,000.",
+  "The Act does not apply to leases shorter than 30 days or to holiday and tourist accommodation.",
+],
+"body": """
+<p class="lead">In the first year, many international students live in a <a href="ky-tuc-xa-dai-hoc-dai-loan.html">university dorm</a>. From the second year, or when the dorm is full, you will have to rent outside. That is when problems are most likely: losing your deposit, a landlord who won't fix broken things, being "kicked out" mid-lease, or subletting a room without knowing it was illegal.</p>
+
+<p>This article is based on the <strong>Rental Housing Market Development and Regulation Act</strong> (租賃住宅市場發展及管理條例, amended 8 February 2023) and the <strong>National Immigration Agency's residence guide</strong> for international students (version of 6 May 2026). These are the two official texts that apply directly to you.</p>
+
+<h2 id="luat-ap-dung-khi-nao">When does the law apply?</h2>
+
+<p>Article 4 lists the cases where the Act <strong>does not apply</strong>:</p>
+
+<ol>
+<li>Housing rented for <strong>leisure or tourism</strong>.</li>
+<li>Housing managed by the <strong>government</strong> or by a dedicated legal entity or agency set up by the government.</li>
+<li>Housing managed by a <strong>cooperative</strong>.</li>
+<li>A lease of <strong>less than 30 days</strong>.</li>
+</ol>
+
+<p>So when you rent a room or flat from a private landlord for <strong>30 days or more</strong>, the Act protects you. In addition, Article 5 treats the landlord–tenant relationship as a <strong>consumer relationship</strong>, so relevant provisions of the Consumer Protection Act apply.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Tip:</strong> A homestay or a flat booked on a travel app for a few weeks when you first arrive is fine. For a long stay, sign a proper <strong>residential lease</strong> of 30 days or more.</p></div>
+
+<h2 id="tien-coc-toi-da-2-thang">Deposit: no more than 2 months' rent</h2>
+
+<p>Article 7 is very clear:</p>
+
+<ul>
+<li><strong>The deposit may not exceed two months' total rent.</strong></li>
+<li>When the lease ends and you <strong>return the home</strong> and <strong>settle debts arising from the lease</strong> (unpaid rent, utilities…), the landlord must <strong>return the deposit</strong>, or the balance after deducting those debts.</li>
+</ul>
+
+<p>Example: with rent of NT$8,000 a month, the deposit is <strong>at most NT$16,000</strong>. A landlord asking for a 3-month deposit is going beyond the law.</p>
+
+<p>Article 6 leaves <strong>the rent to agreement between the parties</strong>; there is no legal rent cap. To estimate your living budget, use our <a href="../tinh-chi-phi.html">cost calculator</a> and read <a href="chi-phi-du-hoc-dai-loan.html">The cost of studying in Taiwan</a>.</p>
+
+<h2 id="sua-chua-ai-chiu-trach-nhiem">Repairs: who is responsible?</h2>
+
+<p>Under Article 8:</p>
+
+<ul>
+<li>The landlord must <strong>hand over a home fit for the agreed residential use</strong> and <strong>keep it fit to live in</strong> throughout the lease.</li>
+<li><strong>Before signing</strong>, the landlord must <strong>explain which repair items and scope they are responsible for</strong>, and provide <strong>contact details</strong> for repairs.</li>
+<li>If an item is the landlord's responsibility and they <strong>do not repair it</strong> within a reasonable deadline you set, you may <strong>repair it yourself and claim the cost</strong>, or <strong>deduct it from the rent</strong>.</li>
+<li>You <strong>may not refuse</strong> necessary actions by the landlord to repair the home.</li>
+</ul>
+
+<p><strong>What to do:</strong> List in the contract which items the landlord repairs (air conditioner, water heater, washing machine, plumbing…). When reporting a fault, use text messages or email so you have evidence, with photos and a proposed repair deadline.</p>
+
+<h2 id="cho-thue-lai">Subletting: a common trap for students</h2>
+
+<p>Students often "hand over" rooms to each other when they go home or graduate. Article 9 says:</p>
+
+<ul>
+<li>A tenant who wants to <strong>sublet all or part</strong> of the home needs the landlord's <strong>written consent</strong>.</li>
+<li>When signing a sublease, the sublessor must <strong>give you that written consent</strong> and state in the contract the scope and term of their own lease and the grounds on which it can be terminated.</li>
+<li>The sublessor must <strong>notify the landlord in writing within 30 days</strong> of signing the sublease.</li>
+</ul>
+
+<p>Article 10 also lets the landlord <strong>terminate early without compensation</strong> if the tenant sublets without written consent. In other words, if you sublet "under the table", <strong>you</strong> are the one who may have to move out.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Expert advice:</strong> When taking over a friend's room, <strong>ask to see the landlord's written consent</strong>. Without it, don't pay a deposit.</p></div>
+
+<h2 id="cham-dut-hop-dong-som">Ending a lease early</h2>
+
+<h3>The landlord may end the lease early, with no compensation to the tenant (Article 10), when:</h3>
+
+<ol>
+<li>The tenant <strong>damages the home or fixtures</strong> and does not repair them or pay adequate compensation.</li>
+<li>The tenant is <strong>two months behind on rent or fees</strong> and still refuses to pay after a reasonable reminder.</li>
+<li>The tenant <strong>sublets</strong> without written consent.</li>
+<li>The landlord needs the home back to <strong>rebuild</strong>.</li>
+<li>Other cases provided by law.</li>
+</ol>
+
+<p>The landlord must give <strong>written notice with supporting evidence</strong>: <strong>30 days</strong> ahead (cases 1–3 and 5), or <strong>3 months</strong> ahead (rebuilding).</p>
+
+<h3>The tenant may end the lease early, with no compensation to the landlord (Article 11), when:</h3>
+
+<ol>
+<li>You need <strong>long-term treatment or recovery</strong> because of illness or an accident.</li>
+<li>The home is <strong>not fit to live in</strong> and needs repair, and the landlord did not repair it within the reasonable deadline you set.</li>
+<li>Part of the home is destroyed through no fault of yours and the rest is hard to keep living in.</li>
+<li>A third party claims rights over the home so that you cannot live there as agreed.</li>
+</ol>
+
+<p>You must give <strong>written notice with supporting evidence 30 days ahead</strong>.</p>
+
+<p>Outside these cases, moving out early (for example because you change university or go home early) follows <strong>the terms of your contract</strong>. Read the "early termination" clause and penalty carefully before signing.</p>
+
+<h2 id="tra-nha-va-lay-lai-coc">Moving out and getting your deposit back</h2>
+
+<p>Article 12 says that when the lease ends, <strong>both parties inspect and hand over</strong> the condition of the home and fixtures together. If one party does not show up after a reasonable reminder from the other, the handover is <strong>deemed complete</strong>.</p>
+
+<p>Items you leave behind after handover are <strong>deemed abandoned</strong> if you do not collect them within a reasonable time after the landlord's reminder (unless otherwise agreed). Disposal costs can be <strong>deducted from the deposit</strong>, and the landlord may claim any shortfall from you.</p>
+
+<p><strong>Tips for getting your full deposit back:</strong></p>
+
+<ul>
+<li>On move-in day: <strong>take photos and video</strong> of the whole room, note existing damage, and send them to the landlord by message.</li>
+<li>Keep <strong>receipts</strong> or transfer records for rent and utilities.</li>
+<li>On move-out day: arrange a <strong>joint inspection</strong> with the landlord, take photos again, clean up and take everything with you.</li>
+</ul>
+
+<h2 id="doi-dia-chi-voi-so-di-dan">Don't forget: report your new address to the National Immigration Agency within 30 days</h2>
+
+<p>Many international students miss this. According to the National Immigration Agency's guide for international students (version of 6 May 2026):</p>
+
+<ul>
+<li>When you <strong>change your residential address</strong>, you must prepare documents and <strong>register the change within 30 days</strong> from the day after the move.</li>
+<li>Failing to register the change as required can be <strong>fined NT$2,000 – 10,000</strong>.</li>
+<li>Applications for residence or extension also require <strong>proof of your residential address</strong> in Taiwan.</li>
+</ul>
+
+<p>That is why <strong>a lease in your name</strong> matters: it is your proof of address. With a verbal-only arrangement, you will struggle with <a href="the-cu-tru-arc-du-hoc-sinh-dai-loan.html">ARC residence card</a> procedures.</p>
+
+[[fig:kaohsiung|Love River in central Kaohsiung|Besides Taipei, many international students rent in Kaohsiung, Taichung and Tainan. Wherever you live, the rental housing law and the duty to report an address change are the same.]]
+
+<h2 id="checklist-truoc-khi-ky">Checklist before signing</h2>
+
+<table>
+<thead><tr><th>Item</th><th>What to check</th></tr></thead>
+<tbody>
+<tr><td>Who is renting to you</td><td>The real owner? If it is the previous tenant, do they have written consent to sublet?</td></tr>
+<tr><td>Term</td><td>30 days or more; clear start and end dates</td></tr>
+<tr><td>Rent</td><td>What is included (management fee, internet, water…)? When and how is it paid?</td></tr>
+<tr><td>Deposit</td><td>No more than 2 months' rent; conditions for refund</td></tr>
+<tr><td>Electricity</td><td>Separate meter, or a rate set by the landlord?</td></tr>
+<tr><td>Repairs</td><td>List of items the landlord is responsible for, contact number</td></tr>
+<tr><td>Early termination</td><td>Penalty if you move out early</td></tr>
+<tr><td>Address</td><td>Can it be used to register your residence with the National Immigration Agency?</td></tr>
+<tr><td>House rules</td><td>Cooking, pets, overnight guests allowed?</td></tr>
+</tbody>
+</table>
+
+<p>If your Chinese is not strong yet, ask your <strong>university's international office</strong> or a Taiwanese friend to read the contract with you before signing. Ask the university whether it has a housing support service before searching online. More everyday tips are in <a href="cuoc-song-du-hoc-sinh-dai-loan.html">Student life in Taiwan</a>.</p>
+
+<div class="callout"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><p><strong>Official sources:</strong> Ministry of Justice – Laws &amp; Regulations Database: Rental Housing Market Development and Regulation Act (租賃住宅市場發展及管理條例), amended 8/2/2023, Articles 4–12 (law.moj.gov.tw); National Immigration Agency – Guide to online applications for residence, residence extension and change registration for international and overseas Chinese students (version of 6/5/2026) (immigration.gov.tw). Checked 2/1/2027. This article is for information only and is not legal advice; details may change – always check the official pages.</p></div>
+
+[[cta]]
+""",
+"faq": [
+  ("Is it legal for a landlord to ask for a 3-month deposit?", "No. Article 7 of the Rental Housing Act caps the deposit at two months' total rent (for residential leases of 30 days or more, not tourist accommodation)."),
+  ("My air conditioner broke and the landlord won't fix it. What can I do?", "If the item is the landlord's responsibility, report it in writing and set a reasonable deadline. If the landlord still does not repair it, Article 8 lets you repair it yourself and claim the cost or deduct it from the rent. Keep the repair invoice."),
+  ("Do I need to tell the National Immigration Agency when I move?", "Yes. You must register the address change within 30 days from the day after the move; failing to do so can be fined NT$2,000 – 10,000."),
+  ("Is it OK to take over a classmate's room?", "Only if the landlord has given written consent. Otherwise the landlord may end the lease early and you may have to move out."),
+],
+},
+
 ]
