@@ -11,8 +11,8 @@ SITE = {
     "name": "Du Học Khai Trí",
     "tagline": "Cổng thông tin du học Đài Loan",
     # ĐỔI thành tên miền thật trước khi đưa lên mạng (dùng cho canonical, sitemap, Open Graph)
-    # Hiện đang chạy trên GitHub Pages. Khi có tên miền riêng, đổi thành ví dụ "https://globyte.vn" rồi build lại.
-    "url": "https://davidnguyen2025.github.io/du-hoc-dai-loan",
+    # Tên miền chính thức (02/01/2027): bản sao GitHub Pages cũng trỏ canonical về đây để tránh nội dung trùng lặp.
+    "url": "https://duhoc.khaitritech.com",
     "phone": "0900 000 000",          # ĐỔI: hotline thật
     "phone_raw": "+84900000000",
     "email": "tuvan@duhocdailoan.example",  # ĐỔI: email thật
