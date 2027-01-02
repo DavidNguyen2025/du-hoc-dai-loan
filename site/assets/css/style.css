@@ -665,3 +665,8 @@ form.search { margin: 0; }
 .post-card__hit { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--bg-soft); font-size: .88rem; color: var(--ink-2); }
 .post-card__hit b { color: var(--ink); }
 .post-card__hit mark, .search-status mark { background: #ffe08a; color: #1a1a1a; padding: 0 2px; border-radius: 3px; }
+
+/* Chống chữ logo bị menu đè: logo không co lại; menu gọn hơn; chuyển hamburger sớm hơn */
+.site-header .brand { flex: none; }
+.site-header .nav__link { padding: 8px 9px; }
+@media (max-width: 1180px) and (min-width: 1101px) { .site-header .nav__link { padding: 8px 7px; font-size: .9rem; } }
